@@ -1,0 +1,25 @@
+id: the-books-of-barakhai
+title: The Books of Barakhai
+authors:
+- Mickey Zucker Reichert
+first_published: 2001
+canonical_genre: realm-saving-portals
+placement_status: accepted
+placement_rationale: 'Whole fiction audited (PRH series and omnibus pages, Publishers Weekly on both books, Rambles reviews, ISFDB, FictionDB): The Books of Barakhai is two novels, The Beasts of Barakhai (2001) and The Lost Dragons of Barakhai (2002), PRH calls book two the final book; queue rows MC07027 and MC07024. Real magic (a curse that forces animal shapes, dragons, a magic stone), so Fantasy. Portal fantasy, not Fantasy realms: the story starts in a university biology lab on Earth and crosses through a storeroom gateway (PRH: a secret gateway). Anchored physical threshold, so the door branch, not Fantasy rifts or Otherworld fantasy (which are the free-floating or no-threshold branches). Adult protagonist and a hanging for cannibalism, not child-friendly and bright, so Eldritch doors over Whimsical doors. Crossing is for an outward task (help the people of Barakhai against their rulers and break the curse; book two finds hidden dragons for the same cause), so Quest thresholds, and the sustained public struggle to free the otherworld community makes it Realm-saving portals, not Personal quest portals (Ben''''s own return home and his friends'''' rescue are launch and side threads). Tried: Whimsical doors, Visionary thresholds, Perilous fairy doors (Barakhai is an invented shapeshifter realm, not Faerie), Otherworld summonings and stumblings (an anchored door exists). Wobble: moderate on tone, since reviewers call the series light fantasy and the umbrella is called Uncanny thresholds, but the Eldritch doors gate is dark or adult and the cannibalism charge and curse-ridden society are adult material; and book one has Ben lured across while book two has him summoned, which does not change the door branch. This is my application of the existing definitions, not a curator ruling.'
+books:
+- title: The Beasts of Barakhai
+  year: 2001
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0756400139.01.LZZZZZZZ.jpg
+- title: The Lost Dragons of Barakhai
+  year: 2002
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0756400791.01.LZZZZZZZ.jpg
+cover_curation:
+  status: complete
+  source: Retail covers, hotlinked and pixel-inspected
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/0756400139.01.LZZZZZZZ.jpg
+  visually_reviewed_on: '2026-11-28'
+intake: ten-k walk v5 (queue ids MC07027, MC07024)
+placement_history:
+- date: '2026-11-28'
+  to: realm-saving-portals
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
