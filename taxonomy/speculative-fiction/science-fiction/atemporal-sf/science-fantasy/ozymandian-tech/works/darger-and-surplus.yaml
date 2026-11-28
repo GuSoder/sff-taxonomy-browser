@@ -1,0 +1,25 @@
+id: darger-and-surplus
+title: Darger and Surplus
+authors:
+- Michael Swanwick
+first_published: 2011
+canonical_genre: ozymandian-tech
+placement_status: accepted
+placement_rationale: 'Whole shared universe audited (ISFDB author record 179; torpublishinggroup.com author bio: two Darger and Surplus novels): Dancing with Bears (Night Shade 2011) and Chasing the Phoenix (Tor 2015, queue MC06938). The rest of the universe is short fiction (The Dog Said Bow-Wow and other stories, collected in The Postutopian Adventures of Darger and Surplus, 2020) and is not placed under the novels-only rule. Dancing with Bears is an off-queue member of the same fiction, folded in as shared-universe completion. Far-future Earth after Utopia was destroyed by the rebellion of its AIs (Locus, Russell Letson; Strange Horizons, Duncan Lawie): a medieval-looking successor world of dukes, caliphs and a warring-states China, where surviving Utopian technology (tutorial ale, tailored-virus cheroots, resurrection medicine, antique hardware dug up by archaeologists, the revenants of mad AIs) works as near-magic, and the terminology of magic is absent. Both reviews compare it to Vance. No literal magic, so SF under the user''s magic rule. Walk: Science fiction > Atemporal SF > Science fantasy > Ozymandian tech (fantasy surface built on the surviving works of a fallen high-tech culture that rival magic). Tried: Dying Earth (needs a moribund sun; not stated in either book), Ruined Earth lost-knowledge and wild-ruins (the story is the cons, not recovering or guarding knowledge, and the successor courts are civilized, not wild), Hard science fantasy (the engine is not a technology-only world), Humorous SF (all three leaves are set in the recognizable present). Wobble: the comic con-man picaresque is the register, the leaf gate is the setting built on a fallen high-tech culture.'
+books:
+- title: Dancing with Bears
+  year: 2011
+  cover_url: https://covers.openlibrary.org/b/id/10266956-L.jpg
+- title: Chasing the Phoenix
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/10417072-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library, hotlinked and pixel-inspected
+  selected_url: https://covers.openlibrary.org/b/id/10266956-L.jpg
+  visually_reviewed_on: '2026-11-28'
+intake: ten-k walk v5 (queue id MC06938; Dancing with Bears folded in as shared-universe completion)
+placement_history:
+- date: '2026-11-28'
+  to: ozymandian-tech
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
