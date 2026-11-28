@@ -49,8 +49,7 @@ books:
   cover_url: https://books.google.com/books/content?vid=ISBN9780575092273&printsec=frontcover&img=1&zoom=1
 cover_curation:
   status: complete
-  source: Open Library, Google Books and a retail cover (Singer), pixel-inspected; the Singer cover localized for
-    reliability
+  source: Open Library, Google Books and a retail cover (Singer), all hotlinked and pixel-inspected
   selected_url: https://covers.openlibrary.org/b/id/10111528-L.jpg
   visually_reviewed_on: '2026-11-28'
 intake: ten-k walk v5 (queue id MC06934)
