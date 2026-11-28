@@ -1,0 +1,25 @@
+id: the-extra-trilogy
+title: The Extra Trilogy
+authors:
+- Michael Shea
+first_published: 2010
+canonical_genre: orwellian-propaganda
+placement_status: accepted
+placement_rationale: 'Whole shared universe audited: two novels, The Extra (Tor 2010) and Assault on Sunrise (Tor 2013). The third, Fortress Hollywood, was never completed (Black Gate 2014: the trilogy will presumably never be completed; Shea died February 2014). Less than a century ahead, a corporate oligarchy rules a ruined America; the poor take work as extras in live-death films stalked by engineered or mechanical monsters, and in book 2 the Panoply CEO frames Sunrise for murder and stages a filmed massacre of the town. Genetics and robotics, no literal magic, so SF. Walk: Science fiction > Futurist > Future of Earth > Dystopian fiction > Totalitarian dystopia > Orwellian dystopia > Orwellian propaganda (governing spectacle, coercion rather than pleasure; the leaf definition says state distraction, and governing spectacle is a separate term with no state requirement). Tried: Modern-day Bread-and-circus dystopias (recognizable-present setting gate fails), Social dystopia children (none has a spectacle engine), Huxleyan dystopia (no conditioning or pleasure). Wobble: the governor is a corporate oligarchy acting as the state; a literal-state reading of the leaf would exclude it. Sources: michaelsheaauthor.com (Locus, LA Times), blackgate.com 2014/03/12.'
+books:
+- title: The Extra
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/10006319-L.jpg
+- title: Assault on Sunrise
+  year: 2013
+  cover_url: https://m.media-amazon.com/images/P/0765324369.01.LZZZZZZZ.jpg
+cover_curation:
+  status: complete
+  source: Open Library and a retail cover (Assault on Sunrise), hotlinked and pixel-inspected
+  selected_url: https://covers.openlibrary.org/b/id/10006319-L.jpg
+  visually_reviewed_on: '2026-11-28'
+intake: ten-k walk v5 (queue ids MC06935, MC06936)
+placement_history:
+- date: '2026-11-28'
+  to: orwellian-propaganda
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
