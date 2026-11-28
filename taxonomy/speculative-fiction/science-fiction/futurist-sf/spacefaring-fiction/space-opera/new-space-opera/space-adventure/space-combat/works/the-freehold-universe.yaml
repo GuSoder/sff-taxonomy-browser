@@ -1,0 +1,43 @@
+id: the-freehold-universe
+title: The Freehold Universe
+authors:
+- Michael Z. Williamson
+first_published: 2004
+canonical_genre: space-combat
+placement_status: accepted
+placement_rationale: 'Whole shared universe audited (Wikipedia Freehold universe list, Baen series pages, ISFDB): eight Baen novels, Freehold (2004), The Weapon (2005), Better to Beg Forgiveness... (2007), Contact with Chaos (2009), Do Unto Others (2010), Rogue (2011), When Diplomacy Fails... (2012), Angeleyes (2016). Freehold, Second Edition (MC06965) is a 2014 reprint of the 2004 novel, not another book. The anthologies Forged in Blood, Freehold: Resistance and Freehold: Defiance and the collections Tour of Duty and Tide of Battle are not novels and are skipped under the novels-only rule. One card, per the shared-universe rule. Grainne War strand (Freehold, The Weapon, Contact with Chaos, Rogue, Angeleyes): the Freehold of Grainne and its special forces and agents against the UN-ruled Earth (Baen blurbs). Ripple Creek strand (Better to Beg Forgiveness..., Do Unto Others, When Diplomacy Fails...): mercenary security contractors working jobs on Celadon and for a world-government minister (Baen blurbs). No magic. Walk: Science fiction > Futurist > Spacefaring > Space opera > New space opera > Space adventure > Space combat (engine is a fight: soldiers, mercenaries and operatives, with combat and physical danger driving the story). Tried: Space mercs (only the Ripple Creek strand is hired; the Grainne books are a state''s soldiers), Space marine corps, Super space soldier and Alien-war grunts (none is the soldier''s identity across the universe), Space command and Space navy (not the command view or ships), Breakaway space colonies (the independence war fits five books, not the mercenary three). Wobble: the universe has two strands, a war of independence and mercenary security work, and Space combat is the one leaf whose definition holds both; Contact with Chaos adds a first-contact frame around the same firefights.'
+books:
+- title: Freehold
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/478400-L.jpg
+- title: The Weapon
+  year: 2005
+  cover_url: https://covers.openlibrary.org/b/id/759609-L.jpg
+- title: Better to Beg Forgiveness...
+  year: 2007
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1416555080.01.LZZZZZZZ.jpg
+- title: Contact with Chaos
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/7539196-L.jpg
+- title: Do Unto Others
+  year: 2010
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1439133832.01.LZZZZZZZ.jpg
+- title: Rogue
+  year: 2011
+  cover_url: https://covers.openlibrary.org/b/id/9487015-L.jpg
+- title: When Diplomacy Fails...
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/9926067-L.jpg
+- title: Angeleyes
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/8542448-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library and retail covers, hotlinked and pixel-inspected
+  selected_url: https://covers.openlibrary.org/b/id/478400-L.jpg
+  visually_reviewed_on: '2026-11-28'
+intake: ten-k walk v5 (queue ids MC06960, MC06961, MC06962, MC06963, MC06965, MC06968, MC06971, MC06974)
+placement_history:
+- date: '2026-11-28'
+  to: space-combat
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

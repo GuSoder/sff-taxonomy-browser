@@ -1,0 +1,25 @@
+id: a-long-time-until-now
+title: A Long Time Until Now
+authors:
+- Michael Z. Williamson
+first_published: 2014
+canonical_genre: timetribe
+placement_status: accepted
+placement_rationale: 'Whole shared universe audited (Baen, ISFDB series A Long Time Until Now, Simon and Schuster Temporal Displacement): two novels, A Long Time Until Now (Baen 2014 first edition; 2015 in some listings) and That Was Now, This Is Then (Baen 2021, ISFDB NOVEL, series number 2). No third novel. No magic: the displacement is an accident of the Cogi, far-future people running a time experiment (Baen, Mark Lardas review at scanalyst.fourmilab.ch). Walk: Science fiction > Atemporal SF > Time travel fiction > Timeslips > Time strays > Timetribe (a whole group, here ten soldiers and the Romans, Neolithic Europeans and others thrown into one era, banding into a community of their own). Tried: Timestranded (one traveler alone), Time travel agency and Time machines (the displacement is accidental and unexplained for most of book 1, and the far-future rescue frame is the sequel''s setup, the groups'' survival still carries both books), Military SF leaves (the engine is the time displacement, not a warfare mode). Wobble: book 2 adds an organization with the means to move people through time; the stranded group''s search for a home still drives it.'
+books:
+- title: A Long Time Until Now
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/8435302-L.jpg
+- title: That Was Now, This Is Then
+  year: 2021
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1982125764.01.LZZZZZZZ.jpg
+cover_curation:
+  status: complete
+  source: Open Library and retail covers, hotlinked and pixel-inspected
+  selected_url: https://covers.openlibrary.org/b/id/8435302-L.jpg
+  visually_reviewed_on: '2026-11-28'
+intake: ten-k walk v5 (queue ids MC06959, MC06970)
+placement_history:
+- date: '2026-11-28'
+  to: timetribe
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
