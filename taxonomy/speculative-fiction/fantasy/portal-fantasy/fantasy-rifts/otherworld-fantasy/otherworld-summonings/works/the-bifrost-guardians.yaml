@@ -9,23 +9,23 @@ placement_rationale: 'Whole fiction audited (PRH series, both omnibus pages and 
 books:
 - title: Godslayer
   year: 1987
-  cover_url: https://images.penguinrandomhouse.com/cover/9780886779191
+  cover_url: https://covers.openlibrary.org/b/id/6794969-L.jpg
 - title: Shadow Climber
   year: 1988
-  cover_url: https://images.penguinrandomhouse.com/cover/9780886779191
+  cover_url: https://covers.openlibrary.org/b/id/683198-L.jpg
 - title: Dragonrank Master
   year: 1989
-  cover_url: https://images.penguinrandomhouse.com/cover/9780886779191
+  cover_url: https://covers.openlibrary.org/b/id/683215-L.jpg
 - title: Shadow's Realm
   year: 1990
-  cover_url: https://images.penguinrandomhouse.com/cover/9780886779344
+  cover_url: https://covers.openlibrary.org/b/id/683232-L.jpg
 - title: By Chaos Cursed
   year: 1991
-  cover_url: https://images.penguinrandomhouse.com/cover/9780886779344
+  cover_url: https://covers.openlibrary.org/b/id/683247-L.jpg
 cover_curation:
   status: complete
-  source: Retail covers, hotlinked and pixel-inspected
-  selected_url: https://images.penguinrandomhouse.com/cover/9780886779191
+  source: Open Library individual-edition covers (DAW paperbacks), hotlinked and pixel-inspected
+  selected_url: https://covers.openlibrary.org/b/id/6794969-L.jpg
   visually_reviewed_on: '2026-11-28'
 intake: ten-k walk v5 (queue ids MC07028, MC07029)
 placement_history:
