@@ -12,6 +12,9 @@ books:
 - title: Circle at Center
   year: 2000
   cover_url: https://covers.openlibrary.org/b/id/283845-L.jpg
+- title: World Fall
+  year: 2001
+  cover_url: https://covers.openlibrary.org/b/id/283937-L.jpg
 - title: The Goddess Worldweaver
   year: 2004
   cover_url: https://covers.openlibrary.org/b/id/284055-L.jpg
@@ -26,3 +29,7 @@ placement_history:
 - date: '2026-10-04'
   to: otherworld-summonings
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+corpus_completion:
+  date: '2026-11-28'
+  note: 'Whole shared universe completed on the card (novels only), within the standing single-fiction grant; sources: Wikipedia,
+    Goodreads/Encyclopedia.com (Seven Circles), Open Library individual covers.'

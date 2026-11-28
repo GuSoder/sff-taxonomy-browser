@@ -27,6 +27,27 @@ books:
 - title: The Power That Preserves
   year: 1979
   cover_url: https://covers.openlibrary.org/b/id/207499-L.jpg
+- title: The Wounded Land
+  year: 1980
+  cover_url: https://covers.openlibrary.org/b/id/207500-L.jpg
+- title: The One Tree
+  year: 1982
+  cover_url: https://covers.openlibrary.org/b/id/207501-L.jpg
+- title: White Gold Wielder
+  year: 1983
+  cover_url: https://covers.openlibrary.org/b/id/207502-L.jpg
+- title: The Runes of the Earth
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/259195-L.jpg
+- title: Fatal Revenant
+  year: 2007
+  cover_url: https://covers.openlibrary.org/b/id/1199311-L.jpg
+- title: Against All Things Ending
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/6581586-L.jpg
+- title: The Last Dark
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/7260359-L.jpg
 cover_curation:
   status: complete
   selected_url: https://covers.openlibrary.org/b/id/13669103-L.jpg
@@ -48,3 +69,7 @@ placement_history:
     ; https://en.wikipedia.org/wiki/Lord_Foul%27s_Bane ; https://en.m.wikipedia.org/wiki/The_Illearth_War ; https://en.wikipedia.org/wiki/The_Power_that_Preserves
     ; https://www.ebsco.com/research-starters/literature-and-writing/chronicles-thomas-covenant-unbeliever-and-second/ ; https://www.publishersweekly.com/9780399152320
     ; https://www.penguinrandomhouse.com/books/294804/against-all-things-ending-by-stephen-r-donaldson/ .'
+corpus_completion:
+  date: '2026-11-28'
+  note: 'Whole shared universe completed on the card (novels only), within the standing single-fiction grant; sources: Wikipedia,
+    Goodreads/Encyclopedia.com (Seven Circles), Open Library individual covers.'
