@@ -1,0 +1,28 @@
+id: the-lady-lazarus-trilogy
+title: The Lady Lazarus Trilogy
+authors:
+- Michele Lang
+first_published: 2010
+canonical_genre: wwii-fantasy
+placement_status: accepted
+placement_rationale: 'Whole fiction audited (Tor and Fantastic Fiction series pages, Historical Novel Society review of Rebel Angels): three novels, Lady Lazarus (2010), Dark Victory (2012) and Rebel Angels (2013); the 2014 short story The Witch of Budapest is not a novel and is not included. Real magic (a witch descended from the witch of Ein Dor, the angel Raziel, the demon Asmodel, vampires, SS werewolves), so Fantasy under rules 10 and 36. Walk: Fantasy > Real earth fantasy > Historical fantasy > Period fantasy > Industrial-age fantasy > Electrified fantasy > World wars fantasy > WWII fantasy (the war and its social machinery are the stage for magic, monsters and demons; Poland and the Caucasus campaigns are wartime, not the home front). Period fantasy''s ancestor text (the era is the stage, not a puzzle secretly explained) holds: the war is the documented war. Tried: Secret history leaves (Occult cabals: the supernatural is fought openly by the heroine and Hitler''s possession is a plot device, secrecy is not the theme), Home front fantasy (the stage is the war itself, not the street at home), Alt diesel (history is not rewritten, the war runs its course). Wobble: the demon in Hitler touches secret history, but the fiction is a war story with the war as its stage.'
+books:
+- title: Lady Lazarus
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/6464013-L.jpg
+- title: Dark Victory
+  year: 2012
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0765323184.01.LZZZZZZZ.jpg
+- title: Rebel Angels
+  year: 2013
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0765323192.01.LZZZZZZZ.jpg
+cover_curation:
+  status: complete
+  source: Open Library and retail covers, hotlinked and pixel-inspected
+  selected_url: https://covers.openlibrary.org/b/id/6464013-L.jpg
+  visually_reviewed_on: '2026-11-28'
+intake: ten-k walk v5 (queue ids MC06975, MC06976, MC06977)
+placement_history:
+- date: '2026-11-28'
+  to: wwii-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
