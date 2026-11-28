@@ -1,0 +1,73 @@
+id: the-essalieyan-universe
+title: The Essalieyan Universe
+authors:
+- Michelle West
+first_published: 1995
+canonical_genre: war-of-immortals
+placement_status: accepted
+placement_rationale: 'Whole shared universe audited (ISFDB series 24091 and author record 551, FictionDB, author site michellesagara.com, Black Gate, Rambles, Book Loons, Looper, ultimatefantasyranking): 18 novels, Sacred Hunt (Hunter''s Oath 1995, Hunter''s Death 1996), Sun Sword (The Broken Crown 1997, The Uncrowned King 1998, The Shining Court 1999, Sea of Sorrows 2001, The Riven Shield 2003, The Sun Sword 2004), House War (The Hidden City 2008, City of Night 2010, House Name 2011, Skirmish 2012, Battle 2012, Oracle 2015, Firstborn 2019, War 2019) and the Burning Crown (Hunter''s Redoubt 2023, The Wild Road 2025). Queue rows folded or skipped: The Sacred Hunt Duology (MC07003) is the 2016 omnibus (ISFDB O/1,2) of the first two novels; the 2018 DAW ebook rows of the Sun Sword books are reissues of the 1997-2004 novels. Echoes, Warlord, Huntbrother, The Black Ospreys, The Weapon and The Memory of Stone are short fiction in ISFDB and are skipped. The Chronicles of Elantra and the Sagara series are separate worlds and were not swept. Invented world with real gods, demons and magic, so Fantasy realms. Walk: Epic fantasy > Military fantasy > Army fantasy > World-at-war fantasy (a whole world at war, many viewpoints and threads woven into one long war: Sun Sword and House War run across the Empire, the Dominion and the Deepings, and the Burning Crown across Breodanir) > War of immortals (immortal powers wage the war: the Lord of the Hells, Allasakar, and his demons of the Shining Court who want to devour souls, the godborn sons of the gods, the Firstborn High Queen, dragons and the Sun Sword against them; the mortals are caught between). The central conflict of the whole universe is the fight against Allasakar (reading-order guide electrapritchett.com; Looper; Rambles; Book Loons; Burning Crown copy: his war to rule the entire mortal world has begun). Tried: Eldritch invasions (demons already walk the world and the Dominion''s general conspires with them (Black Gate), and the Hells'' lord and the gods and godborn who oppose him are the contending powers, but the Lord of the Hells damaging the barriers to the mortal world is a close call), War on humanity (the enemy is an undying power, not an annihilating horde), War of humanity (Empire and Dominion do contest one another, but the Lord of the Hells is the whole universe''s frame), Court intrigue and Geopolitical fantasy (politics is a strand, not the governing frame). Wobble: Eldritch invasions is the runner-up because the Hells is another plane, and the Sacred Hunt and House War strands are narrower (a hunt-lord''s oath, a merchant house) than the world-war frame; the universe-wide war against Allasakar still joins all 18 books.'
+books:
+- title: Hunter's Oath
+  year: 1995
+  cover_url: https://covers.openlibrary.org/b/id/683327-L.jpg
+- title: Hunter's Death
+  year: 1996
+  cover_url: https://covers.openlibrary.org/b/id/683342-L.jpg
+- title: The Broken Crown
+  year: 1997
+  cover_url: https://covers.openlibrary.org/b/id/8457369-L.jpg
+- title: The Uncrowned King
+  year: 1998
+  cover_url: https://covers.openlibrary.org/b/id/683415-L.jpg
+- title: The Shining Court
+  year: 1999
+  cover_url: https://covers.openlibrary.org/b/id/8842138-L.jpg
+- title: Sea of Sorrows
+  year: 2001
+  cover_url: https://covers.openlibrary.org/b/id/8842320-L.jpg
+- title: The Riven Shield
+  year: 2003
+  cover_url: https://covers.openlibrary.org/b/id/8842301-L.jpg
+- title: The Sun Sword
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/503743-L.jpg
+- title: The Hidden City
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/2598635-L.jpg
+- title: City of Night
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/6444156-L.jpg
+- title: House Name
+  year: 2011
+  cover_url: https://images.penguinrandomhouse.com/cover/9781101531938
+- title: Skirmish
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/10524624-L.jpg
+- title: Battle
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/10664548-L.jpg
+- title: Oracle
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/9138135-L.jpg
+- title: Firstborn
+  year: 2019
+  cover_url: https://covers.openlibrary.org/b/id/8804845-L.jpg
+- title: War
+  year: 2019
+  cover_url: https://images.penguinrandomhouse.com/cover/9780756410124
+- title: Hunter's Redoubt
+  year: 2023
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1927094542.01.LZZZZZZZ.jpg
+- title: The Wild Road
+  year: 2025
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1927094569.01.LZZZZZZZ.jpg
+cover_curation:
+  status: complete
+  source: Open Library, publisher and retail covers, hotlinked and pixel-inspected
+  selected_url: https://covers.openlibrary.org/b/id/683327-L.jpg
+  visually_reviewed_on: '2026-11-28'
+intake: ten-k walk v5 (queue ids MC06991-MC07007)
+placement_history:
+- date: '2026-11-28'
+  to: war-of-immortals
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
