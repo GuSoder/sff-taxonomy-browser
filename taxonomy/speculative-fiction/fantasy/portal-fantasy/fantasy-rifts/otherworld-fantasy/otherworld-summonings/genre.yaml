@@ -1,21 +1,18 @@
 id: otherworld-summonings
 label: Otherworld summonings
 parent: otherworld-fantasy
-children: []
-works:
-- fionavar-tapestry
-- red-moon-and-black-mountain
-- the-pumpkin-princess
-- the-veil-of-gold
-- seven-circles
-- library-of-the-sapphire-wind
-- the-chronicles-of-thomas-covenant-the-unbeliever
-- how-to-do-business-in-faerie
-- a-course-in-magic
-- the-bifrost-guardians
+children:
+- summoned-into-myth
+- summoned-into-realm
+works: []
 image: 459-otherworld-summonings.webp
 definition: 'Otherworld fantasy in which the way across is a summoning: someone with power calls, binds or ritually carries
   the protagonists from our world into the hidden one, and the story follows the summoned. Not Otherworld stumblings (nobody
   calls them: they slip, fall or are thrown in); not Wainscot fantasy (no crossing at all, the hidden world already sits beside
-  ours). Split 2026-10-04 from Otherworld fantasy at ten cards (curator approval phonemsg-01M43V766YS0W3Z2NVW9CY6NTJ).'
-status: leaf
+  ours). Split 2026-10-04 from Otherworld fantasy at ten cards (curator approval phonemsg-01M43V766YS0W3Z2NVW9CY6NTJ). Umbrella
+  since 2026-11-29, partitioned by the kind of world the called people arrive in: Summoned into myth (a tradition''s own world,
+  3) and Summoned into realm (an author''s own invented world, 7); owner approved phonemsg-01M8KNK7AZ2CD8GAF1T12Z2MSC.'
+status: umbrella
+history:
+- date: '2026-11-29'
+  change: Split with umbrella at ten cards into Summoned into myth (3) and Summoned into realm (7); owner approved phonemsg-01M8KNK7AZ2CD8GAF1T12Z2MSC.
