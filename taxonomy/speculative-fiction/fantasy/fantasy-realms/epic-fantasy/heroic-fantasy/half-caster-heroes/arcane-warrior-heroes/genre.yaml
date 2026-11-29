@@ -1,0 +1,30 @@
+id: arcane-warrior-heroes
+label: Arcane warrior heroes
+parent: half-caster-heroes
+children: []
+image: 965-arcane-warrior-heroes.webp
+definition: 'Half-caster fantasy whose fighter works spells, Signs or sorcery alongside the sword: a craft
+  of magic he practises as part of his kit. Not Mystic warrior heroes (a supernatural gift, bond or condition
+  rather than a craft), not Paladin hero (sacred or oath-bound office), not Arcane trickster heroes (the
+  trade is stealth), not Martial heroes (no magic of his own).'
+status: provisional
+works:
+- the-elenium
+- masters-and-mages
+- the-witcher
+- land-fit-for-heroes
+- talion-revenant
+ruling: 'Owner approved phonemsg-01M8MFCFNC8CZY60H8FRW4TQE9 ("Approved", 29 November 2026, 9:19:16 PM
+  CET, authenticated iMessage from the owner), answering the served restructure block phonemsg-01M8MFAHKXB225FNPS595BH7JH
+  (9:18:12 PM CET): Spellsword heroes renamed and narrowed to Arcane warrior heroes (5), Mystic warrior
+  heroes added beside it (5), no extra umbrella. Names steered by him: Superman/Marvel objection to Superhuman
+  (phonemsg-01M8ME546AHHVF35VKYR1G3CF1), "Arcane / Mystic sounds good" (phonemsg-01M8MF6D2ASJN58GC342J2E1ZJ).
+  Definitions are the tree''s own, craft versus capability, not universal meanings of arcane or mystic.'
+history:
+- date: '2026-11-18'
+  change: 'Seeded with 9 cards in the Half-caster heroes restructure (curator "Approved", phonemsg-01M7QDHA1C8RYENNG9JD7MD334):
+    The Elenium, The Tamuli, Raven’s Shadow, The Bronze Knight, The Witcher, That Dark Infinity, Land
+    Fit for Heroes, The Bloodsworn Saga, Graceling Realm. Freeze watch at 9.'
+- date: '2026-11-29'
+  change: Renamed from Spellsword heroes and narrowed to the five fighters who work spells, Signs or sorcery;
+    the other five moved to the new Mystic warrior heroes (phonemsg-01M8MFCFNC8CZY60H8FRW4TQE9).

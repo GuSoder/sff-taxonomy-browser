@@ -3,7 +3,7 @@ title: 'Talion: Revenant'
 authors:
 - Michael A. Stackpole
 first_published: 1997
-canonical_genre: spellsword-heroes
+canonical_genre: arcane-warrior-heroes
 placement_status: accepted
 placement_rationale: 'Talion: Revenant (Stackpole, Bantam 1997, queue MC06838 ''Talion'') is a standalone novel written in
   1986 and first published in 1997; Stackpole has only mentioned a later serial sequel (Talion: Nemesis) on his Patreon, not
@@ -40,3 +40,11 @@ placement_history:
   to: spellsword-heroes
   reason: 'Rewalk: no source shows a sacred vow or oath binding the Justice magic, so Paladin hero fails its gate; the tattoo
     and sword are the fighter-lawman own kit after the order ritual.'
+- date: '2026-11-29'
+  from: spellsword-heroes
+  to: arcane-warrior-heroes
+  reason: 'Moved in the approved restructure of Spellsword heroes into Arcane warrior heroes and Mystic warrior heroes (phonemsg-01M8MFCFNC8CZY60H8FRW4TQE9).
+    My source-grounded application of the approved definitions, not a curator ruling on this card. A Justice does everything
+    other Talions do except High Magicks (Stackpole text, michaelastackpole.com serial and the 1997 Bantam chapter one): he
+    summons the tsincaat, uses trance and counter-magick, and speaks of the soul-taking as a ritual. A taught craft of lesser
+    magic. Casting.'
