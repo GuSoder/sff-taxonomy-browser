@@ -1,0 +1,48 @@
+id: sabella
+title: Sabella
+authors:
+- Tanith Lee
+first_published: 1980
+canonical_genre: alien-horror
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Futurist SF > Alien fiction > Alien horror. My own
+  source-grounded application of the existing definitions, re-walked on 2026-11-29 from Space PI, which was placed from the
+  publisher description only. Tanith Lee''s Sabella, or The Blood Stone (DAW, 1980): on the terraformed Earth colony Novo
+  Mars a reclusive woman who is allergic to sunlight drains men of blood; her late aunt''s manservant hires the private investigator
+  Sand Vincent to get close to her, and he becomes another of her victims. The detailed summary at mporcius.blogspot.com (2017)
+  gives the late reveal: the narrator is a native creature of Novo Mars that lay dormant in the ruins until the girl Sabella
+  woke it, and it killed or merged with her and took her form and memories; Jason is likewise a native who took a human boy''s
+  form. That is a physical native-alien mechanism, not magic or supernatural possession, so the book stays on the SF side
+  (James Davis Nicoll''s review: an Old-Mars-like world with extinct natives, Lee''s answer to Shambleau told from the monster''s
+  side). Space PI fails: the hired investigator is the antagonist and the reader follows the quarry, so no investigator works
+  a case the reader follows. Alien horror fits the whole fiction: an alien in a human body whose predation and bodily violation
+  drive the plot, as with Under the Skin and Cold Eternity in the same leaf. Wobbles stated: the biological explanation arrives
+  late and Dave Langford (White Dwarf 100) calls the SF rationale dubious; and the dread is muted, since the narrator is the
+  sympathetic predator and the book reads as guilt and gothic melancholy more than terror, so it is less pure than its siblings.
+  Rejected: Surface colony life (the secret alone does not make settled life the engine), Hidden alien fiction and Bodysnatcher
+  fiction (Modern day SF, no invasion), Cryptid horror (Modern day SF), Ozymandian tech and Planetary romance, and the Vampire
+  fantasy leaves (Real earth fantasy, no magic).'
+books:
+- title: Sabella
+  year: 1980
+  cover_url: https://covers.openlibrary.org/b/id/8040402-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/8040402-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC09378)
+placement_history:
+- date: '2026-10-04'
+  to: space-mystery
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-10-12'
+  from: space-mystery
+  to: space-pi
+  reason: 'Space mystery split into Space cop / Space PI on the curator''s approval; re-walked: this card sits in Space PI.'
+- date: '2026-11-29'
+  from: space-pi
+  to: alien-horror
+  reason: 'Re-walk from text-level sources: the vampirism is a native alien creature (physical mechanism), and the hired investigator
+    is the antagonist, so Space PI fails. Within the curator grant on individual fiction moves (phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX).'
