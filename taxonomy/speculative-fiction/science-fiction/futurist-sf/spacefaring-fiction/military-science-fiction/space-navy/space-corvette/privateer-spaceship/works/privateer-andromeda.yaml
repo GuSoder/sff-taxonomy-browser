@@ -1,0 +1,31 @@
+id: privateer-andromeda
+title: Privateer Andromeda
+authors:
+- Mike Kupari
+first_published: 2015
+canonical_genre: privateer-spaceship
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Futurist > Spacefaring fiction > Military science
+  fiction > Space navy > Space corvette > Privateer spaceship. My own source-grounded application of the existing definition
+  (privateer crew on a letter-of-marque ship): Captain Catherine Blackwood and the privateer Andromeda (SF Encyclopedia ''Kupari,
+  Mike''; Simon & Schuster pages for both books). Wobble, moderate: the plots are a ransom rescue (Her Brother''s Keeper)
+  and an exile''s stand against an evil empire (Sins of Her Father), not commerce war, so the fit rests on the crew and ship
+  type. Not Patrol spaceship (no regular service) and not Penal spaceship. Two novels, one fiction.'
+books:
+- title: Her Brother's Keeper
+  year: 2015
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1476782016.01.LZZZZZZZ.jpg
+- title: Sins of Her Father
+  year: 2017
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1481483811.01.LZZZZZZZ.jpg
+cover_curation:
+  status: complete
+  source: Retail covers, hotlinked and pixel-inspected
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/1476782016.01.LZZZZZZZ.jpg
+  visually_reviewed_on: '2026-11-29'
+intake: ten-k walk v5 (queue ids MC07048, MC07049)
+placement_history:
+- date: '2026-11-29'
+  to: privateer-spaceship
+  reason: 'Intake from the merged candidate list: placed by a root-down walk, my source-grounded application of the existing
+    definitions (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
