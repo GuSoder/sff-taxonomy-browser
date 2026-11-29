@@ -20,7 +20,7 @@ intake: 'gap-2022 tier-2 chunk 5 (Locus Recommended-only) + folded MC03671, MC03
 cover_curation:
   status: complete
   source: Open Library
-  selected_url: https://covers.openlibrary.org/b/id/13518204-L.jpg
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/0008521506.01.LZZZZZZZ.jpg
   visually_reviewed_on: null
   review_method: OL search API title+author match
 placement_history:
@@ -51,10 +51,10 @@ placement_history:
 books:
 - title: Godkiller
   year: 2023
-  cover_url: https://covers.openlibrary.org/b/id/13518204-L.jpg
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0008521506.01.LZZZZZZZ.jpg
 - title: Sunbringer
   year: 2024
-  cover_url: https://covers.openlibrary.org/b/id/14810938-L.jpg
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0063350106.01.LZZZZZZZ.jpg
 - title: Faithbreaker
   year: 2025
-  cover_url: https://covers.openlibrary.org/b/id/15151993-L.jpg
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0063350149.01.LZZZZZZZ.jpg
