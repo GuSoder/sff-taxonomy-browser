@@ -1,28 +1,22 @@
 id: xenological-expeditions
 label: Xenological expeditions
 parent: alien-expedition
-children: []
+children:
+- parley-with-aliens
+- voyages-to-aliens
 image: 772-xenological-expeditions.webp
 definition: 'Alien expedition in which what humans go out to meet is the alien itself: a people, a mind, a craft and its makers,
   or a society inside a world, and the contact is the story. Not Exoplanet expeditions (there the destination is a planet
-  or moon and its life).'
-status: provisional
+  or moon and its life). Umbrella since 2026-11-29, partitioned by what carries the book: Parley with aliens (the meeting,
+  6) and Voyages to aliens (the journey to reach or find them, 5); owner approved phonemsg-01M8M7ZS31GCKST6CBWC7XB6M5.'
+status: umbrella
 ruling: 'Split of Alien expedition at ten cards by what the expedition goes to meet: the alien itself, or a world (curator
   "Approved" (phonemsg-01M5JBQ2GEA8N1NAK6XH0YNKG6, 2026-10-22 7:49 PM), on his own names (phonemsg-01M5HZ86YR5V8DCKHZJ6D4HK0X),
   on the curator''s own names); the original stays umbrella.'
-works:
-- the-sparrow
-- binti
-- lady-hanna
-- andromedan-dark
-- forge-of-the-elders
-- the-marsbound-trilogy
-- the-wesshar-wars
-- jupiters-reef-trilogy
-- star-dragon
-- spider-star
-- twin-star
+works: []
 history:
 - date: '2026-10-22'
   change: Created in the split of Alien expedition at ten cards (curator "Approved" (phonemsg-01M5JBQ2GEA8N1NAK6XH0YNKG6,
     2026-10-22 7:49 PM), on his own names (phonemsg-01M5HZ86YR5V8DCKHZJ6D4HK0X)).
+- date: '2026-11-29'
+  change: Split with umbrella at eleven cards into Parley with aliens (6) and Voyages to aliens (5); owner approved phonemsg-01M8M7ZS31GCKST6CBWC7XB6M5.
