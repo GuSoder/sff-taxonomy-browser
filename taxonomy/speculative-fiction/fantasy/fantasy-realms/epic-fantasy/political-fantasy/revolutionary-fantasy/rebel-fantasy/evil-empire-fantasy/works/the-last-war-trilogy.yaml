@@ -1,0 +1,43 @@
+id: the-last-war-trilogy
+title: The Last War Trilogy
+authors:
+- Mike Shackle
+first_published: 2019
+canonical_genre: evil-empire-fantasy
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Revolutionary
+  fantasy > Rebel fantasy > Evil empire fantasy. My own source-grounded application of the existing definitions, corrected
+  on 2026-11-29 from a first placement in Tinderbox fantasy. Tinderbox requires the governing pressure and eruption to stay
+  with an occupied city''s streets; this trilogy leaves the city after book one (We Are the Dead is the Kiyosun uprising,
+  but A Fool''s Hope crosses the sea to ask Meigore''s king for help and Until the Last is the final war across Jia), so it
+  fails that criterion. Evil empire fits: the Egril empire under Emperor Raaku rules by terror and compelled worship of Kage,
+  and resistance spans communities and allied kingdoms and makes common cause (Grimdark Magazine, Fantasy-Hive, SF Book, Novel
+  Notions, Hachette). Not Samizdat (no erased-name struggle as engine). Wobble moderate: book one alone is a single-city revolt,
+  and the Hanran cell structure also resembles Insurgent fantasy; I found no source describing subversion from inside the
+  imperial machine. We Are the Dead (2019), A Fool''s Hope (2020), Until the Last (2021).'
+books:
+- title: We Are the Dead
+  year: 2019
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1473225221.01.LZZZZZZZ.jpg
+- title: A Fool's Hope
+  year: 2020
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1473225256.01.LZZZZZZZ.jpg
+- title: Until the Last
+  year: 2021
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1473225302.01.LZZZZZZZ.jpg
+cover_curation:
+  status: complete
+  source: Retail covers, hotlinked and pixel-inspected
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/1473225221.01.LZZZZZZZ.jpg
+  visually_reviewed_on: '2026-11-29'
+intake: ten-k walk v5 (queue ids MC07059, MC07060, MC07061)
+placement_history:
+- date: '2026-11-29'
+  to: tinderbox-fantasy
+  reason: 'Intake from the merged candidate list: placed by a root-down walk, my source-grounded application of the existing
+    definitions (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-11-29'
+  to: evil-empire-fantasy
+  reason: Re-walk after checking the Tinderbox city criterion against books two and three; my own source-grounded application
+    of existing definitions.
+  from: tinderbox-fantasy
