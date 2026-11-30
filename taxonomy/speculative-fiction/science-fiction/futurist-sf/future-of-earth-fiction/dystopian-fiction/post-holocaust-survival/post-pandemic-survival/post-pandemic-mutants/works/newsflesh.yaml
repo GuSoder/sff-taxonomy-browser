@@ -13,9 +13,12 @@ placement_rationale: 'Walk: Science fiction > Futurist SF > Future of Earth fict
   changed-host condition, which is the governing aftermath for the whole series (publisher pages and fantasticfiction listing:
   seananmcguire.com/Newsflesh.php, fantasticfiction.com/g/mira-grant/newsflesh/). My source-grounded application of the existing
   definition from series pages and blurbs, not a whole-book read. Wobble: Post-pandemic recovery (a society rebuilding around
-  the losses) and Zombie virus fiction were considered. One shared-universe card for the four novels (Feed, Deadline, Blackout,
-  Feedback); the novellas Countdown, All the Pretty Little Horses and Coming to You Live, the collection Rise and the omnibus
-  The Rising are held out. Vetoable.'
+  the losses) and Zombie virus fiction were considered. One shared-universe card for the series: the four novels (Feed, Deadline,
+  Blackout, Feedback), the novellas Countdown, All the Pretty Little Horses and Coming to You Live, and the collection Rise,
+  which carries two novellas first published there (Rise contents: openroadmedia.com/ebook/rise/9780316309561, isfdb.org pl.cgi?585247).
+  Series membership from ISFDB (Series: Newsflesh) and the publisher. The omnibus The Rising only repackages Feed, Deadline
+  and Blackout and is a duplicate, not a work. Apocalypse Scenario #683: The Box is not in the Newsflesh series on ISFDB or
+  in Rise, so it is not on this card. Vetoable.'
 books:
 - title: Feed
   year: 2010
@@ -23,19 +26,31 @@ books:
 - title: Deadline
   year: 2011
   cover_url: https://images-na.ssl-images-amazon.com/images/P/031608106X.01.LZZZZZZZ.jpg
+- title: Countdown
+  year: 2011
+  cover_url: https://books.google.com/books/content?vid=ISBN9780316204484&printsec=frontcover&img=1&zoom=1
 - title: Blackout
   year: 2012
   cover_url: https://images-na.ssl-images-amazon.com/images/P/0316081078.01.LZZZZZZZ.jpg
 - title: Feedback
   year: 2016
   cover_url: https://images-na.ssl-images-amazon.com/images/P/0316379344.01.LZZZZZZZ.jpg
+- title: 'Rise: The Complete Newsflesh Collection'
+  year: 2016
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0316309567.01.LZZZZZZZ.jpg
+- title: All the Pretty Little Horses
+  year: 2017
+  cover_url: https://books.google.com/books/content?vid=ISBN9780316258883&printsec=frontcover&img=1&zoom=1
+- title: Coming to You Live
+  year: 2018
+  cover_url: https://books.google.com/books/content?vid=ISBN9780316381055&printsec=frontcover&img=1&zoom=1
 cover_curation:
   status: complete
   source: Open Library / publisher
   selected_url: https://images-na.ssl-images-amazon.com/images/P/0316081051.01.LZZZZZZZ.jpg
   visually_reviewed_on: '2026-11-30'
   review_method: contact-sheet one-pass
-intake: ten-k walk v5 (queue ids MC07110, MC07109, MC07105, MC07111)
+intake: ten-k walk v5 (queue ids MC07110, MC07109, MC07105, MC07111, MC07108, MC07103, MC07107, MC07113)
 placement_history:
 - date: '2026-11-30'
   to: post-pandemic-mutants
