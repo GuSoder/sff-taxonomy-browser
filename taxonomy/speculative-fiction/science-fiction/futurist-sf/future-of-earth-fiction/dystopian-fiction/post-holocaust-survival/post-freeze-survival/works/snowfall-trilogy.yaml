@@ -1,0 +1,38 @@
+id: snowfall-trilogy
+title: Snowfall Trilogy
+authors:
+- Mitchell Smith
+first_published: 2002
+canonical_genre: post-freeze-survival
+placement_status: accepted
+placement_rationale: 'Walk: Science fiction > Futurist SF > Future of Earth fiction > Dystopian futures > Post-holocaust survival
+  > Post-freeze survival. A near-future ice age caused by a shift in Jupiter''s orbit has put a mile-high wall of ice across
+  the northern states, and the trilogy follows trappers and the peoples of a balkanized America living in the world after
+  it (Kirkus on Moonrise, Wikipedia Snowfall Trilogy, SFE entry for Mitchell Smith, Tor Moonrise page). The named cause is
+  a climate freeze, so Post-freeze survival (the living aftermath of an ice age) is the cause leaf, ahead of the wasteland-condition
+  leaves. Considered: Wild ruins under Ruined earth (peoples living among ruins, but the ice is the governing condition) and
+  Terminal wastelands. Wobble: the later books, Kingdom River and Moonrise, are more about wars and regicide among successor
+  nations than about enduring the cold. Evidence is reviews and publisher pages, not whole-book reads. One shared-universe
+  card for the trilogy; the queue row for Snowfall carries a 2007 date but the first book is Snowfall (2002), so the card
+  uses the 2002 date.'
+books:
+- title: Snowfall
+  year: 2002
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0765300079.01.LZZZZZZZ.jpg
+- title: Kingdom River
+  year: 2003
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0765300087.01.LZZZZZZZ.jpg
+- title: Moonrise
+  year: 2004
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0765300095.01.LZZZZZZZ.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/0765300079.01.LZZZZZZZ.jpg
+  visually_reviewed_on: '2026-11-30'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC07124, MC07122, MC07123)
+placement_history:
+- date: '2026-11-30'
+  to: post-freeze-survival
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
