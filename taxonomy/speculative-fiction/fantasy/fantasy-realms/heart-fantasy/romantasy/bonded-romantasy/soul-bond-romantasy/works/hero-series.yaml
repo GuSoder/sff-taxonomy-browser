@@ -11,7 +11,8 @@ placement_rationale: 'Walk: Fantasy > Fantasy realms > Heart fantasy > Romantasy
   of Resenting the Hero, Steely Pips on the series, Penguin Random House series page). The tie is a magical bond between two
   people, so Soul bond romantasy fits. Wobble: the books also carry mystery and fantasy-of-manners plots; the about-ness test
   keeps the bond as the engine, since each book is built on the paired working relationship. Evidence limit: reviews and blurbs,
-  not whole-book reads. One shared-universe card for all six books.'
+  not whole-book reads. One shared-universe card for all seven books (the seventh, Heroes'' Reward 2012, was self-published
+  after Ace stopped at six; confirmed by FantasticFiction, Goodreads series page and Wikipedia).'
 books:
 - title: Resenting the Hero
   year: 2006
@@ -31,13 +32,17 @@ books:
 - title: Heroes at Odds
   year: 2011
   cover_url: https://covers.openlibrary.org/b/id/8573636-L.jpg
+- title: Heroes' Reward
+  year: 2012
+  cover_url: https://books.google.com/books/content?vid=ISBN9798227382108&printsec=frontcover&img=1&zoom=1
 cover_curation:
   status: complete
   source: Open Library / publisher
   selected_url: https://covers.openlibrary.org/b/id/284338-L.jpg
   visually_reviewed_on: '2026-11-30'
   review_method: contact-sheet one-pass
-intake: ten-k walk v5 (queue ids MC07132, MC07133, MC07128, MC07130, MC07131, MC07129)
+intake: ten-k walk v5 (queue ids MC07132, MC07133, MC07128, MC07130, MC07131, MC07129); Heroes' Reward (2012, 7th volume,
+  self-published; added from FantasticFiction, Goodreads series, Wikipedia bibliography, no queue row)
 placement_history:
 - date: '2026-11-30'
   to: soul-bond-romantasy
