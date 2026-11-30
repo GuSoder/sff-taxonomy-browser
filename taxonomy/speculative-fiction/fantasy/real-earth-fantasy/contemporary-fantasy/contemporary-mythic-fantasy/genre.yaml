@@ -3,7 +3,7 @@ name: Contemporary mythic fantasy
 definition: 'Contemporary fantasy in which ancient mythic beings, archetypes or powers remain active within ordinary present-day life,
   making myth a living force, bundled by the ethnical or geographical roots of the traditions: Modern European myth (Celtic,
   Greek and Norse) and Modern African myth (West African roots and their Caribbean diaspora), with the Chinese, Navajo and
-  biblical traditions and invented cosmologies standing as direct children. Not Mythic retelling (a retold myth or legend,
+  biblical and Indian traditions and invented cosmologies standing as direct children. Not Mythic retelling (a retold myth or legend,
   under Historical fantasy).'
 parent: contemporary-fantasy
 label: Contemporary mythic fantasy
@@ -14,6 +14,7 @@ children:
 - modern-chinese-myth
 - modern-navajo-myth
 - modern-biblical-myth
+- modern-indian-myth
 image: 260-contemporary-mythic-fantasy.webp
 status: provisional
 works: []
@@ -27,3 +28,6 @@ history:
   change: Bundled at ten children on the curator's approval (phonemsg-01M5YMZ8N3YH8ADVH2CFPX9GRB) by ethnical/geographical
     roots (his axis, phonemsg-01M5YKMAZQD90MVZY5MZJZSVMQ): Modern European myth (Celtic, Greek, Norse) and Modern African
     myth (Orisha, Anansi, Jamaican); Chinese, Navajo, Biblical and Invented stay direct children. Ten children to six.
+
+- date: '2026-11-30'
+  change: Modern Indian myth seeded as seventh direct child for Mondal on owner approval phonemsg-01M8NSPVZWCGHN5AVTACYF0FZX.
