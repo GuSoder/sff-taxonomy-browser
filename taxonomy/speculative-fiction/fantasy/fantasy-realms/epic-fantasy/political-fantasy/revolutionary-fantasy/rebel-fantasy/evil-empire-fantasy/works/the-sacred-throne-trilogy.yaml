@@ -1,0 +1,45 @@
+id: the-sacred-throne-trilogy
+title: The Sacred Throne trilogy
+authors:
+- Myke Cole
+first_published: 2018
+canonical_genre: evil-empire-fantasy
+placement_status: accepted
+placement_rationale: 'Walk 2026-11-30: one connected trilogy (The Armored Saint, a short novel, 2018; The Queen of Crows,
+  2018; The Killing Light, 2019; Tor.com; Reactor, Publishers Weekly, Locus-style reviews, Paul Semel interviews). The Emperor
+  of the Sacred Throne rules through the Order, a military and religious force that kills anyone suspected of wizardry to
+  keep the devils behind the Veil, and it holds the people by terror and belief. A village girl, Heloise, defies the Order,
+  then leads a growing band of villagers, a foreign army (the Kipti) and the Red Lords against it, marching on the imperial
+  capital. Walk: Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Revolutionary fantasy > Rebel fantasy > Evil
+  empire fantasy (an empire holds its subjects by systematic terror and coercive control over lives and beliefs, and resistance
+  spans its lands and social orders, separate communities making common cause). Rivals rejected: Insurgent fantasy (open revolt
+  and a march, not subversion from within), Tinderbox fantasy (not one occupied city), Samizdat fantasy (no erased culture
+  is preserved). Wobble: the Order''s war on wizardry is shown as partly justified, since devils are real, and the third book
+  turns to the devils. Evidence is Reactor and Publishers Weekly reviews and interviews, not a full read.'
+classification_sources:
+- https://reactormag.com/book-reviews-the-killing-light-by-myke-cole/
+- https://publishersweekly.com/978-0-7653-9599-3
+- https://paulsemel.com/exclusive-interview-the-armored-saint-author-myke-cole/
+- https://templetongate.net/sacred-throne.htm
+books:
+- title: The Armored Saint
+  year: 2018
+  cover_url: https://covers.openlibrary.org/b/id/10106223-L.jpg
+- title: The Queen of Crows
+  year: 2018
+  cover_url: https://covers.openlibrary.org/b/id/10108326-L.jpg
+- title: The Killing Light
+  year: 2019
+  cover_url: https://covers.openlibrary.org/b/id/10113980-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/10106223-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07209, MC07210, MC07211)
+placement_history:
+- date: '2026-11-30'
+  to: evil-empire-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

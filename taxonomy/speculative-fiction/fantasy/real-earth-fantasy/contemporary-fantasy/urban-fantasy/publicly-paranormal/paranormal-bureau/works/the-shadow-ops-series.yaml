@@ -1,0 +1,54 @@
+id: the-shadow-ops-series
+title: The Shadow Ops series
+authors:
+- Myke Cole
+first_published: 2012
+canonical_genre: paranormal-bureau
+placement_status: accepted
+placement_rationale: 'Walk 2026-11-30: one shared universe (Shadow Ops: Control Point, Fortress Frontier, Breach Zone, plus
+  the prequel Reawakening trilogy Gemini Cell, Javelin Rain, Siege Line; Wikipedia, Penguin Random House series pages, Fantasy
+  Faction, Gizmodo), folded as one card by the shared-universe rule. After the Great Reawakening, people across the world
+  come up ''Latent'' with magic, and the state controls them: in Control Point a Latent army officer is conscripted into the
+  US military''s Supernatural Operations Corps, and the later books follow the Corps and the agencies that hunt or use Latents,
+  including the covert Gemini Cell programme in the prequel trilogy. Walk: Fantasy > Real earth fantasy > Contemporary fantasy
+  > Urban fantasy > Publicly paranormal > Paranormal bureau (the state runs the supernatural: agencies, departments and law
+  enforcement). Rival: Paranormal aftermath (a world remade by a magic wave; the books do live in the new order, but the state
+  apparatus that polices magic is the engine). Also rejected: Occult secret service (the magic is public, not hidden), Spook
+  fantasy (not secret). Wobble: moderate between Bureau and Aftermath; the prequel trilogy sits in the early days of the Reawakening.
+  Evidence is series pages, Wikipedia and interviews, not a full read.'
+classification_sources:
+- https://en.wikipedia.org/wiki/Myke_Cole
+- https://www.penguinrandomhouse.com/series/BR9/shadow-ops/
+- https://www.penguinrandomhouse.com/series/SO3/shadow-ops-reawakening/
+- https://fantasy-faction.com/2014/myke-cole-updates-fantasy-faction-on-his-latest-plans
+books:
+- title: Control Point
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/10634249-L.jpg
+- title: Fortress Frontier
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/7840187-L.jpg
+- title: Breach Zone
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/7712525-L.jpg
+- title: Gemini Cell
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/10317168-L.jpg
+- title: Javelin Rain
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/10983821-L.jpg
+- title: Siege Line
+  year: 2017
+  cover_url: https://images.penguinrandomhouse.com/cover/9780425269664
+cover_curation:
+  status: complete
+  source: Open Library and Penguin Random House
+  selected_url: https://covers.openlibrary.org/b/id/10634249-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07203, MC07204, MC07205, MC07206, MC07207, MC07208)
+placement_history:
+- date: '2026-11-30'
+  to: paranormal-bureau
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
