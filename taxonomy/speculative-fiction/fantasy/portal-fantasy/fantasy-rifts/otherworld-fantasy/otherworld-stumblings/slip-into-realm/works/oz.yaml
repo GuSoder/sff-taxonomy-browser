@@ -4,7 +4,7 @@ authors:
 - L. Frank Baum
 first_published: 1900
 last_published: 1920
-canonical_genre: whimsical-doors
+canonical_genre: slip-into-realm
 placement_status: accepted
 included_titles:
 - The Wonderful Wizard of Oz
@@ -58,6 +58,20 @@ cover_curation:
     url: https://archive.org/services/img/glindaofoz0000unse
 placement_history:
 - date: '2026-09-23'
-  note: 'Mirror sync: file moved from taxonomy/speculative-fiction/fantasy/fantasy-realms/portal-fantasy/whimsical-doors to match live tree; placement unchanged
-    on site.'
+  note: 'Mirror sync: file moved from taxonomy/speculative-fiction/fantasy/fantasy-realms/portal-fantasy/whimsical-doors to
+    match live tree; placement unchanged on site.'
   previous_canonical_genre: whimsical-doors
+- date: '2026-11-30'
+  to: slip-into-realm
+  reason: 'Single-fiction re-walk during the Whimsical doors ten-fiction check, under the standing single-fiction move grant
+    phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs an anchored
+    physical threshold. Oz has none: Dorothy is carried to Oz by a cyclone that lifts her house, later books use a shipwr'
+  from: whimsical-doors
+placement_rationale: 'Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs an anchored physical threshold.
+  Oz has none: Dorothy is carried to Oz by a cyclone that lifts her house, later books use a shipwreck, an earthquake or simply
+  wandering off, and some (The Marvelous Land of Oz) begin inside Oz with no crossing (Wikipedia List of Oz books; Simon &
+  Schuster collection summary). The defining experience is the invented fairy-tale land of Oz, reached by accident with nobody
+  calling the child, which is Otherworld stumblings > Slip into realm (a secondary world original to its author). Considered
+  Whimsical doors (bright and child-friendly, but no threshold) and Summoned into realm (nobody summons Dorothy). Wobble:
+  Slip into realm says ''epic realm'' and Oz is a fairy-tale one; most of the fourteen books are set wholly inside Oz. Evidence
+  limit: summaries, not whole-book reads.'

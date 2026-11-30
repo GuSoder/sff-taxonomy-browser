@@ -1,0 +1,47 @@
+id: peter-pan
+title: Peter Pan
+authors:
+- J. M. Barrie
+first_published: 1911
+canonical_genre: summoned-into-realm
+placement_status: accepted
+placement_rationale: 'Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs an anchored physical threshold.
+  The Darling children do not pass a door: Peter Pan arrives at the nursery, invites them and carries them by flight (''second
+  star to the right and straight on till morning'', fairy dust), out of the window and over London (Disney Archives; Encyclopedia.com
+  on the play and novel; Wikipedia Neverland). Someone with power calls and carries the children into an author-invented island,
+  so Otherworld fantasy > Otherworld summonings > Summoned into realm. Considered Whimsical doors (bright, child-friendly,
+  nursery window, but the window is an exit, not the crossing) and Slip into realm (they are called, not thrown in). Wobble:
+  Peter''s invitation is playful rather than a ritual summoning. Evidence limit: summaries, not whole-book reads.'
+classification_sources:
+- https://en.wikipedia.org/wiki/Peter_and_Wendy
+- https://www.isfdb.org/cgi-bin/ae.cgi?1967=
+cover_curation:
+  status: ranked
+  source: Open Library
+  record_url: https://openlibrary.org/works/OL462034W
+  image_url: https://covers.openlibrary.org/b/id/7140081-L.jpg
+  cover_id: id-7140081
+  beauty_score: 8
+  beauty_scale: 0-10; higher favors detailed colorful paintings and flat front-cover artwork over photos of physical book
+    objects
+  beauty_rationale: Michael Foreman illustrated Peter Pan & Wendy - colorful painted border with mermaids, pirate and crocodile
+    around the title panel, English title and author visible. Rejected title-page scans (6992771, 6050523, 5560179, 5571018),
+    library-stickered 8237052, faded 4648073/8600764, and cartoonish 10505989/15163041.
+  visually_reviewed_on: '2026-09-20'
+  shows_english_title: true
+  display_eligible: true
+  candidates_visually_reviewed: 13
+  selection_rule: highest beauty_score among visually reviewed covers with shows_english_title=true, preferring flat front-cover
+    art over photos of physical book objects
+  title_overlay: false
+placement_history:
+- date: '2026-09-23'
+  note: 'Mirror sync: file moved from taxonomy/speculative-fiction/fantasy/fantasy-realms/portal-fantasy/whimsical-doors to
+    match live tree; placement unchanged on site.'
+  previous_canonical_genre: whimsical-doors
+- date: '2026-11-30'
+  to: summoned-into-realm
+  reason: 'Single-fiction re-walk during the Whimsical doors ten-fiction check, under the standing single-fiction move grant
+    phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs an anchored
+    physical threshold. The Darling children do not pass a door: Peter Pan arrives at the nursery, invites them and carri'
+  from: whimsical-doors
