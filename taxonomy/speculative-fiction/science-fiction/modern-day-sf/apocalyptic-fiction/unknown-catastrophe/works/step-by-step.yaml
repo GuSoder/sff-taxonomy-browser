@@ -1,0 +1,37 @@
+id: step-by-step
+title: Step by Step
+authors:
+- Morgan Llywelyn
+first_published: 2018
+canonical_genre: unknown-catastrophe
+placement_status: accepted
+placement_rationale: 'Root-down walk: science fiction, a near-future catastrophe with no magic. In the small town of Sycamore
+  River all plastic starts to liquefy, then metal fails (the ''Change''), and the townspeople speculate about a cause that
+  the books do not settle in the reviews I read; book 3 follows the survivors after a nuclear war the Change provoked (Tor
+  Publishing pages; Fantasy Literature and Portland Book Review on Drop by Drop). Apocalyptic fiction > Unknown catastrophe:
+  the catastrophe has no name and nobody proves why. Rejected: Post-nuclear survival (the bomb is a late consequence, not
+  the governing cause across the trilogy), Technocrisis (a fast crisis in a high-tech system, not a world-wide failure), Terminal
+  wastelands (no wasteland condition governs). Wobble: real. Book 3 is largely aftermath, so a post-nuclear reading is available
+  for that volume, and I did not read the books to confirm the cause is never explained. Evidence limit: reviews and publisher
+  copy. First published 25 September 2018 (Tor).'
+books:
+- title: Drop by Drop
+  year: 2018
+  cover_url: https://covers.openlibrary.org/b/id/8757136-L.jpg
+- title: Inch by Inch
+  year: 2019
+  cover_url: https://covers.openlibrary.org/b/id/9331764-L.jpg
+- title: Breath by Breath
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/id/13789145-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/8757136-L.jpg
+  visually_reviewed_on: '2026-11-30'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC07158, MC07160, MC07157)
+placement_history:
+- date: '2026-11-30'
+  to: unknown-catastrophe
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
