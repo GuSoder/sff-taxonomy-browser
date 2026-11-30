@@ -1,0 +1,36 @@
+id: rigante
+title: Rigante
+authors:
+- David Gemmell
+first_published: 1998
+canonical_genre: samizdat-fantasy
+placement_status: accepted
+placement_rationale: 'Correction 2026-11-30 (single-fiction move, curator grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX; parent confirmed the correction). Rigante is not Earth fantasy: the Rigante are a highland clan in an invented world loosely modelled on Celtic Britain and the empire of Stone (druss.co.uk/series/rigante; sagareader.com/series/the-rigante), so it cannot sit in Celtic fantasy. Whole-fiction walk: Epic fantasy > Political fantasy > Revolutionary fantasy > Rebel fantasy. Two duologies about a people under conquest, with the second pair set about eight centuries on, under Varlish rule that has outlawed the Rigante language; both sources frame the whole sequence as memory and identity under conquest, what a people keeps when land and laws are taken. Samizdat fantasy fits that gate (resistance for an erased name, history or rite). Wobble: the first duology (Connavar, Bane) is a war against Stone, not a fight against erasure, and the evidence is publisher and series-guide copy, not a whole-book read. Rejected: Evil empire (no systematic terror machine), Tinderbox (no occupied-city rising), Champion knights (the protagonists change every duology, so no single fighter defines it).'
+books:
+- title: Sword in the Storm
+  year: 1998
+  cover_url: https://pictures.abebooks.com/isbn/9780345432346-us.jpg
+- title: Midnight Falcon
+  year: 1999
+  cover_url: https://pictures.abebooks.com/isbn/9780345432360-us.jpg
+- title: Ravenheart
+  year: 2001
+  cover_url: https://pictures.abebooks.com/isbn/9780345432261-us.jpg
+- title: Stormrider
+  year: 2002
+  cover_url: https://pictures.abebooks.com/isbn/9780345445773-us.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://pictures.abebooks.com/isbn/9780345432346-us.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC02360, MC02355, MC02357, MC02359)
+placement_history:
+- date: '2026-10-04'
+  to: celtic-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-11-30'
+  from: celtic-fantasy
+  to: samizdat-fantasy
+  reason: Single-fiction correction after a whole-fiction walk; invented-world setting, not Earth fantasy.
