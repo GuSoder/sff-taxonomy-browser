@@ -9,8 +9,8 @@ placement_rationale: 'Ilona Andrews'' Kate Daniels novels (Magic Bites through M
   the same world): a magic apocalypse comes in waves that stall technology, and in a changed Atlanta shapeshifters, necromancers,
   vampires and the Order of Knights are known to everyone and fit into civic life, while mercenary Kate Daniels works their
   cases (author site, Wikipedia). Public paranormal society is the setting: Publicly paranormal. The shorter Kate Daniels
-  novellas (Magic Mourns, Magic Dreams, Magic Gifts, Magic Steals) are held as short-form. Setting review 2026-10-14: our
-  Earth after a magic apocalypse that comes in waves, Atlanta decades on (author site ilona-andrews.com/kate-daniels-series;
+  novellas (Magic Mourns, Magic Dreams, Magic Gifts, Magic Steals) were held as short-form and folded in on 2026-11-30. Setting
+  review 2026-10-14: our Earth after a magic apocalypse that comes in waves, Atlanta decades on (author site ilona-andrews.com/kate-daniels-series;
   Wikipedia ''future alternate history''). Earth''s future, not a secondary world. Wobble: no book gives a year.
 
 
@@ -18,7 +18,10 @@ placement_rationale: 'Ilona Andrews'' Kate Daniels novels (Magic Bites through M
   fantasy > Post Magicalypse. The whole Kate world, including researched Iron Covenant, Blood Heir and Wilmington strands,
   inhabits the magic/technology pendulum''s devastating return. Magic waves materially break the modern order. Missing bibliography
   correction remains separate. Owner Approved phonemsg-01M6R1CA7FDFP5DZYVRHYQC4C3; cause axis, no root/ancestor gate changes
-  and no bibliography repairs bundled.'
+  and no bibliography repairs bundled. Fold 2026-11-30: the four Kate Daniels novellas join this shared-universe fiction (grant
+  phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX; novellas are placed, no length rule). Years are first appearance (Wikipedia: Must Love
+  Hellhounds 2010, Hexed 2011, Gunmetal Magic 2012, Night Shift 2014); standalone ebooks came later (Dreams 2012, Gifts 2015)
+  and sources disagree on dates. Gifts and Mourns covers are Penguin Random House images, Dreams and Steals Open Library.'
 books:
 - title: Magic Bites
   year: 2007
@@ -32,18 +35,30 @@ books:
 - title: Magic Bleeds
   year: 2010
   cover_url: https://covers.openlibrary.org/b/id/6297626-L.jpg
+- title: Magic Mourns
+  year: 2010
+  cover_url: https://images.penguinrandomhouse.com/cover/9781101531853
 - title: Magic Slays
   year: 2011
   cover_url: https://images.penguinrandomhouse.com/cover/9780441020423
+- title: Magic Dreams
+  year: 2011
+  cover_url: https://covers.openlibrary.org/b/id/8714782-L.jpg
 - title: Gunmetal Magic
   year: 2012
   cover_url: https://covers.openlibrary.org/b/id/7593916-L.jpg
+- title: Magic Gifts
+  year: 2012
+  cover_url: https://images.penguinrandomhouse.com/cover/9780451487896
 - title: Magic Rises
   year: 2013
   cover_url: https://covers.openlibrary.org/b/id/7544121-L.jpg
 - title: Magic Breaks
   year: 2014
   cover_url: https://covers.openlibrary.org/b/id/7285066-L.jpg
+- title: Magic Steals
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/8435370-L.jpg
 - title: Magic Shifts
   year: 2015
   cover_url: https://covers.openlibrary.org/b/id/13080794-L.jpg
@@ -60,7 +75,7 @@ cover_curation:
   visually_reviewed_on: '2026-10-04'
   review_method: contact-sheet one-pass
 intake: ten-k walk v5 (queue ids MC03945, MC03948, MC03956, MC03946, MC03954, MC03943, MC03952, MC03947, MC03953, MC03944,
-  MC03957)
+  MC03957); novellas MC03951, MC03949, MC03950, MC03955
 placement_history:
 - date: '2026-10-04'
   to: publicly-paranormal
@@ -86,5 +101,8 @@ placement_history:
     Wilmington strands, inhabits the magic/technology pendulum''s devastating return. Magic waves materially break the modern
     order. Missing bibliography correction remains separate. Owner Approved phonemsg-01M6R1CA7FDFP5DZYVRHYQC4C3; cause axis,
     no root/ancestor gate changes and no bibliography repairs bundled.'
+- date: '2026-11-30'
+  to: post-magicalypse
+  reason: Four held Kate Daniels novellas folded into the existing shared-universe fiction (standing grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX).
 classification_sources:
 - https://ilona-andrews.com/kate-daniels-series/
