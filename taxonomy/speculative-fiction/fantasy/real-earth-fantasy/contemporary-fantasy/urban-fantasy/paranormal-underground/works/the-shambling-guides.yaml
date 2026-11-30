@@ -1,0 +1,38 @@
+id: the-shambling-guides
+title: The Shambling Guides
+authors:
+- Mur Lafferty
+first_published: 2013
+canonical_genre: paranormal-underground
+placement_status: accepted
+placement_rationale: 'Walk 2026-11-30: one series, two Orbit novels (The Shambling Guide to New York City, 2013; Ghost Train
+  to New Orleans, 2014). Zoe Norris, a human travel writer, is hired by a publisher run by monsters (the coterie) to write
+  guides for monsters visiting New York and then New Orleans; the coterie lives hidden among ordinary people, with its own
+  places, trades and rules, and the human lead finds her way in (Murverse author pages, Orbit and ISFDB records, reviews).
+  That is the Paranormal underground definition. Rivals rejected: Publicly paranormal (the supernatural is not known to the
+  public), Occult secret service (no hidden service contains threats for a state), Corporate fantasy (the publishing firm
+  is a frame, the hidden society is the setting). Evidence is publisher pages, author pages and reviews, not a full read.
+  The pass-1 verdict skip-picture/kids on the first novel was wrong: it is a 2013 adult novel.'
+classification_sources:
+- https://murverse.com/the-shambling-guide-to-new-york-city-is-out/
+- https://murverse.com/book-2-cover-reveal/
+- https://www.isfdb.org/cgi-bin/pl.cgi?413513=
+books:
+- title: The Shambling Guide to New York City
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/7538983-L.jpg
+- title: Ghost Train to New Orleans
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/7489284-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/7538983-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07193, MC07197)
+placement_history:
+- date: '2026-11-30'
+  to: paranormal-underground
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
