@@ -3,20 +3,18 @@ title: Peter Pan
 authors:
 - J. M. Barrie
 first_published: 1911
-canonical_genre: summoned-into-realm
+canonical_genre: whimsical-doors
 placement_status: accepted
-placement_rationale: 'Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs an anchored physical threshold.
-  The Darling children do not pass a door: Peter Pan arrives at the nursery, invites them and carries them by flight (''second
-  star to the right and straight on till morning'', fairy dust), out of the window and over London (Disney Archives; Encyclopedia.com
-  on the play and novel; Wikipedia Neverland). Someone with power calls and carries the children into an author-invented island,
-  so Otherworld fantasy > Otherworld summonings > Summoned into realm. Considered Whimsical doors (bright, child-friendly,
-  nursery window, but the window is an exit, not the crossing) and Slip into realm (they are called, not thrown in). Wobble:
-  Peter''s invitation is playful rather than a ritual summoning. Evidence limit: summaries, not whole-book reads. Destination
-  test: Otherworld summonings is ''someone with power calls, binds or ritually carries the protagonists from our world into
-  the hidden one, and the story follows the summoned''; Peter comes to the nursery for Wendy, calls the children and carries
-  them by fairy-dust flight. Summoned into realm is ''an author''s own invented world''; Neverland is Barrie''s. The stretch
-  is ''ritually'': the carrying is flight, not ritual; ''calls'' and ''carries'' are the words that fit. Whimsical doors fails
-  on its own word ''anchored physical threshold'' (the window is only the exit).'
+placement_rationale: 'Re-walk 2026-11-30 (second move, replaces the Summoned into realm placement, which stretched ''ritually'').
+  Whimsical doors is ''portal fantasy with an anchored physical threshold and a child-friendly, bright story; scary, dark
+  or adult stories go to Eldritch doors''. In the Project Gutenberg text of Peter and Wendy the nursery window is the physical
+  threshold the whole fiction turns on: Peter leaps in through it and loses his shadow in it, he later admits he came to the
+  nursery window to listen to stories, the children leave from it, and he returns to it for Wendy''s daughter Jane. The route
+  beyond the window is flight (''second to the right and straight on till morning''), but the anchored threshold is the window,
+  on Earth, at both ends. The story is bright and child-centred: a children''s fairy tale. Rejected: Summoned into realm (''calls,
+  binds or ritually carries''; the flight is not a ritual), Slip into realm (they are called, not thrown in). No definition
+  is relaxed. Evidence limit: the Gutenberg text read at the window passages plus chapter summaries (Disney Archives, Encyclopedia.com,
+  LitCharts), not a close reread.'
 classification_sources:
 - https://en.wikipedia.org/wiki/Peter_and_Wendy
 - https://www.isfdb.org/cgi-bin/ae.cgi?1967=
@@ -50,3 +48,10 @@ placement_history:
     phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs an anchored
     physical threshold. The Darling children do not pass a door: Peter Pan arrives at the nursery, invites them and carri'
   from: whimsical-doors
+- date: '2026-11-30'
+  to: whimsical-doors
+  reason: 'Single-fiction re-walk during the Whimsical doors ten-fiction check, under the standing single-fiction move grant
+    phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (second move, replaces the Summoned into realm placement, which
+    stretched ''ritually''). Whimsical doors is ''portal fantasy with an anchored physical threshold and a child-friendly,
+    b'
+  from: summoned-into-realm

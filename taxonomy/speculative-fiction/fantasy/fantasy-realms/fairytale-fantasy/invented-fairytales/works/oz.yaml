@@ -4,7 +4,7 @@ authors:
 - L. Frank Baum
 first_published: 1900
 last_published: 1920
-canonical_genre: slip-into-realm
+canonical_genre: invented-fairytales
 placement_status: accepted
 included_titles:
 - The Wonderful Wizard of Oz
@@ -67,16 +67,19 @@ placement_history:
     phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs an anchored
     physical threshold. Oz has none: Dorothy is carried to Oz by a cyclone that lifts her house, later books use a shipwr'
   from: whimsical-doors
-placement_rationale: 'Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs an anchored physical threshold.
-  Oz has none: Dorothy is carried to Oz by a cyclone that lifts her house, later books use a shipwreck, an earthquake or simply
-  wandering off, and some (The Marvelous Land of Oz) begin inside Oz with no crossing (Wikipedia List of Oz books; Simon &
-  Schuster collection summary). The defining experience is the invented fairy-tale land of Oz, reached by accident with nobody
-  calling the child, which is Otherworld stumblings > Slip into realm (a secondary world original to its author). Considered
-  Whimsical doors (bright and child-friendly, but no threshold) and Summoned into realm (nobody summons Dorothy). Wobble:
-  Slip into realm says ''epic realm'' and Oz is a fairy-tale one; most of the fourteen books are set wholly inside Oz. Evidence
-  limit: summaries, not whole-book reads. Destination test: Otherworld stumblings is ''the protagonists reach the hidden world
-  by accident or rupture: they stray, slip, fall or are thrown in, and no one has called them'' (a cyclone throws Dorothy
-  in; Ozma of Oz and Dorothy and the Wizard are a shipwreck and an earthquake). Slip into realm is ''an invented epic realm,
-  a secondary world original to its author''; Oz is Baum''s own invented world. The word ''epic'' is the one stretch: Oz is
-  a fairy-tale realm, not an epic one, and I record that as a mild relaxation the curator may reject; the nearest alternative
-  leaves (Whimsical doors, Summoned into realm) fail on explicit definition words.'
+- date: '2026-11-30'
+  to: invented-fairytales
+  reason: 'Single-fiction re-walk during the Whimsical doors ten-fiction check, under the standing single-fiction move grant
+    phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (second move, replaces the Slip into realm placement, which stretched
+    the word ''epic''). Invented fairytales is ''fantasy that tells newly invented fairytales rather than revising a r'
+  from: slip-into-realm
+placement_rationale: 'Re-walk 2026-11-30 (second move, replaces the Slip into realm placement, which stretched the word ''epic'').
+  Invented fairytales is ''fantasy that tells newly invented fairytales rather than revising a recognizable inherited one.
+  Fable and enchantment logic organize the story, whether one tale, a linked cycle or a novel; a heroic quest or literal fairies
+  are not required.'' Baum''s own preface to The Wonderful Wizard of Oz calls it ''a modernized fairy tale, in which the wonderment
+  and joy are retained and the heartaches and nightmares are left out'' (Project Gutenberg text, preface dated April 1900);
+  the fiction is fourteen linked books, nearly all set inside Baum''s invented Oz, with no inherited tale retold (Wikipedia
+  List of Oz books; Simon & Schuster collection summary). That is a newly invented fairytale cycle, definition word for word.
+  Rejected: Whimsical doors (the cyclone is not an anchored threshold and most books have no crossing), Slip into realm (''invented
+  epic realm''; Oz is a fairy-tale land, not an epic one), Summoned into realm (nobody calls Dorothy). No definition is relaxed.
+  Evidence limit: preface text and book summaries, not a whole-series read.'
