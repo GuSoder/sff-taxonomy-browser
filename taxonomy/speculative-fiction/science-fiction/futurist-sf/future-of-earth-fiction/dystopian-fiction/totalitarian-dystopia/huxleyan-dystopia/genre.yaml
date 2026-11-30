@@ -1,20 +1,18 @@
 id: huxleyan-dystopia
 label: Huxleyan dystopia
 parent: totalitarian-dystopia
-children: []
+children:
+- medicated-dystopia
+- pavlovian-dystopia
+- body-control-dystopia
 image: 161-huxleyan-dystopia.webp
-definition: Dystopias where power engineers consent and conformity through pleasure, conditioning, drugs,
-  psychological manipulation or control of the body - the Huxleyan side of Neil Postman’s Huxley-versus-Orwell
-  contrast.
-status: accepted
-works:
-- docile
-- a-clockwork-orange
-- brave-new-world
-- dealing-in-dreams
-- uglies
-- biting-the-sun
-- thinner-than-thou
-- state-of-decay
-- the-eyes-of-heisenberg
-- stray
+definition: 'Dystopias where power engineers consent and conformity through pleasure, conditioning, drugs, psychological manipulation
+  or control of the body - the Huxleyan side of Neil Postman’s Huxley-versus-Orwell contrast. Umbrella since 2026-11-30, partitioned
+  by the lever the power pulls to engineer consent: Medicated dystopia (pleasure and drugs, 3), Pavlovian dystopia (training
+  of the mind, 3) and Body-control dystopia (control of the body, 4); owner approved phonemsg-01M8PD0FBQGPC2A9VG3ENEXEEJ.'
+status: umbrella
+works: []
+history:
+- date: '2026-11-30'
+  change: Split with umbrella at ten cards into Medicated dystopia (3), Pavlovian dystopia (3) and Body-control dystopia (4);
+    owner approved phonemsg-01M8PD0FBQGPC2A9VG3ENEXEEJ.

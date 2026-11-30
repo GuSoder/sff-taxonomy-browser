@@ -1,0 +1,24 @@
+id: a-clockwork-orange
+title: A Clockwork Orange
+authors:
+- Anthony Burgess
+first_published: 1962
+canonical_genre: pavlovian-dystopia
+placement_status: accepted
+placement_rationale: ''
+books:
+- title: A Clockwork Orange
+  year: 1962
+  cover_url: https://covers.openlibrary.org/b/id/14430517-L.jpg
+cover_curation:
+  selected_url: https://covers.openlibrary.org/b/id/14430517-L.jpg
+  shows_english_title: true
+provenance: Generated 2026-09-23 by mirror sync from live index.html card data; no reclassification.
+placement_history:
+- date: '2026-11-30'
+  from: huxleyan-dystopia
+  to: pavlovian-dystopia
+  reason: Re-walked into Pavlovian dystopia in the approved split of Huxleyan dystopia (phonemsg-01M8PD0FBQGPC2A9VG3ENEXEEJ).
+    My source-grounded application of the approved definitions, from reviews, summaries and publisher pages rather than a
+    whole-book read. The Ludovico aversion treatment, the state's conditioning of Alex, is the lever that governs the second
+    half and the book's argument.
