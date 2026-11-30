@@ -1,0 +1,37 @@
+id: the-med-service-series
+title: The Med Service stories
+authors:
+- Murray Leinster
+first_published: 1957
+canonical_genre: space-doc
+placement_status: accepted
+placement_rationale: 'Walk 2026-11-30: Murray Leinster''s Med Service stories (1957 to 1966), collected as Med Ship (Baen,
+  2002, all eight tales; Reactor, Black Gate, NYRSF review). One connected series: Doctor Calhoun, an officer of the Interstellar
+  Medical Service, and his tormal Murgatroyd travel in their own Med Ship to colony worlds and work plagues, strange diseases
+  and medical crises, such as a plague engineered by criminals to extort colony worlds. Walk: Science fiction > Futurist SF
+  > Spacefaring fiction > Space colonies > Space mystery > Space doc (a doctor works the case: diagnosis, epidemics and medical
+  crises across the settled worlds, clinical solving the engine). Rivals rejected: Space PI (Calhoun acts for the Medical
+  Service, not for a client), Space cop (not a crime-law case, although some plagues are man-made), Colony life (solving drives
+  the stories). Wobble: the doctor roams alone in his own ship rather than working inside one hospital as Sector General does.
+  The queue row is the 2002 Baen collection; the other Leinster rows (omnibuses of unrelated works) are skipped separately.
+  Evidence is reviews and series pages, not a full read.'
+classification_sources:
+- https://reactormag.com/physician-as-paladin-facing-plague-and-pandemic-med-ship-by-murray-leinster/
+- https://reactormag.com/trailblazing-through-time-and-space-the-essential-murray-leinster/
+- https://www.blackgate.com/2023/10/21/vintage-treasures-the-med-series-by-murray-leinster/
+books:
+- title: Med Ship
+  year: 2002
+  cover_url: https://covers.openlibrary.org/b/id/476816-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/476816-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07200)
+placement_history:
+- date: '2026-11-30'
+  to: space-doc
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
