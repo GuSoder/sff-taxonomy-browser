@@ -1,0 +1,41 @@
+id: song-of-spores
+title: Song of Spores
+authors:
+- Bogi Takács
+first_published: 2025
+canonical_genre: interstellar-manhunt
+placement_status: accepted
+placement_rationale: 'Re-walk 2026-11-30 (single-fiction move under the standing grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX,
+  after the owner questioned the covert-job reading of Space caper). Three Alliance Treaty Enforcement counterintelligence
+  operatives and a pilot hunt the source of shapeshifting infiltrators in Alliance space (Baen-style publisher copy via bookjockeyalex,
+  KU News: ''on the hunt for one another'', a detective procedural), so the trail leads to a who, the Interstellar manhunt
+  definition. No heist, con or planned scheme is evidenced, so not Space caper. Wobble: the second half turns to a planet-sized
+  spore being the team must understand and protect, and the ''who'' becomes a what. Evidence is reviews and publisher copy,
+  not a full read.'
+classification_sources:
+- https://locusmag.com/review/song-of-spores-by-bogi-takacs-review-by-ian-mond/
+- https://www.brokeneyebooks.com/bookstore/song-of-spores
+- https://bookjockeyalex.com/2025/11/10/review-song-of-spores-by-bogi-takacs/
+- https://news.ku.edu/news/article/author-offers-hope-in-mushroomy-sci-fi-novel-song-of-spores
+intake: 'gap-2022 #303 (LocusRec2023 sweep)'
+cover_curation:
+  status: complete
+  source: Broken Eye Books
+  selected_url: http://static1.squarespace.com/static/68e1869e9c789b096dbc46d7/68e1869f9c789b096dbc474c/68e1869f9c789b096dbc477f/1783379
+  shows_english_title: true
+  visually_reviewed_on: '2026-09-28'
+  review_method: batch montage one-pass
+placement_history:
+- date: '2026-09-28'
+  to: space-adventure
+  reason: 'Intake placement (gap-2022 batch n=291-305), autonomous per standing instruction: existing-leaf fit.'
+- date: '2026-10-05'
+  to: space-caper
+  reason: 'Split of Space adventure at ten cards: re-walked root-down into Space caper by what the adventure is made of (curator
+    "Approved" (phonemsg-01M45T4GH3CWJ9S6CWSQRWCN2R, 2026-10-05 12:35 PM)).'
+  from: space-adventure
+- date: '2026-11-30'
+  from: space-caper
+  to: interstellar-manhunt
+  reason: Single-fiction move under the standing grant (phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX); wobble stated in the rationale;
+    no definition edits.
