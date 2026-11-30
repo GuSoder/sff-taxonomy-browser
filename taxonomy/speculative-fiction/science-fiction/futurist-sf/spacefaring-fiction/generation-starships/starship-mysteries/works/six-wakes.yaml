@@ -1,0 +1,33 @@
+id: six-wakes
+title: Six Wakes
+authors:
+- Mur Lafferty
+first_published: 2017
+canonical_genre: starship-mysteries
+placement_status: accepted
+placement_rationale: 'Walk 2026-11-30: a science fiction mystery on the colony ship Dormire, crossing to Tau Ceti: the six-person
+  crew of cloned former criminals wakes in new bodies with no memory of their murders and must find the killer (Publishers
+  Weekly, Wikipedia, author page). The solved crime aboard a ship is the engine, the Starship mysteries definition (a crime
+  aboard). Rivals rejected: New star voyage (the book is an investigation, not the society the crossing makes), Space mystery
+  (a ship in transit, not a colony). Wobble: a colony ship crewed by six clones, not a generational shipworld. Evidence is
+  reviews and publisher text, not a full read.'
+classification_sources:
+- https://en.wikipedia.org/wiki/Six_Wakes
+- https://publishersweekly.com/978-0-316-38968-6
+- https://murverse.com/writing/six-wakes/
+books:
+- title: Six Wakes
+  year: 2017
+  cover_url: https://images.penguinrandomhouse.com/cover/9780316389686
+cover_curation:
+  status: complete
+  source: Penguin Random House
+  selected_url: https://images.penguinrandomhouse.com/cover/9780316389686
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07195)
+placement_history:
+- date: '2026-11-30'
+  to: starship-mysteries
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

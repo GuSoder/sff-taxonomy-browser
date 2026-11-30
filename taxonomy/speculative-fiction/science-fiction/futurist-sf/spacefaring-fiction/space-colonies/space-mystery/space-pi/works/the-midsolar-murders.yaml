@@ -1,0 +1,41 @@
+id: the-midsolar-murders
+title: The Midsolar Murders
+authors:
+- Mur Lafferty
+first_published: 2022
+canonical_genre: space-pi
+placement_status: accepted
+placement_rationale: 'Walk 2026-11-30: one connected three-novel fiction (Station Eternity, Chaos Terminal, Infinite Archive;
+  author calls it Murder She Wrote meets Babylon 5). Amateur sleuth Mallory Viridian, a woman murders follow, lives on an
+  alien-built space station that humans and aliens share, and solves the cases with no badge. A private or unofficial investigator
+  working the case is the Space PI definition. Station Eternity is a shared settlement, taken as the space colony the Space
+  mystery widening of 2026-10-09 requires (books at least partly on a colony). Rivals rejected: Space cop (no official authority),
+  Space colony politics, Space station thrillers (a case, not a threat). Wobble: the station is alien-built and run, so ''colony''
+  is a stretch of the word, and later books lean toward the station''s own crisis. Evidence is Penguin Random House copy and
+  author interviews, not a full read. Leaf reaches 10 works, split owed.'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/609886/station-eternity-by-mur-lafferty/
+- https://www.penguinrandomhouse.com/series/MMP/the-midsolar-murders/
+- https://paulsemel.com/exclusive-interview-chaos-terminal-author-mur-lafferty/
+books:
+- title: Station Eternity
+  year: 2022
+  cover_url: https://images.penguinrandomhouse.com/cover/9780593098110
+- title: Chaos Terminal
+  year: 2023
+  cover_url: https://images.penguinrandomhouse.com/cover/9780593098134
+- title: Infinite Archive
+  year: 2025
+  cover_url: https://images.penguinrandomhouse.com/cover/9780593098158
+cover_curation:
+  status: complete
+  source: Penguin Random House
+  selected_url: https://images.penguinrandomhouse.com/cover/9780593098110
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07192, MC07194, MC07196)
+placement_history:
+- date: '2026-11-30'
+  to: space-pi
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
