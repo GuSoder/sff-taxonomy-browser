@@ -1,0 +1,29 @@
+id: planetary-pi
+label: Planetary PI
+parent: space-pi
+children: []
+works:
+- a-maze-of-death
+- gunpowder-moon
+- infinity-beach
+- trouble-walked-in
+- the-elysium-commission
+- martian-knightlife
+- the-midsolar-murders
+image: 1029-planetary-pi.webp
+portrait: portrait.webp
+definition: 'Space PI in which the whole case is worked in one place: a single settled world, moon or
+  station, where the investigator lives or has been brought in and the case stays. Not Space cop (an official
+  investigator with the colony''s or system''s authority works the case), not Space colony politics (the
+  contest for power is the story) and not Colony life (the settled life itself is the story). Not Interplanetary
+  PI (the case takes the investigator across several worlds).'
+status: accepted
+ruling: Owner approved phonemsg-01M8PKZ4HPRFH73Y511EZHJF1Z ("Approved", 30 November 2026, 5:17:50 PM CET,
+  authenticated iMessage from the owner), answering the served split block phonemsg-01M8PKYMMKDJXNHFB0GGVN5SMT
+  (5:17:34 PM CET) naming Planetary PI and Interplanetary PI. Names steered by his objections phonemsg-01M8PKPCP67WSCAHXRHN5X997H
+  (gumshoe), phonemsg-01M8PKV1M480H2WZJGH2TAJHHA (keep the Space setting) and phonemsg-01M8PKYDWRHP9MEVEQTWYKK5B8
+  (single words before PI that tell the situation).
+history:
+- date: '2026-11-30'
+  change: 'Created by the approved split of Space PI by where the whole case is worked: one place, or
+    several worlds (phonemsg-01M8PKZ4HPRFH73Y511EZHJF1Z).'
