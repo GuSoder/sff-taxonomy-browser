@@ -1,0 +1,27 @@
+id: lift
+title: Lift
+authors:
+- Minh Le
+first_published: 2020
+canonical_genre: whimsical-doors
+placement_status: accepted
+placement_rationale: 'Walk: Fantasy > Portal fantasy > Whimsical doors. A girl finds a magic elevator button that opens imaginary
+  places, a picture book for ages 4-9 with art by Dan Santat (Common Sense Media, Reading Rockets, Publishers Weekly). The
+  threshold is an anchored physical one (an elevator button) and the story is bright and child-friendly, which is the Whimsical
+  doors definition word for word. Evidence limit: reviews and publisher copy, not a full read. Short picture books are placed
+  like any fiction; no recorded rule excludes them.'
+books:
+- title: Lift
+  year: 2020
+  cover_url: https://covers.openlibrary.org/b/id/10190460-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/10190460-L.jpg
+  visually_reviewed_on: '2026-11-30'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC07101)
+placement_history:
+- date: '2026-11-30'
+  to: whimsical-doors
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

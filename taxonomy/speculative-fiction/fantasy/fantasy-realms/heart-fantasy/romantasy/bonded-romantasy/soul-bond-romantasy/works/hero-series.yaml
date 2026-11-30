@@ -1,0 +1,44 @@
+id: hero-series
+title: Hero Series
+authors:
+- Moira J. Moore
+first_published: 2006
+canonical_genre: soul-bond-romantasy
+placement_status: accepted
+placement_rationale: 'Walk: Fantasy > Fantasy realms > Heart fantasy > Romantasy > Bonded romantasy > Soul bond romantasy.
+  On a lost-colony world plagued by natural disasters, a Source and a Shield are paired by magic into a lifelong bond to avert
+  the disasters, and the series follows the pair learning to live inside it with romance and mystery plots (sff180 review
+  of Resenting the Hero, Steely Pips on the series, Penguin Random House series page). The tie is a magical bond between two
+  people, so Soul bond romantasy fits. Wobble: the books also carry mystery and fantasy-of-manners plots; the about-ness test
+  keeps the bond as the engine, since each book is built on the paired working relationship. Evidence limit: reviews and blurbs,
+  not whole-book reads. One shared-universe card for all six books.'
+books:
+- title: Resenting the Hero
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/284338-L.jpg
+- title: The Hero Strikes Back
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/284378-L.jpg
+- title: Heroes Adrift
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/2421415-L.jpg
+- title: Heroes at Risk
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/6443059-L.jpg
+- title: Heroes Return
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/9473809-L.jpg
+- title: Heroes at Odds
+  year: 2011
+  cover_url: https://covers.openlibrary.org/b/id/8573636-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/284338-L.jpg
+  visually_reviewed_on: '2026-11-30'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC07132, MC07133, MC07128, MC07130, MC07131, MC07129)
+placement_history:
+- date: '2026-11-30'
+  to: soul-bond-romantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
