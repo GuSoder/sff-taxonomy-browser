@@ -1,0 +1,33 @@
+id: isle-of-wyrd
+title: Isle of Wyrd
+authors:
+- Anne Bishop
+first_published: 2025
+canonical_genre: solo-fantasy-detective
+placement_status: accepted
+placement_rationale: 'Walk: Fantasy > Gothic realms > Fantasy mystery > Detective fantasy. A young detective of the Isle of
+  Wyrd investigates crimes of the uncanny; the case is the official''s business and the bargains that bend fate are what she
+  must read.'
+books:
+- title: Turns of Fate
+  year: 2025
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780593954102
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://images.penguinrandomhouse.com/cover/700jpg/9780593954102
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC00729)
+placement_history:
+- date: '2026-10-04'
+  to: detective-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-11-30'
+  from: detective-fantasy
+  to: solo-fantasy-detective
+  reason: 'Re-walked into Solo fantasy detective in the approved split of Detective fantasy (phonemsg-01M8NH6T98Q50AJWQMBRD4KH9J).
+    My source-grounded application of the approved definitions, from reviews, summaries and publisher pages rather than a
+    whole-book read. Beth Fahey is the lead detective on the ghost-gun case; the precinct is her employer and the other threads
+    are separate (sffworld.com review, booksthatslay.com, annebishop.com excerpt). Wobble: Captain Forrester investigates
+    the missing boys on his own thread.'

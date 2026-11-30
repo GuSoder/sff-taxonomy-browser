@@ -3,7 +3,7 @@ title: Lud-in-the-Mist
 authors:
 - Hope Mirrlees
 first_published: 1926
-canonical_genre: detective-fantasy
+canonical_genre: solo-fantasy-detective
 placement_status: accepted
 placement_rationale: 'Curator ruling 2026-10-01 (phonemsg-01M3V41C89GY19Y5NFNX0QH7QT): Speculative fiction -> Fantasy -> Fantasy
   realms -> Gothic realms -> Fantasy mystery. Dorimare is wholly invented, excluding Earth-required Portal fantasy. Occult
@@ -40,4 +40,11 @@ placement_history:
   reason: Split of Fantasy mystery by who the investigator is; re-walked root-down into Detective fantasy (curator "Approved"
     (phonemsg-01M465FT12HN5EPE89ZBQ4PZDC, 2026-10-05 3:54 PM)).
   from: fantasy-mystery
+- date: '2026-11-30'
+  from: detective-fantasy
+  to: solo-fantasy-detective
+  reason: Re-walked into Solo fantasy detective in the approved split of Detective fantasy (phonemsg-01M8NH6T98Q50AJWQMBRD4KH9J).
+    My source-grounded application of the approved definitions, from reviews, summaries and publisher pages rather than a
+    whole-book read. Chanticleer investigates the fairy-fruit trade and the old Gibberty case alone; others point him but
+    do not run the case (EBSCO plot summary, Standard Ebooks chapters 3 and 13).
 placement_walk: Speculative fiction -> Fantasy -> Fantasy realms -> Gothic realms -> Fantasy mystery

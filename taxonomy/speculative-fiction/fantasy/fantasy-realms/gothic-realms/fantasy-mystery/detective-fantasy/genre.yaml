@@ -1,22 +1,21 @@
 id: detective-fantasy
 label: Detective fantasy
 parent: fantasy-mystery
-children: []
-works:
-- shadow-of-the-leviathan
-- apparatus-infernum
-- the-raven-scholar
-- lud-in-the-mist
-- isle-of-wyrd
-- books-of-the-usurper
-- the-fifth-ward
-- kingdom-of-oak-and-steel
-- wheel-of-the-infinite
-- the-soulflake-conspiracies
+children:
+- solo-fantasy-detective
+- fantasy-detective-duo
+- fantasy-detective-team
+works: []
 image: 487-detective-fantasy.webp
 definition: 'Fantasy mystery where the investigator acts from an office or official duty: an imperial agent, police-style
   inspectors, a scholar bound to a trial, a magistrate and a courtroom - the case is the institution''s business. Not Private-eye
   fantasy (hired gumshoe working for clients), not Ghost-sleuth fantasy (the dead are the witness). Split 2026-10-05 from
-  Fantasy mystery at ten cards (curator "Approved" (phonemsg-01M465FT12HN5EPE89ZBQ4PZDC, 2026-10-05 3:54 PM)).'
-status: accepted
+  Fantasy mystery at ten cards (curator "Approved" (phonemsg-01M465FT12HN5EPE89ZBQ4PZDC, 2026-10-05 3:54 PM)). Umbrella since
+  2026-11-30, partitioned by who carries the investigation: Solo fantasy detective (one lead, 3), Fantasy detective duo (a
+  named pair, 5) and Fantasy detective team (three or more, 2); owner approved phonemsg-01M8NH6T98Q50AJWQMBRD4KH9J.'
+status: umbrella
 ruling: curator "Approved" (phonemsg-01M465FT12HN5EPE89ZBQ4PZDC, 2026-10-05 3:54 PM)
+history:
+- date: '2026-11-30'
+  change: Split with umbrella at ten cards into Solo fantasy detective (3), Fantasy detective duo (5) and Fantasy detective
+    team (2); owner approved phonemsg-01M8NH6T98Q50AJWQMBRD4KH9J.
