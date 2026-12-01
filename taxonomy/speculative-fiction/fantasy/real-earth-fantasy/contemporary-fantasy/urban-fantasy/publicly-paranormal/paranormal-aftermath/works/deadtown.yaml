@@ -1,0 +1,56 @@
+id: deadtown
+title: Deadtown
+authors:
+- Nancy Holzner
+first_published: 2009
+canonical_genre: paranormal-aftermath
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: the Deadtown series, six novels (Ace, 2009 to 2013; Firestorm, book six, as an ebook
+  on 16 May 2017, Penguin Random House). Victory Vaughn, a Cerddorion shape changer, is Boston''s only professional demon
+  slayer, working in the open from Deadtown, the quarantined section of the city that is the legally designated home of the
+  paranormal residents. A plague killed the humans downtown and raised them as zombies, and with zombies public, vampires,
+  werewolves and demons came out too (The Book Smugglers review of Deadtown; Penguin Random House series page; Urban Fantasy
+  Wiki). Whole-fiction test: Fantasy > Real-earth fantasy > Contemporary fantasy > Urban fantasy > Publicly paranormal, where
+  the supernatural is a known category of the society, and Paranormal aftermath, a world already remade by a reveal, here
+  a plague that made zombies public; the precedent is The Hollows (Turn pandemic, public Inderlanders). Rivals rejected: Paranormal
+  bureau (the story follows a private demon slayer, not a state agency running the supernatural, though police and the Goon
+  Squad appear), Occult PI and Demon counter ops (the demons are an open trade, not a hidden service or a caseload), Paranormal
+  neighbours (the quarantine and the plague order, not community life, are the setting). Evidence is a review, the publisher
+  series page and a wiki, not a full read of every book. Firestorm is not in the intake list; added as corpus completion of
+  the series.'
+classification_sources:
+- https://www.thebooksmugglers.com/2009/12/book-review-deadtown-by-nancy-holzner.html
+- https://www.penguinrandomhouse.com/series/ATI/a-deadtown-novel/
+- https://www.penguinrandomhouse.com/books/312626/firestorm-by-nancy-holzner/
+- https://urbanfantasy.fandom.com/wiki/Deadtown_series
+books:
+- title: Deadtown
+  year: 2009
+  cover_url: https://images.penguinrandomhouse.com/cover/9780441018130
+- title: Hellforged
+  year: 2010
+  cover_url: https://images.penguinrandomhouse.com/cover/9780441019809
+- title: Bloodstone
+  year: 2011
+  cover_url: https://images.penguinrandomhouse.com/cover/9780441021000
+- title: Darklands
+  year: 2012
+  cover_url: https://images.penguinrandomhouse.com/cover/9781937007706
+- title: Hellhound
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/7743223-L.jpg
+- title: Firestorm
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/8539990-L.jpg
+cover_curation:
+  status: complete
+  source: Penguin Random House; Open Library
+  selected_url: https://images.penguinrandomhouse.com/cover/9780441018130
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07274, MC07275, MC07276, MC07277, MC07278)
+placement_history:
+- date: '2026-11-30'
+  to: paranormal-aftermath
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
