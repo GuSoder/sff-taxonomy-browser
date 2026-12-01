@@ -528,3 +528,7 @@ Owner approved phonemsg-01M8PWH6B3ADQKRPS3GKANMYKS (relayed by the main agent; o
 
 ## Serving invented gods seed, 1 December 2026
 Owner approved phonemsg-01M8RXSSAZ7STFF8V6YWQX8E40 (14:48 CET, relayed by the main agent; original not yet indexed when executed) on the served seed block under Invented worship (alternative name offered: Invented priesthood). Third child of Invented worship. One fiction, the Dreamblood duology (N. K. Jemisin, two novels, 2012). Original portrait 1032; no cover committed.
+
+
+## Future orisha myth seed, 1 December 2026
+Owner approved phonemsg-01M8S25GMQW6Z8ADYG6131AZ36 (16:04 CET, relayed by the main agent; original not yet indexed when executed) on the served seed block under Future fantasy. Seventh child of Future fantasy. Name mirrors the approved sibling Modern orisha myth. One fiction, Brown Girl in the Ring (Nalo Hopkinson, 1998). Original portrait 1033; no cover committed.
