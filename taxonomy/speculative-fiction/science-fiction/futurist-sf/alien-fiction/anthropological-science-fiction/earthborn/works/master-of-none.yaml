@@ -1,0 +1,37 @@
+id: master-of-none
+title: Master of None
+authors:
+- N. Lee Wood
+first_published: 2002
+canonical_genre: earthborn
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: one standalone Warner Aspect novel (2002). Nathan Crewe, a botanist from the settled
+  worlds, is marooned on Vanar, a closed matriarchal world where men have no legal rights and the nine High Families control
+  all travel through female-only Pilots. He has to learn Vanar''s difficult language and its community-first culture, and
+  the book works through how the settlers'' language and society were reshaped (Publishers Weekly review of the Warner Aspect
+  edition; r/Fantasy review of 2020-03-30). Whole-fiction test: Science fiction, a far-future setting with a human-descended
+  society under the microscope and a stranded outsider as the lens, which is the Earthborn definition; the precedent is Ammonite
+  (a researcher among a women-only colony). Rivals rejected: Xenanthropology and Xenolinguistics need an alien society or
+  language, and the Vanarese are human-descended; Space colonies leaves (Colony life) are about settled life as such, while
+  here the outsider''s estrangement and the culture-through-language method carry the book; Feminist utopia is not claimed,
+  the society is portrayed as harsh and oppressive to men. Evidence is a trade review and a reader review, not a full read.
+  Earthborn has 5 works.'
+classification_sources:
+- https://www.publishersweekly.com/9780446693042
+- https://www.reddit.com/r/Fantasy/comments/fs1wl6/review_master_of_none_by_n_lee_wood/
+books:
+- title: Master of None
+  year: 2002
+  cover_url: https://covers.openlibrary.org/b/id/288520-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/288520-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07222)
+placement_history:
+- date: '2026-11-30'
+  to: earthborn
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

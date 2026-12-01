@@ -68,6 +68,8 @@ books:
   year: 2024
 - title: Atonement Sky
   year: 2025
+- title: Cold Redemption
+  year: 2026
 cover_curation:
   status: complete
   source: Open Library / publisher
@@ -87,5 +89,11 @@ placement_history:
 - date: '2026-10-24'
   from: future-fantasy
   to: psi-future
-  reason: 'Split of Future fantasy at ten (curator "Approved" phonemsg-01M5Q7PP3ADGWRZ6RP7ME3H2CY) by the worlds
-    fate: {REASONS[wid]}.'
+  reason: 'Split of Future fantasy at ten (curator "Approved" phonemsg-01M5Q7PP3ADGWRZ6RP7ME3H2CY) by the worlds fate: {REASONS[wid]}.'
+- date: '2026-12-01'
+  to: psi-future
+  reason: 'Release check: Cold Redemption (Psy-Changeling Trinity 10, MC07249) is published, on sale 1 December 2026 per Penguin
+    Random House US (https://www.penguinrandomhouse.com/books/768935/cold-redemption-by-nalini-singh/, Berkley, 368 pages).
+    Added as book 25 of the folded shared-universe fiction (rule 11j); no move. Publisher listing only, not a full read.'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/768935/cold-redemption-by-nalini-singh/
