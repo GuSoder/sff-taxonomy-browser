@@ -1,0 +1,34 @@
+id: steal-across-the-sky
+title: Steal Across the Sky
+authors:
+- Nancy Kress
+first_published: 2009
+canonical_genre: earthborn
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: standalone Tor novel (2009). Aliens who call themselves the Atoners set up a base on
+  the Moon and ask for twenty-one human volunteers to Witness on seven planets for a wrong they did to humanity ten thousand
+  years ago; three volunteers visit Kular A and Kular B, double planets settled by kidnapped humans and their descendants,
+  where life is cheap and may not end at death, and what they learn changes civilization (nancykress.com; Publishers Weekly).
+  Whole-fiction test: Earthborn, anthropological science fiction in which the society under the microscope is human-descended
+  and the method is a witness observing it. Wobble stated: the Atoners'' arrival frames the book and the book is also a mystery
+  about their crime. Siblings rejected: Xenocolonial (the colonists are human-descended and the witnesses are the viewpoint, not an alien colony) and Xenanthropology (the studied people are human-descended, not alien). Evidence is the author page and Publishers Weekly, not a full
+  read.'
+classification_sources:
+- https://nancykress.com/steal-across-the-sky/
+- https://www.publishersweekly.com/978-0-7653-1986-9
+books:
+- title: Steal Across the Sky
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/6297037-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/6297037-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07288)
+placement_history:
+- date: '2026-11-30'
+  to: earthborn
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

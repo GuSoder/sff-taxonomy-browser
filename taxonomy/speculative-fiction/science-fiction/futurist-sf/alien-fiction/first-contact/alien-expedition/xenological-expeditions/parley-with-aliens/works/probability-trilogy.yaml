@@ -1,0 +1,49 @@
+id: probability-trilogy
+title: Probability trilogy
+authors:
+- Nancy Kress
+first_published: 2000
+canonical_genre: parley-with-aliens
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: one trilogy of three Tor novels (Probability Moon, 2000; Probability Sun, 2001; Probability
+  Space, 2002, which won the John W. Campbell Memorial Award per the Wikipedia article on Probability Sun). Humanity has spread
+  through ancient star gates and is losing a war against the Fallers, xenophobic aliens who refuse any communication. A team
+  is sent to the planet World to make contact with a pre-industrial people whose minds share one reality, which is a cover
+  for a military mission to learn the use of an alien artifact (Probability Moon); the expedition and the artifact continue
+  in Probability Sun; in Probability Space a coalition of four tries to enter the Fallers'' home system (nancykress.com series
+  pages; Kirkus on Probability Moon; Wikipedia on Probability Moon and Probability Sun). Whole-fiction test: Science fiction
+  > Futurist SF > Alien fiction > First contact > Alien expedition > Xenological expeditions > Parley with aliens, where contact
+  with an alien people or mind carries the story across the whole trilogy: the Worlders'' shared reality in the first two
+  books and the attempt to reach and speak to the Fallers in the third; the precedent is the Marsbound trilogy, where contact
+  with the Others governs across the series. Wobble stated: the war frame and the artifact plot are strong, and the third
+  book is a journey as much as a meeting. Sibling rejected: Voyages to aliens (the journey carries only book three). Evidence is publisher and author pages, Kirkus and Wikipedia, not a full read.
+  Queue years in the intake list (2002 to 2004) are paperback editions; first publication years are used.'
+classification_sources:
+- https://nancykress.com/probability-moon/
+- https://nancykress.com/probability-sun/
+- https://nancykress.com/probability-space/
+- https://www.kirkusreviews.com/book-reviews/nancy-kress/probability-moon/
+- https://en.wikipedia.org/wiki/Probability_Sun
+- https://en.wikipedia.org/wiki/Probability_Moon
+books:
+- title: Probability Moon
+  year: 2000
+  cover_url: https://covers.openlibrary.org/b/id/183367-L.jpg
+- title: Probability Sun
+  year: 2001
+  cover_url: https://covers.openlibrary.org/b/id/183368-L.jpg
+- title: Probability Space
+  year: 2002
+  cover_url: https://covers.openlibrary.org/b/id/523882-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/183367-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07285, MC07286, MC07287)
+placement_history:
+- date: '2026-11-30'
+  to: parley-with-aliens
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

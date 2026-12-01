@@ -1,0 +1,37 @@
+id: crossfire-kress
+title: Crossfire
+authors:
+- Nancy Kress
+first_published: 2003
+canonical_genre: parley-with-aliens
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: one duology of two Tor novels (Crossfire, 2003; Crucible, 2004, first publication years;
+  the intake list shows later paperback years). The billionaire Jake Holman and his manager found a colony of paying groups
+  on the planet Greentrees, where they meet the Furs and then the Vines, who are willing to talk and are at war with the xenophobic
+  Furs; Holman is taken by the Furs and marooned, and Crucible carries the plan of a Vine-made virus to remove the Furs''
+  aggression and its price (Kirkus on Crossfire; nancykress.com page for Crucible). Whole-fiction test: Parley with aliens,
+  where talk, bargaining and mediation between humans and two alien peoples carry the story across both books, with the colony
+  caught between them. Sibling rejected: Voyages to aliens (the colony stays put and the aliens come to it). Evidence
+  is Kirkus and the author page, not a full read.'
+classification_sources:
+- https://www.kirkusreviews.com/book-reviews/nancy-kress/crossfire-2/
+- https://nancykress.com/crucible/
+books:
+- title: Crossfire
+  year: 2003
+  cover_url: https://covers.openlibrary.org/b/id/6805581-L.jpg
+- title: Crucible
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/6805579-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/6805581-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07281, MC07282)
+placement_history:
+- date: '2026-11-30'
+  to: parley-with-aliens
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

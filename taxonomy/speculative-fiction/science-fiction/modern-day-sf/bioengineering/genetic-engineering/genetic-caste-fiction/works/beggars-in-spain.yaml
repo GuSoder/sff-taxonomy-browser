@@ -1,0 +1,40 @@
+id: beggars-in-spain
+title: Beggars in Spain
+authors:
+- Nancy Kress
+first_published: 1992
+canonical_genre: genetic-caste-fiction
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: the Sleepless trilogy, three novels (Beggars in Spain, 1992, expanded from the 1991
+  novella; Beggars and Choosers, 1994; Beggars Ride, 1996). Only Beggars in Spain is in the intake list; the other two are
+  added as corpus completion. Leisha Camden is one of the genetically engineered children who never need to sleep, and the
+  books follow the divide between the Sleepless and the Sleepers, the Sleepless splinter in the orbiting Sanctuary and the
+  next generations, and the question of what the haves owe the have-nots (nancykress.com; EBSCO Research Starters on the first
+  two books). Whole-fiction test: Science fiction > Modern-day SF > Bioengineering > Genetic engineering > Genetic caste fiction,
+  where gene work makes a designed kind of person and the divide between them and the unmodified follows. Siblings rejected: Cloning fiction (no copies) and Hard genetic SF (the society carries the story, not the science). Evidence is the author page and EBSCO; Beggars Ride rests on the series
+  order and the OpenLibrary record, not a summary read.'
+classification_sources:
+- https://nancykress.com/beggars-in-spain/
+- https://www.ebsco.com/research-starters/literature-and-writing/beggars-spain-and-beggars-and-choosers-nancy-kress/
+books:
+- title: Beggars in Spain
+  year: 1992
+  cover_url: https://covers.openlibrary.org/b/id/235042-L.jpg
+- title: Beggars and Choosers
+  year: 1994
+  cover_url: https://covers.openlibrary.org/b/isbn/9780812550108-L.jpg
+- title: Beggars Ride
+  year: 1996
+  cover_url: https://covers.openlibrary.org/b/id/182479-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/235042-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07280)
+placement_history:
+- date: '2026-11-30'
+  to: genetic-caste-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
