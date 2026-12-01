@@ -532,3 +532,8 @@ Owner approved phonemsg-01M8RXSSAZ7STFF8V6YWQX8E40 (14:48 CET, relayed by the ma
 
 ## Future orisha myth seed, 1 December 2026
 Owner approved phonemsg-01M8S25GMQW6Z8ADYG6131AZ36 (16:04 CET, relayed by the main agent; original not yet indexed when executed) on the served seed block under Future fantasy. Seventh child of Future fantasy. Name mirrors the approved sibling Modern orisha myth. One fiction, Brown Girl in the Ring (Nalo Hopkinson, 1998). Original portrait 1033; no cover committed.
+
+
+## Invented fairytales split, 1 December 2026
+Owner approved phonemsg-01M8SA8VFH64S64NBBW2NWF8ME (18:26 CET, relayed by the main agent; original not yet indexed when executed) on the served split block naming Invented fairytale kingdoms, villains, magic and creatures, after he rejected a cycle and standalone axis (phonemsg-01M8SA6M1DAM5Q2QJYPAST7X3A).
+Invented fairytales (10, plus Red Knit Cap Girl placed first, 11) becomes an umbrella with zero direct cards and four children. Axis: what the whole tale is centred on, a realm (Kingdoms, 4: Magician of Tiger Castle, Iron Hearted Violet, Oz, Honeycomb World), a feared figure (Villains, 2: Night's Master, Ogress and the Orphans), one spell, curse or gift (Magic, 2: Witch Hazel, Mad Sisters of Esi) or a small wild-world of animals or sea folk (Creatures, 3: Red Knit Cap Girl, Coral, Pearl). One whole-fiction test applied to every card from reviews, summaries and publisher pages, not whole-book reads. Close calls: Ogress is a villain by repute; Honeycomb leans Magic; Violet has dragons and a god; Pearl leans Magic. Original portraits 1034 to 1037; no cover committed.

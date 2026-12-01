@@ -1,20 +1,20 @@
 id: invented-fairytales
 label: Invented fairytales
 parent: fairytale-fantasy
-children: []
-works:
-- mad-sisters-of-esi
-- honeycomb
-- iron-hearted-violet
-- the-ogress-and-the-orphans
-- nights-master
-- the-magician-of-tiger-castle
-- oz
-- coral
-- witch-hazel
-- pearl-molly-idle
+children:
+- invented-fairytale-kingdoms
+- invented-fairytale-villains
+- invented-fairytale-magic
+- invented-fairytale-creatures
+works: []
 image: 454-invented-fairytales.webp
-definition: Fantasy that tells newly invented fairytales rather than revising a recognizable inherited one. Fable and enchantment logic organize the story,
-  whether one tale, a linked cycle or a novel; a heroic quest or literal fairies are not required.
-status: accepted
+definition: 'Fantasy that tells newly invented fairytales rather than revising a recognizable inherited one. Fable and enchantment
+  logic organize the story, whether one tale, a linked cycle or a novel; a heroic quest or literal fairies are not required.
+  Umbrella since 2026-12-01, partitioned by what the whole tale is centred on: Invented fairytale kingdoms (4), villains (2),
+  magic (2) and creatures (3); owner approved phonemsg-01M8SA8VFH64S64NBBW2NWF8ME.'
+status: umbrella
 ruling: Owner11:01:53 approval phonemsg-01M3VB5RS19WN2A3YAWQG8ZRTV of bundle phonemsg-01M3VB4DWBRJJVGAJPY2ZDEQ95.
+history:
+- date: '2026-12-01'
+  change: Split with umbrella at ten cards into kingdoms (4), villains (2), magic (2) and creatures (3); Red Knit Cap Girl
+    placed in creatures; owner approved phonemsg-01M8SA8VFH64S64NBBW2NWF8ME.
