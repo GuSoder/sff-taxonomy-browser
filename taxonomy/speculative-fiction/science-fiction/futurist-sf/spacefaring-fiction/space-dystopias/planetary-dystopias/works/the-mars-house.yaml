@@ -1,0 +1,37 @@
+id: the-mars-house
+title: The Mars House
+authors:
+- Natasha Pulley
+first_published: 2024
+canonical_genre: planetary-dystopias
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: standalone Bloomsbury novel (2024). The ballet dancer January Stirling becomes a climate
+  refugee and is shipped to Tharsis, the Chinese colony on Mars, where Earth-born arrivals must wear metal cages to weaken
+  them, are housed apart and restricted to manual labour, and are pressured into a dangerous ''naturalisation''; a marriage
+  of convenience with the anti-immigration Martian senator Aubrey draws him into the colony''s politics (Kirkus, 2024-01-20;
+  Bloomsbury and Goodreads blurbs). Whole-fiction test, Space dystopias > Planetary dystopias: the closed, oppressive society
+  on the surface of a world is the setting that governs the story, with the caged and segregated Earth-born under a regime
+  of enforced weakness. Rejected: Space colony politics (the contest for power is not the engine; the society''s treatment
+  of the refugees is), Surface colony life (the daily condition is oppression, not routine), Terraforming fiction (nothing
+  is being remade). Wobble stated: the book is also a love story and a political thriller, and Kirkus reads the oppression
+  as one strand beside the romance and a late reveal about mammoths. Evidence is Kirkus and the publisher, not a full read.'
+classification_sources:
+- https://www.kirkusreviews.com/book-reviews/natasha-pulley/the-mars-house/
+- https://www.bloomsbury.com/us/mars-house-9781639732333/
+- https://natashapulley.co.uk/books/
+books:
+- title: The Mars House
+  year: 2024
+  cover_url: https://covers.openlibrary.org/b/isbn/9781639732333-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/isbn/9781639732333-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07311)
+placement_history:
+- date: '2026-11-30'
+  to: planetary-dystopias
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

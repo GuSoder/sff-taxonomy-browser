@@ -1,0 +1,47 @@
+id: girls-of-paper-and-fire
+title: Girls of Paper and Fire
+authors:
+- Natasha Ngan
+first_published: 2018
+canonical_genre: proletariat-fantasy
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: the Girls of Paper and Fire trilogy (Girls of Paper and Fire, 2018; Girls of Storm
+  and Shadow, 2019; Girls of Fate and Fury, 2021, per Open Library). Only books two and three are in the intake list; book
+  one is added as corpus completion. In the kingdom of Ikhara the Paper caste is the lowest of three castes and eight Paper
+  girls a year are taken as concubines of the Demon King; the Paper girl Lei, who falls for Wren, flees the palace, then she
+  and Wren ally with demon clans to overthrow the king and ask whether a new Paper-caste ruler would only be another dictator,
+  and the finale follows the separated lovers'' fight for a better future (Wikipedia on Girls of Paper and Fire; Kirkus on
+  Girls of Storm and Shadow; Hachette and Goodreads blurbs for Girls of Fate and Fury). Whole-fiction test, Overthrow fantasy
+  > Proletariat fantasy: the lowest caste and its allies rise against a caste order and the king who embodies it. Rejected:
+  Regicide fantasy (the king''s death is not the event the whole story turns on), Usurper fantasy (the king is legitimate
+  within his caste order), Emancipation fantasy (the freedom sought is by revolt, not by breaking a magic machine), the romantasy
+  leaves (the lovers are allies, not enemies, and the rising governs books two and three). Wobble stated: this is a weak fit
+  for book one, which is a palace romance and escape, and the evidence for the third book is publisher and reviewer summaries
+  only.'
+classification_sources:
+- https://en.wikipedia.org/wiki/Girls_of_Paper_and_Fire_(book)
+- https://www.kirkusreviews.com/book-reviews/natasha-ngan/girls-of-storm-and-shadow/
+- https://shop.hachettebookgroup.com/products/girls-of-fate-and-fury
+- https://www.goodreads.com/en/book/show/44246137-girls-of-fate-and-fury
+books:
+- title: Girls of Paper and Fire
+  year: 2018
+  cover_url: https://covers.openlibrary.org/b/id/8361792-L.jpg
+- title: Girls of Storm and Shadow
+  year: 2019
+  cover_url: https://covers.openlibrary.org/b/id/9249372-L.jpg
+- title: Girls of Fate and Fury
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/id/11345436-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/8361792-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07308, MC07309)
+placement_history:
+- date: '2026-11-30'
+  to: proletariat-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
