@@ -524,3 +524,7 @@ Space PI (10) becomes an umbrella with zero direct cards and two children. Axis:
 
 ## Paranormal underground seed, 30 November 2026
 Owner approved phonemsg-01M8PWH6B3ADQKRPS3GKANMYKS (relayed by the main agent; original not yet indexed when executed) on the served seed block under Urban fantasy (first serve phonemsg-01M8PM95WZVF84WB716RPM1FEV). Ninth child of Urban fantasy. Name Paranormal underground is his, renamed from Hidden paranormal society (alternative offered: Underground paranormal). Definition his: supernatural creatures hidden among ordinary people, a society of their own, not controlling humans. One fiction, The Shambling Guides (Mur Lafferty, two novels, 2013 and 2014). Original portrait 1031; no cover committed.
+
+
+## Serving invented gods seed, 1 December 2026
+Owner approved phonemsg-01M8RXSSAZ7STFF8V6YWQX8E40 (14:48 CET, relayed by the main agent; original not yet indexed when executed) on the served seed block under Invented worship (alternative name offered: Invented priesthood). Third child of Invented worship. One fiction, the Dreamblood duology (N. K. Jemisin, two novels, 2012). Original portrait 1032; no cover committed.

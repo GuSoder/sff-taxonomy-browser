@@ -1,0 +1,40 @@
+id: dreamblood
+title: Dreamblood
+authors:
+- N. K. Jemisin
+first_published: 2012
+canonical_genre: serving-invented-gods
+placement_status: accepted
+placement_rationale: 'Walk 2026-11-30: duology of two Orbit novels (The Killing Moon, The Shadowed Sun, both 2012). In the
+  desert city-state of Gujaareh the priesthood of the dream goddess Hananja, the Hetawa, keeps the peace: Gatherers kill the
+  corrupt by sacred rite and Sunsawyers heal. Book one is a conspiracy inside the Hetawa that turns its service into a weapon;
+  book two is the occupation of the city and a nightmare plague, with the Hetawa''s healer and its rites at the center (author
+  pages, Wikipedia, reviews). Service to an invented god, its rites and its cost, is the engine of both books, which is the
+  Serving invented gods definition. Rivals rejected: Sworn assassins fits book one only, Tinderbox fantasy and Rebel fantasy
+  fit book two only, Hard magic is a stretch (dream magic has rules but is not the engine), Defying invented gods and Invented
+  god quests fail the plot tests. Evidence is author pages, Wikipedia and reviews, not a full read.'
+classification_sources:
+- https://nkjemisin.com/writing/the-killing-moon/
+- https://nkjemisin.com/writing/the-shadowed-sun/
+- https://nkjemisin.com/dreamblood/
+- https://en.wikipedia.org/wiki/The_Shadowed_Sun
+- https://www.rewritelondon.com/portfolio/book-review-dreamblood-duology/
+books:
+- title: The Killing Moon
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/7554263-L.jpg
+- title: The Shadowed Sun
+  year: 2012
+  cover_url: https://images.penguinrandomhouse.com/cover/9780316187299
+cover_curation:
+  status: complete
+  source: Open Library; Penguin Random House
+  selected_url: https://covers.openlibrary.org/b/id/7554263-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07216, MC07218, MC07220)
+placement_history:
+- date: '2026-11-30'
+  to: serving-invented-gods
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
