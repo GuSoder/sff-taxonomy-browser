@@ -1,0 +1,32 @@
+id: the-cobweb
+title: The Cobweb
+authors:
+- Neal Stephenson
+- J. Frederick George
+first_published: 1996
+canonical_genre: spytech
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: 1996 novel by Stephenson and George as Stephen Bury (queue year 2005 is a reissue).
+  A Gulf War-era Iraqi bioweapons plot draws in the CIA and an Iowa deputy sheriff (Wikipedia; PRH; Locus). Whole-fiction
+  test, Technothriller > Spytech: intelligence services and counterterror conspiracies run with near-future gear. Rejected:
+  Surveillance thriller (profiling is not the engine). Wobble stated: this is barely speculative and the gear is nearly present-day.
+  Evidence is Wikipedia and reviews.'
+classification_sources:
+- https://en.wikipedia.org/wiki/The_Cobweb_(novel)
+- https://www.penguinrandomhouse.com/books/
+books:
+- title: The Cobweb
+  year: 1996
+  cover_url: https://images.penguinrandomhouse.com/cover/9780553383447
+cover_curation:
+  status: complete
+  source: Penguin Random House
+  selected_url: https://images.penguinrandomhouse.com/cover/9780553383447
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07325)
+placement_history:
+- date: '2026-11-30'
+  to: spytech
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

@@ -1,0 +1,42 @@
+id: the-sundered-world
+title: The Sundered World trilogy
+authors:
+- Nathan Garrison
+first_published: 2015
+canonical_genre: war-of-immortals
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: the Sundered World trilogy (Veiled Empire 2015, Shadow of the Void 2016, The Light
+  That Binds 2017, per Open Library; Harper Voyager Impulse). The empire of Kaibu is ruled by immortal emperors and the rebels
+  of book one rise against it; the later books widen into a war in which the deathless powers and the god-touched on both
+  sides fight over the world (Goodreads on Veiled Empire; Fantastic Fiction on Shadow of the Void; Library Journal blurb as
+  carried by Hoopla and HarperCollins; OCLC series page). Whole-fiction test, World-at-war fantasy > War of immortals: immortal
+  powers wage the war. Rejected: War of humanity (the ruling side is deathless, not mortal), Eldritch invasions (the enemy
+  is of this world). Wobble stated: book one is a rebellion against an immortal-ruled empire more than a world war, and the
+  evidence is blurbs and reviews, not a full read.'
+classification_sources:
+- https://www.goodreads.com/book/show/24892860-veiled-empire
+- https://www.fantasticfiction.com/g/nathan-garrison/shadow-of-the-void.htm
+- https://www.hoopladigital.com/
+- https://www.worldcat.org/
+books:
+- title: Veiled Empire
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/8443745-L.jpg
+- title: Shadow of the Void
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/13078809-L.jpg
+- title: The Light That Binds
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/10613737-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/8443745-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07314, MC07315, MC07316)
+placement_history:
+- date: '2026-11-30'
+  to: war-of-immortals
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

@@ -1,0 +1,43 @@
+id: gallow-fateguard
+title: Gallow (the Fateguard trilogy)
+authors:
+- Nathan Hawke
+first_published: 2013
+canonical_genre: free-blades
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: Gallow trilogy (The Crimson Shield, Cold Redemption, The Last Bastion, all 2013, Gollancz;
+  Stephen Deas writing as Nathan Hawke). Cold Redemption is added as corpus completion. Gallow is a Lhosir (Norse-like) warrior
+  who shaved his beard and stayed with his Marroc wife and family after his people conquered hers; hated by both sides, he
+  is driven out and fights on, with no lord, as a traitor to his own people for the Marroc against the Vathen and then the
+  Lhosir Fateguard in living armour (SF Crow''s Nest on The Crimson Shield; A Bitter Draft; Stephen Deas''s page; Hachette
+  blurb for The Last Bastion). Whole-fiction test, Warrior-hero fantasy > Free blades: a mundane fighter sworn to no one,
+  exiled or defected, fighting with steel. Rejected: Champion knights (he is not sworn to the Marroc crown), Mystic warrior
+  heroes (the mystic Fateguard and shield belong to others, not to him). Wobble stated: in books two and three he leads the
+  Marroc defence, which reads as a cause, and the omnibus MC07318 is held as a bundle. Evidence is reviews and publisher text.'
+classification_sources:
+- https://sfcrowsnest.info/gallow-the-crimson-shield-book-1-by-nathan-hawke-book-review/
+- http://abitterdraft.com/2013/08/the-crimson-shield-by-nathan-hawke.html
+- http://www.stephendeas.com/the-crimson-shield-1292013/
+- https://www.hachette.co.nz/nathan-hawke/gallow-the-last-bastion
+books:
+- title: The Crimson Shield
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/10595387-L.jpg
+- title: Cold Redemption
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/10595387-L.jpg
+- title: The Last Bastion
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/10595387-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library (omnibus cover)
+  selected_url: https://covers.openlibrary.org/b/id/10595387-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07317, MC07319)
+placement_history:
+- date: '2026-11-30'
+  to: free-blades
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

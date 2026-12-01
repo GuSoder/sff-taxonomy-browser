@@ -1,0 +1,35 @@
+id: the-blood-gift
+title: The Blood Gift duology
+authors:
+- N. E. Davenport
+first_published: 2022
+canonical_genre: mystic-warrior-heroes
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: The Blood Trials (2022) and The Blood Gift (2023), Davenport''s duology. Ikenna survives
+  the trials of a racist, misogynistic society to become an elite warrior while hiding a blood gift, a supernatural power
+  of her own that works alongside the sword (author page nedavenport.com). Whole-fiction test, Half-caster fantasy > Mystic
+  warrior heroes: the fighter carries a supernatural gift rather than a craft of spells. Rejected: Arcane warrior heroes (no
+  learned craft), Martial heroes (she has magic of her own). Wobble stated: the books are also science fantasy and a military
+  trials story. Evidence is the author''s page. Our Vicious Oaths (2025) is a separate novel, placed apart.'
+classification_sources:
+- https://www.nedavenport.com/the-blood-trials
+- https://www.nedavenport.com/book-pages
+books:
+- title: The Blood Trials
+  year: 2022
+  cover_url: https://covers.openlibrary.org/b/id/14763328-L.jpg
+- title: The Blood Gift
+  year: 2023
+  cover_url: https://static.wixstatic.com/media/a2976e_cec396d84264470c9060752cfc461fbf~mv2.jpeg
+cover_curation:
+  status: complete
+  source: Open Library; author page
+  selected_url: https://covers.openlibrary.org/b/id/14763328-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07321, MC07322)
+placement_history:
+- date: '2026-11-30'
+  to: mystic-warrior-heroes
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
