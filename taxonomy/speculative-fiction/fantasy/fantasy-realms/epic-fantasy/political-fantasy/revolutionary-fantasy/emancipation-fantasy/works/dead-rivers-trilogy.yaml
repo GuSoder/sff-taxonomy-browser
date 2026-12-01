@@ -1,0 +1,43 @@
+id: dead-rivers-trilogy
+title: The Dead Rivers Trilogy
+authors:
+- Naomi Kritzer
+first_published: 2004
+canonical_genre: emancipation-fantasy
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: three Bantam novels (Freedom''s Gate, 2004; Freedom''s Apprentice, 2005; Freedom''s
+  Sisters, 2006, per Open Library; the queue shows 2005 for Gate). Lauria, freeborn aide to a Greek officer in a world of
+  slavery and magic, infiltrates the bandit Alashi as a feigned runaway, changes sides, frees slaves, apprentices herself
+  to the Sisterhood of Weavers for a spell-chain to free a mine slave, and with her blood-sister Tamar works toward freedom
+  for all, including the djinni the Weavers hold in bondage (naomikritzer.com books page; Penguin Random House series page).
+  Whole-fiction test, Emancipation fantasy: bondage, kept in place by the Weavers'' magic and the slave economy, is the thing
+  the story sets out to break, and freeing the enslaved, one by one and then by undoing the magic, is the engine, rather than
+  a mass uprising or a rescue network. Rejected: Outlaw fantasy (the rescues are personal and not a hidden network against
+  a criminalizing state), Rebel fantasy (the Alashi raid but do not rise against an empire), Insurgent fantasy (Lauria''s
+  spying is only book one). Wobble stated: the viewpoint heroine is freeborn rather than born into bondage, and the leaf definition
+  says people born into bondage seek freedom. Evidence is the author page and the publisher, not a full read.'
+classification_sources:
+- https://naomikritzer.com/naomi-kritzers-novels/
+- https://www.penguinrandomhouse.com/series/A6G/the-dead-rivers-trilogy/
+books:
+- title: Freedom's Gate
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/373340-L.jpg
+- title: Freedom's Apprentice
+  year: 2005
+  cover_url: https://covers.openlibrary.org/b/id/373341-L.jpg
+- title: Freedom's Sisters
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/373342-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/373340-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07295, MC07296, MC07297)
+placement_history:
+- date: '2026-11-30'
+  to: emancipation-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

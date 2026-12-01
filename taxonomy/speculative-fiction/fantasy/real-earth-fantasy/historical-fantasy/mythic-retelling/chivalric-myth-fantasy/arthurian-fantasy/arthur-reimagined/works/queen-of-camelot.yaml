@@ -1,0 +1,36 @@
+id: queen-of-camelot
+title: Queen of Camelot
+authors:
+- Nancy McKenzie
+first_published: 2002
+canonical_genre: arthur-reimagined
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: standalone novel, 2002 (Random House/Del Rey), the author''s revised and combined edition
+  of her earlier The Child Queen (1994) and The High Queen (1995); neither earlier title is in the taxonomy, so this is one
+  card. Guinevere writes the story of her life and of Arthur''s Britain from a convent, at Lancelot''s request after Arthur''s
+  death, with her rivalry with her cousin Elaine, a celibate love for Lancelot and a Mordred who is not the villain (Wikipedia
+  article on Queen of Camelot; WorldCat summary). Whole-fiction test, Arthurian fantasy: the legend is retold through Guinevere''s
+  own account and the women''s side of the court, with the traditional villain and the affair reshaped, which is Arthur reimagined.
+  Rejected: Arthur classic (Camelot, the knights and the fall are all present, but the retelling''s governing choice is the
+  queen''s view of them). Wobble stated: the book is also a straight historical-style retelling of the full cycle, so Arthur
+  classic is a close second; Gwenhwyfar is the nearest precedent in the leaf. Evidence is Wikipedia and WorldCat, not a full
+  read.'
+classification_sources:
+- https://en.wikipedia.org/wiki/Queen_of_Camelot
+- https://search.worldcat.org/title/48760163
+books:
+- title: Queen of Camelot
+  year: 2002
+  cover_url: https://covers.openlibrary.org/b/id/6555228-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/6555228-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07292)
+placement_history:
+- date: '2026-11-30'
+  to: arthur-reimagined
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

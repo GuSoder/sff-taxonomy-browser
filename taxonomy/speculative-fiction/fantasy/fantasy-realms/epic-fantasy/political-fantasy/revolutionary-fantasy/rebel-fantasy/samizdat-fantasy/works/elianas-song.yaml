@@ -1,0 +1,41 @@
+id: elianas-song
+title: Eliana's Song
+authors:
+- Naomi Kritzer
+first_published: 2002
+canonical_genre: samizdat-fantasy
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: a two-book series from Bantam, Fires of the Faithful (2002) and Turning the Storm (2003,
+  per Open Library; the queue''s 2008 is a later edition). The sixteen-year-old musician Eliana lives in a land where the
+  religious order of the Fedeli stamp out every trace of the old beliefs and the mage Circle rules; she learns a guarded secret
+  about the Circle, embraces the Old Way and sets out to spread the truth about a destroyed past, then leads an uprising of
+  reformers and, in book two, goes into the Imperial enclave as a spy (naomikritzer.com books page; Science Fiction Encyclopedia
+  entry on Kritzer; Penguin Random House series page). Whole-fiction test, Rebel fantasy > Samizdat fantasy: the resistance
+  fights for an erased belief and history, the Old Way and the truth about the past, against an occupier''s suppression. Rejected:
+  Evil empire fantasy (the terror is real but the struggle is about the suppressed faith), Tinderbox fantasy (no occupied-city
+  street uprising), Insurgent fantasy (book two''s infiltration is one stretch of an open revolt). Wobble stated: the second
+  book is largely open war and espionage, so the preserving-memory line carries less of it than the first. Evidence is the
+  author page, SFE and the publisher, not a full read.'
+classification_sources:
+- https://naomikritzer.com/naomi-kritzers-novels/
+- https://sf-encyclopedia.com/entry/kritzer_naomi
+- https://www.penguinrandomhouse.com/series/D9M/elianas-song/
+books:
+- title: Fires of the Faithful
+  year: 2002
+  cover_url: https://covers.openlibrary.org/b/id/373260-L.jpg
+- title: Turning the Storm
+  year: 2003
+  cover_url: https://images.penguinrandomhouse.com/cover/9780553585506
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/373260-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07294, MC07300)
+placement_history:
+- date: '2026-11-30'
+  to: samizdat-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
