@@ -1,0 +1,34 @@
+id: maximum-light
+title: Maximum Light
+authors:
+- Nancy Kress
+first_published: 1998
+canonical_genre: childless-dystopias
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: standalone novel, first published 1998 (Open Library). In the near future synthetic
+  chemicals have wrecked the fertility of nearly every species, including humans; the birthrate is so low that most people
+  are over fifty and children are precious, and a conspiracy makes hybrid human-animal substitutes for couples desperate for
+  a young one (nancykress.com page for Maximum Light). Whole-fiction test, Childless dystopias: a society with almost no next
+  generation is the premise and the pressure on every character. Rivals rejected: Chemical catastrophe (the world is not ending,
+  society is shrinking), Genetic caste fiction (the substitutes are a conspiracy product, not a caste), Patriarchal dystopias
+  (no male rule). Wobble stated: the leaf definition says barren, and this society is near-barren with a few fertile births,
+  and the story is a conspiracy thriller; the baby market also appears in The Baby Merchant, which sits in the same leaf.
+  Evidence is the author page only, not a full read.'
+classification_sources:
+- https://nancykress.com/maximum-light/
+books:
+- title: Maximum Light
+  year: 1998
+  cover_url: https://covers.openlibrary.org/b/id/182859-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/182859-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07283)
+placement_history:
+- date: '2026-11-30'
+  to: childless-dystopias
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

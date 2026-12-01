@@ -1,0 +1,40 @@
+id: the-eleventh-gate
+title: The Eleventh Gate
+authors:
+- Nancy Kress
+first_published: 2020
+canonical_genre: space-tech-wars
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: standalone Baen novel (2020). Humanity reached eight worlds through ten stargates of
+  unknown origin, and the Peregoy corporate worlds, the Landry libertarian worlds and the city-states of Polyglot have lived
+  at peace until an eleventh gate is found, leading to a dead planet that holds structures of non-human origin; the rival
+  Peregoy and Landry powers rush to claim it and stumble into a war (Locus review by Russell Letson, 2020-07-27; Simon and
+  Schuster blurb; Paul Semel interview with the author, 2020-05-20). Whole-fiction test, Political space opera > Space tech
+  wars: rival powers contest a decisive piece of infrastructure left behind by a vanished civilization, here the transit gate
+  and what lies beyond it, and the contest, with weapons research and the politics of each polity, is the plot. Rejected:
+  Space succession opera (no empire has fractured), Rebel space opera and Insurgent space opera (no regime is being overthrown),
+  Galactic houses (the dynasties matter but the gate is the prize), Breakaway space colonies and Space colony dynasties (the
+  contest is between powers over the gate, not within or against a colony). Wobble stated: the Locus review calls the war
+  strange and pointless and the trigger is a family scheme, so the book is as much about the rival ideologies as the prize;
+  Newton''s Wake is the only other work in the leaf. Evidence is the Locus review, the publisher blurb and the interview,
+  not a full read.'
+classification_sources:
+- https://locusmag.com/review/russell-letson-reviews-the-eleventh-gate-by-nancy-kress/
+- https://www.simonandschuster.com/books/The-Eleventh-Gate/Nancy-Kress/9781982125264
+- https://paulsemel.com/exclusive-interview-the-eleventh-gate-author-nancy-kress/
+books:
+- title: The Eleventh Gate
+  year: 2020
+  cover_url: https://locusmag.com/wp-content/uploads/2020/06/The-Eleventh-Gate.jpg
+cover_curation:
+  status: complete
+  source: Locus (cover) / publisher
+  selected_url: https://locusmag.com/wp-content/uploads/2020/06/The-Eleventh-Gate.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07290)
+placement_history:
+- date: '2026-11-30'
+  to: space-tech-wars
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

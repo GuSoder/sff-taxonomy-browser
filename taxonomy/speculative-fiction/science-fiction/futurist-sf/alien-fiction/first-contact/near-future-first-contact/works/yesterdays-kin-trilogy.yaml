@@ -1,0 +1,46 @@
+id: yesterdays-kin-trilogy
+title: Yesterday's Kin Trilogy
+authors:
+- Nancy Kress
+first_published: 2017
+canonical_genre: near-future-first-contact
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-01: the Kin trilogy of three Tor novels (Tomorrow''s Kin, 2017; If Tomorrow Comes, 2018;
+  Terran Tomorrow, 2018), which continues the Nebula-winning novella Yesterday''s Kin (2014). The queue row is the Tor ebundle
+  of the three; it is placed as the series card with its three novels, a corpus completion. Aliens land in New York and warn
+  that a deadly cloud of spores will reach Earth in a year; the geneticist Marianne Jenner and her family are caught up in
+  the response, the aliens are not what they seem, and the later books follow the colony on the aliens'' world and the spore
+  outbreak on Earth (nancykress.com page for Tomorrow''s Kin; Tor trilogy page; SF Encyclopedia Kress entry; Clarkesworld
+  interview 2018). Whole-fiction test, Near-future first contact: alien presence transforms a recognizable, near-future human
+  world, with Earth''s governments, families and science under pressure from the visitors and the spores. Rivals rejected:
+  Far-future first contact (set a few years from now), Parley with aliens (the aliens are on Earth rather than a contact mission),
+  Pandemic fiction (the spores are the stake but the aliens are the frame). Wobble stated: the third book is largely a genetic-plague
+  story on Earth, and the series is as much family drama and hard biology as contact. Evidence is the author and publisher
+  pages, the SFE entry and the interview, not a full read.'
+classification_sources:
+- https://nancykress.com/tomorrows-kin/
+- https://torpublishinggroup.com/yesterdays-kin-trilogy/
+- https://sf-encyclopedia.com/entry/kress_nancy
+- https://clarkesworldmagazine.com/kress_interview_2018/
+books:
+- title: Tomorrow's Kin
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/9415087-L.jpg
+- title: If Tomorrow Comes
+  year: 2018
+  cover_url: https://images.penguinrandomhouse.com/cover/9780765390325
+- title: Terran Tomorrow
+  year: 2018
+  cover_url: https://covers.openlibrary.org/b/id/8566050-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/9415087-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07291)
+placement_history:
+- date: '2026-11-30'
+  to: near-future-first-contact
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
