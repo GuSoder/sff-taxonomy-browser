@@ -1,0 +1,51 @@
+id: the-extinction-cycle
+title: The Extinction Cycle
+authors:
+- Nicholas Sansbury Smith
+first_published: 2014
+canonical_genre: zombie-virus-fiction
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-03: The Extinction Cycle, books 1-6 (Extinction Horizon, Edge, Age, Evolution, End, Aftermath)
+  by Nicholas Sansbury Smith (Publishers Weekly on book 1; the author''s site for books 3 and 6; Aethon blurb for book 1).
+  A bioweapon, a variant strain of Ebola combined with a supersoldier drug, escapes and turns people into fast, cunning, flesh-eating
+  Variants; Delta Force Team Ghost and a CDC virologist fight through the collapse. Whole-fiction test: the infected are made
+  by a virus, so the monster is the victim, matching Zombie virus fiction as written (''raises the dead or maddens the living'').
+  Rejected: Die-off (the Variants are the story, not an emptied world), Zombie mystery (the cause is named). Years are first-publication
+  years per Open Library (the author''s site lists a 2017 re-release date for all). Evidence is publisher and review copy,
+  not a full read.'
+classification_sources:
+- https://www.publishersweekly.com/978-0-316-55799-3
+- https://nicholassansburysmith.com/book/extinction-horizon/
+- https://nicholassansburysmith.com/book/extinction-age/
+- https://nicholassansburysmith.com/book/extinction-aftermath/
+books:
+- title: Extinction Horizon
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/9338402-L.jpg
+- title: Extinction Edge
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/12358937-L.jpg
+- title: Extinction Age
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/12358938-L.jpg
+- title: Extinction Evolution
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/12373365-L.jpg
+- title: Extinction End
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/11759116-L.jpg
+- title: Extinction Aftermath
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/13124760-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/9338402-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07354, MC07355, MC07356, MC07357, MC07358, MC07359)
+placement_history:
+- date: '2026-11-30'
+  to: zombie-virus-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

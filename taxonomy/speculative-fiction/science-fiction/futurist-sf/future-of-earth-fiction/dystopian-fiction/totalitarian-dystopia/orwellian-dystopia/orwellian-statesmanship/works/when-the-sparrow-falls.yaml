@@ -1,0 +1,35 @@
+id: when-the-sparrow-falls
+title: When the Sparrow Falls
+authors:
+- Neil Sharpson
+first_published: 2021
+canonical_genre: orwellian-statesmanship
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-03: When the Sparrow Falls (Tor, 2021; Tor publisher copy, and the New York Journal of
+  Books review read earlier). Agent Nikolai South serves the Caspian Republic, the last human sanctuary in a world run by
+  artificial intelligence, where the rule is trust no one; the killing of a Party propagandist who turns out to be a ''machine''
+  sends him into betrayal and conspiracy that may bring down the Republic. Whole-fiction test: a totalitarian state is the
+  stage of every scene, and the story runs on its secret process, security agents and Party administration. That is the Orwellian
+  statesmanship thread (administration, ideological law, secret process). Rejected: Dystopian rebellion (the hero is a state
+  agent, not an insurgent), Copied minds (the machine copies are a plot element inside the regime, not the whole-fiction subject),
+  Orwellianesque (a last-resort leaf; a sibling thread fits). Wobble: identity and digital copies are a real second theme;
+  this is the placing of the regime-and-secret-police reading. Evidence is publisher copy and one review, not a full read.'
+classification_sources:
+- https://torpublishinggroup.com/when-the-sparrow-falls/?format=trade&isbn=9781250784230
+- https://nyjournalofbooks.com/book-review/when-sparrow-falls
+books:
+- title: When the Sparrow Falls
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/id/11380449-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/11380449-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07331)
+placement_history:
+- date: '2026-11-30'
+  to: orwellian-statesmanship
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

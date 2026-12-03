@@ -1,0 +1,32 @@
+id: the-chosen-and-the-beautiful
+title: The Chosen and the Beautiful
+authors:
+- Nghi Vo
+first_published: 2021
+canonical_genre: gatsby-fantasy
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-03: The Chosen and the Beautiful (Tor, 2021; Nghi Vo''s debut novel; author''s page and
+  Open Library). Jordan Baker grows up among the exclusive parties of 1920s American society, and in this retelling of The
+  Great Gatsby the world holds infernal pacts, illusions and a magic of cut paper (author''s page copy). Whole-fiction test:
+  American Jazz Age, 1919-1929, big-city money, parties and magic, which is the Gatsby fantasy definition as written. Rejected:
+  Bowler hat fantasy (its own definition sends the Jazz Age city to Gatsby fantasy), Noir fantasy (not the 1930s-40s). Evidence
+  is the author''s page and Open Library, not a full read.'
+classification_sources:
+- https://nghivo.com/books/the-chosen-and-the-beautiful/
+- https://openlibrary.org/search?q=the+chosen+and+the+beautiful+nghi+vo
+books:
+- title: The Chosen and the Beautiful
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/id/10627866-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/10627866-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07347)
+placement_history:
+- date: '2026-11-30'
+  to: gatsby-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

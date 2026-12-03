@@ -1,0 +1,38 @@
+id: the-band
+title: The Band
+authors:
+- Nicholas Eames
+first_published: 2017
+canonical_genre: ground-soldier-fantasy
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-03: The Band, Kings of the Wyld (Orbit, 2017) and Bloody Rose (Orbit, 2018), by Nicholas
+  Eames (author''s site, Hachette, Publishers Weekly). Kings of the Wyld follows Clay Cooper and Saga, a retired mercenary
+  band, reunited for a last march across the Heartwyld to reach a city besieged by a monster horde; Bloody Rose follows Fable,
+  the biggest mercenary band, led by Rose, seen through a young bard who joins as they head north against a new horde. Whole-fiction
+  test: one mercenary company, followed from the inside, wars across land, so the ground unit is the story, matching Ground
+  soldier fantasy as written (''mercenary companies''). Rejected: Caper fantasy (not crime or heists), Aerial soldier fantasy
+  (no flying unit). Evidence is publisher and author copy, not a full read.'
+classification_sources:
+- https://nicholaseames.com/
+- https://nicholaseames.com/bloody-rose/
+- https://publishersweekly.com/9780316362535
+- https://www.hachette.com.au/nicholas-eames/kings-of-the-wyld
+books:
+- title: Kings of the Wyld
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/9252364-L.jpg
+- title: Bloody Rose
+  year: 2018
+  cover_url: https://covers.openlibrary.org/b/id/8494709-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/9252364-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07351, MC07352)
+placement_history:
+- date: '2026-11-30'
+  to: ground-soldier-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
