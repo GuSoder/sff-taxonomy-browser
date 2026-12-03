@@ -3,12 +3,9 @@ label: Future fantasy
 parent: real-earth-fantasy
 children:
 - post-apocalyptic-fantasy
-- end-times-fantasy
-- vampire-future
-- psi-future
 - space-fantasy
 - dying-earth-fantasy
-- future-orisha-myth
+- future-earth-fantasy
 image: 698-future-fantasy.webp
 definition: 'Fantasy rooted in our own Earth set in its future, whether or not a catastrophe brought it about: after a flood,
   collapse or other catastrophe, magic, gods and monsters return or persist in a remade world, or the supernatural simply
@@ -17,7 +14,8 @@ definition: 'Fantasy rooted in our own Earth set in its future, whether or not a
   civilization fell), End-times fantasy (the biblical apocalypse), Vampire future (a future-city vampire return), Psionic
   fantasy (psychic social order), Sol & Sorcery (humanity''s off-Earth civilization with genuine supernatural agency, including
   settled worlds and ongoing spacefaring life), and Dying Earth fantasy (terminal deep-time Earth and remnant civilizations
-  with real supernatural agency).'
+  with real supernatural agency). Future Earth fantasy added 2026-12-03: a bundle of the children whose books are all set
+  on Earth (End-times fantasy, Vampire future, Psionic fantasy, Future orisha myth, Future gods); owner phonemsg-01M8YEENNQFQPR6CPV2P9M2NMR.'
 status: umbrella
 works: []
 history:
@@ -40,3 +38,6 @@ definition_history:
     unchanged.
 - date: '2026-12-01'
   change: Seeded Future orisha myth as seventh child for Brown Girl in the Ring; owner approved phonemsg-01M8S25GMQW6Z8ADYG6131AZ36.
+- date: '2026-12-03'
+  change: Added the bundle Future Earth fantasy; moved four children into it and seeded Future gods; owner phonemsg-01M8YEENNQFQPR6CPV2P9M2NMR
+    (name phonemsg-01M8YEFXD2MVQ9SBTFTFJWQERC).

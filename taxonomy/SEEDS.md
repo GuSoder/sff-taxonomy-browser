@@ -139,3 +139,7 @@ Owner instruction phonemsg-01M8CGJAWMX3ENJPJEHDJCJ3WV after count clarification:
 
 ## Space fantasy renamed Sol & Sorcery (2026-11-27)
 Owner approved label rename `phonemsg-01M8E575KW241656G54J954J5P` after proposal `phonemsg-01M8E56SCJNBE094AEQNTZV0ZS`. Reasoning: Sol anchors humanity's Earth-origin universe, "& Sorcery" gives the Sword-and-Sorcery rhythm Leiber's genre name used. Id space-fantasy, parent, definition and portrait unchanged. Historical records keep the former name.
+
+
+## Future Earth fantasy bundle and Future gods seed, 3 December 2026
+Owner approved phonemsg-01M8YEENNQFQPR6CPV2P9M2NMR (18:15 CET; verified against the indexed exchange), on the served seed block for Future gods, adding a new bundle; name corrected to Future Earth fantasy at 18:16 (phonemsg-01M8YEFXD2MVQ9SBTFTFJWQERC). The bundle sits under Future fantasy next to Sol & Sorcery. Members judged by the books: End-times fantasy (Rogue Mage, The Shadows That Listen), Vampire future (House of the Rising Sun), Psionic fantasy (Psy-Changeling), Future orisha myth (Brown Girl in the Ring), and the new Future gods (The Prey of Gods). Left out: Sol & Sorcery (off Earth by definition), Dying Earth fantasy (Lords of the Starship is a starship book), Post-apocalyptic fantasy (its Fantasy after Disaster leaf holds Days of Future Past, whose last fight reaches into space, and The Dragon Quartet, which crosses space as well as time). Portraits 1043 and 1044; no cover committed.
