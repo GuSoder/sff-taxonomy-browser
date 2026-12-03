@@ -1,0 +1,1 @@
+MC07326 The Illustrated Good Omens (Neil Gaiman, with Terry Pratchett): an illustrated edition of Good Omens (1990), which is already placed as a card in Paranormal fantasy (taxonomy/.../supernatural-fantasy/paranormal-fantasy/works/good-omens.yaml). Same text, so a true duplicate edition; no new card. Placement of the existing Good Omens card is not touched in this pass.

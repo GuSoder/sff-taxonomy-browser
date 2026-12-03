@@ -1,0 +1,1 @@
+MC07353 Kings of the Wyld: Booktrack Edition: a soundtrack edition of Kings of the Wyld (already intaken as MC07352), not a new text. True duplicate edition, skipped. The fiction itself is handled under MC07351/MC07352.
