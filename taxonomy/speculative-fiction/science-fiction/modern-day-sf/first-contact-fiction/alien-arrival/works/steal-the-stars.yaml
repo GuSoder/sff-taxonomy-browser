@@ -1,0 +1,34 @@
+id: steal-the-stars
+title: Steal the Stars
+authors:
+- Nat Cassidy
+- Mac Rogers
+first_published: 2017
+canonical_genre: alien-arrival
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-03: Steal the Stars (Tor, Nov 2017, 416 pp; Nat Cassidy''s novelization of Mac Rogers''
+  podcast, per the author''s page and Open Library). Dak Prentiss guards Moss, a gray alien still sitting at the controls
+  of the ship it crash-landed eleven years ago, at a secret military base built to study them; she falls for Matt Salem on
+  her security team, and their only way out is to steal Moss and sell the secret of its existence (author''s page copy). Whole-fiction
+  test: extraterrestrials physically arrived on Earth (a crash-landing) and humanity''s consequential encounter happens on
+  our own world, so Earthbound 1st contact > Alien arrival. Rejected: Alien message (a ship and a body, not a signal). The
+  story stays with the few who know, which is the close-encounters side of the split proposed in the gate served 2026-12-03.'
+classification_sources:
+- https://www.natcassidy.com/steal-the-stars.html
+- https://openlibrary.org/books/OL26876690M/Steal_the_Stars_A_Novel
+books:
+- title: Steal the Stars
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/8570700-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/8570700-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07306)
+placement_history:
+- date: '2026-11-30'
+  to: alien-arrival
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
