@@ -1,21 +1,21 @@
 id: superhero-fiction
 label: Superhero fiction
 parent: pulp-science-fiction
-children: []
+children:
+- superhero-schools
+- supervillain-fiction
+- working-superheroes
 image: 176-superhero-fiction.webp
-definition: Fiction about extraordinary powered heroes and villains, the institutions around them, and the social consequences
-  of their actions. SFE describes the genre as crystallizing in comics before spreading to books.
-status: candidate
-works:
-- hench
-- starter-villain
-- only-superhuman
-- santa-olivia
-- the-secret-world-chronicle
-- the-reckoners
-- the-icarus-project
-- the-point
-- superheroes-anonymous
+definition: 'Fiction about extraordinary powered heroes and villains, the institutions around them, and the social consequences
+  of their actions. SFE describes the genre as crystallizing in comics before spreading to books. Umbrella since 2026-12-03,
+  partitioned by what the whole story is centred on: Superhero schools (2), Supervillain fiction (3) and Working superheroes
+  (4); owner approved phonemsg-01M8XSVDZCHDZD3P7Q4QFMYSRA.'
+status: umbrella
+works: []
 history:
 - date: '2026-10-08'
   change: Moved from Soft science fiction under pulp-science-fiction in the Soft SF restructure; curator "Execute" (phonemsg-01M4DN59XKA7GQQBCC3FFNK714).
+- date: '2026-12-03'
+  change: 'Split into schools (2), villains (3) and working heroes (4); owner approved phonemsg-01M8XSVDZCHDZD3P7Q4QFMYSRA.
+    Will Supervillains Be on the Final? dropped from the approved schools list on execution: it is a graphic novel, skipped
+    under the novels-only format rule.'

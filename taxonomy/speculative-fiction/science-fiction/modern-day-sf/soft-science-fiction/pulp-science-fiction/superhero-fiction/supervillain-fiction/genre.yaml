@@ -1,0 +1,25 @@
+id: supervillain-fiction
+label: Supervillain fiction
+parent: superhero-fiction
+children: []
+works:
+- hench
+- starter-villain
+- the-reckoners
+image: 1039-supervillain-fiction.webp
+portrait: portrait.webp
+definition: 'Superhero fiction where the supervillains are the center of the story: a villain''s own rise,
+  business or heir, the hench who serve them, or a world ruled by powered tyrants and the fight to bring
+  them down. Not Superhero schools (a training program carries the story) and not Working superheroes
+  (heroes on the job carry it).'
+status: accepted
+ruling: Owner approved phonemsg-01M8XSVDZCHDZD3P7Q4QFMYSRA (12:15 CET, relayed by the main agent; verified
+  against the indexed original, "Approved") on the served split block naming Superhero schools, Supervillain
+  fiction and Working superheroes. The approved block also listed Will Supervillains Be on the Final?
+  for Superhero schools; on execution it proved to be a graphic novel (Del Rey, Apr 2011, illustrated
+  by Yishan Li, ISBN 9780345516565, PRH page), so it was skipped under the standing novels-only format
+  rule instead.
+history:
+- date: '2026-12-03'
+  change: 'Created by the approved split of Superhero fiction by what the whole story is centred on: a
+    training program, the villains, or heroes on the job (phonemsg-01M8XSVDZCHDZD3P7Q4QFMYSRA).'
