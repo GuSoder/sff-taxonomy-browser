@@ -1,0 +1,42 @@
+id: ethan-fairmont
+title: The Ethan Fairmont Series
+authors:
+- Nick Brooks
+first_published: 2022
+canonical_genre: personal-1st-contact
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-03: The Ethan Fairmont trilogy, middle grade, by Nick Brooks (Hachette product pages for
+  all three, Kirkus on book 3, Common Sense Media on books 1 and 2). In Ferrous City a young inventor stumbles on a stranded
+  six-eyed extraterrestrial (Cheese) and keeps him a secret with a few friends; the sequels follow Cheese''s return and a
+  warning of an invasion by the Light Thieves, which Ethan can only share with his friends, not his parents (Kirkus). Whole-fiction
+  test: aliens physically arrive on Earth and the story stays with the handful of kids who meet them, far from the world stage,
+  which is Personal 1st contact as written. Rejected: Public 1st contact (the world does not know, so its response is not
+  the story). Wobble: the third book turns on an impending invasion, but the secret stays with the kids. Evidence is publisher
+  copy, Kirkus and Common Sense Media, not full reads.'
+classification_sources:
+- https://shop.hachettebookgroup.com/products/nothing-interesting-ever-happens-to-ethan-fairmont-9781454945581
+- https://shop.hachettebookgroup.com/products/too-many-interesting-things-are-happening-to-ethan-fairmont-1
+- https://shop.hachettebookgroup.com/products/everything-interesting-keeps-happening-to-ethan-fairmont-9781454947158
+- https://www.kirkusreviews.com/book-reviews/nick-brooks/everything-interesting-keeps-happening-to-ethan-fairmont/
+books:
+- title: Nothing Interesting Ever Happens to Ethan Fairmont
+  year: 2022
+  cover_url: https://shop.hachettebookgroup.com/cdn/shop/files/9781454945581.jpg
+- title: Too Many Interesting Things Are Happening to Ethan Fairmont
+  year: 2023
+  cover_url: https://shop.hachettebookgroup.com/cdn/shop/files/O_54f4c4d1-ff26-4ed6-a25c-e391cf748be2.jpg
+- title: Everything Interesting Keeps Happening to Ethan Fairmont
+  year: 2024
+  cover_url: https://shop.hachettebookgroup.com/cdn/shop/files/9781454947158.jpg
+cover_curation:
+  status: complete
+  source: Publisher
+  selected_url: https://shop.hachettebookgroup.com/cdn/shop/files/9781454945581.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07360, MC07361, MC07362)
+placement_history:
+- date: '2026-11-30'
+  to: personal-1st-contact
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

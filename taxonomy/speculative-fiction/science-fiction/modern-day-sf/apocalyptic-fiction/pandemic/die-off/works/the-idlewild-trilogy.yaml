@@ -1,0 +1,42 @@
+id: the-idlewild-trilogy
+title: The Idlewild Trilogy
+authors:
+- Nick Sagan
+first_published: 2003
+canonical_genre: die-off
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-03: Idlewild (2003), Edenborn (2004) and Everfree (2006) by Nick Sagan (Kirkus on Idlewild,
+  the New York Times on Edenborn, the author''s pages for Edenborn and Everfree). A plague called Black Ep kills nearly all
+  of humanity; a handful of engineered survivors, first raised in a virtual boarding school, then rebuild or fight over what
+  comes next (Kirkus: the killer-virus plot wrapped in a virtual-reality frame; author''s page: only six survivors, then thousands
+  woken from cryonic stasis). Whole-fiction test: most of humanity dies in one short span and the survivors inherit the emptied
+  world, which is Die-off as written. Rejected: Zombie virus fiction (no one is turned), Mystery plague (the plague is named
+  and explained). Wobble: the virtual-reality layer in Idlewild is strong, but the dying and its aftermath carry the trilogy.
+  Evidence is reviews and author pages, not full reads.'
+classification_sources:
+- https://www.kirkusreviews.com/book-reviews/nick-sagan/idlewild/
+- https://www.nytimes.com/2004/08/29/books/adam-and-eve-2.0.html
+- http://nicksaganprojects.com/works-2/novels/edenborn/
+- https://nicksaganprojects.com/works-2/novels/everfree/
+books:
+- title: Idlewild
+  year: 2003
+  cover_url: https://covers.openlibrary.org/b/id/259090-L.jpg
+- title: Edenborn
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/259157-L.jpg
+- title: Everfree
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/294066-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/259090-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07364, MC07365, MC07366)
+placement_history:
+- date: '2026-11-30'
+  to: die-off
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
