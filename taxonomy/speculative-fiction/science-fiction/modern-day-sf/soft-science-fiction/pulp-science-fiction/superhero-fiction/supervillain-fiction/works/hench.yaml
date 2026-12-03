@@ -1,5 +1,5 @@
 title: Hench
-cover_url: http://www.harpercollins.com/cdn/shop/files/9780062978592_1200x1200.jpg?v=1783604827
+cover_url: https://covers.openlibrary.org/b/id/10302193-L.jpg
 shows_english_title: true
 authors:
 - Natalie Zina Walschots
@@ -7,7 +7,7 @@ year: 2020
 books:
 - title: Hench
   year: 2020
-  cover_url: http://www.harpercollins.com/cdn/shop/files/9780062978592_1200x1200.jpg?v=1783604827
+  cover_url: https://covers.openlibrary.org/b/id/10302193-L.jpg
   shows_english_title: true
 - title: Villain
   year: 2026
@@ -25,3 +25,8 @@ placement_history:
     My source-grounded application of the approved definitions, from reviews, summaries and publisher pages rather than a
     whole-book read. A supervillain's injured temp hench weaponizes data about superhero collateral damage; villain labor
     is the story.
+cover_curation:
+  selected_url: https://covers.openlibrary.org/b/id/10302193-L.jpg
+  source: Open Library
+  visually_reviewed_on: '2026-12-03'
+  review_method: one-pass exact-title review
