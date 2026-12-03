@@ -1,0 +1,51 @@
+id: murder-and-magic
+title: Murder & Magic
+authors:
+- Nicole Glover
+first_published: 2021
+canonical_genre: industrial-fantasy-chronicles
+placement_status: accepted
+placement_rationale: 'Walk 2026-12-03: Murder & Magic by Nicole Glover, four novels (author''s site pages for each and its
+  media kit; Publishers Weekly on The Conductors; John Joseph Adams and Penguin on The Undertakers; HarperCollins on The Improvisers
+  and The Starseekers). One connected shared world of historical fantasy: Hetty and Benjy Rhodes, magic practitioners and
+  detectives, solve cases in post-Civil War Philadelphia (The Conductors 2021, The Undertakers 2021); The Improvisers is a
+  stand-alone in the same world in the waning days of Prohibition, with Velma Frye, a barnstorming pilot and magic bootlegger
+  whose case reaches into her family''s past; The Starseekers is a stand-alone in the same world in the 1960s space race,
+  with Cynthia Rhodes, an arcane engineer at NASA. Whole-fiction test: a connected shared-world run that begins in the industrial
+  age (1870s) and reaches well past 1900 (1930s, 1960s), which is Industrial fantasy chronicles as written. Rejected: Bluestone
+  fantasy (only the first two books are Reconstruction), Electric fantasy chronicles (the span begins before 1900), Long chronicle
+  fantasy (it does not begin before the industrial age). Wobble: the later books are called stand-alones, and the family link
+  between the Rhodes of the 1870s and the 1960s is suggested by the shared surname and by the author''s own framing, not shown
+  by me in the text. Evidence is author and publisher pages, not full reads.'
+classification_sources:
+- https://nicole-glover.com/the-conductors-book-info/
+- https://nicole-glover.com/the-undertakers/
+- https://nicole-glover.com/the-improvisers/
+- https://nicole-glover.com/the-starseekers/
+- https://nicole-glover.com/media-kit/
+- https://publishersweekly.com/978-0-358-19705-8
+books:
+- title: The Conductors
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/isbn/9780358197058-L.jpg?default=false
+- title: The Undertakers
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/id/10877489-L.jpg
+- title: The Improvisers
+  year: 2024
+  cover_url: https://nicole-glover.com/wp-content/uploads/2024/02/improv-cover-copy.png
+- title: The Starseekers
+  year: 2026
+  cover_url: https://nicole-glover.com/wp-content/uploads/2025/09/starseekers_pb.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/isbn/9780358197058-L.jpg?default=false
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07370, MC07371, MC07372, MC07373)
+placement_history:
+- date: '2026-11-30'
+  to: industrial-fantasy-chronicles
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
