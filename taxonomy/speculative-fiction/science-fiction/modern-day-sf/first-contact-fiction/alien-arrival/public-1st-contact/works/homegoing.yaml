@@ -3,7 +3,7 @@ title: Homegoing
 authors:
 - Frederik Pohl
 first_published: 1989
-canonical_genre: alien-arrival
+canonical_genre: public-1st-contact
 placement_status: accepted
 placement_rationale: 'Root-down: Speculative fiction > Science fiction > Modern day > Earthbound 1st contact > Alien arrival.
   Per the New York Times (1989), Norbert Haupt and Publishers Weekly: a starship carrying 22,000 hive-like Hakh''hli lands
@@ -27,3 +27,9 @@ placement_history:
 - date: '2026-10-04'
   to: alien-arrival
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-03'
+  from: alien-arrival
+  to: public-1st-contact
+  reason: Re-walked into Public 1st contact in the approved split of Alien arrival (phonemsg-01M8XXXDT6PEAC0K0Y950HMXYW).
+    My source-grounded application of the approved definitions, from reviews, summaries and publisher pages rather than a
+    whole-book read. A starship lands openly and negotiates with a damaged Earth, hidden agendas and all.

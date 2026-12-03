@@ -1,18 +1,15 @@
 id: alien-arrival
 label: Alien arrival
 parent: first-contact-fiction
-children: []
+children:
+- public-1st-contact
+- personal-1st-contact
 image: 208-alien-arrival.webp
-definition: First-contact fiction in which extraterrestrials physically arrive on Earth, so humanity’s first consequential encounter happens on our own world.
-status: accepted
-works:
-- agent-to-the-stars
-- childhood-s-end
-- way-station
-- yesterday-s-kin
-- to-walk-the-night
-- esperance
-- hole-in-the-sky
-- homegoing
-- the-spaceship-next-door
-- steal-the-stars
+definition: 'First-contact fiction in which extraterrestrials physically arrive on Earth, so humanity’s first consequential
+  encounter happens on our own world. Umbrella since 2026-12-03, partitioned by who carries the story: Public 1st contact
+  (4) and Personal 1st contact (6); owner approved phonemsg-01M8XXXDT6PEAC0K0Y950HMXYW.'
+status: umbrella
+works: []
+history:
+- date: '2026-12-03'
+  change: Split at ten cards into Public 1st contact (4) and Personal 1st contact (6); owner approved phonemsg-01M8XXXDT6PEAC0K0Y950HMXYW.
