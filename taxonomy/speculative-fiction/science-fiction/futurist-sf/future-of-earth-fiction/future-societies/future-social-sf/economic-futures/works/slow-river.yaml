@@ -1,0 +1,67 @@
+id: slow-river
+title: Slow River
+authors:
+- Nicola Griffith
+first_published: 1995
+canonical_genre: economic-futures
+placement_status: accepted
+placement_rationale: '# Slow River, whole-novel root-down walk, 3 December 2026
+
+
+  MC07369. Nicola Griffith, first published 1995 (Del Rey/Ballantine, August 1995 per Kirkus and Wikipedia; the queue''s 1996
+  is the paperback). Standalone novel. Won the Nebula Award for Best Novel and the Lambda Literary Award. Included scope:
+  one novel.
+
+
+  ## Grounding
+
+
+  Griffith''s own 2016 essay on her site: the book is set in a near-future urbanscape; Lore is the daughter of the family
+  that owns the van de Oest corporation, whose wealth comes from patenting genetically engineered bacteria and fungi used
+  in bioremediation; information technology is peripheral, and Griffith explicitly says she has never thought of the book
+  as cyberpunk. Kirkus (1995): Lore, scion of the rich Van Oesterling family, is kidnapped, the family refuses ransom, and
+  she is dumped naked and bleeding in a northern English city; Spanner makes a living from computer fraud. SF Crowsnest''s
+  review of the Gollancz SF Masterworks edition: the kidnappers removed Lore''s PIDA identity chip, so she cannot prove who
+  she is and becomes a legal nobody; she takes an entry-level job at a sewage treatment plant. Wikipedia confirms standalone
+  near-future SF, three interwoven time strands.
+
+
+  ## Placement
+
+
+  Economic futures. The leaf tests whether systems of value and exchange organize everyday cooperation and exclusion, with
+  economic participation as the governing social subject. Slow River passes: the kidnapping works by stripping Lore''s economic
+  identity (the PIDA chip), and her whole path runs through paid work and markets at every layer of the city - Spanner''s
+  data-theft and sex-work economy, the false identity that buys her legal existence, the entry-level sewage-plant job, and
+  the family corporation''s patent empire over engineered bioremediation organisms. The society is examined through who can
+  buy, sell, work and prove they exist.
+
+
+  Not cyberpunk: the author rejects the label and network tech is furniture, not premise. Not social dystopia: the world is
+  stratified but not a designed oppressive order. Wobble stated plainly: the novel''s deepest subject is personal identity
+  and the aftermath of abuse; its social examination nonetheless runs through economic participation and exclusion, the same
+  pattern as the leaf''s existing member Half the Day Is Night, where paid work and ordinary economic insecurity carry the
+  future society.
+
+  '
+classification_sources:
+- https://nicolagriffith.com/2016/03/01/writing-slow-river/
+- https://www.kirkusreviews.com/book-reviews/nicola-griffith/slow-river/
+- https://en.wikipedia.org/wiki/Slow_River
+- https://sfcrowsnest.info/slow-river-sf-masterworks-by-nicola-griffith-book-review/
+books:
+- title: Slow River
+  year: 1995
+  cover_url: https://nicolagriffith.com/wp-content/uploads/2026/06/slow-river-cover.png
+cover_curation:
+  status: complete
+  source: author site cover (nicolagriffith.com)
+  selected_url: https://nicolagriffith.com/wp-content/uploads/2026/06/slow-river-cover.png
+  shows_english_title: true
+  visually_reviewed_on: '2026-11-30'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07369)
+placement_history:
+- date: '2026-11-30'
+  to: economic-futures
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
