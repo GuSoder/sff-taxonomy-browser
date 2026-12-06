@@ -1,23 +1,19 @@
 id: psychological-sf
 label: Psychological SF
 parent: social-science-fiction
-children: []
-works:
-- flowers-for-algernon
-- the-three-stigmata-of-palmer-eldritch
-- crash
-- the-embedding
-- the-essence
-- starburst
-- seconds
-- the-glare
-- charisma
-- odd-john
-- sirius
+children:
+- gifted-mind-fiction
+- unreliable-mind-fiction
+works: []
 image: 585-psychological-sf.webp
 definition: 'Social science fiction in which the science studied is the individual mind: intelligence raised or reshaped,
   perception bent by drugs, desire shaped by technology, thought rewired by language, a self meeting what it cannot explain.
-  The mind is the experiment. Not Sociological SF, where the subject is a group or a society.'
-status: accepted
+  The mind is the experiment. Not Sociological SF, where the subject is a group or a society. Split at eleven works into Gifted
+  mind fiction (the mind is made more able) and Unreliable mind fiction (the mind is bent).'
+status: umbrella
 ruling: 'Curator split approved and named by him: Psychological SF / Sociological SF (phonemsg-01M4DCWGK3P0XX3E2FC9V0X587,
   "Execute", 2026-10-08 11:18 CEST); axis what the social science studies, 5/5 as proposed 2026-10-08 11:14.'
+history:
+- date: '2026-12-06'
+  change: Split at eleven works into Gifted mind fiction (4) and Unreliable mind fiction (7), owner approval phonemsg-01M96B1P7PQ6S7Y1MD6TWK59ZP
+    of the re-served Psychological SF split block (Gifted mind fiction / Unreliable mind fiction).

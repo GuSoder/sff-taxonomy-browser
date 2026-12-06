@@ -583,3 +583,7 @@ Owner approved phonemsg-01M95VZFE0K00VNJK3521QJDBJ (reply to block phonemsg-01M9
 
 ## Vigilante fiction seeded, 6 December 2026
 Owner approved phonemsg-01M969EEW9MVEQAYD3FCHYKGR4 the seed Vigilante fiction under Pulp science fiction (definition: unpowered masked crime fighter, hunted by police and underworld). Name: owner's own suggestion; clash check found no node, label or NAMES.md entry for vigilante. First work: The Spider (Page). Portrait 1053.
+
+
+## Psychological SF split, 6 December 2026
+Owner approved phonemsg-01M96B1P7PQ6S7Y1MD6TWK59ZP: Gifted mind fiction (Flowers for Algernon, Odd John, Sirius, Starburst) and Unreliable mind fiction (The Three Stigmata of Palmer Eldritch, Crash, The Embedding, The Essence, Seconds, Charisma, The Glare). Portraits 1054 and 1055. Name clash check: no node label or NAMES.md entry for gifted or unreliable.
