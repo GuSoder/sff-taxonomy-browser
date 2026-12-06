@@ -1,0 +1,19 @@
+id: supernatural-deals
+label: Supernatural deals
+parent: supernatural-fantasy
+children:
+- deal-with-the-devil
+- wicked-wishes
+image: 94-evil-deals.webp
+definition: 'Supernatural fiction in which a bargain with evil trades the soul, conscience, or humanity for worldly advantage.
+  Umbrella since 2026-09-28: split-with-umbrella into Deal with the devil and Wicked wishes by the counterparty (the curator
+  ruling phonemsg-01M3KFHJ54DC0JWEX3KA03GG04).'
+status: accepted
+works: []
+name: Supernatural deals
+portrait: 94-evil-deals.webp
+history:
+- date: '2026-12-06'
+  change: Renamed from Evil deals to Supernatural deals and bundled with Supernatural dead and Supernatural beings under Supernatural
+    fantasy, on the owner's approval phonemsg-01M95RZPSGA2WHWRYGKZW9RHW1 of the served block phonemsg-01M95HZW45QHR09W8SASCZVGQ1.
+    Node id evil-deals became supernatural-deals.

@@ -159,3 +159,7 @@ Owner instruction phonemsg-01M95GJ55BPXVA4ZC0W9Q50JSV (12:06 CET): withdraw the 
 
 ## Paranormal fantasy dissolved, 6 December 2026
 Owner instruction phonemsg-01M95HFHH228MSY21MJMHX1PWN (12:22 CET). Its 8 fictions re-walked: Good Omens and Black Wings to Modern biblical myth; No Hero to Eldritch counter ops; Dr. Greta Helsing and The Messenger Series to Paranormal underground; Griffen McCandles to Contemporary dragons (the Dragons Wild card in Modern invented myth was the same fiction and is gone); Skinners to Templar fantasy; American Gods to Modern invented myth (Anansi Boys stays in Modern Anansi myth). Supernatural fantasy has 8 children.
+
+
+## Supernatural fantasy bundles, 6 December 2026
+Owner approved phonemsg-01M95RZPSGA2WHWRYGKZW9RHW1 the served block phonemsg-01M95HZW45QHR09W8SASCZVGQ1: Supernatural dead (Ghost stories, Haunted house, Surreal afterlife, Undying), Supernatural beings (Vampire fantasy, Werewolf fantasy, Contemporary dragons, seeds Possessed fantasy with Fall of Light and Witch fantasy with A Red Heart of Memories) and Supernatural deals (renamed from Evil deals; node id supernatural-deals). Portraits 1046 (Witch fantasy), 1047 (Supernatural dead), 1048 (Supernatural beings), 1049 (Possessed fantasy).

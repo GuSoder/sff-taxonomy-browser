@@ -1,0 +1,24 @@
+id: undying
+name: Undying
+parent: supernatural-dead
+status: accepted
+label_status: taxonomy-coinage
+label_note: Taxonomy coinage built from necrotic and necromantic horror vocabulary; not an established literary subgenre headword.
+definition: 'Supernatural fantasy of unnatural deathlessness gained outside a bargain: necromantic return from the grave,
+  preservation or imposed eternal life.'
+portrait: 300-undying-v2.webp
+label: Undying
+children: []
+image: 300-undying-v2.webp
+works:
+- the-case-of-charles-dexter-ward
+- tide-of-stone
+- make-me-a-monster
+- the-hundred-loves-of-juliet
+- white-trash-zombie
+- blood-call
+- the-wild-boys
+- afterlife
+history:
+- date: '2026-12-06'
+  change: Bundled under Supernatural dead (owner phonemsg-01M95RZPSGA2WHWRYGKZW9RHW1).

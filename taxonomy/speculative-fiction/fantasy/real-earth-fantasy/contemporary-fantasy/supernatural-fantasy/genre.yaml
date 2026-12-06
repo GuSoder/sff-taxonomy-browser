@@ -2,14 +2,9 @@ id: supernatural-fantasy
 label: Supernatural fantasy
 parent: contemporary-fantasy
 children:
-- evil-deals
-- surreal-afterlife
-- vampire-fantasy
-- ghost-stories
-- undying
-- haunted-house
-- werewolf-fantasy
-- contemporary-dragons
+- supernatural-dead
+- supernatural-beings
+- supernatural-deals
 image: 6-supernatural-fantasy.webp
 definition: 'Fantasy above the natural order on recognizable Earth: supernatural beings with their own genres (ghosts, vampires),
   gods, angels and monsters walking the modern world, and fiction whose central theme is cheating death or aging.'
@@ -18,6 +13,10 @@ works: []
 name: Supernatural fantasy
 portrait: 6-supernatural-fantasy.webp
 history:
+- date: '2026-12-06'
+  change: 'Bundled into three children on the owner''s approval phonemsg-01M95RZPSGA2WHWRYGKZW9RHW1 of the served block phonemsg-01M95HZW45QHR09W8SASCZVGQ1:
+    Supernatural dead (Ghost stories, Haunted house, Surreal afterlife, Undying), Supernatural beings (Vampire fantasy, Werewolf
+    fantasy, Contemporary dragons, seeds Possessed fantasy and Witch fantasy), Supernatural deals (renamed from Evil deals).'
 - date: '2026-12-06'
   change: 'Paranormal fantasy dissolved on the owner''s instruction phonemsg-01M95HFHH228MSY21MJMHX1PWN: its 8 fictions re-walked
     to honest leaves. Supernatural fantasy now has 8 children.'
