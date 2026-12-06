@@ -571,3 +571,7 @@ Owner instruction phonemsg-01M95HFHH228MSY21MJMHX1PWN (12:22 CET). Its 8 fiction
 
 ## Supernatural fantasy bundles, 6 December 2026
 Owner approved phonemsg-01M95RZPSGA2WHWRYGKZW9RHW1 the served block phonemsg-01M95HZW45QHR09W8SASCZVGQ1: Supernatural dead (Ghost stories, Haunted house, Surreal afterlife, Undying), Supernatural beings (Vampire fantasy, Werewolf fantasy, Contemporary dragons, seeds Possessed fantasy with Fall of Light and Witch fantasy with A Red Heart of Memories) and Supernatural deals (renamed from Evil deals; node id supernatural-deals). Portraits 1046 (Witch fantasy), 1047 (Supernatural dead), 1048 (Supernatural beings), 1049 (Possessed fantasy).
+
+
+## Suitor trials romantasy seeded, 6 December 2026
+Owner approved phonemsg-01M95V6THT1HSBBHC1R1TEBK0B the seed Suitor trials romantasy under Crown enemies romantasy (definition: the crown is the prize; the heroine is entered into a contest or bargain for a ruler's hand or throne). First work: Artefacts of Ouranos (Tuli). Portrait 1050.
