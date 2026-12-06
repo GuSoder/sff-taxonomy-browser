@@ -575,3 +575,7 @@ Owner approved phonemsg-01M95RZPSGA2WHWRYGKZW9RHW1 the served block phonemsg-01M
 
 ## Suitor trials romantasy seeded, 6 December 2026
 Owner approved phonemsg-01M95V6THT1HSBBHC1R1TEBK0B the seed Suitor trials romantasy under Crown enemies romantasy (definition: the crown is the prize; the heroine is entered into a contest or bargain for a ruler's hand or throne). First work: Artefacts of Ouranos (Tuli). Portrait 1050.
+
+
+## Soul bond romantasy split, 6 December 2026
+Owner approved phonemsg-01M95VZFE0K00VNJK3521QJDBJ (reply to block phonemsg-01M95VSMWVPPADVBC5Y1NQD8TZ): Innate bond romantasy (Realms in Peril, The Reign of Remnants, Hero Series) and Spell bond romantasy (Dragon Scales, Wildersongs, Green & Deadly Things, The Siren Mage Duology, The Threadmender Chronicles, Vesselless, The Nightfire Quartet). Portraits 1051 and 1052.
