@@ -1,0 +1,32 @@
+id: sirius
+title: Sirius
+authors:
+- Olaf Stapledon
+first_published: 1944
+canonical_genre: psychological-sf
+placement_status: accepted
+placement_rationale: 'Sirius (Olaf Stapledon, 1944; EBSCO research starter ebsco.com/research-starters/literature-and-writing/sirius-olaf-stapledon):
+  the physiologist Thomas Trelone, by breeding and hormone injections, gives the sheepdog Sirius human intelligence; Sirius
+  grows up as the ''brother'' of Trelone''s daughter Plaxy, meets Cambridge, the London poor and the war, and dies on the
+  Welsh moors. Intelligence raised in a dog, and a mind that must live between two natures, is the Psychological SF test (intelligence
+  raised or reshaped; the mind is the experiment). No magic found. Wobble: the enhancement is breeding and hormones, so Genetic
+  engineering is near, but the book is the life of the made mind, not the gene work. Read from the research starter, not the
+  novel.'
+classification_sources:
+- ebsco.com Sirius research starter
+books:
+- title: Sirius
+  year: 1944
+  cover_url: https://covers.openlibrary.org/b/id/379927-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library cover ids (viewed)
+  selected_url: https://covers.openlibrary.org/b/id/379927-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-06'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07430)
+placement_history:
+- date: '2026-12-06'
+  to: psychological-sf
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

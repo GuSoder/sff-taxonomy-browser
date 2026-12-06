@@ -1,0 +1,32 @@
+id: odd-john
+title: Odd John
+authors:
+- Olaf Stapledon
+first_published: 1935
+canonical_genre: psychological-sf
+placement_status: accepted
+placement_rationale: 'Odd John (Olaf Stapledon, 1935; EBSCO research starter ebsco.com/research-starters/literature-and-writing/odd-john-olaf-stapledon):
+  a narrator writes the biography of John Wainwright, a mutant Homo superior whose intellect sets him apart from childhood;
+  he finds other supernormals by telepathy and they found an island colony that world powers end. The question is how one
+  superior mind meets humanity, which is the Psychological SF test (intelligence raised or reshaped; the mind is the experiment).
+  No magic found. Wobble: the new species of mutants could point at Successor species, and the telepathy at Psionics, but
+  the book is the biography of one mind, not generations of a species or psi as a studied science. Read from the research
+  starter, not the novel.'
+classification_sources:
+- ebsco.com Odd John research starter
+books:
+- title: Odd John
+  year: 1935
+  cover_url: https://covers.openlibrary.org/b/id/8650050-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library cover ids (viewed)
+  selected_url: https://covers.openlibrary.org/b/id/8650050-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-06'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07429)
+placement_history:
+- date: '2026-12-06'
+  to: psychological-sf
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
