@@ -1,0 +1,37 @@
+id: the-spider
+title: The Spider
+authors:
+- Norvell W. Page
+first_published: 2007
+canonical_genre: vigilante-fiction
+placement_status: accepted
+placement_rationale: 'The Spider (Norvell W. Page, 1930s Spider pulp magazine novels, reissued by Baen as omnibuses: Robot
+  Titans of Gotham, 2 novels, 2007; City of Doom, 3 novels, 2008). Baen''s copy calls the hero ''the mysterious masked crime
+  fighter known as The Spider, hunted by the underworld and the police alike'' and describes an army of giant robots besieging
+  New York and a mastermind threatening the northeast with poison-fanged vampire bats (baen.com/the-spider-robot-titans-of-gotham.html,
+  baen.com/the-spider-city-of-doom.html). An unpowered masked crime fighter in pulp adventure is the Vigilante fiction definition.
+  No magic found in the copy, so SF under the magic rule. Wobble: the vampire bats and robot menaces are technology-flavored
+  pulp menaces, not powers of the hero; the individual 1930s novels and their first-publication dates were not checked, so
+  the card years are the Baen volume dates. Read from publisher copy, not the novels.'
+classification_sources:
+- baen.com/the-spider-robot-titans-of-gotham.html
+- baen.com/the-spider-city-of-doom.html
+books:
+- title: 'The Spider: Robot Titans of Gotham'
+  year: 2007
+  cover_url: https://www.baen.com/media/catalog/product/1/4/1416521275-lg.jpg
+- title: 'The Spider: City of Doom'
+  year: 2008
+  cover_url: https://www.baen.com/media/catalog/product/1/4/1416555552-lg.jpg
+cover_curation:
+  status: complete
+  source: Baen product images (viewed)
+  selected_url: https://www.baen.com/media/catalog/product/1/4/1416521275-lg.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-06'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07414, MC07415)
+placement_history:
+- date: '2026-12-06'
+  to: vigilante-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

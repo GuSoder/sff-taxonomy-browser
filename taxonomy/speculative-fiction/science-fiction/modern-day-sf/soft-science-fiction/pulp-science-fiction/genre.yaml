@@ -4,6 +4,7 @@ parent: soft-science-fiction
 children:
 - superhero-fiction
 - creature-feature
+- vigilante-fiction
 works: []
 definition: 'Soft science fiction that does not pretend to science at all: the premise is accepted as given, not defended,
   and the story runs on adventure, spectacle and consequence in the pulp register. Pure umbrella: Superhero fiction and Creature
@@ -13,3 +14,6 @@ ruling: 'Curator named and approved the Soft SF restructure (pseudo, pulp, creat
   (phonemsg-01M4DN59XKA7GQQBCC3FFNK714, 2026-10-08 13:42 CEST). Axis: does the premise pretend to be science (Pseudoscience
   fiction) or not even pretend (Pulp science fiction).'
 image: 588-pulp-science-fiction.webp
+history:
+- date: '2026-12-06'
+  change: Seed Vigilante fiction added (owner phonemsg-01M969EEW9MVEQAYD3FCHYKGR4).
