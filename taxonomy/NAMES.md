@@ -555,3 +555,7 @@ Owner approved phonemsg-01M8YEENNQFQPR6CPV2P9M2NMR (18:15 CET; verified against 
 
 ## Fairytale romantasy seed, 4 December 2026
 Owner approved phonemsg-01M903WREKP6SZ77WSWKXW8HGR (09:49 CET) the re-served seed block naming Fairytale romantasy under Romantasy; his first reply phonemsg-01M903VRA3BZV11ZSD041S7HM3 proposed "Spicy Fairytales?" and the name was declined (heat level, not content). Axis: the whole fiction is a romantasy that retells one named inherited tale, the romance carrying the retelling. Seed: The Great and Terrible Land (West of Wicked, East of Envy, Nikki St. Crowe, 2026; MC07376/77). Portrait 1045; covers hotlinked, none committed.
+
+
+## Hedge witch fantasy seed, 6 December 2026
+Owner approved phonemsg-01M95FS0AFWZC4PX7S67M70MJ5 (11:53 CET, 'go with last proposal') the seed Hedge witch fantasy under Modern occult, shown with its four siblings (Occult institutions, Occult city, Occult bloodline, Modern technomancy). Axis: the whole fiction follows witches who work alone, self-taught, with no bloodline or institution. Seed: A Red Heart of Memories (Matt Black novels, Nina Kiriki Hoffman; MC07381/83). Portrait 1046 (root and leaf folder); covers hotlinked, none committed.
