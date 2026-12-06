@@ -1,0 +1,34 @@
+id: death-of-the-author
+title: Death of the Author
+authors:
+- Nnedi Okorafor
+first_published: 2025
+canonical_genre: scripted-books-in-books
+placement_status: accepted
+placement_rationale: 'Death of the Author (Nnedi Okorafor, William Morrow, Jan 2025, 448 pages) braids the life of the writer
+  Zelu, her hit novel Rusted Robots, and the story of the robot Ankara who saves a dying world by writing a story no machine
+  had told. The last chapter reveals that Ankara''s story was about Zelu, so the Zelu chapters we read are the robot''s text
+  and the ''real'' world is the written one (Arrowmaker Books review and ending analysis, arrowmakerbooks.com; Guardian review
+  theguardian.com/books/2025/feb/19). That is the Scripted books-in-books test: a world revealed as authored from inside.
+  No magic found in either source, so the magic rule gives no Fantasy. Wobble: the reveal comes in the last chapter and the
+  characters never confront it, and the leaf is provisional. Read from reviews, not full text.'
+classification_sources:
+- arrowmakerbooks.com review and ending analysis
+- theguardian.com Death of the Author review
+- harpercollins.com product page
+books:
+- title: Death of the Author
+  year: 2025
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780063445789
+cover_curation:
+  status: complete
+  source: PRH cover CDN (viewed)
+  selected_url: https://images.penguinrandomhouse.com/cover/700jpg/9780063445789
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-06'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07396)
+placement_history:
+- date: '2026-12-06'
+  to: scripted-books-in-books
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
