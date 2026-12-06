@@ -1,0 +1,42 @@
+id: griffen-mccandles
+title: Griffen McCandles
+authors:
+- Robert Asprin
+- Jody Lynn Nye
+first_published: 2008
+canonical_genre: contemporary-dragons
+placement_status: accepted
+placement_rationale: 'Re-walked from the root on the owner''s instruction phonemsg-01M95HFHH228MSY21MJMHX1PWN (6 Dec 2026):
+  Paranormal fantasy dissolved. Griffen McCandles series (Dragons Wild 2008 to Dragons Run 2013): dragons are an ancient hidden
+  race living as humans in present-day New Orleans, running a gambling operation and leading a Mardi Gras krewe, against a
+  rival dragon faction (publisher copy, as in the earlier note). Dragon shapeshifters, their courts and politics in contemporary
+  life: Contemporary dragons. Same fiction as the Dragons Wild card in Modern invented myth, now folded in (the double).'
+books:
+- title: Dragons Wild
+  year: 2008
+  cover_url: cover-dragons-wild.jpg
+- title: Dragons Luck
+  year: 2009
+  cover_url: cover-dragons-luck.jpg
+- title: Dragons Deal
+  year: 2010
+  cover_url: cover-dragons-deal.jpg
+- title: Dragons Run
+  year: 2013
+  cover_url: cover-dragons-run.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: cover-dragons-wild.jpg
+  visually_reviewed_on: '2026-11-02'
+  review_method: contact-sheet visual check 2026-11-02 (4 English jackets; OL title-page scan for Dragons Luck rejected, replaced
+    with Amazon jacket)
+intake: ten-k walk v5 (queue id MC04617; Dragons Wild, Dragons Luck and Dragons Run surfaced as missing series volumes)
+placement_history:
+- date: '2026-11-02'
+  to: paranormal-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-06'
+  from: paranormal-fantasy
+  to: contemporary-dragons
+  reason: Paranormal fantasy dissolved on owner instruction phonemsg-01M95HFHH228MSY21MJMHX1PWN; root-down re-walk.

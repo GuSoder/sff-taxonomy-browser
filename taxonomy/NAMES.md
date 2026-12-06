@@ -563,3 +563,7 @@ Owner approved phonemsg-01M95FS0AFWZC4PX7S67M70MJ5 (11:53 CET, 'go with last pro
 
 ## Hedge witch fantasy withdrawn, 6 December 2026
 Owner instruction phonemsg-01M95GJ55BPXVA4ZC0W9Q50JSV (12:06 CET): withdraw the Hedge witch fantasy genre. Dissolved directly; Modern occult is back to four children, portrait 1046 removed. A Red Heart of Memories (MC07381/83) is unplaced and awaits a new walk.
+
+
+## Paranormal fantasy dissolved, 6 December 2026
+Owner instruction phonemsg-01M95HFHH228MSY21MJMHX1PWN (12:22 CET). Its 8 fictions re-walked: Good Omens and Black Wings to Modern biblical myth; No Hero to Eldritch counter ops; Dr. Greta Helsing and The Messenger Series to Paranormal underground; Griffen McCandles to Contemporary dragons (the Dragons Wild card in Modern invented myth was the same fiction and is gone); Skinners to Templar fantasy; American Gods to Modern invented myth (Anansi Boys stays in Modern Anansi myth). Supernatural fantasy has 8 children.
