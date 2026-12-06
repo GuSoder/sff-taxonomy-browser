@@ -151,3 +151,7 @@ Owner approved phonemsg-01M903WREKP6SZ77WSWKXW8HGR (09:49 CET) the re-served see
 
 ## Hedge witch fantasy seed, 6 December 2026
 Owner approved phonemsg-01M95FS0AFWZC4PX7S67M70MJ5 (11:53 CET, 'go with last proposal') the seed Hedge witch fantasy under Modern occult, shown with its four siblings (Occult institutions, Occult city, Occult bloodline, Modern technomancy). Axis: the whole fiction follows witches who work alone, self-taught, with no bloodline or institution. Seed: A Red Heart of Memories (Matt Black novels, Nina Kiriki Hoffman; MC07381/83). Portrait 1046 (root and leaf folder); covers hotlinked, none committed.
+
+
+## Hedge witch fantasy withdrawn, 6 December 2026
+Owner instruction phonemsg-01M95GJ55BPXVA4ZC0W9Q50JSV (12:06 CET): withdraw the Hedge witch fantasy genre. Dissolved directly; Modern occult is back to four children, portrait 1046 removed. A Red Heart of Memories (MC07381/83) is unplaced and awaits a new walk.
