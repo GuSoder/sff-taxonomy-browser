@@ -1,0 +1,33 @@
+id: noor
+title: Noor
+authors:
+- Nnedi Okorafor
+first_published: 2021
+canonical_genre: cyborgs
+placement_status: accepted
+placement_rationale: 'Noor (Nnedi Okorafor, DAW 2021, 224 pages, published as a stand-alone novel; Library Journal calls it
+  slim) follows AO, a woman rebuilt with prosthetic and cybernetic parts, in near-future Nigeria, hunted after the Ultimate
+  Corp''s ''Red Eye'' crisis (Locus review locusmag.com Gary K. Wolfe; libraryjournal.com/review/noor-2123129; Wikipedia page
+  for the novel). Cybernetic redesign transforming embodiment is the engine, which is the Cyborgs definition. No magic found
+  in the sources, so Fantasy does not apply under the magic rule. Wobble: the corporate-thriller and chase plot also touches
+  Cyberpunk; the cyborg body is what drives the story. Read from reviews and publisher data, not full text.'
+classification_sources:
+- locusmag.com Noor review
+- libraryjournal.com/review/noor-2123129
+- en.wikipedia.org Noor (novel)
+books:
+- title: Noor
+  year: 2021
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780756416096
+cover_curation:
+  status: complete
+  source: PRH cover CDN (viewed)
+  selected_url: https://images.penguinrandomhouse.com/cover/700jpg/9780756416096
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-06'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07399)
+placement_history:
+- date: '2026-12-06'
+  to: cyborgs
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
