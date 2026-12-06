@@ -41,6 +41,11 @@ bad=[n['id'] for n in nodes if n.get('works') and n['id'] in haskids]
 new=[b for b in bad if b not in KNOWN]
 assert not new, f'FAIL: cards on non-leaf nodes {new}'
 if bad: print('WARN: known pure-branch violations pending decision:',bad)
+full=[n['id'] for n in nodes if n.get('works') and len(n['works'])>=10]
+KNOWN_FULL={'satirical-sf','cozy-peeps-fantasy'}  # satirical-sf split block served 2026-12-06; cozy-peeps-fantasy found by this check 2026-12-07, split block queued behind it (one open decision at a time)
+newfull=[b for b in full if b not in KNOWN_FULL]
+assert not newfull, f'FAIL: leaf at 10+ works, split gate {newfull}'
+if full: print('WARN: leaves at split gate pending decision:',full)
 import glob as _g, yaml as _y
 def _p(i):
     q=[]
