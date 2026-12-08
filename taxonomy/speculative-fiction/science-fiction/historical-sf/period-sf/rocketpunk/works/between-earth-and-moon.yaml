@@ -1,0 +1,27 @@
+id: between-earth-and-moon
+title: Between Earth and Moon
+authors:
+- Otfrid von Hanstein
+first_published: 1929
+canonical_genre: rocketpunk
+placement_status: accepted
+placement_rationale: 'Mond-Rak 1 (1929; trans as Between Earth and Moon, Wonder Stories Quarterly Fall 1930): a spaceship
+  takes off accidentally from its mooring on the artificial island New Atlantis off San Francisco and reaches the Moon - technophilic
+  interwar rocket-age adventure written in the era itself, the Rocketpunk shape: a new machine breaks into the present-day
+  world and the voyage is the adventure. Wobble: the New Atlantis island is a futuristic element beyond the ordinary world;
+  Pulp space voyage rejected (not space opera; a near-future first voyage).'
+classification_sources:
+- sf-encyclopedia.com Hanstein, Otfrid von entry (read 2026-12-08)
+books:
+- title: Between Earth and Moon
+  year: 1929
+  cover_url: null
+cover_curation:
+  status: pending
+  note: No cover located yet for the pre-1931 editions; OpenLibrary has none. Backfill from a pulp scan source (comicbookplus.com
+    / Wikimedia) in a later pass.
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-08'
+  to: rocketpunk
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

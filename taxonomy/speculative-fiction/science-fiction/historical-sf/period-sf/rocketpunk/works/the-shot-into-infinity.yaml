@@ -1,0 +1,32 @@
+id: the-shot-into-infinity
+title: The Shot into Infinity
+authors:
+- Otto Willi Gail
+first_published: 1925
+canonical_genre: rocketpunk
+placement_status: accepted
+placement_rationale: 'Der Schuss ins All (1925) with its sequel Der Stein vom Mond (1926), one card per DUPLICATES.md: interwar
+  rocket-age adventure written in the era itself by a German Interplanetary Society member - a Moon voyage of unusual technical
+  realism, then an advanced space station with a giant solar mirror serving Earth. The rocket marvel breaks into the ordinary
+  1920s world as invention and adventure, the Rocketpunk shape (precedent: Rocket Riders, also written in the era). Wobble:
+  bigger than a stunt - a first Moon flight - but the ordinary-world frame holds and there are no alien civilizations; Pulp
+  space voyage rejected (German technical book SF, not golden-age space opera, though Gernsback translated both for Science
+  Wonder Quarterly).'
+classification_sources:
+- sf-encyclopedia.com Gail, Otto Willi entry (read 2026-12-08)
+books:
+- title: The Shot into Infinity
+  year: 1925
+  cover_url: null
+- title: The Stone from the Moon
+  year: 1926
+  cover_url: null
+cover_curation:
+  status: pending
+  note: No cover located yet for the pre-1931 editions; OpenLibrary has none. Backfill from a pulp scan source (comicbookplus.com
+    / Wikimedia) in a later pass.
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-08'
+  to: rocketpunk
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

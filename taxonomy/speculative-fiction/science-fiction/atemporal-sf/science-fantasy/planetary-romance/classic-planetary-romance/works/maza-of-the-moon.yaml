@@ -1,0 +1,30 @@
+id: maza-of-the-moon
+title: Maza of the Moon
+authors:
+- Otis Adelbert Kline
+first_published: 1930
+canonical_genre: classic-planetary-romance
+placement_status: accepted
+placement_rationale: 'Ted Dustin, an American inventor, reaches the Moon by his own spacecraft and finds two warring peoples
+  there, winning Princess Maza: an Earthman adventuring through an ancient civilization on the nearest neighbouring world,
+  Classic planetary romance exact (shelf-mate Gulliver of Mars; the leaf''s Mars/Venus examples are illustrations of the neighbouring
+  world, not a limit). Serialized Argosy December 1929, first book A. C. McClurg 1930. Cover: 1929/1930 first-edition art
+  via Wikimedia Commons.'
+classification_sources:
+- en.wikipedia.org Maza of the Moon (read 2026-12-08)
+books:
+- title: Maza of the Moon
+  year: 1930
+  cover_url: cover-maza-of-the-moon.jpg
+cover_curation:
+  status: complete
+  source: Wikimedia Commons first-edition cover
+  selected_url: cover-maza-of-the-moon.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-08'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-08'
+  to: classic-planetary-romance
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
