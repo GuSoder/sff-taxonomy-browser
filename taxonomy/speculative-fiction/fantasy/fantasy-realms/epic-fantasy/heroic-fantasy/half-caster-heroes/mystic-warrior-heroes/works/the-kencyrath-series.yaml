@@ -1,0 +1,58 @@
+id: the-kencyrath-series
+title: The Kencyrath series
+authors:
+- P. C. Hodgell
+first_published: 1982
+canonical_genre: mystic-warrior-heroes
+placement_status: accepted
+placement_rationale: 'Jame, a Kencyr noblewoman, is first and last a fighter - thief-trained, clawed, a dancer of war - who
+  carries her people''s god-blood: the Shanir gifts and the Three-Faced God''s erratic favor work through her alongside the
+  sword, never as a craft of spells. Mystic warrior heroes exact (shelf-mates Graceling Realm, Raven''s Shadow). Secondary
+  world (Rathillien), so Fantasy realms. Series coalesce per DUPLICATES.md: God Stalk through Deathless Gods are one
+  card; the omnibuses The God Stalker Chronicles (2008) and Seeker''s Bane (2009) fold in; the collection Blood and Ivory:
+  A Tapestry is skipped under the novels-only rule though it shares the universe. The Sea of Time (2014), Honor''s Paradox (2011), By Demons Possessed (2019) and Deathless Gods (2022) added as corpus completion
+  within the standing grant.'
+classification_sources:
+- sf-encyclopedia.com Hodgell entry; ISFDB series bibliography (Kencyrath)
+books:
+- title: God Stalk
+  year: 1982
+  cover_url: https://covers.openlibrary.org/b/id/1978787-L.jpg
+- title: Dark of the Moon
+  year: 1985
+  cover_url: https://covers.openlibrary.org/b/id/7104516-L.jpg
+- title: Seeker's Mask
+  year: 1994
+  cover_url: https://covers.openlibrary.org/b/id/940840-L.jpg
+- title: To Ride a Rathorn
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/866777-L.jpg
+- title: Bound in Blood
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/6682425-L.jpg
+- title: Honor's Paradox
+  year: 2011
+  cover_url: https://covers.openlibrary.org/b/id/7104529-L.jpg
+- title: The Sea of Time
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/9002638-L.jpg
+- title: The Gates of Tagmeth
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/8505244-L.jpg
+- title: By Demons Possessed
+  year: 2019
+  cover_url: https://covers.openlibrary.org/b/id/8569166-L.jpg
+- title: Deathless Gods
+  year: 2022
+cover_curation:
+  status: complete
+  source: openlibrary.org covers
+  selected_url: https://covers.openlibrary.org/b/id/1978787-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-08'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-08'
+  to: mystic-warrior-heroes
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
