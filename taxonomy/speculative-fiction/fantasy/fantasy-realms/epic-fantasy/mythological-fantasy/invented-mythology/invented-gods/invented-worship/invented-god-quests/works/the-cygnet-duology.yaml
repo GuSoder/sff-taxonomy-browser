@@ -1,0 +1,32 @@
+id: the-cygnet-duology
+title: The Cygnet duology
+authors:
+- Patricia A. McKillip
+first_published: 1991
+canonical_genre: invented-god-quests
+placement_status: accepted
+placement_rationale: 'Corleu is conscripted by the Gold King, a mythic patron-sign of the holds, to seek the heart of the
+  Cygnet - Ro Holding''s own patron holdsign - a concrete divine object at the center of the plot (Kirkus review). Invented
+  god quests exact; the holds'' mythology is invented, so invented gods. Series coalesce per DUPLICATES.md: both novels one
+  card; the Ace omnibus Cygnet (2007) folds in.'
+classification_sources:
+- kirkusreviews.com review of The Sorceress and the Cygnet
+books:
+- title: The Sorceress and the Cygnet
+  year: 1991
+  cover_url: https://covers.openlibrary.org/b/id/6675921-L.jpg
+- title: The Cygnet and the Firebird
+  year: 1993
+  cover_url: https://covers.openlibrary.org/b/id/8347956-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary.org covers
+  selected_url: https://covers.openlibrary.org/b/id/6675921-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-09'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-09'
+  to: invented-god-quests
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
