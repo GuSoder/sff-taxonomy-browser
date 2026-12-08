@@ -15,11 +15,11 @@ classification_sources:
 books:
 - title: Maza of the Moon
   year: 1930
-  cover_url: cover-maza-of-the-moon.jpg
+  cover_url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Maza_of_the_Moon_%28book_cover%29.jpg
 cover_curation:
   status: complete
   source: Wikimedia Commons first-edition cover
-  selected_url: cover-maza-of-the-moon.jpg
+  selected_url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Maza_of_the_Moon_%28book_cover%29.jpg
   shows_english_title: true
   visually_reviewed_on: '2026-12-08'
   review_method: one-pass exact-title review
