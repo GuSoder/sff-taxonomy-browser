@@ -1,29 +1,29 @@
 id: satirical-sf
 label: Satirical SF
 parent: humorous-science-fiction
-children: []
+children:
+- satirical-alien-sf
+- satirical-tech-sf
+- satirical-anomaly-sf
 image: 744-satirical-sf.webp
-definition: 'Humorous SF in which the comedy runs on satire: the story uses its absurd invention, alien or machine
-  to mock how people, institutions and beliefs behave. The joke is aimed at us. Not Comic adventure SF (comedy of
-  chaos and escape) and not Rom-com SF (comedy of falling in love). Split of Humorous science fiction at ten cards
-  by what the comedy runs on (curator "Approved", phonemsg-01M5EV70ETPXKW42PWESME4A2E, 2026-10-21 11:03 AM).'
-status: provisional
+definition: 'Humorous SF in which the comedy runs on satire: the story uses its absurd invention, alien or machine to mock
+  how people, institutions and beliefs behave. The joke is aimed at us. Not Comic adventure SF (comedy of chaos and escape)
+  and not Rom-com SF (comedy of falling in love). Split of Humorous science fiction at ten cards by what the comedy runs on
+  (curator "Approved", phonemsg-01M5EV70ETPXKW42PWESME4A2E, 2026-10-21 11:03 AM). Split at ten works into Satirical alien
+  SF (an alien or non-human visitor or culture is the engine), Satirical tech SF (a human-made technology or machine is the
+  engine) and Satirical anomaly SF (an impossible event whose cause is never given).'
+status: umbrella
 ruling: Split of Humorous science fiction at ten cards by what the comedy runs on (curator "Approved", phonemsg-01M5EV70ETPXKW42PWESME4A2E,
   2026-10-21 11:03 AM); the original stays umbrella.
-works:
-- the-sirens-of-titan
-- the-complete-roderick
-- the-cyberiad
-- tuf-voyaging
-- fallen-angels
-- good-news-from-outer-space
-- when-the-moon-hits-your-eye
-- go-mutants
-- he-walked-among-us
+works: []
 history:
+- date: '2026-12-08'
+  change: Split at ten works into Satirical alien SF (3), Satirical tech SF (5) and Satirical anomaly SF (2), owner approval
+    phonemsg-01M9AG6A0E0WT45MG7ZD4KCJTZ of the served Satirical SF split block (Satirical alien SF / Satirical tech SF / Satirical
+    anomaly SF); axis and the anomaly-leaf re-serve are his own.
 - date: '2026-10-21'
   change: Created in the split of Humorous science fiction at ten cards (curator "Approved", phonemsg-01M5EV70ETPXKW42PWESME4A2E,
     2026-10-21 11:03 AM).
 - date: '2026-10-30'
-  change: Fallen Angels ordinary intake, 5 to 6 fictions. Sustained institutional satire and fannish comedy; existing
-    mode exception. No definition change.
+  change: Fallen Angels ordinary intake, 5 to 6 fictions. Sustained institutional satire and fannish comedy; existing mode
+    exception. No definition change.

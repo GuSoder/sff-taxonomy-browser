@@ -3,7 +3,7 @@ title: The Complete Roderick
 authors:
 - John Sladek
 first_published: 1980
-canonical_genre: satirical-sf
+canonical_genre: satirical-tech-sf
 placement_status: accepted
 placement_rationale: 'Root-down: Science fiction -> Modern day -> Humorous science fiction. SFE says the two texts were conceived
   as one novel and presents the complete tale as the autobiography of a robot with Candide-like innocence; SFE also identifies
@@ -34,3 +34,9 @@ placement_history:
   reason: 'Split of Humorous science fiction at ten cards; re-walked root-down: Speculative fiction -> Science fiction ->
     Modern day -> Humorous science fiction -> Satirical SF (curator "Approved", phonemsg-01M5EV70ETPXKW42PWESME4A2E, 2026-10-21
     11:03 AM).'
+- date: '2026-12-08'
+  from: satirical-sf
+  to: satirical-tech-sf
+  reason: 'Satirical SF split at ten works on the owner''s approval phonemsg-01M9AG6A0E0WT45MG7ZD4KCJTZ of the served Satirical
+    SF split block (Satirical alien SF / Satirical tech SF / Satirical anomaly SF); axis: what the satire''s engine is - an
+    alien or non-human visitor/culture, a human-made technology or machine, or an impossible event whose cause is never given.'

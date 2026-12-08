@@ -179,3 +179,7 @@ Owner approved phonemsg-01M969EEW9MVEQAYD3FCHYKGR4 the seed Vigilante fiction un
 
 ## Psychological SF split, 6 December 2026
 Owner approved phonemsg-01M96B1P7PQ6S7Y1MD6TWK59ZP: Gifted mind fiction (Flowers for Algernon, Odd John, Sirius, Starburst) and Unreliable mind fiction (The Three Stigmata of Palmer Eldritch, Crash, The Embedding, The Essence, Seconds, Charisma, The Glare). Portraits 1054 and 1055. Name clash check: no node label or NAMES.md entry for gifted or unreliable.
+
+
+## Satirical SF split, 8 December 2026
+Owner approved phonemsg-01M9AG6A0E0WT45MG7ZD4KCJTZ: Satirical alien SF (The Sirens of Titan, Good News from Outer Space, Go, Mutants!), Satirical tech SF (The Complete Roderick, The Cyberiad, Tuf Voyaging, Fallen Angels, He Walked Among Us) and Satirical anomaly SF (When the Moon Hits Your Eye, Monsters of Ohio). Axis his own: what the satire's engine is - an alien or non-human visitor/culture vs a human-made technology or machine; the two cards fitting neither became the anomaly leaf on his re-serve. Earthly/Cosmic was served first and he rejected Cosmic (one-letter clash with Comic space future; Galactic rejected next as evoking human spacefaring), then Alien/Tech, then the name order satirical-first. Portraits 1056, 1057, 1058. Name clash checks: no node label or NAMES.md entry for the three names; Alien fiction and Techno fiction exist under Futurist SF, distinguished by the Satirical SF lead word.
