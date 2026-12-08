@@ -1,0 +1,43 @@
+id: harts-hope
+title: Hart's Hope
+authors:
+- Orson Scott Card
+first_published: 1983
+canonical_genre: spellbound-thrones
+placement_status: accepted
+placement_rationale: 'Secondary world with a strict paid-in-blood magic, so Fantasy. The governing contest is the throne itself:
+  Queen Beauty usurps King Asmareth by sorcerous seduction, the exiled Palicroval spends years besieging Inwit to reclaim
+  the crown, and Orem is bound into both lines'' fates. Contested legitimacy and threats to a ruling line are Dynastic intrigues
+  exact; the blood-magic system is the contest''s currency, not a public authority over magic (not Magic politics), and the
+  struggle stays inside one kingdom''s court and city (not Geopolitical fantasy). Re-walked one level deeper the same day:
+  Dynastic intrigues is a non-leaf (weapon ladder), and the weapon that wins and holds this crown is magic - Beauty takes
+  and keeps the throne by sorcery and the gods exact its price - so Dynastic magic. Wobble recorded: Palicrovals long siege
+  is the military frame, and Dynastic wars sits at nine works, but the decisive instrument is the paid magic. Final leaf:
+  royal power here is bound to supernatural conditions - the gods demand payment for every working, Beautys hold is a sorcerous
+  binding, and the Hart is a god-exacted price that decides the succession - so Spellbound thrones rather than Sorcerer dynasties
+  (royal sorcery wielded outright).'
+classification_sources:
+- isfdb.org and encyclopedia.com entries for Hart's Hope (1983); author synopsis
+cover_curation:
+  status: inherited
+  selected_url: https://covers.openlibrary.org/b/id/9315060-L.jpg
+  shows_english_title: true
+books:
+- title: Hart's Hope
+  year: 1983
+  cover_url: https://covers.openlibrary.org/b/id/9315060-L.jpg
+placement_history:
+- date: '2026-12-08'
+  to: dynastic-intrigues
+  reason: Root-down walk under the curator's realm-first ruling; single-fiction placement within standing grant (phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX).
+    First card in an empty existing leaf.
+- date: '2026-12-08'
+  from: dynastic-intrigues
+  to: dynastic-magic
+  reason: Dynastic intrigues is a non-leaf (weapon-ladder umbrella since 2026-10-07); re-walked to the honest leaf. Single-fiction
+    move within standing grant (phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX).
+- date: '2026-12-08'
+  from: dynastic-magic
+  to: spellbound-thrones
+  reason: Dynastic magic is itself an umbrella (Sorcerer dynasties vs Spellbound thrones); the crown is bound to the gods
+    price and bargains, so Spellbound thrones. Move within standing grant (phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX).

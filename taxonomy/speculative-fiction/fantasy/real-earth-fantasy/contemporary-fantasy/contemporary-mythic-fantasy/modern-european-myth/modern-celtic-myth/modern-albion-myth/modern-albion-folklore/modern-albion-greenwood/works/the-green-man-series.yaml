@@ -4,14 +4,17 @@ authors:
 - Juliet E. McKenna
 first_published: 2018
 last_published: 2025
-canonical_genre: modern-albion-folklore
+canonical_genre: modern-albion-greenwood
 placement_status: accepted
-placement_rationale: |-
-  Daniel Mackmain, son of a human man and a dryad, sees the supernatural creatures ordinary mortals
+placement_rationale: 'Daniel Mackmain, son of a human man and a dryad, sees the supernatural creatures ordinary mortals
+
   miss; the Green Man sends him to resolve clashes between people and the uncanny across present-day
-  England (Wizard's Tower Press series page). A contemporary-folklore casebook on inherited dryad
+
+  England (Wizard''s Tower Press series page). A contemporary-folklore casebook on inherited dryad
+
   blood, uniform across all eight novels. Series card per the standing series rule; the list item
-  was book 6, the BSFA-winning The Green Man's Quarry.
+
+  was book 6, the BSFA-winning The Green Man''s Quarry.'
 classification_sources:
 - https://wizardstowerpress.com/books-2/books-by-juliet-e-mckenna/the-green-man-series/
 - https://en.wikipedia.org/wiki/Juliet_E._McKenna
@@ -50,9 +53,19 @@ books:
   cover_url: https://www.julietemckenna.com/wp-content/uploads/GM-8-front-cover.jpg
 placement_history:
 - date: '2026-09-24'
-  change: Moved contemporary-mythic-fantasy -> modern-albion-myth in the curator's four-way split of the frozen leaf (19:56 ruling)
+  change: Moved contemporary-mythic-fantasy -> modern-albion-myth in the curator's four-way split of the frozen leaf (19:56
+    ruling)
 - date: '2026-10-28'
-  change: Expanded the single-book card (The Green Man's Quarry) to the full 8-volume Green Man series under the standing series-card rule; no original constraint limited the card to Quarry (verified against curator messages)
+  change: Expanded the single-book card (The Green Man's Quarry) to the full 8-volume Green Man series under the standing
+    series-card rule; no original constraint limited the card to Quarry (verified against curator messages)
 - date: '2026-10-28'
   to: modern-albion-folklore
-  reason: 'Re-walked root-down into the new leaf after the approved scope split of Modern Albion myth (curator ''Approved'' phonemsg-01M61D077MHHYJF0EHC3X22B7K): the card belongs with the folklore - the old powers shape particular lives and communities, not the world''s fate.'
+  reason: 'Re-walked root-down into the new leaf after the approved scope split of Modern Albion myth (curator ''Approved''
+    phonemsg-01M61D077MHHYJF0EHC3X22B7K): the card belongs with the folklore - the old powers shape particular lives and communities,
+    not the world''s fate.'
+- date: '2026-12-08'
+  from: modern-albion-folklore
+  to: modern-albion-greenwood
+  reason: 'Modern Albion folklore split at ten works on the owner''s approval phonemsg-01M9B13D1JMCX7J0G577D5VY43 of the served
+    Modern Albion folklore split block (Modern Albion greenwood / Modern Albion fairies / Modern Albion legends); axis: which
+    old power the story meets - the greenwood, the fair folk, or an inherited legend.'

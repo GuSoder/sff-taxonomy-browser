@@ -190,3 +190,7 @@ Owner approved phonemsg-01M9AGWSEV9JFTDG1E69V5ADC1 ("Approved, but do not sugges
 
 ## Name length cap: three words maximum, 8 December 2026
 Owner ruling, his own words in phonemsg-01M9AGWSEV9JFTDG1E69V5ADC1: "do not suggest four words genre titles again". No proposed genre name may be four words or more; three words is the maximum. Applies to every future seed, split and rename proposal from this date.
+
+
+## Modern Albion folklore split, 8 December 2026
+Owner approved phonemsg-01M9B13D1JMCX7J0G577D5VY43 ("Approved") of the re-served block: Modern Albion greenwood (Greenmantle, Lanny, The Green Man series), Modern Albion fairies (The Mysteries, The Silver Bough, Magic Street) and Modern Albion legends (The Owl Service, The Albion Triptych, King Rat, A Midwinter's Tail). Axis: which old power the story meets - the greenwood, the fair folk, or an inherited legend. Triggered by Magic Street arriving as the tenth card; placed into Modern Albion fairies. First serve (Albion greenwood / Albion fair folk / Albion legends) was rejected: names must carry their branch context; his re-serve renamed fair folk to fairies. Portraits 1061, 1062, 1063. Weakest card named in the proposal: King Rat (animal courts are folk-legend beings, so legends). Name clash check: no node label or NAMES.md entry for greenwood, fairies or legends; Modern Albion myth/epics/folklore are the parent line only.

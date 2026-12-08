@@ -1,0 +1,32 @@
+id: magic-street
+title: Magic Street
+authors:
+- Orson Scott Card
+first_published: 2005
+canonical_genre: modern-albion-fairies
+placement_status: accepted
+placement_rationale: The fairy court of A Midsummer Night's Dream - Oberon, Titania, Puck and their war - bleeds into a present-day
+  Black neighborhood in Los Angeles; the old power met is the fair folk and their court, and the stakes are Mack Street and
+  his community, not the modern world's fate. Not greenwood (no green man or wild-wood power) and not legends (the engine
+  is the living fairy court, not an inherited tale replaying).
+classification_sources:
+- publisher and review coverage of Magic Street (Del Rey, 2005)
+cover_curation:
+  status: inherited
+  selected_url: https://covers.openlibrary.org/b/id/8369335-L.jpg
+  shows_english_title: true
+books:
+- title: Magic Street
+  year: 2005
+  cover_url: https://covers.openlibrary.org/b/id/8369335-L.jpg
+placement_history:
+- date: '2026-12-08'
+  to: modern-albion-fairies
+  reason: Root-down walk under the curator's realm-first ruling; placed into the new leaf on the split of Modern Albion folklore
+    at ten works (owner approval phonemsg-01M9B13D1JMCX7J0G577D5VY43). Single-fiction placement within standing grant (phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX).
+- date: '2026-12-08'
+  from: modern-albion-folklore
+  to: modern-albion-fairies
+  reason: 'Modern Albion folklore split at ten works on the owner''s approval phonemsg-01M9B13D1JMCX7J0G577D5VY43 of the served
+    Modern Albion folklore split block (Modern Albion greenwood / Modern Albion fairies / Modern Albion legends); axis: which
+    old power the story meets - the greenwood, the fair folk, or an inherited legend.'
