@@ -1,0 +1,97 @@
+id: planetfall
+title: Planetfall
+authors:
+- Emma Newman
+first_published: 2015
+canonical_genre: surface-colony-generations
+placement_status: accepted
+placement_rationale: 'Whole-fiction review 2026-11-04: one universe, four novels. Planetfall follows a colony''s faith, concealed
+  trauma and troubled settled life; Before Mars explores damaged trust, memory and secrets on a Mars base. After Atlas is
+  an Earthbound detective procedural, and Atlas Alone a shipboard psychological thriller of trauma, immersive gaming and revenge.
+  Surface colony life is retained as the least-distorting existing home, not a claim that every volume has a surface-colony
+  engine. The Earth/ship volumes and the series-wide psychological core are substantial straddles. Space techno fiction would
+  promote the technology mechanism above the psychological subject; Space PI would stretch the investigator/case gate across
+  the whole fiction. The curator declined a new Space psychological SF seed: ''Nah, no new lvl 3 seed just for this'' (phonemsg-01M6KDBRD4JPSB0RCST9HNZW0V).
+  No new genre or definition change.'
+classification_sources:
+- https://www.penguinrandomhouse.com/series/PN3/a-planetfall-novel/
+- https://www.penguinrandomhouse.com/books/556331/atlas-alone-by-emma-newman/
+cover_curation:
+  status: complete
+  selected_url: https://images4.penguinrandomhouse.com/smedia/9780425282397
+  shows_english_title: true
+  review_method: one-pass official publisher series
+books:
+- title: Planetfall
+  first_published: 2015
+  cover_url: https://images4.penguinrandomhouse.com/smedia/9780425282397
+- title: After Atlas
+  first_published: 2016
+  cover_url: https://images3.penguinrandomhouse.com/smedia/9780425282403
+- title: Before Mars
+  first_published: 2018
+  cover_url: https://images3.penguinrandomhouse.com/smedia/9780399587320
+- title: Atlas Alone
+  first_published: 2019
+  cover_url: https://images2.penguinrandomhouse.com/smedia/9780399587344
+placement_history:
+- date: '2026-09-23'
+  to: alien-delving
+  reason: Mirror sync from live index.html card data; no reclassification.
+- date: '2026-09-28'
+  to: held
+  reason: 'Walk-out from the alien-delving split: never delves (colony/survival engine).'
+- date: '2026-09-28'
+  to: space-colonies
+  reason: 'The curator''s EXECUTE phonemsg-01M3M8NBMVXJT4096ZBBCN565B after destination dry-run: space-colonies over spaceship-drama.'
+- date: '2026-10-05'
+  from: space-colonies
+  to: colony-life
+  reason: Split of Space colonies, split-with-umbrella, by what drives the story inside the colony (a case, a struggle for
+    power, or settled life); curator "Approved" (phonemsg-01M459648MQ2WPAZNMNVV512BR, 2026-10-05 7:39 AM; child renamed Space
+    mystery, phonemsg-01M45985VR35G9EGGEX4169X0F, 7:40 AM).
+- date: '2026-10-12'
+  from: colony-life
+  to: surface-colony-life
+  reason: 'Colony life split into Space habitat life / Surface colony life on the curator''s approval; re-walked: this card
+    sits in Surface colony life.'
+- date: '2026-11-04'
+  to: prehabited-world
+  reason: Surface colony life split at ten cards by whether the world was already lived-in; the curator's own names (phonemsg-01M6K96VKMNGQWMXX7FYZKH4WS).
+- date: '2026-11-04'
+  from: prehabited-world
+  to: surface-colony-life
+  reason: Dissolved Prehabited world and Fresh settlerworld back into Surface colony life on the curator's explicit dissolve
+    (phonemsg-01M6KC2485HR58QAEQYGPY5APW, 2026-11-04 14:30 CET); native-life axis withdrawn because it blurred the distinction
+    from Alien fiction.
+- date: '2026-11-04'
+  to: surface-colony-life
+  reason: 'Whole-fiction review 2026-11-04: one universe, four novels. Planetfall follows a colony''s faith, concealed trauma
+    and troubled settled life; Before Mars explores damaged trust, memory and secrets on a Mars base. After Atlas is an Earthbound
+    detective procedural, and Atlas Alone a shipboard psychological thriller of trauma, immersive gaming and revenge. Surface
+    colony life is retained as the least-distorting existing home, not a claim that every volume has a surface-colony engine.
+    The Earth/ship volumes and the series-wide psychological core are substantial straddles. Space techno fiction would promote
+    the technology mechanism above the psychological subject; Space PI would stretch the investigator/case gate across the
+    whole fiction. The curator declined a new Space psychological SF seed: ''Nah, no new lvl 3 seed just for this'' (phonemsg-01M6KDBRD4JPSB0RCST9HNZW0V).
+    No new genre or definition change.'
+- date: '2026-12-08'
+  from: surface-colony-life
+  to: surface-colony-generations
+  reason: 'Surface colony life split at ten works on the owner''s approval phonemsg-01M9BJND1J804MKJAAVQA2PZV7 of the served
+    Surface colony life split block (Surface colony founding / Surface colony generations / Surface colony crossing); axis:
+    what the surface gives the story - the settlement''s founding, the settled generations, or a crossing of the world.'
+placement_audit:
+  date: '2026-11-04'
+  status: closed-existing-home-with-explicit-straddle
+  finding: 'Whole-fiction review 2026-11-04: one universe, four novels. Planetfall follows a colony''s faith, concealed trauma
+    and troubled settled life; Before Mars explores damaged trust, memory and secrets on a Mars base. After Atlas is an Earthbound
+    detective procedural, and Atlas Alone a shipboard psychological thriller of trauma, immersive gaming and revenge. Surface
+    colony life is retained as the least-distorting existing home, not a claim that every volume has a surface-colony engine.
+    The Earth/ship volumes and the series-wide psychological core are substantial straddles. Space techno fiction would promote
+    the technology mechanism above the psychological subject; Space PI would stretch the investigator/case gate across the
+    whole fiction. The curator declined a new Space psychological SF seed: ''Nah, no new lvl 3 seed just for this'' (phonemsg-01M6KDBRD4JPSB0RCST9HNZW0V).
+    No new genre or definition change.'
+  sources:
+  - https://enewman.co.uk/books-index/
+  - https://paulsemel.com/exclusive-interview-atlas-alone-author-emma-newman/
+  - https://enewman.co.uk/before-mars-2/

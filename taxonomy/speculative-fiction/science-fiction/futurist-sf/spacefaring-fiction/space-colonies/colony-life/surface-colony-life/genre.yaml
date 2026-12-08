@@ -1,24 +1,19 @@
 id: surface-colony-life
 label: Surface colony life
 parent: colony-life
-children: []
+children:
+- surface-colony-founding
+- surface-colony-generations
+- surface-colony-crossing
 image: 687-surface-colony-life.webp
 portrait: 687-surface-colony-life.webp
 definition: 'Space colony life lived on the surface of a planet or moon: settlements, farms, roads and towns under an alien
   sky, where land, weather and distance are the daily condition. Not Space habitat life (there the colony is a built or hollowed-out
   habitat in space), not Space colony politics (there a contest for power drives the story), not Space mystery (there a case
-  does).'
-status: accepted
-works:
-- hella
-- planetfall
-- the-voices-of-heaven
-- desolation-road
-- the-outposter
-- destinys-road
-- the-homecoming-saga
-- mirabile
-- growing-up-weightless
+  does). Split at ten works into Surface colony founding (the settlement''s making and early survival), Surface colony generations
+  (an established community''s texture) and Surface colony crossing (a long journey across the world carries the story).'
+status: umbrella
+works: []
 ruling: 'Split of Colony life at nine cards (Up Against It held at the gate), approved by the curator''s "Approved" (2026-10-12
   6:09:47 PM CEST, phonemsg-01M4RE163DTSQWYY1NZP4J7YHA, on his own names Space habitat life / Surface colony life), after
   the intake''s "Approve split?" question; names are the curator''s own. Axis: where the colony stands, inside a built habitat
@@ -26,6 +21,10 @@ ruling: 'Split of Colony life at nine cards (Up Against It held at the gate), ap
   tour of colonies, barely a community; mixed), Remnant Population (one person left on a colony world), Destiny''s Road (a
   road story), The Voices of Heaven and Planetfall (both survival and settled life), The Homecoming Saga (a trek to the ships).'
 history:
+- date: '2026-12-08'
+  change: Split at ten works into Surface colony founding (3), Surface colony generations (4) and Surface colony crossing
+    (3), owner approval phonemsg-01M9BJND1J804MKJAAVQA2PZV7 of the served Surface colony life split block (Surface colony
+    founding / Surface colony generations / Surface colony crossing); triggered by Wyrms arriving as the tenth card.
 - date: '2026-10-12'
   change: Created by the Colony life split; the curator's "Approved" (2026-10-12 6:09:47 PM CEST, phonemsg-01M4RE163DTSQWYY1NZP4J7YHA,
     on his own names Space habitat life / Surface colony life).
