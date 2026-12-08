@@ -66,5 +66,10 @@ KNOWN_PARITY=set()
 _new=[m for m in _miss if m not in KNOWN_PARITY]
 assert not _new, f'FAIL: YAML mirror parity {len(_new)}: {_new[:5]}'
 if _miss: print('WARN: known parity gaps pending decision:',_miss)
+_bad_yaml=[]
+for _f in _g.glob('taxonomy/**/genre.yaml', recursive=True):
+    try: _y.safe_load(open(_f))
+    except Exception: _bad_yaml.append(_f)
+assert not _bad_yaml, f'FAIL: unparseable genre.yaml {_bad_yaml}'
 print(f'OK: script parses, {len(nodes)} nodes, {cards} cards / {books:,} books, refs consistent')
 PY
