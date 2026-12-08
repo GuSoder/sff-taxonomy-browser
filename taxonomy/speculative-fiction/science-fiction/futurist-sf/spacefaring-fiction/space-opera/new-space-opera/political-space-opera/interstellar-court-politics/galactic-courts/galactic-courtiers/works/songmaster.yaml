@@ -1,0 +1,30 @@
+id: songmaster
+title: Songmaster
+authors:
+- Orson Scott Card
+first_published: 1980
+canonical_genre: galactic-courtiers
+placement_status: accepted
+placement_rationale: 'No magic: a far-future human interstellar empire, trained song as psychological art. Ansset, the Songhouse''s
+  perfect voice, is given to Emperor Mikal as his Songbird and the book''s second half is the court around Mikal - kidnappings,
+  usurpation plots, the fight to keep the throne - worked by Ansset, a servant of the throne with no claim of his own. Galactic
+  courtiers exact (shelf-mate A Memory Called Empire''s envoy); not Galactic thrones (no claimant''s bid is the engine) and
+  not Star empire chronicles (one reign, not a civilization''s course).'
+classification_sources:
+- kirkusreviews.com and publisher coverage of Songmaster (1980)
+books:
+- title: Songmaster
+  year: 1980
+  cover_url: https://covers.openlibrary.org/b/id/9315063-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary.org cover 9315063
+  selected_url: https://covers.openlibrary.org/b/id/9315063-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-08'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-08'
+  to: galactic-courtiers
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

@@ -1,0 +1,31 @@
+id: treason
+title: Treason
+authors:
+- Orson Scott Card
+first_published: 1988
+canonical_genre: broken-lander-romance
+placement_status: accepted
+placement_rationale: 'Descendants of exiled rebels on the metal-poor planet Treason: they know their origin, but their inherited
+  civilization cannot be rebuilt because the world itself cannot supply the means - iron arrives only by trading through the
+  Ambassador - so the technological lifeline is broken by the world, Broken lander romance exact. Not Abandoned (no renunciation;
+  every family schemes for metal) and not Hidden (no leader represses technology). The families bred talents are eugenics
+  with a scientific rationale, the veiled-science powers Science fantasy allows. 1988 revision of A Planet Called Treason
+  (1979), one card.'
+classification_sources:
+- isfdb.org Treason entry (1988 revision of A Planet Called Treason, 1979)
+books:
+- title: Treason
+  year: 1988
+  cover_url: https://covers.openlibrary.org/b/id/9317117-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary.org cover 9317117
+  selected_url: https://covers.openlibrary.org/b/id/9317117-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-08'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-08'
+  to: broken-lander-romance
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
