@@ -1,22 +1,20 @@
 id: cozy-peeps-fantasy
 label: Cozy peeps fantasy
 parent: cozy-fantasy
-children: []
-works:
-- a-letter-to-the-luminous-deep
-- the-dungeon-book
-- homegrown-magic-series
-- how-to-lose-a-goblin-in-ten-days
-- the-dragon-has-some-complaints
-- rivelle-realm
-- nights-edge
-- teller-of-small-fortunes-world
-- a-gentle-apocalypse
-- greenteeth
+children:
+- cozy-romance-fantasy
+- cozy-found-family-fantasy
+works: []
 definition: 'Cozy fantasy in which the comfort is the people: kindness, tending and found closeness, with no house and no
   trade holding the story together. Found family, gentle romance, a caretaker and the ones cared for. Not Cozy place fantasy
-  (a house takes people in) and not Cozy craft fantasy (the work is the story). ''Peeps'' is slang for people.'
+  (a house takes people in) and not Cozy craft fantasy (the work is the story). ''Peeps'' is slang for people. Split at ten
+  works into Cozy romance fantasy (a courtship is the spine) and Cozy found family fantasy (a widening circle of care).'
 image: 597-cozy-peeps-fantasy.webp
-status: accepted
+status: umbrella
 ruling: 'Curator split approved and named by him: Cozy place / craft / peeps fantasy (phonemsg-01M4DYQ6Z64WSG77Y8R9PKSJP9,
   "Ok, execute", 2026-10-08 16:29 CEST); axis what the comfort is made of; 3 / 4 / 3.'
+history:
+- date: '2026-12-08'
+  change: Split at ten works into Cozy romance fantasy (3) and Cozy found family fantasy (7), owner approval phonemsg-01M9AGWSEV9JFTDG1E69V5ADC1
+    of the served Cozy peeps fantasy split block (Cozy romance fantasy / Cozy found family fantasy); his name edit dropped
+    the hyphen (Cozy found family fantasy).
