@@ -598,3 +598,6 @@ Owner approved phonemsg-01M9AGWSEV9JFTDG1E69V5ADC1 ("Approved, but do not sugges
 
 ## Name length cap: three words maximum, 8 December 2026
 Owner ruling, his own words in phonemsg-01M9AGWSEV9JFTDG1E69V5ADC1: "do not suggest four words genre titles again". No proposed genre name may be four words or more; three words is the maximum. Applies to every future seed, split and rename proposal from this date.
+
+## Names must carry branch context, 8 December 2026
+Owner ruling via the parent (15:31 CET, re-serve of the Modern Albion folklore split): he rejected "Albion greenwood / Albion fair folk / Albion legends" because names must carry their branch context; the re-served forms are "Modern Albion greenwood", "Modern Albion fairies", "Modern Albion legends" (his fair folk -> fairies). Standing lesson for every future proposal: a proposed name must carry its parent's context (setting/era) within the three-word cap. Name clash check on the re-served names: no node label or NAMES.md entry for greenwood, fairies or legends; Modern Albion myth/epics/folklore are the parent line only.
