@@ -1,19 +1,15 @@
 id: vampire-hunt
 label: Vampire hunt
 parent: vampire-fantasy
-children: []
-works:
-- vampire-babylon
-- dracula
-- salem-s-lot
-- the-southern-book-club-s-guide-to-slaying-vampires
-- blood-on-the-moon
-- vampires-steakley
-- the-fox-and-the-devil
-- nightshades
-- the-vampires-violin
+children:
+- vampire-manhunt
+- vampire-nest-hunt
+works: []
 image: 438-vampire-hunt.webp
 definition: 'Vampire fantasy driven by pursuit, resistance or the hunt: the vampire is the predatory threat confronting people
   who uncover, fight or track it. Split from Vampire fantasy on the curator''s 2026-09-29 ruling (phonemsg-01M3PB3NP69Q1FH8ND9YY997Q0
-  ''Execute'').'
-status: accepted
+  ''Execute''). Umbrella since 2026-12-09: Vampire manhunt (one singular vampire) and Vampire nest hunt (a population of them),
+  split on the shape of the threat when the leaf reached ten cards, curator ''Approved'' (phonemsg-01M9DTFAFGZ25B0PS8Y7BGHFB3)
+  of the served block (phonemsg-01M9DTEJKA6BQQPATP879RERTT), 2026-12-09; names workshopped with him (Lone vampire hunts dropped
+  as too long and dull, his ''Vampire manhunt'' pick, singular ''nest hunt'' his call).'
+status: umbrella

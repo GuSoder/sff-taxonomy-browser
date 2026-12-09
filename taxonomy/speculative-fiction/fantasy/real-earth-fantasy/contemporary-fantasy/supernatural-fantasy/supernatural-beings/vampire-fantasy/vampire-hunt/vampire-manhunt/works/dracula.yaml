@@ -3,7 +3,7 @@ title: Dracula
 authors:
 - Bram Stoker
 first_published: 1897
-canonical_genre: vampire-hunt
+canonical_genre: vampire-manhunt
 placement_status: accepted
 placement_rationale: ''
 books:
@@ -19,3 +19,6 @@ placement_history:
   from: vampire-fantasy
   to: vampire-hunt
   reason: Curator split and Fringe rename ruling phonemsg-01M3PB3NP69Q1FH8ND9YY997Q0.
+- date: '2026-12-09'
+  to: vampire-manhunt
+  reason: 'Vampire hunt split (approved): singular vampire -> Vampire manhunt, population -> Vampire nest hunt.'

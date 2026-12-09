@@ -3,7 +3,7 @@ title: '''Salem''s Lot'
 authors:
 - Stephen King
 first_published: 1975
-canonical_genre: vampire-hunt
+canonical_genre: vampire-nest-hunt
 placement_status: accepted
 placement_rationale: ''
 books:
@@ -19,3 +19,6 @@ placement_history:
   from: vampire-fantasy
   to: vampire-hunt
   reason: Curator split and Fringe rename ruling phonemsg-01M3PB3NP69Q1FH8ND9YY997Q0.
+- date: '2026-12-09'
+  to: vampire-nest-hunt
+  reason: 'Vampire hunt split (approved): singular vampire -> Vampire manhunt, population -> Vampire nest hunt.'
