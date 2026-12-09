@@ -1,0 +1,47 @@
+id: the-13-treasures-series
+title: The 13 Treasures Series
+authors:
+- Michelle Harrison
+first_published: 2009
+canonical_genre: town-fae-arrivals
+placement_status: accepted
+placement_rationale: 'Whole shared universe audited (author series page michelleharrisonbooks.com, Wikipedia 13 Treasures,
+  Open Library): four novels, 13 Treasures (2009), 13 Curses (2010), 13 Secrets (2011) and the prequel One Wish (2014). One
+  Wish is not in the queue as a separate series; it is the prequel of the same world and is folded onto this card as a shared-universe
+  completion (13 Secrets, the third novel, was missing from the queue). Real magic: fairies, fairy bargains and spells, so
+  Fantasy under rules 10 and 36. Walk: Fantasy > Contemporary fantasy > Urban fantasy > Fae founders (old Faerie peoples,
+  courts and bargains survive into and shape the modern world: the Elvesden fairies bargain over a stolen girl, a brother
+  and the manor''s treasures) > Small-town fae (the village, county or hollow, the woods close by: Elvesden Manor, its village
+  and woods; One Wish is a village wishing tree). Tried: Big-city fae (no metropolis), Perilous fairy doors (the fairy realm
+  is entered but the engine is the fae in the village and woods, not a portal), Folktale fantasy (not a humorous tale or animal
+  tale). Wobble: the books are children and middle-grade fantasy and the heroine is a mortal child who sees fairies, which
+  the leaf text neither requires nor excludes; no age-range node is applied, as in the existing members.'
+books:
+- title: 13 Treasures
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/9338201-L.jpg
+- title: 13 Curses
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/7235698-L.jpg
+- title: 13 Secrets
+  year: 2011
+  cover_url: https://covers.openlibrary.org/b/id/8566270-L.jpg
+- title: One Wish
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/10348948-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library, hotlinked and pixel-inspected
+  selected_url: https://covers.openlibrary.org/b/id/9338201-L.jpg
+  visually_reviewed_on: '2026-11-28'
+intake: ten-k walk v5 (queue ids MC06978, MC06979, MC06980)
+placement_history:
+- date: '2026-11-28'
+  to: small-town-fae
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-09'
+  from: small-town-fae
+  to: town-fae-arrivals
+  reason: 'Small-town fae split at ten works on the owner''s approval phonemsg-01M9D3AAFRB9T3Q3Q7FPWX4AYC of the served Small-town
+    fae split block, re-served with the names Town fae arrivals / Town fae heritage; axis: whether the story opens with an
+    arrival from outside or the fae bond is the town''s own inheritance.'
