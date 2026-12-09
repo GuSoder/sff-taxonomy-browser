@@ -4,7 +4,7 @@ authors:
 - Mercedes Lackey
 - James Mallory
 first_published: 2003
-canonical_genre: grey-wizard-hero
+canonical_genre: grey-element-mages
 placement_status: accepted
 placement_rationale: 'Lackey and Mallory''s Obsidian universe (Tor, 2003-2017; mercedeslackey.com, Wikipedia): in The Outstretched
   Shadow Kellen Tavadon, the son of an Arch-Mage of the walled City of Armethalieh, finds the City''s secrets, is banished,
@@ -51,8 +51,8 @@ intake: ten-k walk v5 (queue ids MC06798, MC06814, MC06819, MC06801, MC06799, MC
 placement_history:
 - date: '2026-11-09'
   to: grey-wizard-hero
-  reason: 'Grey Mages split by access to the art (learned subject vs innate power) on the curator''s instruction
-    phonemsg-01M6ZH5HTSDW3VTT3YPZF61AJ5; both leaf names his own.'
+  reason: Grey Mages split by access to the art (learned subject vs innate power) on the curator's instruction phonemsg-01M6ZH5HTSDW3VTT3YPZF61AJ5;
+    both leaf names his own.
 - date: '2026-10-04'
   to: fledgling-mage
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
@@ -61,3 +61,8 @@ placement_history:
   to: grey-mages
   reason: 'Fledgling mage / Graybeard mage dissolved on the curator''s approval; re-sorted by the hero''s art: this card sits
     in Grey Mages.'
+- date: '2026-12-09'
+  from: grey-wizard-hero
+  to: grey-element-mages
+  reason: 'Grey Mages restructure: Grey sorcerer hero and Grey wizard hero dissolve into four leaves by what the magic works
+    on or comes from, owner approval phonemsg-01M9DEWE68SZ9T8WTT6T3JSB5H of the served block (phonemsg-01M9DESRF8VPM4A7G92ZJ0M7YD).'

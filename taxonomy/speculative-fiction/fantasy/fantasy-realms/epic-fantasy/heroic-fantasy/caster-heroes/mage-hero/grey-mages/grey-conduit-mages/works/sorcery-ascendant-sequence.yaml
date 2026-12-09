@@ -3,7 +3,7 @@ title: Sorcery Ascendant Sequence
 authors:
 - Mitchell Hogan
 first_published: 2013
-canonical_genre: grey-wizard-hero
+canonical_genre: grey-conduit-mages
 placement_status: accepted
 placement_rationale: 'Walk: Fantasy > Fantasy realms > Epic fantasy > Heroic fantasy > Caster heroes > Mage hero > Grey Mages
   > Grey wizard hero. Invented world, and the hero''s primary power is the point of the story: orphan Caldan, a poor boy in
@@ -36,3 +36,8 @@ placement_history:
 - date: '2026-11-30'
   to: grey-wizard-hero
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-09'
+  from: grey-wizard-hero
+  to: grey-conduit-mages
+  reason: 'Grey Mages restructure: Grey sorcerer hero and Grey wizard hero dissolve into four leaves by what the magic works
+    on or comes from, owner approval phonemsg-01M9DEWE68SZ9T8WTT6T3JSB5H of the served block (phonemsg-01M9DESRF8VPM4A7G92ZJ0M7YD).'

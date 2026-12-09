@@ -3,14 +3,13 @@ title: Mystic
 authors:
 - Jason Denzel
 first_published: 2015
-canonical_genre: grey-sorcerer-hero
+canonical_genre: grey-conduit-mages
 placement_status: accepted
-placement_rationale: 'Root-down: Fantasy > Fantasy realms > Epic fantasy > Heroic fantasy >
-  Caster heroes > Mage hero > Grey Mages. The Mystic trilogy: low-born Pomella can see fay
-  creatures and Unveil the Myst, the source of all magic and life; forbidden by custom and
-  law, she apprentices as a Mystic and her destiny grows to reshape reality itself
-  (Apprentice. Mystic. Master. - author synopsis, Tor). Her gift is fay-sight and Myst-wielding,
-  never pinned to death or healing: Grey, not Black and not White.'
+placement_rationale: 'Root-down: Fantasy > Fantasy realms > Epic fantasy > Heroic fantasy > Caster heroes > Mage hero > Grey
+  Mages. The Mystic trilogy: low-born Pomella can see fay creatures and Unveil the Myst, the source of all magic and life;
+  forbidden by custom and law, she apprentices as a Mystic and her destiny grows to reshape reality itself (Apprentice. Mystic.
+  Master. - author synopsis, Tor). Her gift is fay-sight and Myst-wielding, never pinned to death or healing: Grey, not Black
+  and not White.'
 books:
 - title: Mystic
   year: 2015
@@ -31,11 +30,16 @@ intake: ten-k walk v5 (queue ids MC04338, MC04339, MC04340; MC04341 The Mystic T
 placement_history:
 - date: '2026-11-09'
   to: grey-sorcerer-hero
-  reason: 'Grey Mages split by access to the art (learned subject vs innate power) on the curator''s instruction
-    phonemsg-01M6ZH5HTSDW3VTT3YPZF61AJ5; both leaf names his own.'
+  reason: Grey Mages split by access to the art (learned subject vs innate power) on the curator's instruction phonemsg-01M6ZH5HTSDW3VTT3YPZF61AJ5;
+    both leaf names his own.
 - date: '2026-10-28'
   to: grey-mages
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-09'
+  from: grey-sorcerer-hero
+  to: grey-conduit-mages
+  reason: 'Grey Mages restructure: Grey sorcerer hero and Grey wizard hero dissolve into four leaves by what the magic works
+    on or comes from, owner approval phonemsg-01M9DEWE68SZ9T8WTT6T3JSB5H of the served block (phonemsg-01M9DESRF8VPM4A7G92ZJ0M7YD).'
 sources:
 - https://jasondenzel.com/mystic-trilogy/
 - https://torpublishinggroup.com/the-mystic-trilogy/?format=ebook&isbn=9781250325204

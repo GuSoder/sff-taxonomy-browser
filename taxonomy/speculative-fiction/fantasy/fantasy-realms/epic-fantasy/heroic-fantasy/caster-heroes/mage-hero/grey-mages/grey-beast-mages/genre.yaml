@@ -1,0 +1,23 @@
+id: grey-beast-mages
+label: Grey beast mages
+parent: grey-mages
+children: []
+image: 1069-grey-beast-mages.webp
+portrait: portrait.webp
+definition: 'Grey Mages whose art works on creatures: the power, born or learned, to bond, call, read or become beasts and
+  legendary animals. Not Grey element mages (land, weather and the elements), not Grey incantation mages (the spoken or sung
+  word), not Grey conduit mages (power channeled from a source or object outside the hero).'
+status: accepted
+works:
+- the-forgotten-beasts-of-eld
+- animist
+- micah-grey
+- the-raven-duology
+ruling: 'Grey Mages restructure, approved by the owner (phonemsg-01M9DEWE68SZ9T8WTT6T3JSB5H, "Approved") of the served block
+  phonemsg-01M9DESRF8VPM4A7G92ZJ0M7YD: Grey sorcerer hero and Grey wizard hero dissolve into four leaves by what the mage''s
+  power works on or comes from. Names workshopped with the owner: must read as magic practitioners out of context, so every
+  name keeps "grey" and ends in "mages". Supersedes the approved-but-unbuilt Hunted grey sorcerers / Honored grey sorcerers
+  split.'
+history:
+- date: '2026-12-09'
+  change: Created in the Grey Mages restructure (owner phonemsg-01M9DEWE68SZ9T8WTT6T3JSB5H).

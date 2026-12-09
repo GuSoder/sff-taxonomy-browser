@@ -2,14 +2,17 @@ id: grey-mages
 label: Grey Mages
 parent: mage-hero
 children:
-- grey-wizard-hero
-- grey-sorcerer-hero
+- grey-beast-mages
+- grey-element-mages
+- grey-incantation-mages
+- grey-conduit-mages
 image: 683-grey-mages.webp
 portrait: 683-grey-mages.webp
 definition: 'Mage hero fantasy where the hero''s art sits between the poles or is not yet defined: names, nature and beast
   bonds, wild magic, glamours and visions, a gift that is never pinned to death or healing. Colour names the art, not the
   hero''s morality. Not Black Mages (death, blood, demons, forbidden sorcery), not White Mages (healing and restoring arts),
-  not Bard hero (power is performance).'
+  not Bard hero (power is performance). Re-partitioned by what the mage''s power works on or comes from: beasts, the elements,
+  the spoken or sung word, or an outside source the hero channels.'
 status: umbrella
 works: []
 ruling: 'Dissolve of Fledgling mage (9) and Graybeard mage (4) and re-division of Mage hero by the hero''s art, approved by
@@ -21,6 +24,10 @@ ruling: 'Dissolve of Fledgling mage (9) and Graybeard mage (4) and re-division o
   and undead tip it Black), Unraveller (restorative rather than classic healing), The Scholomance (El''s foretold dark sorcery),
   The Wild Hunt (the Gift is never defined).'
 history:
+- date: '2026-12-09'
+  change: Grey sorcerer hero and Grey wizard hero dissolved into Grey beast mages, Grey element mages, Grey incantation mages
+    and Grey conduit mages, owner approval phonemsg-01M9DEWE68SZ9T8WTT6T3JSB5H; triggered by The Raven Duology arriving as
+    the tenth Grey sorcerer hero card. Supersedes the unbuilt Hunted/Honored split.
 - date: '2026-11-09'
   change: 'Split with umbrella at ten fictions into Grey wizard hero (3) and Grey sorcerer hero (7) on the curator''s D&D
     access axis; his instruction "Ok, can you split it Grey wizard hero, Grey sorcerer hero" (phonemsg-01M6ZH5HTSDW3VTT3YPZF61AJ5,
