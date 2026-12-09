@@ -1,0 +1,41 @@
+id: the-perigee-series
+title: The Perigee series
+authors:
+- Patrick Chiles
+first_published: 2016
+canonical_genre: orbital-mechanics
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Futurist SF > Hard sci-fi > Orbital mechanics. Queue
+  MC07618/14/15: Chiles''s loosely connected near-future spaceflight world (Perigee and Farside, self-published then acquired
+  by Baen 2016; Frontier 2021 follows Marshall Hunter, son of Perigee/Farside''s Ryan Hunter, on the Space Force patrol ship
+  Borman under Simon Poole - the author''s own paulsemel.com interview names the shared world and recurring characters, so
+  one card per the shared-universe rule). Near-future orbital rescue, a stranded space plane crew, and a cislunar Coast-Guard-style
+  patrol: ships, orbits and real-physics spaceflight worked out as engineering, which is Orbital mechanics exact. Not Planet
+  expedition fiction (no world''s geology is the problem) and not Military SF (service framing, but the engine is spaceflight
+  problem-solving, per the author: a Tom Clancy spirit in space). Sources: baen.com Perigee/Farside pages; paulsemel.com Frontier
+  interview (June 2021); chilesfiles.com About. Reference level, not a full read.'
+classification_sources:
+- baen.com book pages
+- paulsemel.com Frontier interview
+books:
+- title: Perigee
+  year: 2016
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1469957132.01.L.jpg
+- title: Farside
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/10441851-L.jpg
+- title: Frontier
+  year: 2021
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1982191945.01.L.jpg
+cover_curation:
+  status: complete
+  source: amazon.com and openlibrary.org covers
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/1469957132.01.L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-09'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-09'
+  to: orbital-mechanics
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

@@ -1,0 +1,39 @@
+id: eccentric-orbits
+title: Eccentric Orbits
+authors:
+- Patrick Chiles
+first_published: 2020
+canonical_genre: voyages-to-aliens
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Futurist SF > Alien fiction > First contact > Alien
+  expedition > Xenological expeditions > Voyages to aliens. Queue MC07616/13: the Eccentric Orbits series (Frozen Orbit 2020
+  = Eccentric Orbits I, Escape Orbit 2023 = II, per Rosboch Book Reviews and the author''s interviews). A crewed expedition
+  pushes into the outer solar system to reach a mysterious object with a strange trajectory; at the end of book one Jack Templeton
+  hibernates aboard Magellan and launches toward the object, and book two continues the quest. The voyage itself - the long,
+  real-physics journey to reach the thing - carries the story, so Voyages to aliens; the object is the destination, not a
+  ruin being opened (not Big dumb relics) and not a planet expedition (no world''s geology is the problem). First contact
+  in the near future with the voyage as engine. Sources: publishersweekly.com Escape Orbit review; rosboch.net Escape Orbit
+  review; paulsemel.com Frozen Orbit interview. Reference level, not a full read.'
+classification_sources:
+- publishersweekly.com review
+- rosboch.net review
+- paulsemel.com interview
+books:
+- title: Frozen Orbit
+  year: 2020
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/198212430X.01.L.jpg
+- title: Escape Orbit
+  year: 2023
+  cover_url: https://covers.openlibrary.org/b/id/13837829-L.jpg
+cover_curation:
+  status: complete
+  source: amazon.com and openlibrary.org covers
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/198212430X.01.L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-09'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-09'
+  to: voyages-to-aliens
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

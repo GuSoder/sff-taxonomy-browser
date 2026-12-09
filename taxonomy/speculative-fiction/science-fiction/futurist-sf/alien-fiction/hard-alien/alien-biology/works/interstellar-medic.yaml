@@ -1,0 +1,38 @@
+id: interstellar-medic
+title: Interstellar Medic
+authors:
+- Patrick Chiles
+first_published: 2024
+canonical_genre: alien-biology
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Futurist SF > Alien fiction > Hard alien > Alien
+  biology. Queue MC07617/19: the Interstellar Medic series (The Long Run 2024, The Long Way Home 2025 - Baen, ISFDB series
+  listing). Present-day Indiana paramedic Melanie Mooney stumbles on a crashed alien spacecraft and is recruited into the
+  Galactic Union, which is short of beings willing to give medical care across species lines; she works the galaxy as an interstellar
+  EMT, and each case turns on alien bodies and species traits - the author calls it space opera through a present-day human''s
+  eyes with the medicine as the vehicle, in the register of Czerneda''s Species Imperative already in this leaf. Governing
+  mechanism is alien biology, so Hard alien > Alien biology; not Near-future first contact (the contact is the opening, not
+  the engine). Sources: paulsemel.com Long Run interview (Feb 2024); baen.com The Long Way Home page; isfdb series record.
+  Reference level, not a full read.'
+classification_sources:
+- paulsemel.com Long Run interview
+- baen.com book page
+books:
+- title: 'Interstellar Medic: The Long Run'
+  year: 2024
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/198219328X.01.L.jpg
+- title: 'Interstellar Medic: The Long Way Home'
+  year: 2025
+  cover_url: https://www.baen.com/media/catalog/product/9/7/9781668072745-lg_1.jpg
+cover_curation:
+  status: complete
+  source: amazon.com and baen.com covers
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/198219328X.01.L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-09'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-09'
+  to: alien-biology
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
