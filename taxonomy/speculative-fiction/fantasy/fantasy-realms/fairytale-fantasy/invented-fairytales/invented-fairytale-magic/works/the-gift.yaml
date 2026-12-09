@@ -1,0 +1,29 @@
+id: the-gift
+title: The Gift
+authors:
+- Patrick O’Leary
+first_published: 1997
+canonical_genre: invented-fairytale-magic
+placement_status: accepted
+placement_rationale: 'Invented fairytale built on one gift: in a realm where magic is shunned as poison, the gift of storytelling
+  passes from teller to teller through stories within stories, reaching the young deaf King Simon; the tale turns on what
+  the gift does to everyone it touches. One gift and its consequences, the defining test of invented-fairytale-magic.'
+classification_sources:
+- publisher blurb (Tor)
+- Publishers Weekly review
+books:
+- title: The Gift
+  year: 1997
+  cover_url: https://covers.openlibrary.org/b/id/1463525-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary cover image
+  selected_url: https://covers.openlibrary.org/b/id/1463525-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07626)
+placement_history:
+- date: '2026-12-10'
+  to: invented-fairytale-magic
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

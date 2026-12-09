@@ -1,0 +1,33 @@
+id: the-gate-crashers-universe
+title: The Gate Crashers Universe
+authors:
+- Patrick S. Tomlinson
+first_published: 2018
+canonical_genre: space-envoy-comedy
+placement_status: accepted
+placement_rationale: 'Comic SF of representation: a shared near-future universe in which humanity stumbles through first contact
+  and the interstellar scene beyond it, played as farce. Gate Crashers is a first-contact comedy of errors as humanity''s
+  first ship and first diplomatic blunder meet an alien alliance; Starship Repo follows a human con artist repossessing starships
+  at a galactic hub - ordinary humans representing their whole species badly, which is the joke.'
+classification_sources:
+- publisher blurbs (Tor)
+- SFRevu reviews
+books:
+- title: Gate Crashers
+  year: 2018
+  cover_url: https://covers.openlibrary.org/b/id/8581353-L.jpg
+- title: Starship Repo
+  year: 2019
+  cover_url: https://covers.openlibrary.org/b/id/9171487-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary cover images
+  selected_url: https://covers.openlibrary.org/b/id/8581353-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07631, MC07632)
+placement_history:
+- date: '2026-12-10'
+  to: space-envoy-comedy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

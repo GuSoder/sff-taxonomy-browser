@@ -1,0 +1,42 @@
+id: the-god-wave-trilogy
+title: The God Wave Trilogy
+authors:
+- Patrick Hemstreet
+first_published: 2016
+canonical_genre: psi-telekinesis
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Modern day SF > Soft science fiction > Pseudoscience
+  fiction > Psi powers > Psi telekinesis. Queue MC07620-21: the complete God Wave Trilogy (The God Wave 2016, The God Peak
+  2017, The Godhead 2020, Harper Voyager; Goodreads and ISFDB-style listings confirm three books - corpus completed under
+  the standing grant, though no cover image for The Godhead exists anywhere hotlinkable: OL, Goodreads, hardcover.app and
+  Amazon all lack it). A team of neuroscientists finds a way to unlock the mind''s latent powers; the project is co-opted
+  by a secret military program, half the team flees, and the trilogy escalates toward what the abilities mean for humankind
+  (Pittsburgh Post-Gazette, B&N Sci-Fi & Fantasy Blog, Goodreads blurbs). The marquee gift is mind-driven force - the breakthrough
+  lets ordinary people move the world with their minds - so Psi telekinesis; the mind-meeting power is present but secondary
+  (not Psi telepathy). Contemporary recognizable present, pseudoscience framing. Sources: https://www.barnesandnoble.com/blog/sci-fi-fantasy/
+  review; post-gazette.com God Peak review; goodreads.com series page. Reference level, not a full read.'
+classification_sources:
+- barnesandnoble.com blog review
+- post-gazette.com review
+- goodreads.com series page
+books:
+- title: The God Wave
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/12514955-L.jpg
+- title: The God Peak
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/8537774-L.jpg
+- title: The Godhead
+  year: 2020
+cover_curation:
+  status: complete
+  source: openlibrary.org covers
+  selected_url: https://covers.openlibrary.org/b/id/12514955-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-10'
+  to: psi-telekinesis
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

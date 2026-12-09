@@ -1,0 +1,30 @@
+id: door-number-three
+title: Door Number Three
+authors:
+- Patrick O’Leary
+first_published: 1995
+canonical_genre: hidden-alien-fiction
+placement_status: accepted
+placement_rationale: 'SF of aliens hidden in human society: a therapist''s new patient draws him into a world of shapeshifting
+  aliens walking among us in their own skins - Imish the cardinal and other visitors hidden inside ordinary life - with lucid
+  dreams and time travel complicating what is real. The invaders keep their own skins and hide inside human society, the defining
+  test of hidden-alien-fiction.'
+classification_sources:
+- publisher blurb (Tor)
+- Kirkus review
+books:
+- title: Door Number Three
+  year: 1995
+  cover_url: https://covers.openlibrary.org/b/id/10017647-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary cover image
+  selected_url: https://covers.openlibrary.org/b/id/10017647-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07625)
+placement_history:
+- date: '2026-12-10'
+  to: hidden-alien-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

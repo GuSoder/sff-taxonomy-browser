@@ -1,0 +1,29 @@
+id: the-impossible-bird
+title: The Impossible Bird
+authors:
+- Patrick O’Leary
+first_published: 2001
+canonical_genre: hidden-alien-fiction
+placement_status: accepted
+placement_rationale: 'SF of aliens hidden in human society: two estranged brothers are pulled into a UFO mystery where aliens
+  pose as government agents and walk unnoticed through ordinary America; being and nonbeing hinge on which visitors are really
+  among us. The invaders keep their own skins and hide inside human society, the defining test of hidden-alien-fiction.'
+classification_sources:
+- Kirkus review
+- publisher blurb (Tor)
+books:
+- title: The Impossible Bird
+  year: 2001
+  cover_url: https://covers.openlibrary.org/b/id/10137008-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary cover image
+  selected_url: https://covers.openlibrary.org/b/id/10137008-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07627)
+placement_history:
+- date: '2026-12-10'
+  to: hidden-alien-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
