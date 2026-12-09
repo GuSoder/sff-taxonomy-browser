@@ -1,0 +1,33 @@
+id: the-mairelon-duology
+title: The Mairelon Duology
+authors:
+- Patricia C. Wrede
+first_published: 1991
+canonical_genre: magicians-in-gaslight
+placement_status: accepted
+placement_rationale: 'Regency London: the street thief Kim is caught rifling the wagon of Richard Merrill - Mairelon the Magician
+  - and becomes his ward and apprentice; real magic sits inside the era''s ordinary world of Bow Street, toffs and the College
+  of Wizards (Tor; Open Library). Magicians in gaslight exact - practitioners and their institutions share the era with ordinary
+  people, same shelf as Jonathan Strange & Mr Norrell''s era and Elemental Masters. The queue''s A Matter of Magic (2010)
+  is the omnibus of these two novels.'
+classification_sources:
+- openlibrary.org A Matter of Magic / Mairelon the Magician editions
+books:
+- title: Mairelon the Magician
+  year: 1991
+  cover_url: https://covers.openlibrary.org/b/id/524899-L.jpg
+- title: Magician's Ward
+  year: 1997
+  cover_url: https://covers.openlibrary.org/b/id/182382-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary.org covers
+  selected_url: https://covers.openlibrary.org/b/id/524899-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-09'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-09'
+  to: magicians-in-gaslight
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
