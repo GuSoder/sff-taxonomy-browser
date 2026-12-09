@@ -1,0 +1,29 @@
+id: od-magic
+title: Od Magic
+authors:
+- Patricia A. McKillip
+first_published: 2005
+canonical_genre: magic-politics
+placement_status: accepted
+placement_rationale: 'King Galin''s mistrust of unknown magic organizes the whole fiction: his wizard Valoren enforces the
+  royal rules, Sulys''s inherited small magics are disapproved by the school, and Mistral must pose as an illusionist because
+  her real magic lies outside the royal purview (Kirkus review). Magic politics exact - public authority over supernatural
+  power, who may wield it and who suppresses it.'
+classification_sources:
+- kirkusreviews.com review of Od Magic
+books:
+- title: Od Magic
+  year: 2005
+  cover_url: https://covers.openlibrary.org/b/id/284227-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary.org covers
+  selected_url: https://covers.openlibrary.org/b/id/284227-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-09'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-09'
+  to: magic-politics
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

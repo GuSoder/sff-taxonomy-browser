@@ -1,0 +1,29 @@
+id: song-for-the-basilisk
+title: Song for the Basilisk
+authors:
+- Patricia A. McKillip
+first_published: 1998
+canonical_genre: sorcerer-dynasties
+placement_status: accepted
+placement_rationale: The usurper Arioso Pellior, the Basilisk, burned the ruling house of Tormalyne and holds Berylon through
+  subtle magics, training his daughter to succeed him; Rook, the last Tormalyne, recovers his inherited magic to confront
+  him while kin smuggle weapons and plot (Kirkus review). Sorcerer dynasties exact - rival houses wield inherited sorcery
+  in a contest over who rules.
+classification_sources:
+- kirkusreviews.com review of Song for the Basilisk
+books:
+- title: Song for the Basilisk
+  year: 1998
+  cover_url: https://covers.openlibrary.org/b/id/283638-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary.org covers
+  selected_url: https://covers.openlibrary.org/b/id/283638-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-09'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-09'
+  to: sorcerer-dynasties
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

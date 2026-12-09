@@ -1,0 +1,29 @@
+id: kingfisher
+title: Kingfisher
+authors:
+- Patricia A. McKillip
+first_published: 2016
+canonical_genre: otherworlded-fairytales
+placement_status: accepted
+placement_rationale: 'The Fisher King and Grail legend reset to an invented world that is not Earth: the kingdom of Severluna
+  with its knights and sorceresses runs on limousines and cellphones, the Kingfisher Inn keeps a ritual fish fry over a hidden
+  wounded king, and King Arden sends his knights on a quest for an ancient, powerful artifact (Kirkus review). Otherworlded
+  fairytales exact - a recognizable tale playing out somewhere that is not Earth''s past or present.'
+classification_sources:
+- kirkusreviews.com review of Kingfisher
+books:
+- title: Kingfisher
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/8193640-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary.org covers
+  selected_url: https://covers.openlibrary.org/b/id/8193640-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-09'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-09'
+  to: otherworlded-fairytales
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
