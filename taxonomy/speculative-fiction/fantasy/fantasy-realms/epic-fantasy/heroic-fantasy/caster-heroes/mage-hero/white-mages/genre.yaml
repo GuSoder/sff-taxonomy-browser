@@ -1,11 +1,11 @@
 id: white-mages
-label: White Mages
+label: White Mage
 parent: mage-hero
 children: []
 image: 684-white-mages.webp
 portrait: 684-white-mages.webp
 definition: 'Mage hero fantasy where the hero''s art heals, mends or undoes harm: healer-mages and the unravelling of curses.
-  Colour names the art, not the hero''s morality. Not Black Mages (death, blood, demons, forbidden sorcery), not Grey Mages
+  Colour names the art, not the hero''s morality. Not Black Mage (death, blood, demons, forbidden sorcery), not Grey Mage
   (between or undefined arts), not Cleric hero (healing as a god''s gift).'
 status: accepted
 works:
@@ -25,3 +25,6 @@ history:
   change: Created by the dissolve of Fledgling mage and Graybeard mage and re-division of Mage hero by art; the curator's
     "Execute on this axis instead" (2026-10-12 5:20:14 PM CEST, phonemsg-01M4RB6ESST3S5DDH4VP9A7HK0, on his own names Black
     Mages / Grey Mages / White Mages).
+- date: '2026-12-09'
+  change: 'Label renamed White Mages -> White Mage (trailing s dropped: genres about a main character), owner rename phonemsg-01M9DFSM12HVDJ9CPQS0FHJ5RV.
+    Id, slug and URL unchanged.'

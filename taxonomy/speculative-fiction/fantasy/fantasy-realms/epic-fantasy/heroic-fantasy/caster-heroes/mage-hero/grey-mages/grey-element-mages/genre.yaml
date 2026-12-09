@@ -1,5 +1,5 @@
 id: grey-element-mages
-label: Grey element mages
+label: Element mage
 parent: grey-mages
 children: []
 image: 1070-grey-element-mages.webp
@@ -20,3 +20,6 @@ ruling: 'Grey Mages restructure, approved by the owner (phonemsg-01M9DEWE68SZ9T8
 history:
 - date: '2026-12-09'
   change: Created in the Grey Mages restructure (owner phonemsg-01M9DEWE68SZ9T8WTT6T3JSB5H).
+- date: '2026-12-09'
+  change: Label renamed Grey element mages -> Element mage ("Grey" dropped and singular, harmonized with Black Mage children),
+    owner confirmation phonemsg-01M9DFTTZNA7B2NGPSB0578V9Q. Id, slug and URL unchanged.

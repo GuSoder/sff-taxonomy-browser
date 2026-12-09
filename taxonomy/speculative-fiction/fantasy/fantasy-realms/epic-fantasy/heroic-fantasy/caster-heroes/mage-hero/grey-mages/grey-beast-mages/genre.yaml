@@ -1,5 +1,5 @@
 id: grey-beast-mages
-label: Grey beast mages
+label: Beast mage
 parent: grey-mages
 children: []
 image: 1069-grey-beast-mages.webp
@@ -21,3 +21,6 @@ ruling: 'Grey Mages restructure, approved by the owner (phonemsg-01M9DEWE68SZ9T8
 history:
 - date: '2026-12-09'
   change: Created in the Grey Mages restructure (owner phonemsg-01M9DEWE68SZ9T8WTT6T3JSB5H).
+- date: '2026-12-09'
+  change: Label renamed Grey beast mages -> Beast mage ("Grey" dropped and singular, harmonized with Black Mage children),
+    owner confirmation phonemsg-01M9DFTTZNA7B2NGPSB0578V9Q. Id, slug and URL unchanged.

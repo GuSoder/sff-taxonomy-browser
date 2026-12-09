@@ -1,5 +1,5 @@
 id: grey-mages
-label: Grey Mages
+label: Grey Mage
 parent: mage-hero
 children:
 - grey-beast-mages
@@ -10,7 +10,7 @@ image: 683-grey-mages.webp
 portrait: 683-grey-mages.webp
 definition: 'Mage hero fantasy where the hero''s art sits between the poles or is not yet defined: names, nature and beast
   bonds, wild magic, glamours and visions, a gift that is never pinned to death or healing. Colour names the art, not the
-  hero''s morality. Not Black Mages (death, blood, demons, forbidden sorcery), not White Mages (healing and restoring arts),
+  hero''s morality. Not Black Mage (death, blood, demons, forbidden sorcery), not White Mage (healing and restoring arts),
   not Bard hero (power is performance). Re-partitioned by what the mage''s power works on or comes from: beasts, the elements,
   the spoken or sung word, or an outside source the hero channels.'
 status: umbrella
@@ -38,3 +38,6 @@ history:
   change: Created by the dissolve of Fledgling mage and Graybeard mage and re-division of Mage hero by art; the curator's
     "Execute on this axis instead" (2026-10-12 5:20:14 PM CEST, phonemsg-01M4RB6ESST3S5DDH4VP9A7HK0, on his own names Black
     Mages / Grey Mages / White Mages).
+- date: '2026-12-09'
+  change: 'Label renamed Grey Mages -> Grey Mage (trailing s dropped: genres about a main character), owner rename phonemsg-01M9DFSM12HVDJ9CPQS0FHJ5RV.
+    Id, slug and URL unchanged.'
