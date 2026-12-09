@@ -1,0 +1,35 @@
+id: ragnarok-vanner
+title: Ragnarok
+authors:
+- Patrick A. Vanner
+first_published: 2010
+canonical_genre: patrol-spaceship
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Military science
+  fiction > Space navy > Space corvette > Patrol spaceship. Queue MC07610. 2197: humanity is losing a genocidal war against
+  the salamander-like Xan-Sskarn; Captain Alexandra ''Alex'' McLaughlin, a Terran Navy captain and Dead Jokers electronic-warfare
+  veteran, takes the war to the enemy with her ship and her trusted intelligence chief while a traitor in high command frames
+  her (Baen blurb; ISFDB Xan-Sskarn War series #1 - only one novel published, Vanner''s bibliography lists no sequel, so no
+  universe to fold). The register is one navy ship and her people on war service, so Patrol spaceship; not Starbridge (no
+  admiral''s fleet view), not Star stripes (the arc is survival and vengeance, not a rank climb), not Alien-war grunts (she
+  commands a ship, not a squad in the mud). Sources: https://www.baen.com/ragnarok.html ; https://www.isfdb.org/cgi-bin/title.cgi?1141084
+  ; Publishers Weekly review. Reference level, not a full read.'
+classification_sources:
+- baen.com book page
+- isfdb title record
+books:
+- title: Ragnarok
+  year: 2010
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/1439133840.01.L.jpg
+cover_curation:
+  status: complete
+  source: amazon.com cover (OL has only a title-page scan for this ISBN)
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/1439133840.01.L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-09'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids )
+placement_history:
+- date: '2026-12-09'
+  to: patrol-spaceship
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
