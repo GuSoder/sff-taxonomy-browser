@@ -13,11 +13,11 @@ classification_sources:
 books:
 - title: Alphabet of Thorn
   year: 2004
-  cover_url: https://covers.openlibrary.org/b/id/284136-L.jpg
+  cover_url: https://images-na.ssl-images-amazon.com/images/P/0441011306.01.LZZZZZZZ.jpg
 cover_curation:
   status: complete
   source: openlibrary.org covers
-  selected_url: https://covers.openlibrary.org/b/id/284136-L.jpg
+  selected_url: https://images-na.ssl-images-amazon.com/images/P/0441011306.01.LZZZZZZZ.jpg
   shows_english_title: true
   visually_reviewed_on: '2026-12-09'
   review_method: one-pass exact-title review
