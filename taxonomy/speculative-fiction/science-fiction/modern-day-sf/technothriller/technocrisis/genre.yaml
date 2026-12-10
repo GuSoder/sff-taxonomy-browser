@@ -1,22 +1,23 @@
 id: technocrisis
 label: Technocrisis
 parent: technothriller
-children: []
-works:
-- the-andromeda-strain
-- the-return
-- pacific-storm
-- skyfall
-- rescue-mode
-- space-station-down
-- able-one
-- invasive
-- crawlers
+children:
+- space-program-thrillers
+- lab-breach-thrillers
+- system-sabotage-thrillers
+works: []
 image: 530-technocrisis.webp
-definition: 'Technothriller in which a high-tech system is under strain in a fast-moving crisis: a containment breach,
-  a shuttle disaster or a storm over an AI-run city, whatever the cause. Split 2026-10-06 from Technothriller at
-  ten fictions (curator "Approved" (phonemsg-01M48HCXES0WY2S9TMJYHC6PKV, 2026-10-06 2:00 PM; names workshopped in
-  his messages 1:36-2:00 PM, parent word dropped by his own ruling)).'
-status: accepted
-ruling: curator "Approved" (phonemsg-01M48HCXES0WY2S9TMJYHC6PKV, 2026-10-06 2:00 PM; names workshopped in his messages
-  1:36-2:00 PM, parent word dropped by his own ruling)
+definition: 'Technothriller in which a high-tech system is under strain in a fast-moving crisis: a containment breach, a shuttle
+  disaster or a storm over an AI-run city, whatever the cause. Split 2026-10-06 from Technothriller at ten fictions (curator
+  "Approved" (phonemsg-01M48HCXES0WY2S9TMJYHC6PKV, 2026-10-06 2:00 PM; names workshopped in his messages 1:36-2:00 PM, parent
+  word dropped by his own ruling)). Split at ten works into Space program thrillers (a mission or craft fails and crews race
+  the clock), Lab breach thrillers (a lifeform or machine under study gets loose) and System sabotage thrillers (a protective
+  system is hacked or sabotaged from inside).'
+status: umbrella
+ruling: curator "Approved" (phonemsg-01M48HCXES0WY2S9TMJYHC6PKV, 2026-10-06 2:00 PM; names workshopped in his messages 1:36-2:00
+  PM, parent word dropped by his own ruling)
+history:
+- date: '2026-12-10'
+  change: Split at ten works into Space program thrillers (4), Lab breach thrillers (4) and System sabotage thrillers (2),
+    owner approval phonemsg-01M9FSRC252HD4AZDHMXM77J58 of the served Technocrisis split block (Space program thrillers / Lab
+    breach thrillers / System sabotage thrillers); triggered by The Secret of Life arriving as the tenth card.

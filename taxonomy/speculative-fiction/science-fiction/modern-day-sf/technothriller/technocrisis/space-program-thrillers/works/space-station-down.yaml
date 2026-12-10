@@ -4,7 +4,7 @@ authors:
 - Ben Bova
 - Doug Beason
 first_published: 2020
-canonical_genre: technocrisis
+canonical_genre: space-program-thrillers
 placement_status: accepted
 placement_rationale: 'Root-down walk: near-future ISS, so Modern-day; Technothriller; Technocrisis. Sources: Tor Publishing
   Group page and Publishers Weekly review (Space Station Down, Bova and Doug Beason, Tor 2020): a space tourist and an extremist
@@ -28,3 +28,9 @@ placement_history:
 - date: '2026-10-04'
   to: technocrisis
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-10'
+  from: technocrisis
+  to: space-program-thrillers
+  reason: 'Technocrisis split at ten works on the owner''s approval phonemsg-01M9FSRC252HD4AZDHMXM77J58 of the served Technocrisis
+    split block (Space program thrillers / Lab breach thrillers / System sabotage thrillers); axis: what fails - the mission,
+    the containment, or the shield.'

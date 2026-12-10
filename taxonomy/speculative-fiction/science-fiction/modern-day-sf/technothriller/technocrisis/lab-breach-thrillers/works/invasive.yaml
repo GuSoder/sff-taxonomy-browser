@@ -3,7 +3,7 @@ title: Invasive
 authors:
 - Chuck Wendig
 first_published: 2016
-canonical_genre: technocrisis
+canonical_genre: lab-breach-thrillers
 placement_status: accepted
 placement_rationale: 'Root-down: Speculative fiction > Science fiction > Modern-day SF > Technothriller > Technocrisis. FBI
   futurist Hannah Stander consults on a lab breach: bioengineered ants weaponized against humanity, a fast-moving containment
@@ -24,3 +24,9 @@ placement_history:
   to: technocrisis
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M54NW04SEYDB64EDSQHK8438).
     Queue id MC01843.'
+- date: '2026-12-10'
+  from: technocrisis
+  to: lab-breach-thrillers
+  reason: 'Technocrisis split at ten works on the owner''s approval phonemsg-01M9FSRC252HD4AZDHMXM77J58 of the served Technocrisis
+    split block (Space program thrillers / Lab breach thrillers / System sabotage thrillers); axis: what fails - the mission,
+    the containment, or the shield.'
