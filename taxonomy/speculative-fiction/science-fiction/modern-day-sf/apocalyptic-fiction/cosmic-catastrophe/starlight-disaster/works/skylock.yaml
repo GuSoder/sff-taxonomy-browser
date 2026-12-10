@@ -1,0 +1,29 @@
+id: skylock
+title: Skylock
+authors:
+- Paul Kozerski
+first_published: 2002
+canonical_genre: starlight-disaster
+placement_status: accepted
+placement_rationale: 'Cosmic catastrophe: the Sun and the Earth undergo convulsions that bring crop failure and global famine,
+  and a courier for the shattered US government races across a starving, lawless America to save the secret project that might
+  restore the country. The star''s turn against the Earth initiates the collapse, the defining test of starlight-disaster.'
+classification_sources:
+- publisher blurb (Baen)
+- Kliatt review
+books:
+- title: Skylock
+  year: 2002
+  cover_url: https://covers.openlibrary.org/b/id/476831-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary cover image
+  selected_url: https://covers.openlibrary.org/b/id/476831-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07645)
+placement_history:
+- date: '2026-12-10'
+  to: starlight-disaster
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

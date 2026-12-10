@@ -1,0 +1,33 @@
+id: the-shadow-police
+title: The Shadow Police
+authors:
+- Paul Cornell
+first_published: 2013
+canonical_genre: fantasy-detective-team
+placement_status: accepted
+placement_rationale: 'Urban fantasy of shared detecting: four London police officers - Quill, Costain, Sefton and Ross - are
+  granted the Sight after a botched operation and co-investigate the capital''s supernatural underworld as a team, from the
+  gangster who cannot be remembered in London Falling to the ghost of Jack the Ripper in The Severed Streets. Three or more
+  co-investigating detectives sharing the detecting, the defining test of fantasy-detective-team.'
+classification_sources:
+- publisher blurbs (Tor)
+- 'series listing (Shadow Police #1-2)'
+books:
+- title: London Falling
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/8452526-L.jpg
+- title: The Severed Streets
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/8452527-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary cover images
+  selected_url: https://covers.openlibrary.org/b/id/8452526-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07639, MC07641)
+placement_history:
+- date: '2026-12-10'
+  to: fantasy-detective-team
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

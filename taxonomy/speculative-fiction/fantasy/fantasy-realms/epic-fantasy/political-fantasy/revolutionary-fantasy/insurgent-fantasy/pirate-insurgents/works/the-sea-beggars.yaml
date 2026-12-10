@@ -1,0 +1,32 @@
+id: the-sea-beggars
+title: The Sea Beggars
+authors:
+- Paul Kearney
+first_published: 2005
+canonical_genre: pirate-insurgents
+placement_status: accepted
+placement_rationale: 'Insurgent fantasy at the empire''s edge: Rol Cortishane, a fugitive with a dangerous gift and the sword
+  Fleam, is driven to the lawless seas and into the company of the Sea Beggars, fighting an evil empire from beyond its borders
+  across an ocean world. Pirates and outcasts subverting an empire from its edge, the defining test of pirate-insurgents.'
+classification_sources:
+- Kirkus review (This Forsaken Earth)
+- 'series listing (The Sea Beggars #1-2)'
+books:
+- title: The Mark of Ran
+  year: 2005
+  cover_url: https://covers.openlibrary.org/b/id/370137-L.jpg
+- title: This Forsaken Earth
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/10185111-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary cover images
+  selected_url: https://covers.openlibrary.org/b/id/370137-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07643, MC07644)
+placement_history:
+- date: '2026-12-10'
+  to: pirate-insurgents
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
