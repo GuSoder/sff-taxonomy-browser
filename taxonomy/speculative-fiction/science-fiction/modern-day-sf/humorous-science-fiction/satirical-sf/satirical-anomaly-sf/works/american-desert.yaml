@@ -1,0 +1,31 @@
+id: american-desert
+title: American Desert
+authors:
+- Percival Everett
+first_published: 2004
+canonical_genre: satirical-anomaly-sf
+placement_status: accepted
+placement_rationale: 'speculative-fiction/science-fiction/modern-day-sf/humorous-science-fiction/satirical-sf/satirical-anomaly-sf.
+  The engine is one impossible event whose cause is never given: professor Theodore Street is decapitated in a car crash and
+  sits up in his own coffin, and the novel mocks how the press, religion, cults, the military and science react (Hachette;
+  New Yorker 2004-06-14). Not satirical-alien-sf (no alien engine; the UFO cult is a target, not the driver) and not satirical-tech-sf
+  (no technology causes it). Wobble: a cult anoints him devil, but that is reaction, not engine.'
+classification_sources:
+- https://www.hachette.co.uk/titles/percival-everett/american-desert/9780786869176/
+- https://www.newyorker.com/magazine/2004/06/14/american-desert
+books:
+- title: American Desert
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/545893-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary
+  selected_url: https://covers.openlibrary.org/b/id/545893-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07681)
+placement_history:
+- date: '2026-12-10'
+  to: satirical-anomaly-sf
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

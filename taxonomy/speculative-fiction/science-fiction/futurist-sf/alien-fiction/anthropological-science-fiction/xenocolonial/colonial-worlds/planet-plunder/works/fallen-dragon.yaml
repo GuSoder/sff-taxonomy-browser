@@ -1,0 +1,30 @@
+id: fallen-dragon
+title: Fallen Dragon
+authors:
+- Peter F. Hamilton
+first_published: 2001
+canonical_genre: planet-plunder
+placement_status: accepted
+placement_rationale: 'speculative-fiction/science-fiction/futurist-sf/alien-fiction/anthropological-science-fiction/xenocolonial/colonial-worlds/planet-plunder. The
+  Zantiu-Braun company’s “asset realization” raids strip its own colony worlds, and on Thallspring the colonists resist while
+  a buried alien enigma turns the plunder into first contact. Wobble: powered-armour soldier protagonist (space-combat flavour),
+  but the engine is the corporation coming to strip the world, not the fighting itself. Not super-space-soldier (the war does
+  not remake him into a new kind of soldier).'
+classification_sources:
+- https://www.panmacmillan.com/authors/peter-f-hamilton/fallen-dragon/9781529059236
+books:
+- title: Fallen Dragon
+  year: 2001
+  cover_url: https://ik.imagekit.io/panmac/tr:f-jpg,w-500/edition/9781529059236.jpg
+cover_curation:
+  status: complete
+  source: panmacmillan
+  selected_url: https://ik.imagekit.io/panmac/tr:f-jpg,w-500/edition/9781529059236.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07694)
+placement_history:
+- date: '2026-12-10'
+  to: planet-plunder
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

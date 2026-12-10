@@ -1,0 +1,43 @@
+id: the-void-series
+title: The Void series
+authors:
+- Peter F. Hamilton
+first_published: 2008
+canonical_genre: theological-space-opera
+placement_status: accepted
+placement_rationale: 'speculative-fiction/science-fiction/futurist-sf/spacefaring-fiction/space-opera/new-space-opera/theological-space-opera.
+  The engine is the search for transcendence: the Living Dream religion’s pilgrimage into the Void, which Inigo’s dreams preach
+  as a sacred order and post-physical fulfillment, against those who would stop or weaponize it; the Fallers duology continues
+  the same Void story from inside on Bienvenido. One card per rule 11j: the Void trilogy and Chronicle of the Fallers are
+  one storyline in one universe. Wobble: Commonwealth-universe kin to the Commonwealth Saga card, but a separate series with
+  a sacred-quest engine, not the war arc of starbridge.'
+classification_sources:
+- https://www.panmacmillan.com/authors/peter-f-hamilton/the-dreaming-void/9781509868636
+books:
+- title: The Dreaming Void
+  year: 2008
+  cover_url: https://ik.imagekit.io/panmac/tr:f-jpg,w-500/edition/9781509868636.jpg
+- title: The Temporal Void
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/6275892-L.jpg
+- title: The Evolutionary Void
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/8779825-L.jpg
+- title: The Abyss Beyond Dreams
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/8109214-L.jpg
+- title: A Night Without Stars
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/8428686-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary+panmacmillan
+  selected_url: https://ik.imagekit.io/panmac/tr:f-jpg,w-500/edition/9781509868636.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07692, MC07704, MC07706, MC07707, MC07710)
+placement_history:
+- date: '2026-12-10'
+  to: theological-space-opera
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

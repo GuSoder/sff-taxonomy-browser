@@ -1,0 +1,31 @@
+id: forever
+title: Forever
+authors:
+- Pete Hamill
+first_published: 2003
+canonical_genre: undying
+placement_status: accepted
+placement_rationale: 'speculative-fiction/fantasy/real-earth-fantasy/contemporary-fantasy/supernatural-fantasy/supernatural-dead/undying.
+  Cormac O’Connor is granted eternal life in 1741 by an African shaman’s magic on the condition he never leave Manhattan,
+  and the novel tours NYC history through his undying eyes (New Yorker 2003-02-17; EW). Magic, so fantasy. Wobble: undying
+  is “gained outside a bargain”; Cormac’s gift carries a condition, but it is a unilateral grant with a geas, not a struck
+  deal, so it sits with imposed eternal life. Not afterreal-worlds (he never dies); not ghost-stories.'
+classification_sources:
+- https://www.newyorker.com/magazine/2003/02/17/forever-2
+- https://ew.com/article/2003/01/10/forever-2/
+books:
+- title: Forever
+  year: 2003
+  cover_url: https://covers.openlibrary.org/b/id/541044-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary
+  selected_url: https://covers.openlibrary.org/b/id/541044-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07683)
+placement_history:
+- date: '2026-12-10'
+  to: undying
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

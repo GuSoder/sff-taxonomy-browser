@@ -1,0 +1,37 @@
+id: the-salvation-sequence
+title: The Salvation Sequence
+authors:
+- Peter F. Hamilton
+first_published: 2018
+canonical_genre: warzone-earth
+placement_status: accepted
+placement_rationale: 'speculative-fiction/science-fiction/modern-day-sf/alien-invasion-fiction/alien-conquest-fiction/warzone-earth.
+  The Olyix come openly: after a covert arrival their fleets and agents move to harvest humanity, and the trilogy’s arc is
+  humanity’s war for Earth and beyond, fought by human arms and their allies to the end of time. One card per rule 11j (Salvation,
+  Salvation Lost, The Saints of Salvation). Wobble: book one opens covert (alien infiltration), but the invasion takes the
+  world in the open and the war itself is the engine. Not hidden-alien-fiction (they do not stay hidden) and not fallen-earth
+  (the war is still contested).'
+classification_sources:
+- https://www.panmacmillan.com/series/the-salvation-sequence/panmac29955
+books:
+- title: Salvation
+  year: 2018
+  cover_url: https://covers.openlibrary.org/b/id/9159027-L.jpg
+- title: Salvation Lost
+  year: 2019
+  cover_url: https://covers.openlibrary.org/b/id/9120190-L.jpg
+- title: The Saints of Salvation
+  year: 2020
+  cover_url: https://covers.openlibrary.org/b/id/10305043-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary
+  selected_url: https://covers.openlibrary.org/b/id/9159027-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07702, MC07703, MC07709)
+placement_history:
+- date: '2026-12-10'
+  to: warzone-earth
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

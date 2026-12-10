@@ -1,0 +1,29 @@
+id: great-north-road
+title: Great North Road
+authors:
+- Peter F. Hamilton
+first_published: 2013
+canonical_genre: space-cop
+placement_status: accepted
+placement_rationale: 'speculative-fiction/science-fiction/futurist-sf/spacefaring-fiction/space-colonies/space-mystery/space-cop.
+  Newcastle detective Sidney Hurst officially works the North clone’s murder, and the case leads through the St Libra gateway
+  into a hunt for the alien Zanth. The badge drives the story. Wobble: the second half is an expedition across St Libra, but
+  it is the case’s pursuit, mounted by the investigators. Not space-pi (police, not a private operator).'
+classification_sources:
+- https://www.panmacmillan.com/authors/peter-f-hamilton/great-north-road/9781509868758
+books:
+- title: Great North Road
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/7260146-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary
+  selected_url: https://covers.openlibrary.org/b/id/7260146-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07695)
+placement_history:
+- date: '2026-12-10'
+  to: space-cop
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
