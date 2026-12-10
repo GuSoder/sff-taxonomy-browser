@@ -1,0 +1,38 @@
+id: egil-and-nix
+title: The Egil & Nix series
+authors:
+- Paul S. Kemp
+first_published: 2013
+canonical_genre: pulp-sword-and-sorcery
+placement_status: accepted
+placement_rationale: 'Root-down walk: magic and demons, so Fantasy > Fantasy realms > Sword and sorcery > Classic sword and
+  sorcery > Pulp sword and sorcery: Egil and Nix, a priest-hammer-wielding bruiser and a reformed thief, are a deliberate
+  modern revival of the Fafhrd-and-Mouser mold - tavern brawls, coerced jobs for sorcerers, demon-summoning, quips and clashing
+  steel (Library Journal, quoted on the A Discourse in Steel cover: ''Kemp delivers sword and sorcery at its rollicking best'').
+  Wobble: Caper fantasy (they take jobs), but the books are battle-forward adventure, not planned heists. Series card per
+  the shared-universe rule (11j): The Hammer and the Blade (Angry Robot 2013), A Discourse in Steel (2015), A Conversation
+  in Blood (2017).'
+classification_sources:
+- https://covers.openlibrary.org/b/id/8537288-L.jpg
+books:
+- title: The Hammer and the Blade
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/7602744-L.jpg
+- title: A Discourse in Steel
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/8537288-L.jpg
+- title: A Conversation in Blood
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/8451397-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/7602744-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07671, MC07672, MC07673)
+placement_history:
+- date: '2026-12-10'
+  to: pulp-sword-and-sorcery
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

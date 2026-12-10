@@ -1,0 +1,42 @@
+id: a-princess-of-roumania
+title: A Princess of Roumania series
+authors:
+- Paul Park
+first_published: 2005
+canonical_genre: transporting-tomes
+placement_status: accepted
+placement_rationale: 'Root-down walk: magic runs both worlds, so Fantasy; Real Earth fantasy > Portal fantasy > Transporting
+  tomes: the conjuress Aegypta Schenck''s magic book sends Miranda Popescu between our world and the alternate Roumania, and
+  the book - what it wrote, what it hid, who holds it - stays the series'' central object across all four novels (PW review
+  of A Princess of Roumania; Steven H. Silver''s Park bibliography: two worlds connected through Miranda). Wobble: Alternate
+  history fantasy (Roumania reads as an alternate Europe), but the mechanism that carries the crossing and the plot is the
+  book. Series card per the shared-universe rule (11j): A Princess of Roumania (2005), The Tourmaline (2006), The White Tyger
+  (2007), The Hidden World (2008).'
+classification_sources:
+- https://www.publishersweekly.com/9780765310965
+- http://www.stevenhsilver.com/park.html
+books:
+- title: A Princess of Roumania
+  year: 2005
+  cover_url: https://covers.openlibrary.org/b/id/8226868-L.jpg
+- title: The Tourmaline
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/524672-L.jpg
+- title: The White Tyger
+  year: 2007
+  cover_url: https://covers.openlibrary.org/b/id/524718-L.jpg
+- title: The Hidden World
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/2615765-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/8226868-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07665, MC07668, MC07669, MC07670)
+placement_history:
+- date: '2026-12-10'
+  to: transporting-tomes
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

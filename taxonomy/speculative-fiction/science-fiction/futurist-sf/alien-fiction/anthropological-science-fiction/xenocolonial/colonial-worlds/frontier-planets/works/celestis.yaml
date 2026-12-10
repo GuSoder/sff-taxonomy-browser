@@ -1,0 +1,31 @@
+id: celestis
+title: Celestis
+authors:
+- Paul Park
+first_published: 1995
+canonical_genre: frontier-planets
+placement_status: accepted
+placement_rationale: 'Root-down walk: human colonists on an alien world, so Science fiction > Futurist SF > Alien fiction
+  > Anthropological science fiction > Xenocolonial > Colonial worlds > Frontier planets: a human settlement on Celestis subjugates
+  the native population - many surgically and chemically altered to seem human - and the uneasy colonial order breaks into
+  rebellion as Earth''s support wanes (Nebula Awards page synopsis, SFWA). Not Planet plunder (the colonists rule and remake
+  people; they are not stripping the world of resources). Nebula Best Novel nominee 1995. Year 1995 (Tor).'
+classification_sources:
+- https://nebulas.sfwa.org/nominated-work/celestis/
+- https://www.kirkusreviews.com/book-reviews/paul-park/celestis/
+books:
+- title: Celestis
+  year: 1995
+  cover_url: https://covers.openlibrary.org/b/id/8742754-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library
+  selected_url: https://covers.openlibrary.org/b/id/8742754-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07666)
+placement_history:
+- date: '2026-12-10'
+  to: frontier-planets
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
