@@ -1,0 +1,31 @@
+id: fairyland
+title: Fairyland
+authors:
+- Paul McAuley
+first_published: 1995
+canonical_genre: genetic-caste-fiction
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Modern day SF > Bioengineering > Genetic engineering
+  > Genetic caste fiction. Near-future Europe recognizably continuous with the present (SF Encyclopedia on McAuley; Clarke
+  Award winner). The "dolls" are engineered artificial humanoids grown for labor and pleasure, and the engineered girl Alex
+  passes among humans; the divide between the engineered kind and the unmodified drives the book. Heredity becomes rank. Not
+  Cloning fiction: dolls are a designed kind, not copies of individuals.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/mcauley_paul_j
+- https://www.fantasticfiction.com/m/paul-j-mcauley/fairyland.htm
+books:
+- title: Fairyland
+  year: 1995
+  cover_url: https://covers.openlibrary.org/b/id/10392936-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary 10392936
+  selected_url: https://covers.openlibrary.org/b/id/10392936-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-06'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07652)
+placement_history:
+- date: '2026-12-06'
+  to: genetic-caste-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

@@ -1,0 +1,32 @@
+id: whole-wide-world
+title: Whole Wide World
+authors:
+- Paul McAuley
+first_published: 2001
+canonical_genre: surveil-thriller
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Modern day SF > Technothriller > Infowar > Surveil
+  thriller. Near-future London after the InfoWar, recognizably continuous with the present (SF Encyclopedia groups it with
+  McAuley''s near-future technothrillers, predicting worldwide low-grade intimidation and information control through constant
+  surveillance). A detective works a murder under a city where webcams watch every street and every feed can be mined: networked
+  observation, tracking and profiling are the power the plot fights over. Not Spytech: no covert service runs the story; not
+  Technocrisis: no single system breaks.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/mcauley_paul_j
+- https://www.kirkusreviews.com/book-reviews/paul-mcauley/the-secret-of-life/
+books:
+- title: Whole Wide World
+  year: 2001
+  cover_url: https://covers.openlibrary.org/b/isbn/9780002259033-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary ISBN 9780002259033
+  selected_url: https://covers.openlibrary.org/b/isbn/9780002259033-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-06'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07661)
+placement_history:
+- date: '2026-12-06'
+  to: surveil-thriller
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
