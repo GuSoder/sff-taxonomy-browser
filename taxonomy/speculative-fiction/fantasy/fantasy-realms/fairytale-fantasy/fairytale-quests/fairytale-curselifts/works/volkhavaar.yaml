@@ -3,7 +3,7 @@ title: Volkhavaar
 authors:
 - Tanith Lee
 first_published: 1977
-canonical_genre: godforsaken-realms
+canonical_genre: fairytale-curselifts
 placement_status: accepted
 placement_rationale: 'Tanith Lee''s Volkhavaar (DAW, 1977; Penguin Random House description): Shaina, kidnapped young and
   enslaved, is a sixteen-year-old bondservant in a farming village when the touring players of Kernik, the Clever Showman,
@@ -14,7 +14,16 @@ placement_rationale: 'Tanith Lee''s Volkhavaar (DAW, 1977; Penguin Random House 
   realms > Gothic realms > Dark realms > Godforsaken realms (the dread is a dark god and the sorcerer who serves it). Tried:
   Haunted realms (the dread is not the dead) and Hungry realms (nothing feeds). Wobble: it is a short adventure in a dark-fantasy
   register rather than a sustained Gothic realm; Fairytalesque quest fantasy (at nine) and Heroic fantasy (caster hero) are
-  the alternatives. Source: publisher description only.'
+  the alternatives. Source: publisher description only.
+
+
+  Moved 2026-12-10 from godforsaken-realms after a whole-fiction re-walk (main direction 2026-12-10 20:41; standing single-fiction
+  authority phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX). The wobble recorded at placement is confirmed: fairy-tale grammar governs
+  - an enchanted village that forgets, the witch Barbayat’s teaching, soul-journeys, love against the sorcerer’s illusions
+  - and dread serves the quest rather than governing it, failing the Gothic gate (dread governs more than adventure). This
+  leaf’s gate: the quest breaks an enchantment, a held spell, a demon-prince’s held reign - Shaina’s errand breaks Volkhavaar’s
+  held spell over Dasyel and would-be Arkev. Dasyel is enthralled, not missing, so curselift over fairytale-rescue. Root-down
+  path: speculative-fiction/fantasy/fantasy-realms/fairytale-fantasy/fairytale-quests/fairytale-curselifts.'
 books:
 - title: Volkhavaar
   year: 1977
@@ -30,3 +39,8 @@ placement_history:
 - date: '2026-10-04'
   to: godforsaken-realms
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-10'
+  from: godforsaken-realms
+  to: fairytale-curselifts
+  reason: 'Whole-fiction re-walk: fairy-tale grammar governs over Gothic dread; passes Fairytale curselifts (quest breaks
+    the held enchantment). Ordinary single-fiction move, main direction 2026-12-10 20:41.'
