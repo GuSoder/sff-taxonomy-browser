@@ -16,7 +16,7 @@ classification_sources:
 books:
 - title: Child of the River
   year: 1997
-  cover_url: https://covers.openlibrary.org/b/id/8299969-L.jpg
+  cover_url: https://covers.openlibrary.org/b/id/6473777-L.jpg
 - title: Ancients of Days
   year: 1998
   cover_url: https://covers.openlibrary.org/b/id/6635574-L.jpg
@@ -25,8 +25,8 @@ books:
   cover_url: https://covers.openlibrary.org/b/id/236381-L.jpg
 cover_curation:
   status: complete
-  source: OpenLibrary 8299969
-  selected_url: https://covers.openlibrary.org/b/id/8299969-L.jpg
+  source: OpenLibrary 6473777
+  selected_url: https://covers.openlibrary.org/b/id/6473777-L.jpg
   shows_english_title: true
   visually_reviewed_on: '2026-12-06'
   review_method: one-pass exact-title review
