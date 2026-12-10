@@ -1,0 +1,33 @@
+id: the-jackaroo-universe
+title: The Jackaroo Universe
+authors:
+- Paul McAuley
+first_published: 2015
+canonical_genre: alien-ruin-archaeology
+placement_status: accepted
+placement_rationale: 'Alien ruin archaeology: the alien Jackaroo have given humanity fifteen worlds, and every one is littered
+  with the ruins of the Jackaroo''s previous client races; in both novels people pick through those remains for miracles and
+  answers while the gift-givers'' true motives stay hidden. Digging the remains of vanished civilizations is the engine, the
+  defining test of alien-ruin-archaeology. Shared universe, one card (rule 11j).'
+classification_sources:
+- publisher blurb (Gollancz)
+- SFE entry (Jackaroo sequence)
+books:
+- title: Something Coming Through
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/10367813-L.jpg
+- title: Into Everywhere
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/id/10161401-L.jpg
+cover_curation:
+  status: complete
+  source: OpenLibrary cover images
+  selected_url: https://covers.openlibrary.org/b/id/10367813-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07657, MC07655)
+placement_history:
+- date: '2026-12-10'
+  to: alien-ruin-archaeology
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

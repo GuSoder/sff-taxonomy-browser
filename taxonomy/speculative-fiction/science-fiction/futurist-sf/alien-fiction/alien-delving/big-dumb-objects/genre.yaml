@@ -1,15 +1,19 @@
 id: big-dumb-objects
-label: Big dumb objects
+label: Alien megastructures
 parent: alien-delving
 children:
 - big-dumb-worlds
-- big-dumb-relics
+- alien-ruin-archaeology
+- alien-relic-contact
 image: 404-big-dumb-objects.webp
-definition: 'Alien delving into vast mysterious artifacts: immense artificial worlds, ruins and machines
-  entered for knowledge - the established SFE ''big dumb object'', exactly this shape. Split 2026-09-28 from Alien delving
-  by what they go into (curator ruling). Umbrella since 2026-10-05: split-with-umbrella by what the object is to the people
-  who go in - Big dumb worlds, Big dumb relics (curator "Ok, approved" (phonemsg-01M46K9QKMFS5P99YSW8ZQFTSF, 2026-10-05 7:55
-  PM)).'
+definition: 'Alien delving into what aliens built at vast scale: immense made worlds
+  to enter or live in, ruins of vanished civilizations to dig through, and relics
+  that still act back - by what the reader gets. Renamed 2026-12-10 from Big dumb
+  objects (the SFE ''big dumb object'' term, established 2026-09-28) by curator ruling:
+  nothing dumb if the thing awakens; megastructure is the living established term.
+  Big dumb relics dissolved the same day into Alien ruin archaeology and Alien relic
+  contact.'
 status: accepted
 works: []
-ruling: curator "Ok, approved" (phonemsg-01M46K9QKMFS5P99YSW8ZQFTSF, 2026-10-05 7:55 PM)
+ruling: Curator Approved 2026-12-10 (phonemsg-01M9FPJ36QR94NQTFHGF09MPKV) of the served
+  restructure block (phonemsg-01M9FP99G3EYN5SFS114WT2VEY).
