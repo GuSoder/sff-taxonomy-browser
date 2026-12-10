@@ -1,0 +1,47 @@
+id: mageworlds
+title: Mageworlds
+authors:
+- Debra Doyle
+- James D. Macdonald
+first_published: 1992
+canonical_genre: space-fantasy-realms
+placement_status: accepted
+placement_rationale: 'speculative-fiction/fantasy/fantasy-realms/sword-and-sorcery/technofantasy/space-fantasy-realms. Moved
+  out of SF (starbridge) 2026-12-10 under the standing magic rule: the mages work eiran, "cords of life-force and luck" raised
+  by ritual, stave-combat, pain and death, in Mage-Circles, with Voidwalkers and foreseen Fated patterns (Kirkus on A Working
+  of Stars: "mixes space opera with magic"). No psi or parapsychology framing; eiran fails the curator Vril test (rule 20),
+  so magic, and rule 41 bars modern magic from SF. Origin fence: Star Wars-register secondary galaxy, nonhuman aliens (Selvaurs),
+  no Earth reference in any source (Kirkus; Reactor 2013 reread; SFE) - independent world, Fantasy realms gate passed. Technofantasy
+  children checked first: not steam, not diesel, not Magitech (magic does not power the starships), so the Space fantasy seed
+  was proposed and approved. Card keeps all seven novels (rule 11j as before).'
+books:
+- title: The Price of the Stars
+  year: 1992
+- title: Starpilot's Grave
+  year: 1993
+- title: By Honor Betray'd
+  year: 1994
+- title: The Gathering Flame
+  year: 1995
+- title: The Long Hunt
+  year: 1996
+- title: The Stars Asunder
+  year: 1999
+- title: A Working of Stars
+  year: 2002
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/603285-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC02532, MC02529, MC02527, MC02531, MC02534, MC02533, MC02526)
+placement_history:
+- date: '2026-10-04'
+  to: starbridge
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-10'
+  to: space-fantasy
+  reason: 'Standing magic rule (rules 10, 20, 41): eiran is real ritual magic. Owner approved phonemsg-01M9FXPJV43KMCHSAWRWCZDHHB
+    ("Approved", 2026-12-10 1:08 PM) of the served seed block phonemsg-01M9FVGG1542Q8WJC4H7Y17657: seed Space fantasy under
+    Technofantasy, first work Mageworlds.'
