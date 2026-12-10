@@ -1,0 +1,42 @@
+id: the-nights-dawn-trilogy
+title: The Night's Dawn trilogy
+authors:
+- Peter F. Hamilton
+first_published: 1996
+canonical_genre: theological-space-opera
+placement_status: accepted
+placement_rationale: 'speculative-fiction/science-fiction/futurist-sf/spacefaring-fiction/space-opera/new-space-opera/theological-space-opera.
+  The engine is the sacred: the dead return from the beyond and possess the living, and the Confederation’s crisis turns on
+  souls, the afterlife and what the beyond is; the arc resolves on Joshua Calvert’s pilgrimage to the Sleeping God, a cosmological
+  artifact (a naked singularity fed on vacuum energy) that grants the answer, not on fleet victory. One card per rule 11j
+  (Reality Dysfunction, Neutronium Alchemist, Naked God; only the first was in the queue, corpus completed). Wobble: the Confederation
+  Navy fights the possessed across fleets and besieged worlds, but the navy is one thread among many and the war is decided
+  by the artifact, not from the flag bridge - not starbridge. Shelves beside the author’s own Void series (same sacred-engine
+  shape). Not space-adventure (the quest serves the metaphysical crisis) and not political-space-opera (politics is backdrop).'
+classification_sources:
+- https://www.panmacmillan.com/authors/peter-f-hamilton/the-reality-dysfunction/9781509868605
+- https://www.panmacmillan.com/series/the-nights-dawn-trilogy/panmac27455
+- https://en.wikipedia.org/wiki/The_Naked_God
+- https://www.sf-encyclopedia.com/entry/hamilton_peter_f
+books:
+- title: The Reality Dysfunction
+  year: 1996
+  cover_url: https://ik.imagekit.io/panmac/tr:f-jpg,w-500/edition/9781509868605.jpg
+- title: The Neutronium Alchemist
+  year: 1997
+  cover_url: https://ik.imagekit.io/panmac/tr:f-jpg,w-500/edition/9781509868612.jpg
+- title: The Naked God
+  year: 1999
+  cover_url: https://ik.imagekit.io/panmac/tr:f-jpg,w-500/edition/9781509868629.jpg
+cover_curation:
+  status: complete
+  source: panmacmillan
+  selected_url: https://ik.imagekit.io/panmac/tr:f-jpg,w-500/edition/9781509868605.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07708)
+placement_history:
+- date: '2026-12-10'
+  to: theological-space-opera
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

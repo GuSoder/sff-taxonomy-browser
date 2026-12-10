@@ -1,0 +1,37 @@
+id: the-commonwealth-saga
+title: The Commonwealth Saga
+authors:
+- Peter F. Hamilton
+first_published: 2005
+canonical_genre: starbridge
+placement_status: accepted
+placement_rationale: 'speculative-fiction/science-fiction/futurist-sf/spacefaring-fiction/military-science-fiction/space-navy/space-armada/starbridge.
+  The Primes war is the arc: opened from a Dyson-sealed system, the genocidal Prime invasion is fought by the Commonwealth’s
+  fleets through wormhole theatres, directed by Admiral Kime from the flagship, while the Starflyer manhunt runs beneath.
+  One card per rule 11j with the shared-universe fold: Misspent Youth is the author’s own Commonwealth-universe prequel. Wobble:
+  Misspent Youth is a near-future rejuve drama with no war; it rides as the universe’s prequel, and the card’s engine is the
+  war duology. Not space-command (fought from the flagship and the field, not only the top).'
+classification_sources:
+- https://www.panmacmillan.com/authors/peter-f-hamilton/pandoras-star/9781509868575
+books:
+- title: Misspent Youth
+  year: 2002
+  cover_url: https://covers.openlibrary.org/b/id/9136450-L.jpg
+- title: Pandora's Star
+  year: 2005
+  cover_url: https://covers.openlibrary.org/b/id/7912438-L.jpg
+- title: Judas Unchained
+  year: 2007
+  cover_url: https://covers.openlibrary.org/b/id/211015-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary
+  selected_url: https://covers.openlibrary.org/b/id/9136450-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07697, MC07700, MC07701)
+placement_history:
+- date: '2026-12-10'
+  to: starbridge
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
