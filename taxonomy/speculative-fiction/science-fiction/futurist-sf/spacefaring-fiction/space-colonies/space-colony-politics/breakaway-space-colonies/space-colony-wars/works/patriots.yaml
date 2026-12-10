@@ -3,7 +3,7 @@ title: Patriots
 authors:
 - David Drake
 first_published: 1996
-canonical_genre: breakaway-space-colonies
+canonical_genre: space-colony-wars
 placement_status: accepted
 placement_rationale: 'Fictiondb (fictiondb.com/book/patriots~david-drake~107176.htm) blurb: the corrupt government of Earth
   sends an army to the frontier planet Greenwood to remove the settlers, who join together to save their homes. The contest
@@ -24,3 +24,7 @@ placement_history:
 - date: '2026-10-04'
   to: breakaway-space-colonies
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-10'
+  from: breakaway-space-colonies
+  to: space-colony-wars
+  reason: Split of Breakaway space colonies at ten works by whether the break comes to open war (curator Approved phonemsg-01M9FRV9MW4KCD3YBVANGE9301).

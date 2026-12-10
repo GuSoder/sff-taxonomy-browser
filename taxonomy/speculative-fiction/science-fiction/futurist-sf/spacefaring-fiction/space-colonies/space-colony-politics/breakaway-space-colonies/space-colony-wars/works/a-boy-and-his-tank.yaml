@@ -3,7 +3,7 @@ title: A Boy and His Tank
 authors:
 - Leo Frankowski
 first_published: 1999
-canonical_genre: breakaway-space-colonies
+canonical_genre: space-colony-wars
 placement_status: accepted
 placement_rationale: 'Leo Frankowski''s New Kashubia series (A Boy and His Tank 1999, The War With Earth 2003, Kren of the
   Mitchegai 2004, the last two with Dave Grossman; Baen, PW, reviews): colonists on the world New Kashubia pay off the colony''s
@@ -32,3 +32,7 @@ placement_history:
 - date: '2026-10-04'
   to: breakaway-space-colonies
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-10'
+  from: breakaway-space-colonies
+  to: space-colony-wars
+  reason: Split of Breakaway space colonies at ten works by whether the break comes to open war (curator Approved phonemsg-01M9FRV9MW4KCD3YBVANGE9301).

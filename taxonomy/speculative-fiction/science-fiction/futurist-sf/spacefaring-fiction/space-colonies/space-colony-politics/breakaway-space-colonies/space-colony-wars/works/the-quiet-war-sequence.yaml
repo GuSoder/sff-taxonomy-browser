@@ -1,0 +1,40 @@
+id: the-quiet-war-sequence
+title: The Quiet War sequence
+authors:
+- Paul McAuley
+first_published: 2008
+canonical_genre: space-colony-wars
+placement_status: accepted
+placement_rationale: 'Root-down: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space colonies
+  > Space colony politics > Breakaway space colonies > Space colony wars. One shared universe, four novels (SF Encyclopedia
+  on McAuley). The 23rd-century solar system: Earth''s post-eco-collapse powers against the gene-tweaked Outers of the outer
+  system, and the quiet war between them names the sequence - the break comes to open fighting. Books three and four are far-future
+  aftermaths (Fomalhaut, then the transformed solar system), but the Earth-Outers war defines the universe. Not Space colony
+  intrigue: the defining contest is fought hot.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/mcauley_paul_j
+books:
+- title: The Quiet War
+  year: 2008
+  cover_url: https://store.gollancz.co.uk/cdn/shop/products/9780575083554-original.jpg
+- title: Gardens of the Sun
+  year: 2009
+  cover_url: https://store.gollancz.co.uk/cdn/shop/products/9780575084483-original.jpg
+- title: In the Mouth of the Whale
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/7507876-L.jpg
+- title: Evening's Empires
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/10208220-L.jpg
+cover_curation:
+  status: complete
+  source: Gollancz store + OpenLibrary 7507876/10208220
+  selected_url: https://store.gollancz.co.uk/cdn/shop/products/9780575083554-original.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-06'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07651, MC07653, MC07654, MC07659)
+placement_history:
+- date: '2026-12-06'
+  to: space-colony-wars
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

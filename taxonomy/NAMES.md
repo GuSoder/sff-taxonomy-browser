@@ -650,3 +650,6 @@ Owner Approved phonemsg-01M9FPJ36QR94NQTFHGF09MPKV of the served block phonemsg-
 
 ## Climate endurance seed, 10 December 2026
 Owner approved the seed ("Ok, approved" phonemsg-01M9FR7BNJQB5QVY578Y2NT1GQ, after an initial "Approved" phonemsg-01M9FQWT1KWY6RJEV9ERZZRP3J, a "Wait" pause and his questions on sibling count and society/ecology change) of the served block phonemsg-01M9FQVC5B1XGWB3YM2KDGJJH6. New leaf under Future of Earth fiction for Loss Protocol (MC07656); curator-chosen descriptive name, no established term. Portrait 1077.
+
+## Breakaway space colonies split, 10 December 2026
+Owner Approved phonemsg-01M9FRV9MW4KCD3YBVANGE9301 of the served block phonemsg-01M9FRTSB2378C9PPXQ2VATDB9, after his naming correction (phonemsg-01M9FRRVDE29NFD61WE69YNMGR: keep the space context, three words, short words). Split at ten works (the Quiet War fold) into Space colony wars (5: A Boy and His Tank, Patriots, Operation Bounce House, The Citizen, The Quiet War sequence) and Space colony intrigue (5: Moving Mars, Nemesis, Red Moon, The Dragon's Eye, Vagabonds), axis does the break come to open war. "Space cold wars" was dropped for "Space colony intrigue" because secret secession (Nemesis) and post-war internal change (Vagabonds) are no standoff. Portraits 1078-1079.

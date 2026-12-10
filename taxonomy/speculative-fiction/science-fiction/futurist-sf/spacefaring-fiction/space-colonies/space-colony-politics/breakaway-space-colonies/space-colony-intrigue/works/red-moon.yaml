@@ -3,7 +3,7 @@ title: Red Moon
 authors:
 - Kim Stanley Robinson
 first_published: 2018
-canonical_genre: breakaway-space-colonies
+canonical_genre: space-colony-intrigue
 placement_status: accepted
 placement_rationale: 'Root-down traversal: Speculative fiction -> Science fiction -> Futurist -> Spacefaring fiction because
   the story is set in a permanent, working lunar settlement. SFE and Hachette center a colonized Moon under Chinese influence;
@@ -34,3 +34,7 @@ placement_history:
   to: breakaway-space-colonies
   reason: 'Split of Colony politics at ten (phonemsg-01M4G1TCPKRNMNBYRHD1Z3Y10Q). A Moon settlement is the arena for a Chinese-American
     contest, murder and a revolution. Wobble: the inside revolution also reads as colony infighting.'
+- date: '2026-12-10'
+  from: breakaway-space-colonies
+  to: space-colony-intrigue
+  reason: Split of Breakaway space colonies at ten works by whether the break comes to open war (curator Approved phonemsg-01M9FRV9MW4KCD3YBVANGE9301).
