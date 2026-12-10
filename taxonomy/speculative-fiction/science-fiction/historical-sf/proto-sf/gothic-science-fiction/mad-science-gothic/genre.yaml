@@ -4,7 +4,8 @@ parent: gothic-science-fiction
 status: leaf
 label_status: attested-compound
 label_note: Combines the established mad scientist motif with Gothic science fiction.
-definition: Gothic science fiction in which forbidden experiment, Promethean creation, bodily transformation or manufactured doubles unleash terror.
+definition: Gothic science fiction in which forbidden experiment, Promethean creation, bodily transformation or manufactured
+  doubles unleash terror.
 portrait: 238-mad-science-gothic.webp
 label: Mad-science Gothic
 children: []
@@ -15,6 +16,7 @@ works:
 - the-invisible-man
 - the-daughter-of-doctor-moreau
 - the-food-of-the-gods
+- the-island-of-dr-moreau
 history:
 - date: '2026-09-23'
   change: Mem moved to Period SF > Deco SF.

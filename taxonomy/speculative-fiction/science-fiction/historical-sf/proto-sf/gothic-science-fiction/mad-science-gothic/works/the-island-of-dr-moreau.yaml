@@ -1,0 +1,33 @@
+id: the-island-of-dr-moreau
+title: The Island of Dr. Moreau
+authors:
+- H. G. Wells
+first_published: 1896
+canonical_genre: mad-science-gothic
+placement_status: accepted
+placement_rationale: 'Moved 2026-12-10 from scientific-adventure after a gate re-walk (main direction 2026-12-10 20:10, following
+  the held Scientific adventure split block). Root-down path: speculative-fiction/science-fiction/historical-sf/proto-sf/gothic-science-fiction/mad-science-gothic.
+  The old leaf’s gate is a technological marvel and the fantastic voyage it enables: Moreau fails both halves (the marvel
+  is biological vivisection; no technology enables any voyage - Prendick reaches the island by shipwreck). This leaf’s gate
+  is forbidden experiment, Promethean creation, bodily transformation or manufactured doubles unleashing terror: Moreau passes
+  it - Moreau’s surgical Beast Folk, the terror register, Wells’s 1896 period setting. Shelfmates include its own retelling
+  The Daughter of Doctor Moreau plus The Invisible Man, The Food of the Gods, Frankenstein and Jekyll & Hyde; reader seat
+  is horror at the experiments, not voyage-adventure. Placement had been legacy mirror data (2026-09-23 sync, no reclassification)
+  with an empty rationale; this fills it. Rejected: staying in scientific-adventure (fails the gate); cosmic-gothic (no sublime
+  incomprehension - the horror is bodily and explained); lost-world children (the island holds no surviving prehistoric or
+  ancient civilization).'
+books:
+- title: The Island of Dr. Moreau
+  year: 1896
+  cover_url: https://covers.openlibrary.org/b/id/2750879-L.jpg
+cover_curation:
+  selected_url: https://covers.openlibrary.org/b/id/2750879-L.jpg
+  shows_english_title: true
+provenance: Generated 2026-09-23 by mirror sync from live index.html card data; no reclassification.
+placement_history:
+- date: '2026-12-10'
+  from: scientific-adventure
+  to: mad-science-gothic
+  reason: 'Gate re-walk: fails scientific-adventure (no technological marvel, no enabled voyage; empty legacy rationale);
+    passes mad-science-gothic (forbidden experiment, bodily transformation, terror). Ordinary single-fiction move, main direction
+    2026-12-10 20:10.'

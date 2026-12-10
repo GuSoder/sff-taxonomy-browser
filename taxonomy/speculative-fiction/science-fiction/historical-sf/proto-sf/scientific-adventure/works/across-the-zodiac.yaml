@@ -1,0 +1,32 @@
+id: across-the-zodiac
+title: Across the Zodiac
+authors:
+- Percy Greg
+first_published: 1880
+canonical_genre: scientific-adventure
+placement_status: accepted
+placement_rationale: 'speculative-fiction/science-fiction/historical-sf/proto-sf/scientific-adventure. 1880: a technological
+  marvel, the anti-gravitational force apergy, powers the spaceship Astronaut on a fantastic voyage to a detailed Mars (SFE
+  on Greg; Wikipedia; Gutenberg 10165); credited as the first SF novel set primarily on Mars and an origin of sword-and-planet.
+  Verne-consanguineous marvel-plus-voyage form is exactly this leaf. Not fantastic-voyage (that leaf is pre-novelistic; this
+  is an 1880 novel). Queue date 2013 is a reprint; first published 1880.'
+classification_sources:
+- https://en.wikipedia.org/wiki/Across_the_Zodiac
+- https://sf-encyclopedia.com/entry/greg_percy
+- https://www.gutenberg.org/ebooks/10165
+books:
+- title: Across the Zodiac
+  year: 1880
+  cover_url: https://covers.openlibrary.org/b/id/8536649-L.jpg
+cover_curation:
+  status: complete
+  source: openlibrary
+  selected_url: https://covers.openlibrary.org/b/id/8536649-L.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-10'
+  review_method: one-pass exact-title review
+intake: ten-k walk v5 (queue ids MC07682)
+placement_history:
+- date: '2026-12-10'
+  to: scientific-adventure
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
