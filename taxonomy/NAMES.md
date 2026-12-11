@@ -669,3 +669,6 @@ Speculative fiction > Fantasy > Fantasy realms > Gothic realms > Dark realms > D
 
 ## Totalitarian fantasy seed, 11 December 2026
 Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Totalitarian fantasy. Curator approved phonemsg-01M9J1NX9BK1G9M8SGWPX8NX21 ("Approved", 2026-12-11 8:56 AM, threaded reply to the served seed block phonemsg-01M9J1DJYFA54JEB0YX5MP84RV): seed Totalitarian fantasy under Political fantasy for The Wolfhound Century trilogy (MC07712-14). Established term, two words; clash check clean in the fantasy branch (Totalitarian dystopia exists on the SF side, a different branch for Earth futures). Portrait 1086.
+
+## Xenopolitics seed, 11 December 2026
+Gustav approved phonemsg-01M9JB82VWWTG9YFDV81252MM6 (11 December 2026, 11:44 CET), answering the served block phonemsg-01M9JB4QCF7K6G9FRRJCJB6M9S. Attested critical term for political questions of what different intelligent species owe one another within an existing shared order. No exact catalog node or novel/game title collision found; exact word is used in scholarship and as a nonfiction site title. The label does not imply a formal retail category.

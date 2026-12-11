@@ -222,3 +222,6 @@ Speculative fiction > Fantasy > Fantasy realms > Gothic realms > Dark realms > D
 
 ## Totalitarian fantasy seed, 11 December 2026
 Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Totalitarian fantasy. Curator approved phonemsg-01M9J1NX9BK1G9M8SGWPX8NX21 ("Approved", 2026-12-11 8:56 AM, threaded reply to the served seed block phonemsg-01M9J1DJYFA54JEB0YX5MP84RV): seed Totalitarian fantasy under Political fantasy for The Wolfhound Century trilogy (MC07712-14). The Wolfhound Century trilogy by Peter Higgins (Wolfhound Century 2013, Truth and Fear 2014, Radiant State 2015; MC07712-14) is the initial work; the MC07715 Wolfhound Empire omnibus is skipped as a reprint of the trilogy. Level matches its five siblings. Clash check clean in the fantasy branch: Totalitarian dystopia is the SF-side Earth-futures leaf. Portrait 1086.
+
+## Xenopolitics seed, 11 December 2026
+Gustav approved phonemsg-01M9JB82VWWTG9YFDV81252MM6 (11 December 2026, 11:44 CET), answering the served block phonemsg-01M9JB4QCF7K6G9FRRJCJB6M9S. Fifth child of Anthropological science fiction, one GalFed fiction/eight original novels, no existing moves or parent-definition change. A Judgment of Dragons is excluded as a collection of four linked novellas. Portrait 1089.
