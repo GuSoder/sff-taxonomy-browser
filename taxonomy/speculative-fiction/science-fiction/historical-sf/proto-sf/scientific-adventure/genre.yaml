@@ -3,8 +3,11 @@ label: Scientific adventure
 parent: proto-sf
 children: []
 image: 70-scientific-adventure.webp
-definition: Nineteenth-century speculative fiction built around a fantastic voyage made possible by a technological marvel
-  or carried by a natural marvel, with scientific investigation or ingenuity driving the adventure.
+definition: >-
+  Early speculative fiction in the scientific-voyage tradition of Jules Verne and his contemporaries,
+  including direct continuations of that early tradition. A technological marvel makes a fantastic voyage
+  possible, or a natural marvel carries it, and scientific investigation or ingenuity drives the adventure.
+  This excludes later space opera and modern recreations of the period.
 status: provisional
 works:
 - captain-nemo
@@ -25,3 +28,8 @@ history:
   previous_context: Original leaf created 2026-09-13 for Verne; renamed from Scientific romance on 2026-09-14 by the
     curator. SFE attests Scientific Romance as the period term. The former operational definition required a technological
     marvel.
+- date: '2026-12-11'
+  change: Definition only revised to cover the original Verne-era scientific voyage and its direct continuations.
+    Gustav assented at 14:57 CET (phonemsg-01M9JPACK6582EH1AFX4DK5V7C) to the served block
+    phonemsg-01M9JP6RGK632QSZ4G06298B9T after clarification phonemsg-01M9JP9NXDTCEQBF633W8X2XPA.
+    The nine fictions, twelve books, portrait and structure stayed unchanged.
