@@ -16,9 +16,9 @@ placement_rationale: 'Speculative fiction > Science fiction > Futurist SF > Futu
   survival: infection occurs, but the governing disaster is ecological displacement of the entire biosphere, not one host
   disease or a changed population of survivors. Climate trouble predates the governing catastrophe. Cybernetic adaptation
   is central to the characters but does not supersede the environmental arc. Hard science is a method, not itself a match
-  to the existing formal Hard conceptual leaves. Three novels: βehemoth was first published in two volumes, β-Max (2004)
-  and Seppuku (2005); the author identifies them explicitly as one final novel, so count it once at first publication of
-  the first part, retaining the publication span here and using the English combined cover.'
+  to the existing formal Hard conceptual leaves. Three novels in four original book volumes: βehemoth is one final novel
+  published as β-Max (2004) and Seppuku (2005). Both separately titled original volumes receive individual book tiles,
+  following the taxonomy glossary and the Middle-earth precedent; no duplicate combined edition.'
 classification_sources:
 - https://sf-encyclopedia.com/entry/watts_peter
 - https://locusmag.com/2008/Issue03_Watts.html
@@ -35,9 +35,13 @@ books:
   year: 2001
   cover_url: https://www.blackgate.com/wp-content/uploads/2015/02/w2.jpg
   shows_english_title: true
-- title: βehemoth
+- title: 'βehemoth: β-Max'
   year: 2004
-  cover_url: https://www.blackgate.com/wp-content/uploads/2015/02/w3.jpg
+  cover_url: https://www.blackgate.com/wp-content/uploads/2015/02/w4.jpg
+  shows_english_title: true
+- title: 'βehemoth: Seppuku'
+  year: 2005
+  cover_url: https://www.blackgate.com/wp-content/uploads/2015/02/w5.jpg
   shows_english_title: true
 cover_curation:
   status: complete
@@ -45,8 +49,8 @@ cover_curation:
   selected_url: https://www.blackgate.com/wp-content/uploads/2015/02/w1.jpg
   shows_english_title: true
   visually_reviewed_on: '2026-12-11'
-  review_method: All three English front covers visually checked, including the complete βehemoth cover.
-intake: ten-k walk v5 (MC07740, MC07741, MC07743, MC07744; three novels, finale published in two volumes)
+  review_method: Four original English book-volume covers visually checked.
+intake: ten-k walk v5 (MC07740, MC07741, MC07743, MC07744; three novels in four original volumes)
 placement_history:
 - date: '2026-12-11'
   to: post-infestation-survival
