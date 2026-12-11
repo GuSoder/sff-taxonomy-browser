@@ -1,0 +1,54 @@
+id: rifters
+title: Rifters
+authors:
+- Peter Watts
+first_published: 1999
+canonical_genre: post-infestation-survival
+placement_status: accepted
+placement_rationale: 'Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Dystopian fiction
+  > Post-holocaust survival > Post-infestation survival. Workers rebuilt for the deep ocean encounter a native microorganism
+  that escapes its old range. The later novels follow its spread and the people trying to survive an Earth whose biosphere
+  it is replacing. Extrapolated Earth, not a contemporary outbreak or an extraterrestrial encounter. Starfish supplies
+  the initiating discovery rather than representing the whole fiction as an undersea station story. Maelstrom follows the
+  disaster spreading through a compromised North America; βehemoth jumps five years and follows survivors in Atlantic refuges
+  and shielded towns on a ravaged continent. Existing Invasive Species / Slavemakers is direct precedent for including
+  the initiating-collapse novel in a shared fiction framed by the Earth-native organism and living aftermath. Not Post-pandemic
+  survival: infection occurs, but the governing disaster is ecological displacement of the entire biosphere, not one host
+  disease or a changed population of survivors. Climate trouble predates the governing catastrophe. Cybernetic adaptation
+  is central to the characters but does not supersede the environmental arc. Hard science is a method, not itself a match
+  to the existing formal Hard conceptual leaves. Three novels: βehemoth was first published in two volumes, β-Max (2004)
+  and Seppuku (2005); the author identifies them explicitly as one final novel, so count it once at first publication of
+  the first part, retaining the publication span here and using the English combined cover.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/watts_peter
+- https://locusmag.com/2008/Issue03_Watts.html
+- https://rifters.com/real/Behemoth.htm
+- https://www.sfsite.com/07a/be203.htm
+- https://reactormag.com/psychopaths-at-the-bottom-of-the-sea-peter-watts-rifters-trilogy/
+- https://www.blackgate.com/2015/02/02/peter-watts-rifters-trilogy/
+books:
+- title: Starfish
+  year: 1999
+  cover_url: https://www.blackgate.com/wp-content/uploads/2015/02/w1.jpg
+  shows_english_title: true
+- title: Maelstrom
+  year: 2001
+  cover_url: https://www.blackgate.com/wp-content/uploads/2015/02/w2.jpg
+  shows_english_title: true
+- title: βehemoth
+  year: 2004
+  cover_url: https://www.blackgate.com/wp-content/uploads/2015/02/w3.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  source: Black Gate cover reproductions
+  selected_url: https://www.blackgate.com/wp-content/uploads/2015/02/w1.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-11'
+  review_method: All three English front covers visually checked, including the complete βehemoth cover.
+intake: ten-k walk v5 (MC07740, MC07741, MC07743, MC07744; three novels, finale published in two volumes)
+placement_history:
+- date: '2026-12-11'
+  to: post-infestation-survival
+  reason: Root-down intake, using the existing whole-fiction precedent for Earth-native infestation with both collapse
+    and aftermath.
