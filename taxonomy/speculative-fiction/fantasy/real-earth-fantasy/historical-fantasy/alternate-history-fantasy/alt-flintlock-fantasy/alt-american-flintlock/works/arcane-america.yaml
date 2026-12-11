@@ -5,12 +5,18 @@ authors:
 - Sarah A. Hoyt
 - Eric Flint
 - Walter H. Hunt
+- Peter J. Wacks
+- Eytan Kollin
 first_published: 2018
 canonical_genre: alt-american-flintlock
 placement_status: accepted
-placement_rationale: 'Kevin J. Anderson and Sarah A. Hoyt''s Arcane America (Uncharted): after a magical battle destroys Halley''s Comet in 1759, the Sundering cuts
-  the New World off from the Old and fills America with magic; in 1803 Meriwether Lewis sets out across a changed continent (Baen, Booklist). Openly rewritten history
-  of the musket age and early American frontier, with magic as the engine: Alt flintlock fantasy.'
+placement_rationale: 'Kevin J. Anderson and Sarah A. Hoyt''s Arcane America (Uncharted): after a magical battle destroys
+  Halley''s Comet in 1759, the Sundering cuts the New World off from the Old and fills America with magic; in 1803 Meriwether
+  Lewis sets out across a changed continent (Baen, Booklist). Openly rewritten history of the musket age and early American
+  frontier, with magic as the engine: Alt flintlock fantasy. Caller of Lightning (2020), by Peter J. Wacks and Eytan Kollin,
+  is Baen’s third Arcane America novel. In the same 1759 Sundering timeline, Benjamin Franklin must learn spellcraft after
+  magic separates the Americas from the Old World. The historical New World, actual magic and flintlock era keep the whole
+  fiction in Alt American flintlock.'
 books:
 - title: Uncharted
   year: 2018
@@ -18,29 +24,47 @@ books:
 - title: Council of Fire
   year: 2019
   cover_url: https://www.baen.com/media/catalog/product/9/7/9781982124151-med.jpg
+- title: Caller of Lightning
+  year: 2020
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781982124632/caller-of-lightning-9781982124632_lg.jpg
 cover_curation:
   status: complete
   source: Open Library / publisher
   selected_url: https://covers.openlibrary.org/b/id/13346056-L.jpg
   visually_reviewed_on: '2026-10-04'
   review_method: contact-sheet one-pass
-intake: ten-k walk v5 (queue ids MC05511); MC02988 Council of Fire folded as same Arcane America universe
+intake: ten-k walk v5 (queue ids MC05511); MC02988 Council of Fire folded as same Arcane America universe; MC07716 Caller
+  of Lightning folded as same Arcane America universe
 placement_history:
 - date: '2026-10-04'
   to: alt-flintlock-fantasy
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
 - date: '2026-10-07'
   to: alt-flintlock-fantasy
-  reason: 'Council of Fire folds into existing Arcane America under shared-universe rule 11j. Root-down: speculative fiction > fantasy (real magic) > real-earth fantasy
-    (American history) > historical fantasy > alternate-history fantasy (1759 Sundering openly rewrites history) > Alt flintlock fantasy (musket-age America). Not
-    secret history, invented-world dynastic fantasy, or SF alternate history: magic transforms the world.'
+  reason: 'Council of Fire folds into existing Arcane America under shared-universe rule 11j. Root-down: speculative fiction
+    > fantasy (real magic) > real-earth fantasy (American history) > historical fantasy > alternate-history fantasy (1759
+    Sundering openly rewrites history) > Alt flintlock fantasy (musket-age America). Not secret history, invented-world
+    dynastic fantasy, or SF alternate history: magic transforms the world.'
 - date: '2026-11-12'
   to: alt-american-flintlock
-  reason: 'Moved in the Alt flintlock split (curator "Approved", phonemsg-01M7757167N7C4BRYXM45ZE537): Alt American flintlock / Alt European flintlock as served.'
+  reason: 'Moved in the Alt flintlock split (curator "Approved", phonemsg-01M7757167N7C4BRYXM45ZE537): Alt American flintlock
+    / Alt European flintlock as served.'
+- date: '2026-12-11'
+  to: alt-american-flintlock
+  reason: MC07716 folded into Arcane America under shared-universe rule 11j. Caller of Lightning (2020), by Peter J. Wacks
+    and Eytan Kollin, is Baen’s third Arcane America novel. In the same 1759 Sundering timeline, Benjamin Franklin must
+    learn spellcraft after magic separates the Americas from the Old World. The historical New World, actual magic and flintlock
+    era keep the whole fiction in Alt American flintlock.
 sources:
 - https://www.baen.com/council-of-fire.html
+- https://www.baen.com/caller-of-lightning.html
+- https://www.simonandschuster.com/books/Caller-of-Lightning/Peter-J-Wacks/Arcane-America/9781982124632
 cover_reviews:
 - book: Council of Fire
   date: '2026-10-07'
   source: https://www.baen.com/media/catalog/product/9/7/9781982124151-med.jpg
   result: English title and both authors visually verified on publisher cover.
+- book: Caller of Lightning
+  date: '2026-12-11'
+  source: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781982124632/caller-of-lightning-9781982124632_lg.jpg
+  result: English title and both authors verified visually on distributor cover.
