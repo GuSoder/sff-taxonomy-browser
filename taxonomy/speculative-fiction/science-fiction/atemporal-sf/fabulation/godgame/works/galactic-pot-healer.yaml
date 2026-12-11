@@ -1,29 +1,60 @@
 id: galactic-pot-healer
-title: Galactic Pot-Healer
+title: Sirius Five
 authors:
 - Philip K. Dick
 first_published: 1969
 canonical_genre: godgame
 placement_status: accepted
 placement_rationale: 'Philip K. Dick''s Galactic Pot-Healer (Berkley, 1969; Wikipedia): Joe Fernwright, a ceramic repairer
-  on a bureaucratic future Earth, is summoned by the shape-shifting alien being Glimmung to Sirius 5 to help raise the sunken
-  cathedral Heldscalla, while the planet''s single book, written by the Kalends, predicts that Glimmung will fail and that
-  the crew will be destroyed or altered. Walk: Science fiction > Atemporal > Fabulation > Godgame (a godlike power and its
-  rival, here the Kalends and their book, contest the pattern of events as a game). Tried: Theological space opera (the story
-  is a wager with fate, not a holy quest) and Ozymandian tech (the cathedral is a task, not a buried culture''s works). Wobble:
-  it reads as comic surreal adventure too. Nick and the Glimmung (1988, children''s book) is skipped.'
+  on a bureaucratic future Earth, is summoned by the shape-shifting alien being Glimmung to Sirius 5 to help raise the
+  sunken cathedral Heldscalla, while the planet''s single book, written by the Kalends, predicts that Glimmung will fail
+  and that the crew will be destroyed or altered. Walk: Science fiction > Atemporal > Fabulation > Godgame (a godlike
+  power and its rival, here the Kalends and their book, contest the pattern of events as a game). Tried: Theological
+  space opera (the story is a wager with fate, not a holy quest) and Ozymandian tech (the cathedral is a task, not a
+  buried culture''s works). Wobble: it reads as comic surreal adventure too.
+
+
+  Whole-fiction rewalk, 2026-12-11: Speculative fiction > Science fiction > Atemporal SF > Fabulation > Godgame. Travel
+  from Earth to Plowman’s Planet (Sirius Five), future societies and alien life establish SF; space travel and future
+  urban scarcity are staging rather than whole-fiction genre. Both novels turn on the Glimmung’s extraordinary stakes
+  and how a mutable or prophetic book governs possible outcomes. Nick is a younger-reader novel: his family faces the
+  alien and its allies when he takes possession of its book; Joe is recruited by the alien to overturn a prophecy and
+  raise Heldscalla. Otherworld/planetary adventure is a surface; ironic cosmic fate and the competing forces’ ability
+  to change it make Fabulation and Godgame more specific. Different narrative angles on Glimmung are a real bend, not
+  proof of a different planet/entity. See estate bibliography and ISFDB two-novel Sirius Five record. No continuation
+  by mere re-use of a generic alien species. The prior audience-based exclusion had no owner source; the current process
+  checks novel form and speculative plot, not reader age.'
 books:
 - title: Galactic Pot-Healer
   year: 1969
   cover_url: https://covers.openlibrary.org/b/id/9251781-L.jpg
+- title: Nick and the Glimmung
+  year: 1988
+  cover_url: https://philipdick.com/images/covers/NickAndTheGlimmung.jpg
 cover_curation:
   status: complete
   source: Open Library / publisher
   selected_url: https://covers.openlibrary.org/b/id/9251781-L.jpg
   visually_reviewed_on: '2026-10-04'
   review_method: contact-sheet one-pass
-intake: ten-k walk v5 (queue ids MC07762)
+intake: ten-k walk v5 (MC07762, MC07770)
 placement_history:
 - date: '2026-10-04'
   to: godgame
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-11'
+  change: Restored Nick and the Glimmung as the second original novel of the extant shared fiction and labelled it with
+    the bibliographic series name Sirius Five. No shelf-count change; Galactic Pot-Healer remains the lead cover and
+    an existing deep-link title.
+aliases:
+- Galactic Pot-Healer
+- Nick and the Glimmung
+last_published: 1988
+placement_note: 'Two novels share Plowman’s Planet and the Glimmung: a sunken cathedral and its prophecy in Galactic
+  Pot-Healer, and a family, a dangerous book and the Glimmung’s other face in Nick and the Glimmung.'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pe.cgi?34606=
+- https://philipdick.com/pkd-and-me/Nick-And-The-Glimmung
+- https://www.philipdick.com/mirror/websites/pkdweb/NICK%20AND%20THE%20GLIMMUNG.htm
+- https://fantasyliterature.com/reviews/nick-and-the-glimmung/
+- https://philipdick.com/literary-criticism/reviews/summary-and-commentary-by-brian-davies-galactic-pot-healer-1969/
