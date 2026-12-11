@@ -1,0 +1,20 @@
+id: time-expeditions
+label: Time expeditions
+parent: classic-time-agencies
+children: []
+image: 1088-time-expeditions.webp
+portrait: 1088-time-expeditions.webp
+definition: Classic time agencies that send people to other periods to encounter,
+  study, collect from, or inhabit them as destinations.
+status: accepted
+works:
+- oxford-time-travel
+- the-year-of-the-quiet-sun
+- no-enemy-but-time
+- corrupting-dr-nice
+- galactic-milieu
+creation:
+  date: '2026-12-11'
+  split_from: classic-time-agencies
+  approval_message: phonemsg-01M9J8ZW0YVT55PCA64CHK3GPS
+  proposal_message: phonemsg-01M9J8SSNRPAXKP8SC8QAKPD1Q

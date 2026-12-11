@@ -1,0 +1,20 @@
+id: timeline-interventions
+label: Timeline interventions
+parent: classic-time-agencies
+children: []
+image: 1087-timeline-interventions.webp
+portrait: 1087-timeline-interventions.webp
+definition: Classic time agencies that use organized crossings to make, thwart, or
+  steer a specific change in history itself.
+status: accepted
+works:
+- the-end-of-eternity
+- days-of-cain
+- birds-of-prey
+- the-time-traders
+- dr-futurity
+creation:
+  date: '2026-12-11'
+  split_from: classic-time-agencies
+  approval_message: phonemsg-01M9J8ZW0YVT55PCA64CHK3GPS
+  proposal_message: phonemsg-01M9J8SSNRPAXKP8SC8QAKPD1Q
