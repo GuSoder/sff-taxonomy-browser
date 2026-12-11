@@ -59,6 +59,9 @@ classification_sources:
 - https://www.thehugoawards.org/hugo-categories/
 - https://www.risingshadow.net/series/8346-the-eldritch-files
 - https://www.phaedraweldon.com/cast-in-shadow/
+- https://www.smashwords.com/books/byseries/99325
+- https://www.smashwords.com/books/view/1480368
+- https://www.barnesandnoble.com/w/elemental-dreams-phaedra-weldon/1126481333
 books:
 - title: Wraith
   year: 2007
@@ -106,43 +109,43 @@ books:
   shows_english_title: true
 - title: Elemental Arcane
   year: 2014
-  cover_url: https://www.risingshadow.net/images/book-thumb-52813/elemental-arcane.webp
+  cover_url: https://dwtr67e3ikfml.cloudfront.net/bookCovers/ccb2e77f-6276-4be3-9c48-cef600d3c366.jpg__300x0
   shows_english_title: true
 - title: Elemental Shadows
   year: 2015
-  cover_url: https://www.risingshadow.net/images/book-thumb-52814/elemental-shadows.webp
+  cover_url: https://dwtr67e3ikfml.cloudfront.net/bookCovers/804421e4-95d8-41b6-a1b4-a89d415b3413.jpg__300x0
   shows_english_title: true
 - title: Elemental Moon
   year: 2015
-  cover_url: https://www.risingshadow.net/images/book-thumb-52815/elemental-moon.webp
+  cover_url: https://dwtr67e3ikfml.cloudfront.net/bookCovers/885b2952-dc7a-41f7-a8e3-13da6871d44a.jpg__300x0
   shows_english_title: true
 - title: Elemental Flame
   year: 2015
-  cover_url: https://www.risingshadow.net/images/book-thumb-52816/elemental-flame.webp
+  cover_url: https://dwtr67e3ikfml.cloudfront.net/bookCovers/25c46e61-0134-4c48-8814-65bc44aabfb3.jpg__300x0
   shows_english_title: true
 - title: Elemental Soul
   year: 2015
-  cover_url: https://www.risingshadow.net/images/book-thumb-52817/elemental-soul.webp
+  cover_url: https://dwtr67e3ikfml.cloudfront.net/bookCovers/938dea3f-852d-47f7-bc4a-f321bb37f4b6.jpg__300x0
   shows_english_title: true
 - title: Elemental Storm
   year: 2015
-  cover_url: https://www.risingshadow.net/images/book-thumb-52818/elemental-storm.webp
+  cover_url: https://dwtr67e3ikfml.cloudfront.net/bookCovers/81783050-3624-45b8-8acc-8240319d3295.jpg__300x0
   shows_english_title: true
 - title: Elemental Blood
   year: 2016
-  cover_url: https://www.risingshadow.net/images/book-thumb-52819/elemental-blood.webp
+  cover_url: https://dwtr67e3ikfml.cloudfront.net/bookCovers/ebf63ade-d964-49f9-951b-95e09ae67bc0.jpg__300x0
   shows_english_title: true
 - title: Chimes at Midnight
   year: 2016
-  cover_url: https://www.risingshadow.net/images/book-52811/chimes-at-midnight-phaedra-weldon.webp
+  cover_url: https://dwtr67e3ikfml.cloudfront.net/bookCovers/3b271229-481e-413e-a7be-8a0cc29cb54f.jpg__300x0
   shows_english_title: true
 - title: Elemental Tears
   year: 2017
-  cover_url: https://www.risingshadow.net/images/book-thumb-54522/elemental-tears.webp
+  cover_url: https://dwtr67e3ikfml.cloudfront.net/bookCovers/e495176c-fa34-464b-8a50-1cc4e6c2db3d.jpg__300x0
   shows_english_title: true
 - title: Elemental Dreams
   year: 2017
-  cover_url: https://www.risingshadow.net/images/book-thumb-54523/elemental-dreams.webp
+  cover_url: https://cdn.shopify.com/s/files/1/0674/5433/7265/files/2940154671252_p0.jpg?v=1765900855
   shows_english_title: true
 - title: Arcane Rising
   year: 2023
@@ -150,12 +153,13 @@ books:
   shows_english_title: true
 cover_curation:
   status: complete
-  source: PRH, Open Library, Fresh Fiction, Smashwords and RisingShadow
+  source: PRH, Open Library, Fresh Fiction, Smashwords and Barnes & Noble
   selected_url: https://images3.penguinrandomhouse.com/cover/9781101208892
   shows_english_title: true
   visually_reviewed_on: '2026-12-11'
-  review_method: All 22 covers visually inspected as English front cover images; creator image server gave 406, so checked
-    alternate catalogues and publishers.
+  review_method: All 22 English front covers visually checked. Replaced ten RisingShadow covers that failed mobile hotlinking
+    with Smashwords and Barnes & Noble editions; each replacement decoded in a browser with the live site’s no-referrer
+    setting.
 intake: ten-k walk v5 (MC07748–MC07751, full shared world)
 placement_history:
 - date: '2026-12-11'
