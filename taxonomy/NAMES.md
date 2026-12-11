@@ -665,3 +665,7 @@ Owner approved phonemsg-01M9FXPJV43KMCHSAWRWCZDHHB ("Approved") of the served bl
 
 ## Dying realms seed, 11 December 2026
 Speculative fiction > Fantasy > Fantasy realms > Gothic realms > Dark realms > Dying realms. Curator approved the Dying realms seed for Dragon Heart on 2026-12-11 (phonemsg-01M9J0YMG1VGM5WRB00PNWHKCZ, proposed in phonemsg-01M9GQKE7HRRX5VNT1XMXW8HGY). The name sets the fourth child apart by what the dread is made of: the realm itself is coming undone. Portrait 1085.
+
+
+## Totalitarian fantasy seed, 11 December 2026
+Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Totalitarian fantasy. Curator approved phonemsg-01M9J1NX9BK1G9M8SGWPX8NX21 ("Approved", 2026-12-11 8:56 AM, threaded reply to the served seed block phonemsg-01M9J1DJYFA54JEB0YX5MP84RV): seed Totalitarian fantasy under Political fantasy for The Wolfhound Century trilogy (MC07712-14). Established term, two words; clash check clean in the fantasy branch (Totalitarian dystopia exists on the SF side, a different branch for Earth futures). Portrait 1086.

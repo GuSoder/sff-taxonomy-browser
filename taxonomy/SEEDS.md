@@ -218,3 +218,7 @@ Owner approved phonemsg-01M9FXPJV43KMCHSAWRWCZDHHB ("Approved") of the served bl
 
 ## Dying realms seed, 11 December 2026
 Speculative fiction > Fantasy > Fantasy realms > Gothic realms > Dark realms > Dying realms. Curator approved the Dying realms seed for Dragon Heart on 2026-12-11 (phonemsg-01M9J0YMG1VGM5WRB00PNWHKCZ, proposed in phonemsg-01M9GQKE7HRRX5VNT1XMXW8HGY). Dragon Heart by Peter Higgins (2021, MC07711) is the initial work. Haunted realms, Hungry realms and Godforsaken realms remain unchanged. Portrait 1085.
+
+
+## Totalitarian fantasy seed, 11 December 2026
+Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Totalitarian fantasy. Curator approved phonemsg-01M9J1NX9BK1G9M8SGWPX8NX21 ("Approved", 2026-12-11 8:56 AM, threaded reply to the served seed block phonemsg-01M9J1DJYFA54JEB0YX5MP84RV): seed Totalitarian fantasy under Political fantasy for The Wolfhound Century trilogy (MC07712-14). The Wolfhound Century trilogy by Peter Higgins (Wolfhound Century 2013, Truth and Fear 2014, Radiant State 2015; MC07712-14) is the initial work; the MC07715 Wolfhound Empire omnibus is skipped as a reprint of the trilogy. Level matches its five siblings. Clash check clean in the fantasy branch: Totalitarian dystopia is the SF-side Earth-futures leaf. Portrait 1086.
