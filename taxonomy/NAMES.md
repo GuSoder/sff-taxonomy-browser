@@ -661,3 +661,7 @@ Owner Approved phonemsg-01M9FSRC252HD4AZDHMXM77J58 of the served block phonemsg-
 
 ## Space fantasy seed, 10 December 2026
 Owner approved phonemsg-01M9FXPJV43KMCHSAWRWCZDHHB ("Approved") of the served block phonemsg-01M9FVGG1542Q8WJC4H7Y17657. New leaf under Technofantasy for Mageworlds (moved from Starbridge; eiran is real ritual magic, rules 10/20/41). Established term, two short words, space context explicit; parallels the sibling mechanism pattern. Portrait 1083.
+
+
+## Dying realms seed, 11 December 2026
+Speculative fiction > Fantasy > Fantasy realms > Gothic realms > Dark realms > Dying realms. Curator approved the Dying realms seed for Dragon Heart on 2026-12-11 (phonemsg-01M9J0YMG1VGM5WRB00PNWHKCZ, proposed in phonemsg-01M9GQKE7HRRX5VNT1XMXW8HGY). The name sets the fourth child apart by what the dread is made of: the realm itself is coming undone. Portrait 1085.

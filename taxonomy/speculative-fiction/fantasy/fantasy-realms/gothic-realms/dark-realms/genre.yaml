@@ -5,13 +5,17 @@ children:
 - haunted-realms
 - hungry-realms
 - godforsaken-realms
+- dying-realms
 works: []
 image: 275-dark-fantasy.webp
 definition: 'Invented-world Gothic realms governed by dread, haunting, enclosure and dark magic more than adventure, etiquette
-  or investigation. Pure umbrella since 2026-10-08, partitioned by what the dread is made of: Haunted realms (the dead), Hungry
-  realms (appetite), Godforsaken realms (dark powers).'
+  or investigation. Pure umbrella since 2026-10-08, partitioned by what the dread is made of: Haunted realms (the dead),
+  Hungry realms (appetite), Godforsaken realms (dark powers), Dying realms (the world''s own undoing).'
 status: umbrella
 history:
 - date: '2026-10-08'
   change: Split with umbrella at ten fictions into Haunted realms (4), Hungry realms (3 with This Vicious Hunger) and Godforsaken
     realms (3); curator "Alright, execute" (phonemsg-01M4D8DM5PQ5VCFM71W57VPNPT).
+- date: '2026-12-11'
+  change: Added Dying realms as the fourth child, with Dragon Heart as the first work. Curator approved the Dying realms
+    seed for Dragon Heart on 2026-12-11 (phonemsg-01M9J0YMG1VGM5WRB00PNWHKCZ, proposed in phonemsg-01M9GQKE7HRRX5VNT1XMXW8HGY).

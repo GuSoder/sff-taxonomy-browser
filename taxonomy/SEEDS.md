@@ -214,3 +214,7 @@ Owner Approved phonemsg-01M9FSRC252HD4AZDHMXM77J58 of the served block phonemsg-
 
 ## Space fantasy seed, 10 December 2026
 Owner approved phonemsg-01M9FXPJV43KMCHSAWRWCZDHHB ("Approved") of the served block phonemsg-01M9FVGG1542Q8WJC4H7Y17657. New leaf under Technofantasy for Mageworlds, moved out of Starbridge under the standing magic rule: eiran (cords of life-force and luck, raised by ritual) is real magic, failing his Vril test (no real-world scientists ever studied it); no psi framing anywhere. Technofantasy's three mechanism children all failed their definitions (not steam, not diesel, magic does not power the starships). Origin fence: Star Wars-register secondary galaxy with nonhuman aliens and no Earth reference in any source; caveat disclosed that the books never explicitly rule out our universe. Portrait 1083. Name clash check: no node label or NAMES.md entry for space fantasy; nearest neighbors Science fantasy (SF-side, ambiguous magic only) and Space opera (SF-side) are different branches.
+
+
+## Dying realms seed, 11 December 2026
+Speculative fiction > Fantasy > Fantasy realms > Gothic realms > Dark realms > Dying realms. Curator approved the Dying realms seed for Dragon Heart on 2026-12-11 (phonemsg-01M9J0YMG1VGM5WRB00PNWHKCZ, proposed in phonemsg-01M9GQKE7HRRX5VNT1XMXW8HGY). Dragon Heart by Peter Higgins (2021, MC07711) is the initial work. Haunted realms, Hungry realms and Godforsaken realms remain unchanged. Portrait 1085.
