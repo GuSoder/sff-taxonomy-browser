@@ -1,0 +1,92 @@
+id: the-emberverse
+title: The Emberverse
+authors:
+- S. M. Stirling
+first_published: 2004
+canonical_genre: magic-darkened-earth
+placement_status: accepted
+placement_rationale: 'S. M. Stirling''s Emberverse (Wikipedia lists genres alternate history, science fiction, post-apocalyptic
+  and fantasy): after the Change stops electricity, firearms and engines worldwide, the later books bring supernatural
+  powers (a CUT High Seeker with supernatural powers in The Sword of the Lady, Wikipedia), so real magic is in the
+  series. Moved from Wasteland settlements on the curator''s no-magic-in-science-fiction ruling. Walk: Fantasy >
+  Real-earth fantasy > Future fantasy (Earth''s own future after a catastrophe, with magic). Soft: the supernatural
+  arrives gradually across 15 novels.
+
+
+  Root-down whole-fiction split walk 2026-11-06: Speculative fiction > Fantasy > Real earth fantasy > Future fantasy
+  > Post-apocalyptic fantasy > Post Magicalypse. The Change suppresses high-energy technology; the later whole-fiction
+  Powers disclosure makes supernatural intervention material to the fall, not merely magic discovered afterward.
+  Nantucket scope correction remains separate. Owner Approved phonemsg-01M6R1CA7FDFP5DZYVRHYQC4C3; cause axis, no
+  root/ancestor gate changes and no bibliography repairs bundled.'
+books:
+- title: Dies the Fire
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/295145-L.jpg
+- title: The Protector's War
+  year: 2005
+- title: A Meeting at Corvallis
+  year: 2006
+- title: The Sunrise Lands
+  year: 2007
+- title: The Scourge of God
+  year: 2008
+- title: The Sword of the Lady
+  year: 2009
+- title: The High King of Montival
+  year: 2010
+- title: The Tears of the Sun
+  year: 2011
+- title: Lord of Mountains
+  year: 2012
+- title: The Given Sacrifice
+  year: 2013
+- title: The Golden Princess
+  year: 2014
+- title: The Desert and the Blade
+  year: 2015
+- title: Prince of Outcasts
+  year: 2016
+- title: The Sea Peoples
+  year: 2017
+- title: The Sky-Blue Wolves
+  year: 2018
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/295145-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC08453, MC08471, MC08447, MC08475, MC08473, MC08476, MC08469, MC08477, MC08458,
+  MC08467, MC08468, MC08465, MC08460, MC08474, MC08501)
+placement_history:
+- date: '2026-10-04'
+  to: terminal-wastelands
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-10-21'
+  to: wasteland-settlements
+  reason: Moved in the split of Terminal wastelands at ten cards (curator "Approved", phonemsg-01M5FSP924SR27F1HTDT8ZXFEY,
+    2026-10-21 7:56 PM).
+- date: '2026-10-21'
+  to: future-fantasy
+  reason: 'Moved from wasteland-settlements: curator no-magic-in-science-fiction recheck (phonemsg phonemsg-01M5FTG925J5N92JEHJJ01YBXH).'
+- date: '2026-10-24'
+  from: future-fantasy
+  to: post-apocalyptic-fantasy
+  reason: 'Split of Future fantasy at ten (curator "Approved" phonemsg-01M5Q7PP3ADGWRZ6RP7ME3H2CY) by the worlds
+    fate: {REASONS[wid]}.'
+- date: '2026-11-06'
+  from: post-apocalyptic-fantasy
+  to: post-magicalypse
+  reason: 'Root-down whole-fiction split walk 2026-11-06: Speculative fiction > Fantasy > Real earth fantasy > Future
+    fantasy > Post-apocalyptic fantasy > Post Magicalypse. The Change suppresses high-energy technology; the later
+    whole-fiction Powers disclosure makes supernatural intervention material to the fall, not merely magic discovered
+    afterward. Nantucket scope correction remains separate. Owner Approved phonemsg-01M6R1CA7FDFP5DZYVRHYQC4C3;
+    cause axis, no root/ancestor gate changes and no bibliography repairs bundled.'
+- date: '2026-12-12'
+  from: post-magicalypse
+  to: magic-darkened-earth
+  reason: The Change makes modern technology fail even though Powers set it in motion. Owner Approved phonemsg-01M9P0C64KD4DT9SCW75DYPD5S
+    on phonemsg-01M9P07HH7KBYPK0DYVP81BE9K, 2026-12-12, 21:51 CET. Existing books unchanged.
+classification_sources:
+- https://emberverse.fandom.com/wiki/Change
+- https://scifi.stackexchange.com/questions/15488/in-s-m-stirlings-emberverse-series-is-it-ever-revealed-what-actually-caused

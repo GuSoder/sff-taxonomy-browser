@@ -1,0 +1,77 @@
+id: hunter
+title: Hunter
+authors:
+- Mercedes Lackey
+first_published: 2015
+canonical_genre: myth-ravaged-earth
+placement_status: accepted
+placement_rationale: 'Lackey''s Hunter trilogy (Hunter 2015, Elite 2016, Apex 2017, Disney-Hyperion; mercedeslackey.com,
+  Kirkus, PW, SLJ): long ago the barriers between our world and the Otherworld were ripped open, and it took centuries
+  to rebuild civilization behind walls and barriers while Othersiders (monsters) and the Folk keep breaking through.
+  Joyeaux Charmand, a Hunter since childhood in a mountain community, is called to Apex City to protect its leaders,
+  finds a conspiracy that is letting worse things in, and in Elite and Apex fights Othersider armies and the rival
+  psychic PsiCorps as a member of the Elite Hunter Command. Walk: Fantasy > Real-earth fantasy (Earth, here a post-catastrophe
+  future Earth, rather than an invented universe) > Urban fantasy > Publicly paranormal (the supernatural is a known
+  category the society names and lives with) > Paranormal aftermath (a world already remade by a breach between
+  worlds, stories inside the new order, as with Kate Daniels). Rejected: Dying earth (the sun is not the point),
+  Post-holocaust survival and Ruined earth (SF causes and wastelands; here the cause is the opened Otherworld and
+  the people live in walled cities with technology), Hunter hero and Soldier fantasy (Heroic and Military fantasy
+  are invented-world leaves; this is Earth), Dystopian rebellion (the corrupt PsiCorps and city leaders are a thread,
+  not the engine), Fae founders (the Folk are enemies outside the barriers, not founders of the city). One series
+  is one fiction (11j): Hunter and Apex are the queue rows; Elite is the middle volume. Wobble moderate: the setting
+  is a future dystopia, which is why Kirkus and SLJ call it sci-fi YA; Paranormal aftermath is chosen because the
+  barrier breach and the Othersiders remake society. Years from mercedeslackey.com first-published dates. Setting
+  review 2026-10-14: the sources place it on our Earth centuries after the Otherworld barriers tore open (Lackey
+  site: ''our world'', ''centuries to bring back civilization''; Booklist: ''A biblical-level event disrupts Earth''),
+  so Earth''s future: Future fantasy. Wobble: the publisher''s ''futuristic'' wording leans YA dystopia, but magic
+  and monsters cause the catastrophe, so Fantasy not Futurist SF.
+
+
+  Root-down whole-fiction split walk 2026-11-06: Speculative fiction > Fantasy > Real earth fantasy > Future fantasy
+  > Post-apocalyptic fantasy > Post Magicalypse. The whole Hunter/Elite/Apex trilogy lives centuries after the compound
+  Diseray culminated in Otherworld breakthrough. The breach and magical Othersiders materially remake the world;
+  it is not claimed to be the only disaster. Missing Elite bibliography correction remains separate. Owner Approved
+  phonemsg-01M6R1CA7FDFP5DZYVRHYQC4C3; cause axis, no root/ancestor gate changes and no bibliography repairs bundled.'
+books:
+- title: Hunter
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/8353418-L.jpg
+- title: Apex
+  year: 2017
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/8353418-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC06739, MC06696)
+placement_history:
+- date: '2026-10-04'
+  to: paranormal-aftermath
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-10-14'
+  from: paranormal-aftermath
+  to: future-fantasy
+  reason: 'Curator approval of Approve move? (phonemsg-01M4WKZDRCZPFF53XD052GWJTA "Approved"): our Earth centuries
+    after the catastrophe, Earth''s future.'
+- date: '2026-10-24'
+  from: future-fantasy
+  to: post-apocalyptic-fantasy
+  reason: 'Split of Future fantasy at ten (curator "Approved" phonemsg-01M5Q7PP3ADGWRZ6RP7ME3H2CY) by the worlds
+    fate: {REASONS[wid]}.'
+- date: '2026-11-06'
+  from: post-apocalyptic-fantasy
+  to: post-magicalypse
+  reason: 'Root-down whole-fiction split walk 2026-11-06: Speculative fiction > Fantasy > Real earth fantasy > Future
+    fantasy > Post-apocalyptic fantasy > Post Magicalypse. The whole Hunter/Elite/Apex trilogy lives centuries after
+    the compound Diseray culminated in Otherworld breakthrough. The breach and magical Othersiders materially remake
+    the world; it is not claimed to be the only disaster. Missing Elite bibliography correction remains separate.
+    Owner Approved phonemsg-01M6R1CA7FDFP5DZYVRHYQC4C3; cause axis, no root/ancestor gate changes and no bibliography
+    repairs bundled.'
+- date: '2026-12-12'
+  from: post-magicalypse
+  to: myth-ravaged-earth
+  reason: Othersiders break through and destroy cities during a compound disaster. Owner Approved phonemsg-01M9P0C64KD4DT9SCW75DYPD5S
+    on phonemsg-01M9P07HH7KBYPK0DYVP81BE9K, 2026-12-12, 21:51 CET. Existing books unchanged.
+classification_sources:
+- https://fantasyliterature.com/reviews/hunter/
