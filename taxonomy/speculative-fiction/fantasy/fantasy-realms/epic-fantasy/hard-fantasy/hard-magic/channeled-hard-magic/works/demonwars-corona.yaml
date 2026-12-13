@@ -27,67 +27,67 @@ placement_rationale: 'Speculative fiction > Fantasy > Fantasy realms > Epic fant
 books:
 - title: The Demon Awakens
   year: 1997
-  cover_url: cover-corona-the-demon-awakens.jpg
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668018125/the-demon-awakens-9781668018125.jpg
   shows_english_title: true
 - title: The Demon Spirit
   year: 1998
-  cover_url: cover-corona-the-demon-spirit.jpg
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668018149/the-demon-spirit-9781668018149.jpg
   shows_english_title: true
 - title: The Demon Apostle
   year: 1999
-  cover_url: cover-corona-the-demon-apostle.jpg
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668018163/the-demon-apostle-9781668018163.jpg
   shows_english_title: true
 - title: Mortalis
   year: 2000
-  cover_url: cover-corona-mortalis.jpg
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668018187/mortalis-9781668018187.jpg
   shows_english_title: true
 - title: Ascendance
   year: 2001
-  cover_url: cover-corona-ascendance.jpg
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668018200/ascendance-9781668018200.jpg
   shows_english_title: true
 - title: Transcendence
   year: 2002
-  cover_url: cover-corona-transcendence.jpg
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668018224/transcendence-9781668018224.jpg
   shows_english_title: true
 - title: Immortalis
   year: 2003
-  cover_url: cover-corona-immortalis.jpg
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668018248/immortalis-9781668018248_lg.jpg
   shows_english_title: true
 - title: The Highwayman
   year: 2004
-  cover_url: cover-corona-the-highwayman.jpg
+  cover_url: https://www.rasalvatore.com/pics/covers/1593150164_l.jpg
   shows_english_title: true
 - title: The Ancient
   year: 2008
-  cover_url: cover-corona-the-ancient.jpg
+  cover_url: https://www.rasalvatore.com/pics/covers/0765317893_l.jpg
   shows_english_title: true
 - title: The Dame
   year: 2009
-  cover_url: cover-corona-the-dame.jpg
+  cover_url: https://www.rasalvatore.com/pics/covers/0765317907_l.jpg
   shows_english_title: true
 - title: The Bear
   year: 2010
-  cover_url: cover-corona-the-bear.jpg
+  cover_url: https://rasalvatore.com/pics/covers/0765317915_l.jpg
   shows_english_title: true
 - title: Child of a Mad God
   year: 2018
-  cover_url: cover-corona-child-of-a-mad-god.jpg
+  cover_url: https://mpd-biblio-covers.imgix.net/9781250410245.jpg
   shows_english_title: true
 - title: Reckoning of Fallen Gods
   year: 2019
-  cover_url: cover-corona-reckoning-of-fallen-gods.jpg
+  cover_url: https://mpd-biblio-covers.imgix.net/9780765395320.jpg
   shows_english_title: true
 - title: Song of the Risen God
   year: 2020
-  cover_url: cover-corona-song-of-the-risen-god.jpg
+  cover_url: https://rasalvatore.com/data/pics/SotRG210x291.jpg
   shows_english_title: true
 - title: Pinquickle's Folly
   year: 2024
-  cover_url: cover-corona-pinquickles-folly.jpg
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781982175467/pinquickles-folly-9781982175467_lg.jpg
   shows_english_title: true
 - title: The Witch of Whispervale
   year: 2025
-  cover_url: cover-corona-the-witch-of-whispervale.jpg
+  cover_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781982175511/the-witch-of-whispervale-9781982175511_lg.jpg
   shows_english_title: true
 classification_sources:
 - https://reactormag.com/saga-press-will-release-new-demonwars-trilogy-from-r-a-salvatore/
@@ -106,8 +106,8 @@ classification_sources:
 intake: MC07860–MC07866
 cover_curation:
   status: complete
-  source: English front covers from the publisher or author; copied to local assets
-  selected_url: cover-corona-the-demon-awakens.jpg
+  source: Verified English front covers hotlinked from the publisher or author
+  selected_url: https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781668018125/the-demon-awakens-9781668018125.jpg
   visually_reviewed_on: '2026-12-13'
   sources:
   - title: The Demon Awakens
