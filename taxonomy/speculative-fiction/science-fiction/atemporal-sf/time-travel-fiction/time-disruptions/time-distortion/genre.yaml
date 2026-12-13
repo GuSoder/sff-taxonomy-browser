@@ -1,6 +1,6 @@
 id: time-distortion
 label: Time distortion
-parent: time-travel-fiction
+parent: time-disruptions
 children: []
 image: 114-time-distortion.webp
 definition: SF in which different regions or worlds run at radically different rates of time, and that unequal passage shapes
@@ -14,3 +14,8 @@ works:
 - thunder-and-lightning
 - song-of-ireland
 - the-forever-war
+history:
+- date: '2026-12-13'
+  change: Regrouped intact under Time disruptions; only the parent changed. Owner approved the revised bundle on
+    phonemsg-01M9RBW0R3JYF88VA23KEZSP4R (2026-12-13 19:50 CET), after proposal phonemsg-01M9RBT92PS6XF8C2GXN51G43K;
+    Time collapse name approved separately on phonemsg-01M9RBSSK2BMFM2X002EVWYNJN.
