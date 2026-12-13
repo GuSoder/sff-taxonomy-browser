@@ -1,18 +1,17 @@
 id: altered-flesh
 label: Altered flesh
 parent: remade-bodies
-children: []
-works:
-- the-shrinking-man
-- lamb
-- titanium-noir
-- blood-music
-- teranesia
-- gravity-dreams
-- maximum-ride
-- when-the-wind-blows
-- transformer-trilogy
+children:
+- bioengineered-bodies
+- body-transformation-sf
+works: []
 image: 449-altered-flesh.webp
 definition: 'Posthuman fiction centered on altered living bodies: cloning, engineered growth, resizing, cellular redesign
-  and rejuvenation. The embodied transformation governs the browser expectation even when its effects spread beyond an individual.'
-status: accepted
+  and rejuvenation. The embodied transformation governs the browser expectation even when its effects spread beyond
+  an individual.'
+status: umbrella
+history:
+- date: '2026-12-13'
+  change: Owner Approved phonemsg-01M9QSGNTPNB69DTMGBXEQSHT3 on the Altered flesh thread on 2026-12-13 at 14:29 CET.
+    Operative labels served in phonemsg-01M9QS937KMBBQ4V7EEE984W28; the original thread opened at phonemsg-01M9P2RZ34TQNZDJ1XX05VKX7Y.
+    Original definition and portrait retained.
