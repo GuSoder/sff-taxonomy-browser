@@ -2799,3 +2799,6 @@ Whole2007novel to Cultural futures3to4. Creator interview and completed critics 
 
 ## Acts of Caine MC06567,24November2026
 Four originalnovels1998/2001/2008/2012 to Mirror multiverse fantasy9to10. Same-place/different-phaseEarths, actualmagic notVR, CainesLawalternatetimelines. Five preceding short/novellacross-offs verified; MC06568/MC06576/MC06577covered.937nodes/3022fictions/7608books. INTAKE FROZEN for immediate tenmemberaudit/splitproposal, no eleventh. Deployment and actualdesktop/mobileQA required before structuralexecution. No structurechanged.
+
+## MC07860–MC07866 Corona, December 13
+DemonWars: Corona is one fiction, 16 published novels: original seven, First King four, Coven three, Buccaneers two. Excludes the First King omnibus and publisher-dated 2027 Fat Rabbit. Channeled hard magic 9 to 10, frozen for a split before MC07867. Catalog: 1,033 genres / 3,305 fictions / 8,459 books. No structural change in this intake.
