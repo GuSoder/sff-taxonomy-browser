@@ -5,7 +5,7 @@ authors:
 first_published: 1968
 canonical_genre: time-collapse
 placement_status: accepted
-placement_rationale: Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Time disruptions
+placement_rationale: 'Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Time disruptions
   > Time collapse. Astrobe fetches Thomas More from Tudor England to avert its collapse. Annals of Klepsis returns
   to the same inhabited worlds, down to Astrobe’s Barrio, and follows a second crisis in which time itself can stop.
   The shared hinge is whether these worlds will have a next moment. In the Ace texts, Past Master pp.15–16 has an
@@ -15,12 +15,24 @@ placement_rationale: Speculative fiction > Science fiction > Atemporal SF > Time
   geography. Annals pp.135–136 includes factional short-range future scans, but at pp.207–212 Brannagan’s ghost
   holds time as the bell threatens to ring and an amended Doomsday Equation may avert the catastrophe. The climax
   turns on the continuation of time, not relative rates between places, replay or a way to reach another era. The
-  books’ different approaches to political power do not outweigh the same temporal stakes. Space Chantey, the Argo
-  books and the existing Fourth Mansions are outside this approval.
+  books’ different approaches to political power do not outweigh the same temporal stakes. The original structural
+  approval created the two-book seed. The subsequent ordinary intake did not change its structure. The original
+  World Abounding printing (F&SF, Dec 1971, p.34) explicitly lists Roulettenwelt and Kentron-Kosmon, both visited
+  by Roadstrum in Space Chantey, in the same account of inhabited space as Astrobe and the trader world Kleptis.
+  The specific geography bridges the novels without counting the novelette as a book. The whole fiction has no single
+  stronger temporal engine throughout all three novels: the captain’s short machine rewind and local accelerated
+  aging serve his homecoming voyage, not the cessation of time; the other two novels make that cessation and possible
+  restart their climax. Rule 15f allows a defining concept from a subset when nothing stronger unites the books
+  at leaf level. The defining strikes to the worlds’ time in Past Master and Annals of Klepsis remain the best browser
+  signal. Keep the existing title, leaf, portrait and definition. No Argo or Fourth Mansions change.'
 books:
 - title: Past Master
   year: 1968
   cover_url: https://x.sf-encyclopedia.com/gal/robinson/Lafferty-Past.jpg
+  shows_english_title: true
+- title: Space Chantey
+  year: 1968
+  cover_url: https://x.sf-encyclopedia.com/gal/langford/Lafferty-SpaceChantey.jpg
   shows_english_title: true
 - title: Annals of Klepsis
   year: 1983
@@ -34,14 +46,25 @@ classification_sources:
 - https://isfdb.org/cgi-bin/pl.cgi?2779=
 - https://sf-encyclopedia.com/gallery.php?id=Lafferty-Past.jpg
 - https://blackgate.com/2018/03/25/vintage-treasures-annals-of-klepsis-by-r-a-lafferty
+- https://galacticjourney.org/stories/FSF_1971_12.pdf
+- https://www.isfdb.org/cgi-bin/title.cgi?52549=
+- https://www.isfdb.org/cgi-bin/title.cgi?9623=
+- https://www.ittdb.com/6791
+- https://mumbrumber101-hub.github.io/spacech/
+- https://sf-encyclopedia.com/gallery.php?id=Lafferty-SpaceChantey.jpg
 cover_curation:
   status: complete
   source: SF Encyclopedia Picture Gallery and Black Gate, checked against first-edition bibliographic records
   selected_url: https://x.sf-encyclopedia.com/gal/robinson/Lafferty-Past.jpg
   visually_reviewed_on: '2026-12-13'
-intake: ten-k walk v5 constituent of MC07857; source row remains open for Space Chantey
+intake: ten-k walk v5 (MC07857 constituents Past Master and Space Chantey; Annals of Klepsis continuity companion)
 placement_history:
 - date: '2026-12-13'
   to: time-collapse
   reason: Owner approved the revised bundle on phonemsg-01M9RBW0R3JYF88VA23KEZSP4R (2026-12-13 19:50 CET), after
     proposal phonemsg-01M9RBT92PS6XF8C2GXN51G43K; Time collapse name approved separately on phonemsg-01M9RBSSK2BMFM2X002EVWYNJN.
+- date: '2026-12-13'
+  to: time-collapse
+  reason: Folded the 1968 novel Space Chantey from MC07857 into the existing shared fiction, under the single-fiction
+    grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX and defining-concept ruling phonemsg-01M6XKB91QD65FFYNC4FDMM2H4 (rule
+    15f).
