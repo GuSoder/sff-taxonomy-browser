@@ -4,6 +4,16 @@
 # 2) const nodes array must JSON-decode and report fiction-card and individual-book counts.
 set -e
 cd "$(dirname "$0")"
+if [[ ${1:-} == --covers-only ]]; then
+    shift
+    exec python3 tools/check_cover_hotlinks.py "$@"
+fi
+base=${1:-origin/main}
+if [[ $# -gt 1 ]]; then
+    echo 'Usage: verify_local.sh [base-revision]' >&2
+    exit 2
+fi
+python3 tools/check_cover_hotlinks.py "$base"
 python3 - <<'PY'
 import json,re,sys,subprocess,tempfile,os
 html=open('index.html').read()
