@@ -2821,3 +2821,6 @@ Owner approved phonemsg-01M9TZETYXCMXQPPJ8PKA92R2H on the revised proposal phone
 
 ### 2026-12-14: Three Princes and Time’s Tapestry
 The licensed game tie-in and the Tor novelette are out of scope. Moved Baxter’s four-novel Time’s Tapestry to Time agency missions (5) on the temporal root rule, and placed Three Princes in Antique alterations (9). No structure or definitions changed. 1,035 genres, 3,324 fictions, 8,506 books. Next MC07934.
+
+### 2026-12-14: Asiana and The Birthgrave
+The Birthgrave remains one three-novel science fantasy fiction and moves to Far-future planetary romance (9), then Asiana enters Ozymandian tech (9). No definition or structure change. 1,035 genres, 3,326 fictions, 8,511 books. Next MC07947.
