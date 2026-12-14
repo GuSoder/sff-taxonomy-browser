@@ -2802,3 +2802,7 @@ Four originalnovels1998/2001/2008/2012 to Mirror multiverse fantasy9to10. Same-p
 
 ## MC07860–MC07866 Corona, December 13
 DemonWars: Corona is one fiction, 16 published novels: original seven, First King four, Coven three, Buccaneers two. Excludes the First King omnibus and publisher-dated 2027 Fat Rabbit. Channeled hard magic 9 to 10, frozen for a split before MC07867. Catalog: 1,033 genres / 3,305 fictions / 8,459 books. No structural change in this intake.
+
+
+## December 14: Rojan Dizon correction
+Moved the three-book fiction to Technomancy on whole-fiction evidence: Mahala runs on pain magic as engineered civic power. Channeled hard magic 10 to 9; Technomancy 6 to 7. No changes to definitions or hierarchy, no other fiction moved. Next unprocessed MC07867.
