@@ -1,0 +1,43 @@
+id: tales-of-tremaine
+title: Tales of Tremaine
+authors:
+- R. R. Virdi
+first_published: 2022
+canonical_genre: bard-hero
+placement_status: accepted
+placement_rationale: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Heroic fantasy > Caster heroes > Bard
+  hero. Ari travels as the Storyteller, makes his living performing tales with magic, shapes what people think the legendary
+  Ari did, and then trades stories as a prisoner while telling his life to Eloine. Theater and the performance of stories
+  run through both timelines in both published novels; the storytelling is what this hero does to secure shelter, hear information,
+  and control his reputation, not merely the narrator’s prose style. Learned Binding is real, but it does not replace Ari’s
+  performance-and-legend role. Compare The Kingkiller Chronicle on the same shelf; the books are separate fictions. Tremaine’s
+  Silk Road setting and South Asian lore matter, but the hero ranges through traditions from South Asia, the Middle East and
+  beyond, rather than a single cultural analogue carrying the whole fiction. Only two published novels verified; third listed
+  as upcoming, without a reliable publisher date.
+books:
+- title: The First Binding
+  year: 2022
+  cover_url: https://mpd-biblio-covers.imgix.net/9781250796172.jpg
+  shows_english_title: true
+- title: The Doors of Midnight
+  year: 2024
+  cover_url: https://mpd-biblio-covers.imgix.net/9781250796189.jpg
+  shows_english_title: true
+series_in_progress: true
+classification_sources:
+- https://torpublishinggroup.com/series/tales-of-tremaine/
+- https://reactormag.com/excerpts-the-first-binding-by-r-r-virdi/
+- https://dragonmount.com/news/fantasyreview/firstbindingreview/
+- https://www.sffinsiders.com/blog/review-the-doors-of-midnight-by-rr-virdi
+- https://fantasybookcritic.blogspot.com/2024/04/the-doors-of-midnight-by-rr-virdi.html
+- https://www.isfdb.org/cgi-bin/pe.cgi?67097=
+cover_curation:
+  status: complete
+  source: Inspected Tor jacket hotlinks; series title shown as text
+  selected_url: https://mpd-biblio-covers.imgix.net/9781250796172.jpg
+  visually_reviewed_on: '2026-12-14'
+intake: MC07889–MC07890
+placement_history:
+- date: '2026-12-14'
+  to: bard-hero
+  reason: The Storyteller’s magical performance and use of tales carry the hero’s identity across both books.
