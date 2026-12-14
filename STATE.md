@@ -2827,3 +2827,6 @@ The Birthgrave remains one three-novel science fantasy fiction and moves to Far-
 
 ### 2026-12-14: Feist whole-fiction repair
 31 eligible Midkemia, Kelewan and Garn novels unite as Riftwar, Firemane and Dragonwar in Eldritch invasions (4). No game adaptations, novellas, omnibus records or unpublished installments added. Independent Faerie Tale placed in Perilous fairy doors (9). No structural or definition change. 1,035 genres / 3,327 fictions / 8,536 books. Next MC07985.
+
+### 2026-12-14: Outlaw School
+Outlaw School placed in Patriarchal dystopias (4). Two contemporary Shukairy novels and two licensed Highlander novels skipped. Aghamore MC07990–91 remains open; no structural or definition change. 1,035 genres / 3,328 fictions / 8,537 books.

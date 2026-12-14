@@ -5817,13 +5817,13 @@ MC07981	Magician: Apprentice	Raymond E. Feist	2019	EDITION-duplicate	walk-mc0795
 MC07982	Magician: Master	Raymond E. Feist	1993	EDITION-duplicate	walk-mc07953-07984-feist-universe.md
 MC07983	Prince of the Blood	Raymond E. Feist	2005	PLACED-whole-fiction	walk-mc07953-07984-feist-universe.md
 MC07984	The King's Buccaneer	Raymond E. Feist	1994	PLACED-whole-fiction	walk-mc07953-07984-feist-universe.md
-MC07985	Six Truths and a Lie	Ream Shukairy		WALK	
-MC07986	The Next New Syrian Girl	Ream Shukairy		WALK	
-MC07988	Highlander(TM): Shadow of Obsession	Rebecca Neason		WALK	
-MC07989	Highlander(TM): The Path	Rebecca Neason		WALK	
+MC07985	Six Truths and a Lie	Ream Shukairy		SKIP-non-speculative	walk-mc07985-07992-outlaw-school.md
+MC07986	The Next New Syrian Girl	Ream Shukairy		SKIP-non-speculative	walk-mc07985-07992-outlaw-school.md
+MC07988	Highlander(TM): Shadow of Obsession	Rebecca Neason		SKIP-media-tie-in	walk-mc07985-07992-outlaw-school.md
+MC07989	Highlander(TM): The Path	Rebecca Neason		SKIP-media-tie-in	walk-mc07985-07992-outlaw-school.md
 MC07990	The Thirteenth Scroll	Rebecca Neason		WALK	
 MC07991	The Truest Power	Rebecca Neason		WALK	
-MC07992	Outlaw School	Rebecca Ore		WALK	
+MC07992	Outlaw School	Rebecca Ore		PLACED	walk-mc07985-07992-outlaw-school.md
 MC07993	Tides of Mutiny	Rebecca Rode		WALK	
 MC07994	A Bittersweet Spell	Rebecca Ross		WALK	
 MC07995	A Fire Endless	Rebecca Ross		WALK	
