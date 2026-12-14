@@ -2824,3 +2824,6 @@ The licensed game tie-in and the Tor novelette are out of scope. Moved Baxter’
 
 ### 2026-12-14: Asiana and The Birthgrave
 The Birthgrave remains one three-novel science fantasy fiction and moves to Far-future planetary romance (9), then Asiana enters Ozymandian tech (9). No definition or structure change. 1,035 genres, 3,326 fictions, 8,511 books. Next MC07947.
+
+### 2026-12-14: Feist whole-fiction repair
+31 eligible Midkemia, Kelewan and Garn novels unite as Riftwar, Firemane and Dragonwar in Eldritch invasions (4). No game adaptations, novellas, omnibus records or unpublished installments added. Independent Faerie Tale placed in Perilous fairy doors (9). No structural or definition change. 1,035 genres / 3,327 fictions / 8,536 books. Next MC07985.
