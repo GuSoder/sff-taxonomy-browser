@@ -2812,3 +2812,6 @@ The fixed museum threshold moves The Hollow Places to Nightmare doors. The eight
 
 ### 2026-12-14: Unquenchable Fire
 MC07917 placed as one two-novel fiction in Paranormal bureau, seven to eight. No seed or definition change. Next MC07918.
+
+### 2026-12-14: Swirsky and Raeta
+MC07918–24 skipped as short fiction, including the publisher-described January Fifteenth novella. MC07925–26 folded into Peaches & Honey, Long chronicle fantasy seven to eight. Next MC07930.
