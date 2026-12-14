@@ -2806,3 +2806,6 @@ DemonWars: Corona is one fiction, 16 published novels: original seven, First Kin
 
 ## December 14: Rojan Dizon correction
 Moved the three-book fiction to Technomancy on whole-fiction evidence: Mahala runs on pain magic as engineered civic power. Channeled hard magic 10 to 9; Technomancy 6 to 7. No changes to definitions or hierarchy, no other fiction moved. Next unprocessed MC07867.
+
+### 2026-12-14: Hollow Places, Ginen universe, Stormlord
+The fixed museum threshold moves The Hollow Places to Nightmare doors. The eight confirmed Ginen novels fold into one Borderland multiverse fiction, leaving Noor in Cyborgs. Stormlord moves to Fantasy after Disaster after that leaf drops to eight, bringing it back to nine. No structural or definition change; Channeled hard magic ends at eight. 1,033 genres / 3,320 fictions / 8,500 books. Next intake MC07917.
