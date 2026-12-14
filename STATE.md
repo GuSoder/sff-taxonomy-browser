@@ -2809,3 +2809,6 @@ Moved the three-book fiction to Technomancy on whole-fiction evidence: Mahala ru
 
 ### 2026-12-14: Hollow Places, Ginen universe, Stormlord
 The fixed museum threshold moves The Hollow Places to Nightmare doors. The eight confirmed Ginen novels fold into one Borderland multiverse fiction, leaving Noor in Cyborgs. Stormlord moves to Fantasy after Disaster after that leaf drops to eight, bringing it back to nine. No structural or definition change; Channeled hard magic ends at eight. 1,033 genres / 3,320 fictions / 8,500 books. Next intake MC07917.
+
+### 2026-12-14: Unquenchable Fire
+MC07917 placed as one two-novel fiction in Paranormal bureau, seven to eight. No seed or definition change. Next MC07918.
