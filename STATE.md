@@ -2815,3 +2815,6 @@ MC07917 placed as one two-novel fiction in Paranormal bureau, seven to eight. No
 
 ### 2026-12-14: Swirsky and Raeta
 MC07918–24 skipped as short fiction, including the publisher-described January Fifteenth novella. MC07925–26 folded into Peaches & Honey, Long chronicle fantasy seven to eight. Next MC07930.
+
+### 2026-12-14: Godforsaken realms split
+Owner approved phonemsg-01M9TZETYXCMXQPPJ8PKA92R2H on the revised proposal phonemsg-01M9THGVBYWN5QJAR20KG919NB. Standalone context instruction phonemsg-01M9THFDB4N4GC4XFAEH3R93HZ. Eldritch pact realms (6) and God-riven realms (4) now subdivide the empty umbrella. The Shipwright and the Shroudweaver enters God-riven realms. No shelf ever contains ten. 1,035 genres / 3,323 fictions / 8,505 books. Next intake MC07931.
