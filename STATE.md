@@ -2818,3 +2818,6 @@ MC07918–24 skipped as short fiction, including the publisher-described January
 
 ### 2026-12-14: Godforsaken realms split
 Owner approved phonemsg-01M9TZETYXCMXQPPJ8PKA92R2H on the revised proposal phonemsg-01M9THGVBYWN5QJAR20KG919NB. Standalone context instruction phonemsg-01M9THFDB4N4GC4XFAEH3R93HZ. Eldritch pact realms (6) and God-riven realms (4) now subdivide the empty umbrella. The Shipwright and the Shroudweaver enters God-riven realms. No shelf ever contains ten. 1,035 genres / 3,323 fictions / 8,505 books. Next intake MC07931.
+
+### 2026-12-14: Three Princes and Time’s Tapestry
+The licensed game tie-in and the Tor novelette are out of scope. Moved Baxter’s four-novel Time’s Tapestry to Time agency missions (5) on the temporal root rule, and placed Three Princes in Antique alterations (9). No structure or definitions changed. 1,035 genres, 3,324 fictions, 8,506 books. Next MC07934.
