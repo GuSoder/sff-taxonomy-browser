@@ -2926,3 +2926,6 @@ Year Zero (2012) and After On (2017) entered as one fiction in Satirical tech SF
 
 ### 2026-12-15: Cal Leandros / Trickster
 Ten Cal Leandros novels and two Trickster novels are one author-confirmed world in Monster PI (6). Everwar remains unpublished. No structure change. 1,039 genres / 3,364 fictions / 8,625 books. Next MC08118.
+
+### 2026-12-15: Beyond This Horizon
+Heinlein’s standalone first published in 1942 is the seventh fiction in Bioengineered bodies. First book and inspected jacket: 1948. No structure changed. 1,039 genres / 3,365 fictions / 8,626 books. Next MC08119.
