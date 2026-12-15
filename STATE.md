@@ -2947,3 +2947,6 @@ MC08123 The Star Beast (1954) placed in Xenopolitics as second fiction, under th
 
 ### 2026-12-15: Variable Star placed
 MC08124 Variable Star (2006) placed in Retro space opera as ninth fiction: a 2006 novel written from Heinlein's 1955 outline, a deliberate period throwback, and a divergent offshoot of the Future History, not a fold. First Tor jacket inspected and hotlinked. 1,046 genres / 3,370 fictions / 8,636 books. Next MC08125.
+
+### 2026-12-15: Cusp placed
+MC08125 and MC08126 excluded as short-work collections. MC08127 Cusp (2005) joins Hard time travel as its eighth fiction. An engineered wormhole sends a crew back 65 million years and closes the causal chain. 1,046 genres / 3,371 fictions / 8,637 books. Next MC08137.
