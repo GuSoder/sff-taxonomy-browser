@@ -2833,3 +2833,6 @@ Outlaw School placed in Patriarchal dystopias (4). Two contemporary Shukairy nov
 
 ### 2026-12-15: Throwback quest fantasy
 Split with the original portrait and definition retained: Throwback escort quests 3 / Throwback relic quests 5 / Throwback fiend hunts 2. Aghamore joins as one two-novel fiction. 1,038 genres / 3,329 fictions / 8,539 books. Next MC07993.
+
+### 2026-12-15: Elements of Cadence
+Elements of Cadence, two 2022 Rebecca Ross novels, placed in Bard hero (8). A Bittersweet Spell remains unpublished. Tides of Mutiny added to Pirate fantasy (4), and MC07997 is next.
