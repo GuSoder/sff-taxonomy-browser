@@ -2848,3 +2848,6 @@ Independently corrected Weaveworld to Realm-saving portals (8). Placed The Trick
 
 ### 2027-01-04: Rossner and Held
 The Sisters of the Winter Wood to Redated fairytales (5); the five-novel Silver Universe to Werewolf fantasy (8). MC08008–10 remain screened short fiction. No structural or definition change. 1,038 genres / 3,337 fictions / 8,558 books. Next MC08014.
+
+### 2027-01-04: Larson, Bowes and Cox
+Eleven short works excluded, MC08014–24. The God Particle placed in Gifted mind fiction (5). 1,038 genres / 3,338 fictions / 8,559 books. Next MC08026.
