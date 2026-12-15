@@ -2953,3 +2953,6 @@ MC08125 and MC08126 excluded as short-work collections. MC08127 Cusp (2005) join
 
 ### 2026-12-15: The Vicious Circuit placed
 MC08137 folds The Unnoticeables, The Empty Ones and Kill All Angels together in Home weird, 7 to 8. No structural change. 1,046 genres / 3,372 fictions / 8,640 books. Next MC08138.
+
+### 2026-12-15: Orphan Universe placed
+MC08138, MC08140 and MC08142 represent one eight-book world. Jason Wander and Orphan’s Legacy share the Outworlds continuity per Buettner. Star alliance chronicles 6 to 7. No structural change. 1,046 genres / 3,373 fictions / 8,648 books. Next MC08139.
