@@ -2932,3 +2932,6 @@ Heinlein’s standalone first published in 1942 is the seventh fiction in Bioeng
 
 ### 2026-12-15: Psionics split
 Psionics keeps its definition and portrait, with no direct fictions. Three approved leaves: Psionic mind contact (5), Psionic identity transfer (3, including I Will Fear No Evil), Psionic reality shifts (2). All nine incumbent cards and books preserved. 1,042 genres / 3,366 fictions / 8,627 books. Next MC08120.
+
+### 2026-12-15: Dystopian rebellion split
+The existing Dystopian rebellion umbrella retains its definition and portrait with zero direct fictions. State resistance (4), corporate resistance (2), theocratic resistance (2) and occupation resistance (2). Sixth Column (1941) enters Occupation resistance directly. Nine incumbent fictions and all their books preserved. 1,046 genres / 3,367 fictions / 8,628 books. Next MC08121.

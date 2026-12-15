@@ -291,3 +291,6 @@ Owner approved phonemsg-01M9W7JSRJVAEF5KZBS4QBDM6K on revised proposal phonemsg-
 
 ## Psionics split, 2026-12-15
 Owner approved phonemsg-01M9XF0P9AT582NP8TDJWKJ67Q (2026-12-15 19:21 CET) in the project conversation, following the sole open Psionics split proposal phonemsg-01M9XCZMSF2S7J78R437VR3BVP. The governing psi effect connects distinct minds (5), puts a continuing self in another body (3) or changes the world as experienced (2). Original umbrella, definition and portrait retained with no direct fictions. I Will Fear No Evil enters Identity transfer directly. Three original registered portraits 1104–1106. All prior bibliographies and covers unchanged. No unrelated placement or definition changes.
+
+## Dystopian rebellion split, 2026-12-15
+Owner approved phonemsg-01M9XGJSSHG4ZV0T2JW5X9MHF8 (2026-12-15 19:49 CET) in the project conversation following the sole open Dystopian rebellion split proposal phonemsg-01M9XFGZS0M0Y4DHVRBYW233A5. Partition by the governing authority: a homegrown civil state (4), a corporate order (2), a theocracy (2) or an occupying power (2). Sixth Column enters Dystopian occupation resistance. Original umbrella, definition and portrait retained; no direct fictions. Existing bibliographies and covers unchanged. Original registered portraits 1107–1110.
