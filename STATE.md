@@ -2845,3 +2845,6 @@ Tales of the Edge placed in Emancipation fantasy (6), three published novels. No
 
 ### 2027-01-04: McCarty and Weaveworld
 Independently corrected Weaveworld to Realm-saving portals (8). Placed The Tricky Business of Faerie Bargains, one published novel, in Perilous fairy doors (9). No definition or structure change. 1,038 genres / 3,335 fictions / 8,552 books. Next MC08007.
+
+### 2027-01-04: Rossner and Held
+The Sisters of the Winter Wood to Redated fairytales (5); the five-novel Silver Universe to Werewolf fantasy (8). MC08008–10 remain screened short fiction. No structural or definition change. 1,038 genres / 3,337 fictions / 8,558 books. Next MC08014.
