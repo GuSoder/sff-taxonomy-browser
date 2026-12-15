@@ -2857,3 +2857,6 @@ Bad Glass to Home weird (6). No structural or definition change. 1,038 genres / 
 
 ### 2026-12-15: Interstellar Defense League
 Two Richard Fawkes novels as one fiction in Space command (7). No structural or definition change. 1,038 genres / 3,340 fictions / 8,562 books. Next MC08029.
+
+### 2026-12-15: The Shattered Star Legacy
+Light of the Veil, first published December 2023, to Magitech (6), one published novel. No structural or definition change. 1,038 genres / 3,341 fictions / 8,563 books. Next MC08030.
