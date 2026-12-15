@@ -2836,3 +2836,6 @@ Split with the original portrait and definition retained: Throwback escort quest
 
 ### 2026-12-15: Elements of Cadence
 Elements of Cadence, two 2022 Rebecca Ross novels, placed in Bard hero (8). A Bittersweet Spell remains unpublished. Tides of Mutiny added to Pirate fantasy (4), and MC07997 is next.
+
+### 2026-12-15: Rebecca Thorne
+Tomes & Tea placed in Cozy place fantasy (6), four novels. The Titan’s Wrath placed in God-riven realms (5), two published novels. No structural or definition change. 1,038 genres / 3,333 fictions / 8,548 books. Next MC08003.
