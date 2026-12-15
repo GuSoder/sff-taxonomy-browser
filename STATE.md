@@ -2887,3 +2887,6 @@ The Beetle (1897) to Gothic in gaslight (9), after correcting the Delia Martin t
 
 ### 2026-12-15: Peter Wilkins
 Robert Paltock’s 1750 book to Lost race (9) after a merit-based re-walk of The Fata Morgana to Sociological SF (7). Matheson’s The Box is a collection, The Incredible Shrinking Man is an existing edition, and Parks’s Four Horsemen is a short story. No structural change. 1,038 genres / 3,350 fictions / 8,588 books. Next unhandled MC08064.
+
+### 2026-12-15: Ship of Fools
+Ship of Fools (2001) to Alien relic contact (7). The apparently abandoned alien vessel actively traps its explorers; the Argonos is the home setting. No structural change. 1,038 genres / 3,351 fictions / 8,589 books. Next unhandled MC08065.
