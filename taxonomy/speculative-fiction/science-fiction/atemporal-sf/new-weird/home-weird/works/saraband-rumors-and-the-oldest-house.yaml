@@ -23,7 +23,7 @@ placement_rationale: 'SFE explicitly puts the first three novels in one post-Hol
 books:
 - title: Saraband of Lost Time
   year: 1985
-  cover_url: https://www.blackgate.com/wp-content/uploads/2020/11/Saraband-of-Lost-Time-small.jpg
+  cover_url: https://pictures.abebooks.com/isbn/9780380895335-us.jpg
   shows_english_title: true
 - title: Rumors of Spring
   year: 1987
@@ -35,9 +35,9 @@ books:
   shows_english_title: true
 cover_curation:
   status: complete
-  source: 'Original-era English jackets hotlinked and visually inspected: Avon 1985 (Jim Burns), Bantam 1987 (Gervasio Gallardo),
+  source: 'Original-era English jackets hotlinked and visually inspected: Avon 1985 (Jim Burns, AbeBooks scan), Bantam 1987 (Gervasio Gallardo),
     Bantam/Doubleday 1989 (Martin Springett).'
-  selected_url: https://www.blackgate.com/wp-content/uploads/2020/11/Saraband-of-Lost-Time-small.jpg
+  selected_url: https://pictures.abebooks.com/isbn/9780380895335-us.jpg
   visually_reviewed_on: '2026-12-15'
 classification_sources:
 - https://sf-encyclopedia.com/entry/grant_richard
