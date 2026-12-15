@@ -2941,3 +2941,6 @@ MC08121 Starman Jones (1953) placed as sixth fiction in Pulp space voyage, follo
 
 ### 2026-12-15: Heinlein's Future History
 MC08122 adds five book-length originals and folds the existing Time Enough for Love into the same six-book fiction. Ancestral time travel 5 to 6, DIY rewind 7 to 6. Separate source timelines remain separate. No structure changed. Next MC08123.
+
+### 2026-12-15: The Star Beast placed
+MC08123 The Star Beast (1954) placed in Xenopolitics as second fiction, under the standing whole-fiction grant. First Scribner jacket inspected and hotlinked. 1,046 genres / 3,369 fictions / 8,635 books. Next MC08124.
