@@ -2962,3 +2962,6 @@ MC08139 My Enemy’s Enemy (2019) in Alt WWII 4 to 5, and MC08141 The Golden Gat
 
 ### 2026-12-15: A Hidden Place and Bios placed
 MC08143 A Hidden Place (1986), Hidden history SF 8 to 9 after restoring the missing Three Miles Down YAML reference, which does not move or add that previously live card. MC08144 Bios (1999), Exoplanet expeditions 5 to 6. No changed definitions or nodes. 1,046 genres / 3,377 fictions / 8,652 books. Next MC08145.
+
+### 2026-12-15: Blind Lake intake and Near-future first contact audit
+MC08145 Blind Lake (2003), Near-future first contact. Shelf 9 to 8 after correcting the whole two-book Einstein’s Bridge (Hard time travel 8 to 9) and removing the duplicate singleton The Blue, Beautiful World (its counted book remains in The Cygnus Beta novels). No split or definition changes. 1,046 genres / 3,377 fictions / 8,652 books. Independently flagged Lightspeed (incomplete existing card and actual time travel) and Exordia (2013), no changes to them yet.
