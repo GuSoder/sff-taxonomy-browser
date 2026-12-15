@@ -2890,3 +2890,6 @@ Robert Paltock’s 1750 book to Lost race (9) after a merit-based re-walk of The
 
 ### 2026-12-15: Ship of Fools
 Ship of Fools (2001) to Alien relic contact (7). The apparently abandoned alien vessel actively traps its explorers; the Argonos is the home setting. No structural change. 1,038 genres / 3,351 fictions / 8,589 books. Next unhandled MC08065.
+
+### 2026-12-15: The Rosetta Codex
+The Rosetta Codex (2005) to Alien relic contact (8), separate from Ship of Fools. The Graveyard of Saints is an active alien megastructure that physically responds to the Codex and restores its makers. No structural change. 1,038 genres / 3,352 fictions / 8,590 books. Next unhandled MC08066.
