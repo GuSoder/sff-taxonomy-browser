@@ -2905,3 +2905,6 @@ Alien Morning (2016) and Alien Day (2021) as one S’hudonni Empire fiction in N
 
 ### 2026-12-15: Rjurik Davidson
 Caeli-Amur, one fiction with Unwrapped Sky (2014) and The Stars Askew (2016), to Proletariat fantasy (9). Benjamin 2073 and Nighttime in Caeli-Amur are short fiction. 1,038 genres / 3,359 fictions / 8,607 books. Next unhandled MC08097.
+
+### 2026-12-15: Roanne Lau
+The Serpent Called Mercy (2025) to Tournament fantasy (4). One standalone. 1,038 genres / 3,360 fictions / 8,608 books. Next unhandled MC08098.
