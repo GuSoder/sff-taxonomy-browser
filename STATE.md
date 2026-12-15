@@ -2878,3 +2878,6 @@ Dead Set to Personal quest portals (9). No structural or definition change. 1,03
 
 ### 2026-12-15: Metrophage and Suspect Zero
 Metrophage to Cybernoir fugitives (5); Suspect Zero skipped as short fiction. No structural or definition change. 1,038 genres / 3,346 fictions / 8,583 books. Next unhandled MC08051.
+
+### 2026-12-15: Another Coop Heist and The Grand Dark
+Another Coop Heist, both novels as one fiction, to Spook fantasy (7); The Grand Dark to Dieselpunk realms (2). Voyager skipped as a promotional sampler of excerpts. No structural or definition change. 1,038 genres / 3,348 fictions / 8,586 books. Next unhandled MC08058.
