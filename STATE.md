@@ -2923,3 +2923,6 @@ Rob Grant’s Incompetence (2003) is the second fiction in Satirical policy SF. 
 
 ### 2026-12-15: Rob Reid’s shared fiction
 Year Zero (2012) and After On (2017) entered as one fiction in Satirical tech SF (6), with the human-built Phluttr as the defining shared setting. No structure change. 1,039 genres / 3,363 fictions / 8,613 books. Next MC08106.
+
+### 2026-12-15: Cal Leandros / Trickster
+Ten Cal Leandros novels and two Trickster novels are one author-confirmed world in Monster PI (6). Everwar remains unpublished. No structure change. 1,039 genres / 3,364 fictions / 8,625 books. Next MC08118.
