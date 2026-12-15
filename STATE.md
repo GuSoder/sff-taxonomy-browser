@@ -2896,3 +2896,6 @@ The Rosetta Codex (2005) to Alien relic contact (8), separate from Ship of Fools
 
 ### 2026-12-15: Richard Swan
 One Sova fiction (Empire of the Wolf), five published novels across both series, in Magic politics (8). The Infinite State, first published Decurion Saga book, separately in Space colony wars (6). Blood Dynasty held for verified publication in 2027. The independent Breakaway leaf YAML list repair did not change any catalog counts. Total 1,038 genres / 3,354 fictions / 8,596 books. Next unhandled MC08073.
+
+### 2026-12-15: Rick Cook
+Limbo System (1989) to Parley with aliens (9); Mall Purchase Night (1993) to City fae courts (7); the five Wizardry novels (1989-1996) as one fiction in Scripted hard magic (9), omnibus editions skipped. No structural change. 1,038 genres / 3,357 fictions / 8,603 books. Next unhandled MC08080.
