@@ -2956,3 +2956,6 @@ MC08137 folds The Unnoticeables, The Empty Ones and Kill All Angels together in 
 
 ### 2026-12-15: Orphan Universe placed
 MC08138, MC08140 and MC08142 represent one eight-book world. Jason Wander and Orphan’s Legacy share the Outworlds continuity per Buettner. Star alliance chronicles 6 to 7. No structural change. 1,046 genres / 3,373 fictions / 8,648 books. Next MC08139.
+
+### 2026-12-15: Buettner standalones placed
+MC08139 My Enemy’s Enemy (2019) in Alt WWII 4 to 5, and MC08141 The Golden Gate (2017) in Personal 1st contact 7 to 8. Both separate from the Orphan Universe. No structural change. 1,046 genres / 3,375 fictions / 8,650 books. Next MC08143.
