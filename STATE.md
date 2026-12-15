@@ -2884,3 +2884,6 @@ Another Coop Heist, both novels as one fiction, to Spook fantasy (7); The Grand 
 
 ### 2026-12-15: The Beetle and the gaslight capacity audit
 The Beetle (1897) to Gothic in gaslight (9), after correcting the Delia Martin trilogy to Bowler hat fantasy (5). The complete trilogy is set in 1915–1919, beyond Gaslight’s 1914 endpoint; no tenth was inserted and no structural change was needed. Steel skipped as a short-story collection. 1,038 genres / 3,349 fictions / 8,587 books. Next unhandled MC08060.
+
+### 2026-12-15: Peter Wilkins
+Robert Paltock’s 1750 book to Lost race (9) after a merit-based re-walk of The Fata Morgana to Sociological SF (7). Matheson’s The Box is a collection, The Incredible Shrinking Man is an existing edition, and Parks’s Four Horsemen is a short story. No structural change. 1,038 genres / 3,350 fictions / 8,588 books. Next unhandled MC08064.

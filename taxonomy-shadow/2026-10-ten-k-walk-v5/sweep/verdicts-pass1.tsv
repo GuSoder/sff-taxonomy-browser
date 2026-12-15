@@ -5888,10 +5888,10 @@ MC08056	The Wrong Dead Guy	Richard Kadrey		placed-folded	walk-mc08051-08057-kadr
 MC08057	Voyager	Richard Kadreykim Harrisonkatherine Harbourbishop Oconnelltim Leesnick Colejack Heckelerik Williamsbeth Catojocelynn Drakesheri S Teppercaitlin Kittredgejoseph Nassiselexie Dunne		SKIP-sampler	walk-mc08051-08057-kadrey.md
 MC08058	The Beetle	Richard Marsh	1897	PLACED	walk-mc08058-08059-beetle-audit.md
 MC08059	Steel	Richard Matheson	2011	SKIP-collection	walk-mc08058-08059-beetle-audit.md
-MC08060	The Box	Richard Matheson	2009	WALK	
-MC08061	The Incredible Shrinking Man	Richard Matheson	2001	WALK	
-MC08062	The Life and Adventures of Peter Wilkins	Richard Paltock edited by Ron Miller	2013	WALK	
-MC08063	Four Horsemen, at Their Leisure	Richard Parks	2011	WALK	
+MC08060	The Box	Richard Matheson	2009	SKIP-collection	walk-mc08060-08063-matheson-paltock-parks.md
+MC08061	The Incredible Shrinking Man	Richard Matheson	2001	EDITION-duplicate	walk-mc08060-08063-matheson-paltock-parks.md
+MC08062	The Life and Adventures of Peter Wilkins	Richard Paltock edited by Ron Miller	1750	PLACED	walk-mc08060-08063-matheson-paltock-parks.md
+MC08063	Four Horsemen, at Their Leisure	Richard Parks	2011	SKIP-shortwork	walk-mc08060-08063-matheson-paltock-parks.md
 MC08064	Ship of Fools	Richard Paul Russo	2001	WALK	
 MC08065	The Rosetta Codex	Richard Paul Russo	2005	WALK	
 MC08066	Blood Dynasty	Richard Swan		WALK	
