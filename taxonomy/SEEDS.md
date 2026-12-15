@@ -225,3 +225,6 @@ Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantas
 
 ## Xenopolitics seed, 11 December 2026
 Gustav approved phonemsg-01M9JB82VWWTG9YFDV81252MM6 (11 December 2026, 11:44 CET), answering the served block phonemsg-01M9JB4QCF7K6G9FRRJCJB6M9S. Fifth child of Anthropological science fiction, one GalFed fiction/eight original novels, no existing moves or parent-definition change. A Judgment of Dragons is excluded as a collection of four linked novellas. Portrait 1089.
+
+## Satirical policy SF seed, 15 December 2026
+Speculative fiction > Science fiction > Modern day SF > Humorous science fiction > Satirical SF > Satirical policy SF. Owner approved the Fat-only seed and Satirical SF umbrella expansion in phonemsg-01M9XBZ421Z4KYS30RPV9P8T3B, replying to phonemsg-01M9WEWD0V6BK5AX3P64EAVEMT. Existing three children and all existing placements unchanged. Portrait 1103. One standalone: Fat (2006, MC08102).

@@ -2914,3 +2914,6 @@ Fold To Sleep in a Sea of Stars (2020) and Fractal Noise (2023) into Fractalvers
 
 ### 2026-12-15: Adrift
 Rob Boffard’s Adrift (2018) to Space dash (9). The independent Fractalverse continuity repair had left the shelf at eight. No structure changed. 1,038 genres / 3,360 fictions / 8,609 books. Next unhandled MC08102.
+
+### 2026-12-15: Satirical policy SF seed
+Fat is the sole initial fiction. Satirical SF has four children, with the existing three unchanged. 1,039 genres / 3,361 fictions / 8,610 books. Next MC08103 Incompetence.
