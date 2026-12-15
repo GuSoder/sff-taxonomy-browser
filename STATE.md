@@ -2920,3 +2920,6 @@ Fat is the sole initial fiction. Satirical SF has four children, with the existi
 
 ### 2026-12-15: Incompetence
 Rob Grant’s Incompetence (2003) is the second fiction in Satirical policy SF. No structure change. 1,039 genres / 3,362 fictions / 8,611 books. Next MC08104.
+
+### 2026-12-15: Rob Reid’s shared fiction
+Year Zero (2012) and After On (2017) entered as one fiction in Satirical tech SF (6), with the human-built Phluttr as the defining shared setting. No structure change. 1,039 genres / 3,363 fictions / 8,613 books. Next MC08106.
