@@ -2866,3 +2866,6 @@ Three Richard Grant novels as one fiction in Home weird (7); Through the Heart l
 
 ### 2026-12-15: No Man’s Land
 No Man’s Land to Piecraftian fantasy (6); three duplicate Morgan rows covered by Land Fit for Heroes. No structural or definition change. 1,038 genres / 3,343 fictions / 8,567 books. Next MC08035.
+
+### 2026-12-15: Black Man and Thin Air
+Morgan’s shared future in Bioengineered bodies (6), two novels. No structural or definition change. 1,038 genres / 3,344 fictions / 8,569 books. Across the Dark Water MC08037 is a novelette, excluded. Next MC08038.
