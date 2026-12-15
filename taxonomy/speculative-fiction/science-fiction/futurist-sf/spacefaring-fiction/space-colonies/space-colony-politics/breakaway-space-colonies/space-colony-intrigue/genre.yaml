@@ -2,7 +2,12 @@ id: space-colony-intrigue
 label: Space colony intrigue
 parent: breakaway-space-colonies
 children: []
-works: []
+works:
+- red-moon
+- vagabonds
+- moving-mars
+- nemesis
+- the-dragons-eye
 image: 1079-space-colony-intrigue.webp
 definition: Breakaway space colonies in which the break is fought with secrets, spies, debts and political pressure rather
   than open war, including secret secessions and post-war aftermaths.
