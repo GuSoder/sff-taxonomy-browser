@@ -2902,3 +2902,6 @@ Limbo System (1989) to Parley with aliens (9); Mall Purchase Night (1993) to Cit
 
 ### 2026-12-15: Rick Wilber
 Alien Morning (2016) and Alien Day (2021) as one S’hudonni Empire fiction in Near-future first contact (9); the Rivers Solomon row is a Tor.com short story and excluded. 1,038 genres / 3,358 fictions / 8,605 books. Next unhandled MC08093.
+
+### 2026-12-15: Rjurik Davidson
+Caeli-Amur, one fiction with Unwrapped Sky (2014) and The Stars Askew (2016), to Proletariat fantasy (9). Benjamin 2073 and Nighttime in Caeli-Amur are short fiction. 1,038 genres / 3,359 fictions / 8,607 books. Next unhandled MC08097.
