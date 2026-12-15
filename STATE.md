@@ -2881,3 +2881,6 @@ Metrophage to Cybernoir fugitives (5); Suspect Zero skipped as short fiction. No
 
 ### 2026-12-15: Another Coop Heist and The Grand Dark
 Another Coop Heist, both novels as one fiction, to Spook fantasy (7); The Grand Dark to Dieselpunk realms (2). Voyager skipped as a promotional sampler of excerpts. No structural or definition change. 1,038 genres / 3,348 fictions / 8,586 books. Next unhandled MC08058.
+
+### 2026-12-15: The Beetle and the gaslight capacity audit
+The Beetle (1897) to Gothic in gaslight (9), after correcting the Delia Martin trilogy to Bowler hat fantasy (5). The complete trilogy is set in 1915–1919, beyond Gaslight’s 1914 endpoint; no tenth was inserted and no structural change was needed. Steel skipped as a short-story collection. 1,038 genres / 3,349 fictions / 8,587 books. Next unhandled MC08060.
