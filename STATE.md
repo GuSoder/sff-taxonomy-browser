@@ -2950,3 +2950,6 @@ MC08124 Variable Star (2006) placed in Retro space opera as ninth fiction: a 200
 
 ### 2026-12-15: Cusp placed
 MC08125 and MC08126 excluded as short-work collections. MC08127 Cusp (2005) joins Hard time travel as its eighth fiction. An engineered wormhole sends a crew back 65 million years and closes the causal chain. 1,046 genres / 3,371 fictions / 8,637 books. Next MC08137.
+
+### 2026-12-15: The Vicious Circuit placed
+MC08137 folds The Unnoticeables, The Empty Ones and Kill All Angels together in Home weird, 7 to 8. No structural change. 1,046 genres / 3,372 fictions / 8,640 books. Next MC08138.
