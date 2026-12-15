@@ -2842,3 +2842,6 @@ Tomes & Tea placed in Cozy place fantasy (6), four novels. The Titan’s Wrath p
 
 ### 2027-01-04: Rebecca Zahabi
 Tales of the Edge placed in Emancipation fantasy (6), three published novels. No structural or definition change. 1,038 genres / 3,334 fictions / 8,551 books. Next MC08006.
+
+### 2027-01-04: McCarty and Weaveworld
+Independently corrected Weaveworld to Realm-saving portals (8). Placed The Tricky Business of Faerie Bargains, one published novel, in Perilous fairy doors (9). No definition or structure change. 1,038 genres / 3,335 fictions / 8,552 books. Next MC08007.
