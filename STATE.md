@@ -2917,3 +2917,6 @@ Rob Boffard’s Adrift (2018) to Space dash (9). The independent Fractalverse co
 
 ### 2026-12-15: Satirical policy SF seed
 Fat is the sole initial fiction. Satirical SF has four children, with the existing three unchanged. 1,039 genres / 3,361 fictions / 8,610 books. Next MC08103 Incompetence.
+
+### 2026-12-15: Incompetence
+Rob Grant’s Incompetence (2003) is the second fiction in Satirical policy SF. No structure change. 1,039 genres / 3,362 fictions / 8,611 books. Next MC08104.
