@@ -2851,3 +2851,6 @@ The Sisters of the Winter Wood to Redated fairytales (5); the five-novel Silver 
 
 ### 2027-01-04: Larson, Bowes and Cox
 Eleven short works excluded, MC08014–24. The God Particle placed in Gifted mind fiction (5). 1,038 genres / 3,338 fictions / 8,559 books. Next MC08026.
+
+### 2027-01-04: Bad Glass
+Bad Glass to Home weird (6). No structural or definition change. 1,038 genres / 3,339 fictions / 8,560 books. Next MC08027.
