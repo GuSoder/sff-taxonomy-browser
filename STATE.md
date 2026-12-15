@@ -2935,3 +2935,6 @@ Psionics keeps its definition and portrait, with no direct fictions. Three appro
 
 ### 2026-12-15: Dystopian rebellion split
 The existing Dystopian rebellion umbrella retains its definition and portrait with zero direct fictions. State resistance (4), corporate resistance (2), theocratic resistance (2) and occupation resistance (2). Sixth Column (1941) enters Occupation resistance directly. Nine incumbent fictions and all their books preserved. 1,046 genres / 3,367 fictions / 8,628 books. Next MC08121.
+
+### 2026-12-15: Starman Jones placed
+MC08121 Starman Jones (1953) placed as sixth fiction in Pulp space voyage, following incumbent Have Space Suit -- Will Travel (same author, Scribner juvenile wave). Standalone per SFE/ISFDB; not Future History or Lazarus Long corpus. First Scribner jacket (Clifford Geary) hotlinked from ISFDB wiki scan, inspected. 1,046 genres / 3,368 fictions / 8,629 books. Next MC08122.
