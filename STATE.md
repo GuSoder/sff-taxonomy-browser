@@ -2899,3 +2899,6 @@ One Sova fiction (Empire of the Wolf), five published novels across both series,
 
 ### 2026-12-15: Rick Cook
 Limbo System (1989) to Parley with aliens (9); Mall Purchase Night (1993) to City fae courts (7); the five Wizardry novels (1989-1996) as one fiction in Scripted hard magic (9), omnibus editions skipped. No structural change. 1,038 genres / 3,357 fictions / 8,603 books. Next unhandled MC08080.
+
+### 2026-12-15: Rick Wilber
+Alien Morning (2016) and Alien Day (2021) as one S’hudonni Empire fiction in Near-future first contact (9); the Rivers Solomon row is a Tor.com short story and excluded. 1,038 genres / 3,358 fictions / 8,605 books. Next unhandled MC08093.
