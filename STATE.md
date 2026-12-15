@@ -2944,3 +2944,6 @@ MC08122 adds five book-length originals and folds the existing Time Enough for L
 
 ### 2026-12-15: The Star Beast placed
 MC08123 The Star Beast (1954) placed in Xenopolitics as second fiction, under the standing whole-fiction grant. First Scribner jacket inspected and hotlinked. 1,046 genres / 3,369 fictions / 8,635 books. Next MC08124.
+
+### 2026-12-15: Variable Star placed
+MC08124 Variable Star (2006) placed in Retro space opera as ninth fiction: a 2006 novel written from Heinlein's 1955 outline, a deliberate period throwback, and a divergent offshoot of the Future History, not a fold. First Tor jacket inspected and hotlinked. 1,046 genres / 3,370 fictions / 8,636 books. Next MC08125.
