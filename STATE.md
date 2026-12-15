@@ -2971,3 +2971,6 @@ MC08146 Burning Paradise (2013), Machine age alterations 8 to 9; MC08147 Darwini
 
 ### 2026-12-15: Julian Comstock and Mysterium placed
 MC08148 Julian Comstock: A Story of 22nd-Century America (2009) in Dystopian theocratic resistance 2 to 3. MC08149 Mysterium (1994) in Multiverse mirror 4 to 5. No changed definitions or nodes. 1,046 genres / 3,381 fictions / 8,656 books. Next MC08150 The Affinities, Future history of Earth capacity audit required before placement if it survives the walk.
+
+### 2026-12-15: The Affinities and Stapledon whole-fiction correction
+MC08150 The Affinities (2015) is the ninth fiction in Future history of Earth after an independently sourced correction. Last and First Men and Star Maker were folded into one Last and First Men fiction in Temporal telepathy (4 to 5), adding the missing Last Men in London (1932); Alien cosmic history drops from 5 to 4. No tree or definition change. 1,046 genres / 3,381 fictions / 8,658 books. Next walk row MC08152 Spin Saga; MC08151 is already marked skip-collection.

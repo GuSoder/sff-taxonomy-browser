@@ -1,0 +1,58 @@
+id: last-and-first-men
+title: Last and First Men
+authors:
+- Olaf Stapledon
+first_published: 1930
+canonical_genre: temporal-telepathy
+placement_status: accepted
+placement_rationale: The 1930 Last Man transmits his account into a twentieth-century writer's mind. London is his explicit
+  second communication and follows him entering and influencing people in the earlier era. Star Maker explicitly refers
+  to the earlier account of the Martians and recounts the last humans on Neptune, confirming shared continuity. Its
+  disembodied Earth narrator joins Bvalltu in the remote past, and the explorers later search both past and future and
+  influence worlds through telepathic contact. Cosmic history and expanded perception are also central to Star Maker,
+  but the cross-era meeting of minds is the enacted access across all three books; it is neither a forecast nor only
+  consciousness spanning a single life. The final Neptune history is cosmological, not the future of Earth alone. Keep
+  one fiction under the original book's title.
+books:
+- title: Last and First Men
+  year: 1930
+  cover_url: https://covers.openlibrary.org/b/id/911106-L.jpg
+  shows_english_title: true
+- title: Last Men in London
+  year: 1932
+  cover_url: https://x.sf-encyclopedia.com/gal/currey/114651.jpg
+  shows_english_title: true
+- title: Star Maker
+  year: 1937
+  cover_url: https://covers.openlibrary.org/b/id/911107-L.jpg
+  shows_english_title: true
+cover_curation:
+  selected_url: https://covers.openlibrary.org/b/id/911106-L.jpg
+  shows_english_title: true
+  status: complete
+  visually_reviewed_on: '2026-12-15'
+provenance: Generated 2026-09-23 by mirror sync from live index.html card data; no reclassification.
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Mind over time > Temporal
+  telepathy
+placement_history:
+- date: '2026-09-30'
+  change: Future history of Earth moved intact under Future societies on explicit curator design approval. Classification,
+    definition, portrait and books unchanged.
+  walk: Speculative fiction {Fantasy, Science fiction} -> Science fiction {Historical, Futurist, Modern day, Atemporal}
+    -> Futurist {Hard sci-fi, Future of Earth fiction, Spacefaring fiction, Alien fiction, Otherworldly fiction} ->
+    Future of Earth fiction {Dystopian futures, Psionics, Techno fiction, Future war, Future societies, Utopian fiction}
+    -> Future societies {Future history of Earth, Future social SF} -> Future history of Earth
+- date: '2026-12-15'
+  from: future-history-of-earth
+  to: temporal-telepathy
+  folded_from: alien-cosmic-history
+  reason: Whole-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX and cross-era SF rule phonemsg-01M36M8K4DB3B8Y8T1GAQ6ARF0.
+classification_sources:
+- https://standardebooks.org/ebooks/olaf-stapledon/last-and-first-men/text/introduction
+- https://standardebooks.org/ebooks/olaf-stapledon/last-and-first-men/text/preface
+- https://gutenberg.net.au/ebooks06/0601271h.html
+- https://gutenberg.net.au/ebooks06/0601841h.html
+- https://sf-encyclopedia.com/entry/stapledon_olaf
+- https://www.liverpool.ac.uk/philosophy/olaf-stapledon/
+- https://isfdb.stoecker.eu/cgi-bin/title.cgi?540=
+- https://isfdb.org/cgi-bin/title.cgi?1142=
