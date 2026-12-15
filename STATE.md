@@ -2911,3 +2911,6 @@ The Serpent Called Mercy (2025) to Tournament fantasy (4). One standalone. 1,038
 
 ### 2026-12-15: Fractalverse continuity repair
 Fold To Sleep in a Sea of Stars (2020) and Fractal Noise (2023) into Fractalverse in Alien engineering (4). Space dash now eight and Alien relic contact seven. The two book records and original cover URLs are preserved; no structure changed. 1,038 genres / 3,359 fictions / 8,608 books. MC08098 not yet placed.
+
+### 2026-12-15: Adrift
+Rob Boffard’s Adrift (2018) to Space dash (9). The independent Fractalverse continuity repair had left the shelf at eight. No structure changed. 1,038 genres / 3,360 fictions / 8,609 books. Next unhandled MC08102.
