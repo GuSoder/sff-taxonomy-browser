@@ -2854,3 +2854,6 @@ Eleven short works excluded, MC08014–24. The God Particle placed in Gifted min
 
 ### 2027-01-04: Bad Glass
 Bad Glass to Home weird (6). No structural or definition change. 1,038 genres / 3,339 fictions / 8,560 books. Next MC08027.
+
+### 2026-12-15: Interstellar Defense League
+Two Richard Fawkes novels as one fiction in Space command (7). No structural or definition change. 1,038 genres / 3,340 fictions / 8,562 books. Next MC08029.
