@@ -5,7 +5,7 @@ authors:
 - Tracy Hickman
 first_published: 2000
 last_published: 2003
-canonical_genre: throwback-quest-fantasy
+canonical_genre: throwback-relic-quests
 placement_status: accepted
 placement_rationale: '# Sovereign Stone, whole-fiction walk
 
@@ -219,3 +219,10 @@ cover_curation:
   visually_reviewed_on: '2026-11-23'
   review_method: Three actual flat English fronts inspected; two publisher placeholders rejected; Hoopla Harper first2, Readings
     third. Hotlinked only, liveQA pending.
+placement_history:
+- date: '2026-12-15'
+  from_genre: throwback-quest-fantasy
+  to: throwback-relic-quests
+  reason: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Quest fantasy > Classic quest fantasy > Fellowship
+    quest fantasy > Revival quest fantasy > Throwback quest fantasy > Throwback relic quests. The original villain’s rise
+    sets up the later companions’ mission to reunite the Sovereign Stone fragments and deny them to Dagnarus.

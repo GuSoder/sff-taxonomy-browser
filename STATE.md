@@ -2830,3 +2830,6 @@ The Birthgrave remains one three-novel science fantasy fiction and moves to Far-
 
 ### 2026-12-14: Outlaw School
 Outlaw School placed in Patriarchal dystopias (4). Two contemporary Shukairy novels and two licensed Highlander novels skipped. Aghamore MC07990–91 remains open; no structural or definition change. 1,035 genres / 3,328 fictions / 8,537 books.
+
+### 2026-12-15: Throwback quest fantasy
+Split with the original portrait and definition retained: Throwback escort quests 3 / Throwback relic quests 5 / Throwback fiend hunts 2. Aghamore joins as one two-novel fiction. 1,038 genres / 3,329 fictions / 8,539 books. Next MC07993.

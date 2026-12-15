@@ -1,23 +1,17 @@
 id: throwback-quest-fantasy
 label: Throwback quest fantasy
 parent: revival-quest-fantasy
-children: []
-works:
-- the-annals-of-lindormyn
-- quest-for-the-fallen-star
-- the-symphony-of-ages
-- the-tides-of-fate
-- the-elder-scrolls-the-infernal-city
-- the-black-lands-bane
-- the-rune-of-unmaking
-- sovereign-stone
-- the-rover
+children:
+- throwback-escort-quests
+- throwback-relic-quests
+- throwback-fiend-hunts
+works: []
 image: 937-throwback-quest-fantasy.webp
 definition: 'Revival quest fantasy written deliberately in the classic style: new books that keep the founding line''s voice
   - the dark lord, the destined company, the high heroic register - as a conscious continuation of the 1980s epics. Not Reimagined
   quest fantasy (the formula rebuilt for new readers and casts), not Evergreen quest fantasy (the founding line itself, up
   to the late 1980s).'
-status: provisional
+status: umbrella
 ruling: Split child approved by the curator ("Approved", phonemsg-01M7A8VM16T4DPNBV4H6A05QZA, 2026-11-13 11:57 AM CET) on
   the Revival quest fantasy split block with the exact names Reimagined quest fantasy / Throwback quest fantasy, 5/5 mapping
   as served, on the sensibility test he directed (phonemsg-01M7A8QKNT9MWCX3B1KGQVGT1D).
@@ -25,3 +19,7 @@ portrait: 937-throwback-quest-fantasy.webp
 history:
 - date: '2026-11-13'
   change: Created in the Revival quest fantasy split; curator "Approved" (phonemsg-01M7A8VM16T4DPNBV4H6A05QZA).
+- date: '2026-12-15'
+  change: Split with original portrait and definition retained; no direct works. Owner approved phonemsg-01M9W7JSRJVAEF5KZBS4QBDM6K
+    on revised proposal phonemsg-01M9W7GMCC6802M71NC1ZM79FH; the three-word and standalone context requirements are phonemsg-01M9W7G6ZDQ5YXJK967CM0NVFE
+    and phonemsg-01M9W63N5R0BCF5RJNMP7D334B.
