@@ -2875,3 +2875,6 @@ Existing City soul trade card now shows thirteen published novels, including In 
 
 ### 2026-12-15: Dead Set
 Dead Set to Personal quest portals (9). No structural or definition change. 1,038 genres / 3,345 fictions / 8,582 books. Next unhandled MC08049.
+
+### 2026-12-15: Metrophage and Suspect Zero
+Metrophage to Cybernoir fugitives (5); Suspect Zero skipped as short fiction. No structural or definition change. 1,038 genres / 3,346 fictions / 8,583 books. Next unhandled MC08051.
