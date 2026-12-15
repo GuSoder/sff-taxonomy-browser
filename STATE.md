@@ -2938,3 +2938,6 @@ The existing Dystopian rebellion umbrella retains its definition and portrait wi
 
 ### 2026-12-15: Starman Jones placed
 MC08121 Starman Jones (1953) placed as sixth fiction in Pulp space voyage, following incumbent Have Space Suit -- Will Travel (same author, Scribner juvenile wave). Standalone per SFE/ISFDB; not Future History or Lazarus Long corpus. First Scribner jacket (Clifford Geary) hotlinked from ISFDB wiki scan, inspected. 1,046 genres / 3,368 fictions / 8,629 books. Next MC08122.
+
+### 2026-12-15: Heinlein's Future History
+MC08122 adds five book-length originals and folds the existing Time Enough for Love into the same six-book fiction. Ancestral time travel 5 to 6, DIY rewind 7 to 6. Separate source timelines remain separate. No structure changed. Next MC08123.

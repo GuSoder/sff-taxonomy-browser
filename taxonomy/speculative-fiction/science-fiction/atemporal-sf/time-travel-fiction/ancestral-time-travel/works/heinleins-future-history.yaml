@@ -1,0 +1,98 @@
+id: heinleins-future-history
+title: Heinlein's Future History
+authors:
+- Robert A. Heinlein
+first_published: 1941
+last_published: 1987
+canonical_genre: ancestral-time-travel
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Ancestral time travel
+placement_rationale: 'The early Future History follows humanity into space and establishes Lazarus Long''s long-lived family.
+  Its direct book-length sequels make the family''s own past a destination: Lazarus visits his mother''s era, later recruits
+  help to bring her forward, and To Sail Beyond the Sunset follows Maureen''s life and takes her back to her father''s
+  era. Kinship drives these crossings more consistently than the choice of vehicle or whether a private family or the Time
+  Corps runs it. The Cat Who Walks Through Walls is the Time Corps and lunar crossover, not a merger of the distinct lunar
+  source timeline. Orphans of the Sky and the original Methuselah''s Children are futurist read alone. The whole fiction
+  crosses eras and belongs in Atemporal SF.'
+books:
+- title: Methuselah's Children
+  year: 1941
+  cover_url: https://www.isfdb.org/wiki/images/6/68/MTHSLHSC1958.jpg
+  shows_english_title: true
+- title: Orphans of the Sky
+  year: 1941
+  cover_url: https://x.sf-encyclopedia.com/gal/currey/138790.jpg
+  shows_english_title: true
+- title: Time Enough for Love
+  year: 1973
+  cover_url: https://eveningstarbooks-net.cdn.bibliopolis.com/pictures/000014369.jpg?width=768&height=1000&fit=bounds&auto=webp&v=1722981584
+  shows_english_title: true
+- title: The Number of the Beast
+  year: 1980
+  cover_url: https://x.sf-encyclopedia.com/gal/clute/Heinlein-Number.jpg
+  shows_english_title: true
+  editions:
+  - title: The Pursuit of the Pankera
+    year: 2020
+    note: Parallel, substantially divergent reconstruction of the draft of The Number of the Beast; shares its opening
+      but replaces the Lazarus-centered continuation with a short cameo. Recorded as a variant, not separately counted
+      on the core continuity card.
+    source_url: https://reactormag.com/long-lost-treasure-the-pursuit-of-the-pankera-vs-the-number-of-the-beast-by-robert-a-heinlein/
+- title: The Cat Who Walks Through Walls
+  year: 1985
+  cover_url: https://www.isfdb.org/wiki/images/3/3e/BKTG05856.jpg
+  shows_english_title: true
+- title: To Sail Beyond the Sunset
+  year: 1987
+  cover_url: https://www.publishersweekly.com/cover/9780399132674
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://www.isfdb.org/wiki/images/6/68/MTHSLHSC1958.jpg
+  visually_reviewed_on: '2026-12-15'
+  jackets:
+    Methuselah's Children: Gnome Press, 1958, Lionel Dillon. Full serial July to September 1941; revised book.
+    Orphans of the Sky: Gollancz, 1963. Universe and Common Sense first published together as a book in 1963; both parts
+      of the story published by October 1941.
+    Time Enough for Love: Putnam, 1973, Vincent Di Fate first jacket, front and partial spine in the photo.
+    The Number of the Beast: New English Library, 1980, Gerald Grace hardcover. Omni printed excerpts in 1979, not the
+      full novel.
+    The Cat Who Walks Through Walls: Putnam, 1985, Michael Whelan.
+    To Sail Beyond the Sunset: Ace/Putnam, 1987, Boris Vallejo first jacket, photographed.
+classification_sources:
+- https://www.baen.com/Chapters/9781439139223/9781439139223_toc.htm
+- https://www.baen.com/Chapters/9781439139223/9781439139223___1.htm
+- https://sf-encyclopedia.com/entry/heinlein_robert_a
+- https://heinleinsociety.org/faq-frequently-asked-questions-about-robert-a-heinlein-his-works/
+- https://www.isfdb.org/cgi-bin/pe.cgi?29891=
+- https://mycroft.heinleinsociety.org/concordance/books/nb_hc.htm
+- https://www.billstifler.org/papers/catwho.htm
+- https://www.ittdb.com/2078
+- https://reactormag.com/long-lost-treasure-the-pursuit-of-the-pankera-vs-the-number-of-the-beast-by-robert-a-heinlein/
+- https://ittdb.com/1957
+- https://www.isfdb.org/cgi-bin/pl.cgi?51452=
+- https://isfdb.org/cgi-bin/pl.cgi?22050=
+- https://isfdb.org/cgi-bin/title.cgi?17694=
+- https://sf-encyclopedia.com/gallery.php?id=Heinlein-Number.jpg
+- https://www.isfdb.org/cgi-bin/pl.cgi?36840=
+- https://isfdb.org/cgi-bin/pl.cgi?51804=
+intake: MC08122
+placement_history:
+- date: '2026-09-23'
+  change: PENDING move to Atemporal -> Time travel fiction -> Time Machines under the time-travel doctrine (the curator
+    2026-09-23 09:48/09:56). Lazarus Long's final section is a trip to 1916 by a time machine built by his family and the
+    computer Dora; built device. Held in current leaf because Time Machines is frozen at 10 cards pending a split ruling.
+- date: '2026-09-23'
+  change: 'Time Machines split (the curator ruling 2026-09-23 10:09): moved to Homebrew time machines. Walk: Speculative
+    fiction -> Science fiction -> Atemporal -> Time travel fiction -> Time Machines -> Homebrew time machines'
+- date: '2026-10-12'
+  from: homebrew-time-machines
+  to: diy-rewind
+  reason: 'Homebrew time machines split into DIY rewind / Overclockian on the curator''s approval; re-walked: this card
+    sits in DIY rewind.'
+- date: '2026-12-15'
+  from: diy-rewind
+  to: ancestral-time-travel
+  reason: Folded existing Time Enough for Love into the book-length original Future History and direct Lazarus Long continuation.
+    Whole-fiction placement under owner grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX, cross-era gate phonemsg-01M36M8K4DB3B8Y8T1GAQ6ARF0
+    and whole-fiction test phonemsg-01M6XKB91QD65FFYNC4FDMM2H4.
