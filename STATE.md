@@ -2908,3 +2908,6 @@ Caeli-Amur, one fiction with Unwrapped Sky (2014) and The Stars Askew (2016), to
 
 ### 2026-12-15: Roanne Lau
 The Serpent Called Mercy (2025) to Tournament fantasy (4). One standalone. 1,038 genres / 3,360 fictions / 8,608 books. Next unhandled MC08098.
+
+### 2026-12-15: Fractalverse continuity repair
+Fold To Sleep in a Sea of Stars (2020) and Fractal Noise (2023) into Fractalverse in Alien engineering (4). Space dash now eight and Alien relic contact seven. The two book records and original cover URLs are preserved; no structure changed. 1,038 genres / 3,359 fictions / 8,608 books. MC08098 not yet placed.

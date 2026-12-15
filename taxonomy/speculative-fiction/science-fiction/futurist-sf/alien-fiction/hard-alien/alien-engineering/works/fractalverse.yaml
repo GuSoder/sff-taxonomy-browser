@@ -1,0 +1,52 @@
+id: fractalverse
+title: Fractalverse
+authors:
+- Christopher Paolini
+first_published: 2020
+canonical_genre: alien-engineering
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > Hard alien > Alien engineering
+placement_rationale: The two novels are one Fractalverse, set twenty-three years apart. In Fractal Noise, a survey
+  team crosses Talos VII to investigate a vast engineered beacon making structured emissions. In To Sleep in a Sea
+  of Stars, the Old Ones’ self-organizing Seed bonds with Kira, and the effects of their designed biological technology
+  drive the contact, the war and the eventual living station. The author’s universe guide identifies the same extinct
+  builders for the Seed and the Great Beacons. That shared engineering gives both novels one center, stronger than
+  Space dash, which describes part of Kira’s flight, or Alien relic contact, whose giant entered structure is the
+  prequel’s clearest engine but is not the main speculative object in the other novel. The story Unity is a short
+  interactive work, not an additional novel.
+books:
+- title: To Sleep in a Sea of Stars
+  year: 2020
+  cover_url: https://covers.openlibrary.org/b/id/10419780-L.jpg
+  shows_english_title: true
+- title: Fractal Noise
+  year: 2023
+  cover_url: https://covers.openlibrary.org/b/id/13480559-L.jpg
+  shows_english_title: true
+cover_curation:
+  status: inherited
+  source: Both existing catalog jacket URLs preserved.
+  selected_url: https://covers.openlibrary.org/b/id/10419780-L.jpg
+  shows_english_title: true
+classification_sources:
+- https://fractalverse.net/works/fractal-noise/
+- https://www.paolini.net/works/
+- https://fractalverse.net/explore-the-universe/structures/
+- https://fractalverse.net/explore-the-universe/other-lifeforms/
+- https://torpublishinggroup.com/to-sleep-in-a-sea-of-stars/?format=hardback&isbn=9781250762849
+prior_placements:
+- title: To Sleep in a Sea of Stars
+  former_leaf: space-dash
+  history:
+  - date: '2026-10-17'
+    to: space-dash
+    reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB;
+      obvious placement, no question per phonemsg-01M54NW04SEYDB64EDSQHK8438).'
+- title: Fractal Noise
+  former_leaf: alien-relic-contact
+  history:
+  - date: '2026-10-17'
+    to: big-dumb-relics
+    reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB;
+      obvious placement, no question per phonemsg-01M54NW04SEYDB64EDSQHK8438).'
+intake: MC01805 and MC01806, continuity reconciled 2026-12-15
