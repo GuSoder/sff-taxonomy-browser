@@ -2959,3 +2959,6 @@ MC08138, MC08140 and MC08142 represent one eight-book world. Jason Wander and Or
 
 ### 2026-12-15: Buettner standalones placed
 MC08139 My Enemy’s Enemy (2019) in Alt WWII 4 to 5, and MC08141 The Golden Gate (2017) in Personal 1st contact 7 to 8. Both separate from the Orphan Universe. No structural change. 1,046 genres / 3,375 fictions / 8,650 books. Next MC08143.
+
+### 2026-12-15: A Hidden Place and Bios placed
+MC08143 A Hidden Place (1986), Hidden history SF 8 to 9 after restoring the missing Three Miles Down YAML reference, which does not move or add that previously live card. MC08144 Bios (1999), Exoplanet expeditions 5 to 6. No changed definitions or nodes. 1,046 genres / 3,377 fictions / 8,652 books. Next MC08145.
