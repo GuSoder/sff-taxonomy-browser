@@ -2860,3 +2860,6 @@ Two Richard Fawkes novels as one fiction in Space command (7). No structural or 
 
 ### 2026-12-15: The Shattered Star Legacy
 Light of the Veil, first published December 2023, to Magitech (6), one published novel. No structural or definition change. 1,038 genres / 3,341 fictions / 8,563 books. Next MC08030.
+
+### 2026-12-15: Saraband, Rumors and the Oldest House
+Three Richard Grant novels as one fiction in Home weird (7); Through the Heart left out pending continuity evidence. No structural or definition change. 1,038 genres / 3,342 fictions / 8,566 books. Next MC08031.
