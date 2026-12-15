@@ -2893,3 +2893,6 @@ Ship of Fools (2001) to Alien relic contact (7). The apparently abandoned alien 
 
 ### 2026-12-15: The Rosetta Codex
 The Rosetta Codex (2005) to Alien relic contact (8), separate from Ship of Fools. The Graveyard of Saints is an active alien megastructure that physically responds to the Codex and restores its makers. No structural change. 1,038 genres / 3,352 fictions / 8,590 books. Next unhandled MC08066.
+
+### 2026-12-15: Richard Swan
+One Sova fiction (Empire of the Wolf), five published novels across both series, in Magic politics (8). The Infinite State, first published Decurion Saga book, separately in Space colony wars (6). Blood Dynasty held for verified publication in 2027. The independent Breakaway leaf YAML list repair did not change any catalog counts. Total 1,038 genres / 3,354 fictions / 8,596 books. Next unhandled MC08073.
