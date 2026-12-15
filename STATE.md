@@ -2869,3 +2869,6 @@ No Man’s Land to Piecraftian fantasy (6); three duplicate Morgan rows covered 
 
 ### 2026-12-15: Black Man and Thin Air
 Morgan’s shared future in Bioengineered bodies (6), two novels. No structural or definition change. 1,038 genres / 3,344 fictions / 8,569 books. Across the Dark Water MC08037 is a novelette, excluded. Next MC08038.
+
+### 2026-12-15: Sandman Slim whole-fiction completion
+Existing City soul trade card now shows thirteen published novels, including In the Devil Wind; Devil in the Dollhouse excluded as a novella. No shelf or structure change. 1,038 genres / 3,344 fictions / 8,581 books. Next unhandled MC08040.
