@@ -2839,3 +2839,6 @@ Elements of Cadence, two 2022 Rebecca Ross novels, placed in Bard hero (8). A Bi
 
 ### 2026-12-15: Rebecca Thorne
 Tomes & Tea placed in Cozy place fantasy (6), four novels. The Titan’s Wrath placed in God-riven realms (5), two published novels. No structural or definition change. 1,038 genres / 3,333 fictions / 8,548 books. Next MC08003.
+
+### 2027-01-04: Rebecca Zahabi
+Tales of the Edge placed in Emancipation fantasy (6), three published novels. No structural or definition change. 1,038 genres / 3,334 fictions / 8,551 books. Next MC08006.
