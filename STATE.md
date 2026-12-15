@@ -2929,3 +2929,6 @@ Ten Cal Leandros novels and two Trickster novels are one author-confirmed world 
 
 ### 2026-12-15: Beyond This Horizon
 Heinlein’s standalone first published in 1942 is the seventh fiction in Bioengineered bodies. First book and inspected jacket: 1948. No structure changed. 1,039 genres / 3,365 fictions / 8,626 books. Next MC08119.
+
+### 2026-12-15: Psionics split
+Psionics keeps its definition and portrait, with no direct fictions. Three approved leaves: Psionic mind contact (5), Psionic identity transfer (3, including I Will Fear No Evil), Psionic reality shifts (2). All nine incumbent cards and books preserved. 1,042 genres / 3,366 fictions / 8,627 books. Next MC08120.

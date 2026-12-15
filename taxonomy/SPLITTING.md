@@ -288,3 +288,6 @@ Owner approved phonemsg-01M8YEENNQFQPR6CPV2P9M2NMR (18:15 CET; verified against 
 
 ## Throwback quest fantasy, 2026-12-15
 Owner approved phonemsg-01M9W7JSRJVAEF5KZBS4QBDM6K on revised proposal phonemsg-01M9W7GMCC6802M71NC1ZM79FH; the three-word and standalone context requirements are phonemsg-01M9W7G6ZDQ5YXJK967CM0NVFE and phonemsg-01M9W63N5R0BCF5RJNMP7D334B. Original umbrella retained with zero direct works, partitioned by the company’s charge: escort a person (3), secure or destroy a relic (5), confront the fiend itself (2). Aghamore added to Escort. Prior Elder Scrolls and Haydon scopes unchanged.
+
+## Psionics split, 2026-12-15
+Owner approved phonemsg-01M9XF0P9AT582NP8TDJWKJ67Q (2026-12-15 19:21 CET) in the project conversation, following the sole open Psionics split proposal phonemsg-01M9XCZMSF2S7J78R437VR3BVP. The governing psi effect connects distinct minds (5), puts a continuing self in another body (3) or changes the world as experienced (2). Original umbrella, definition and portrait retained with no direct fictions. I Will Fear No Evil enters Identity transfer directly. Three original registered portraits 1104–1106. All prior bibliographies and covers unchanged. No unrelated placement or definition changes.

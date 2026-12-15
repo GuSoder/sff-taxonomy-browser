@@ -1,21 +1,20 @@
 id: psionics
 label: Psionics
 parent: future-of-earth-fiction
-children: []
+children:
+- psionic-mind-contact
+- psionic-identity-transfer
+- psionic-reality-shifts
 image: 33-telepathy-fiction.webp
 definition: Science fiction in which psi is treated as a studiable science - including telepathy, precognition, telekinesis,
-  effective dreaming or consciousness/identity transfer - and shapes society or the story. It includes future settings and
-  reader-relative alternate futures of speculative science that did not pan out. Cold War-era speculative psi/science written
-  before the Cold War ended tests as Futurist Psionics; if analogous Cold War Psionics written after the Cold War ended appears,
-  hold for the curator to consider a Retro Psionics split.
-status: provisional
-works:
-- the-demolished-man
-- ubik
-- slan
-- the-lathe-of-heaven
-- life-during-wartime
-- drunkards-walk
-- a-plague-of-pythons
-- donovans-brain
-- rosenblums-future
+  effective dreaming or consciousness/identity transfer - and shapes society or the story. It includes future settings
+  and reader-relative alternate futures of speculative science that did not pan out. Cold War-era speculative psi/science
+  written before the Cold War ended tests as Futurist Psionics; if analogous Cold War Psionics written after the Cold
+  War ended appears, hold for the curator to consider a Retro Psionics split.
+status: umbrella
+works: []
+history:
+- date: '2026-12-15'
+  change: Split by the governing psi effect. Original umbrella, definition and portrait retained; no direct works. Owner
+    approved phonemsg-01M9XF0P9AT582NP8TDJWKJ67Q (2026-12-15 19:21 CET) in the project conversation, following the sole
+    open Psionics split proposal phonemsg-01M9XCZMSF2S7J78R437VR3BVP.
