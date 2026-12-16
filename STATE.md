@@ -2998,3 +2998,6 @@ Approval phonemsg-01M9ZCVCEF7AK2JP6AH5SZV0ZP. Cyborgs retains its portrait and d
 
 ### 2026-12-16: Robert E. Howard collections reconciled; God of War placed
 MC08165–74 excluded as collections, no missing eligible Conan novel identified. MC08175 God of War (three novels) placed as ninth Mythic power struggle. No tree changes. 1,052 genres / 3,392 fictions / 8,672 books. Next MC08176 Vor: The Maelstrom.
+
+### 2026-12-16: VOR: The Maelstrom placed
+MC08176 enters Time loops as its eighth fiction. Six prose novels, no structure change. The Playback War establishes repeated literal temporal experiences in the continuity. 1,052 genres / 3,393 fictions / 8,678 books. Next MC08177–78.
