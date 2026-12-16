@@ -3064,3 +3064,6 @@ A Night in the Lonesome October (1993) is a standalone fiction in Elder things i
 
 ### 2026-12-16: Mythago Wood whole-fiction placement
 Moved the six-book Mythago Wood cycle from Home front fantasy to Electric fantasy chronicles (6 to 7). Home front now has three. The cycle stays Historical; six live books, no change to browser totals. Removed a redundant first-book line from its YAML mirror.
+
+### 2026-12-16: A Company of Heroes intake
+Five novels published in 2014, one fiction in Steampunk realms (7 to 8). No structural changes.
