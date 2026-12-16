@@ -3001,3 +3001,6 @@ MC08165–74 excluded as collections, no missing eligible Conan novel identified
 
 ### 2026-12-16: VOR: The Maelstrom placed
 MC08176 enters Time loops as its eighth fiction. Six prose novels, no structure change. The Playback War establishes repeated literal temporal experiences in the continuity. 1,052 genres / 3,393 fictions / 8,678 books. Next MC08177–78.
+
+### 2026-12-16: Merlin Codex placed; Foster reference excluded
+MC08179/82 The Merlin Codex (three novels) placed as ninth Greek hero fantasy: an immortal Merlin leads the retold Argonaut cycle. MC08177 Foster’s Complete Guide to Middle-earth excluded as a reference work. 1,052 genres / 3,394 fictions / 8,681 books. Next MC08178/80/81/83 Mythago cycle fold decision.
