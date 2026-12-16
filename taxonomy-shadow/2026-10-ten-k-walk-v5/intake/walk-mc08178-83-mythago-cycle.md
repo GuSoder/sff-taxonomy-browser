@@ -19,3 +19,9 @@ The whole cycle's real-world frames run from 1946-48 (Mythago Wood) through rura
 - https://en.wikipedia.org/wiki/Mythago_Wood
 - https://en.wikipedia.org/wiki/The_Hollowing
 - https://sf-encyclopedia.com/entry/holdstock_robert_p
+
+## 2026-12-16: Shelf rewalk resolved
+
+Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Period fantasy > Industrial age fantasy > Electrified fantasy > Electric fantasy chronicles
+
+Whole-fiction rewalk across post-1900 decades, following a place and its families. The first book lives in the aftermath of the war, but the war-years test does not hold for the cycle. The books that go deepest into the wood retain the cycle’s later historical frame; its ancient figures and landscapes arise from myth, not a change to a pre-1900 outer-world setting. This keeps the fiction in Historical, respecting the original Contemporary browsing ruling phonemsg-01M52WDQCM1N6B2XRNGEV4X5NR and the related bulk rule phonemsg-01M52BETD579YERZZTANJ2807V. Little, Big is the precedent for a magical place and generations across the twentieth century (phonemsg-01M538RK940XNYXJKGQQ2MNYCK). Standing single-fiction authority: phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX. The earlier Home front vs Modern Albion question is superseded. The existing leaf fits; no new genre or definition change. Home front fantasy 4 to 3, Electric fantasy chronicles 6 to 7. Removed one duplicate first-book record in the YAML mirror only, six unchanged live novels in publication order.

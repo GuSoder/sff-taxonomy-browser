@@ -1,0 +1,97 @@
+id: mythago-wood
+title: Mythago Wood
+authors:
+- Robert Holdstock
+first_published: 1984
+canonical_genre: electric-fantasy-chronicles
+placement_status: accepted
+placement_rationale: 'The Huxley family and other visitors encounter the same living myth across decades around Ryhope Wood.
+  The first book opens in the aftermath of World War II, Lavondyss returns to rural Kent in the 1950s, and The Hollowing reaches
+  1968. The wood and the families it changes carry the cycle beyond any one era. Whole-fiction rewalk across post-1900 decades,
+  following a place and its families. The first book lives in the aftermath of the war, but the war-years test does not hold
+  for the cycle. The books that go deepest into the wood retain the cycle’s later historical frame; its ancient figures and
+  landscapes arise from myth, not a change to a pre-1900 outer-world setting. This keeps the fiction in Historical, respecting
+  the original Contemporary browsing ruling phonemsg-01M52WDQCM1N6B2XRNGEV4X5NR and the related bulk rule phonemsg-01M52BETD579YERZZTANJ2807V.
+  Little, Big is the precedent for a magical place and generations across the twentieth century (phonemsg-01M538RK940XNYXJKGQQ2MNYCK).
+  Standing single-fiction authority: phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.'
+books:
+- title: Mythago Wood
+  year: 1984
+  authors: &id001
+  - Robert Holdstock
+  cover_url: https://covers.openlibrary.org/b/id/524259-L.jpg
+  shows_english_title: true
+- title: Lavondyss
+  year: 1988
+  authors: *id001
+  cover_url: https://robertholdstock.com/wp-content/uploads/2015/06/lavondyss2015.png
+  shows_english_title: true
+- title: The Hollowing
+  year: 1993
+  authors: *id001
+  cover_url: https://robertholdstock.com/wp-content/uploads/2009/06/thehollowing-gatewayessentials.jpg
+  shows_english_title: true
+- title: Merlin's Wood
+  year: 1994
+  authors: *id001
+  cover_url: https://robertholdstock.com/wp-content/uploads/2009/06/merlins_wood_2009.jpg
+  shows_english_title: true
+- title: Gate of Ivory, Gate of Horn
+  year: 1997
+  authors: *id001
+  cover_url: https://robertholdstock.com/wp-content/uploads/2009/06/gateofivorygateofhorn-gatewayessentials.jpg
+  shows_english_title: true
+- title: Avilion
+  year: 2009
+  authors: *id001
+  cover_url: https://robertholdstock.com/wp-content/uploads/2009/06/avilion.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/524259-L.jpg
+  source: Mythago Wood keeps its existing cover; the five folded novels hotlink the author’s official site edition covers,
+    all visually checked (correct titles, Robert Holdstock).
+  visually_reviewed_on: '2026-12-16'
+provenance: Generated 2026-09-23 by mirror sync from live index.html card data; no reclassification.
+placement_history:
+- date: '2026-09-24'
+  change: Moved contemporary-mythic-fantasy -> modern-albion-myth in the curator's four-way split of the frozen leaf (19:56
+    ruling)
+- date: '2026-10-16'
+  from: modern-albion-myth
+  to: home-front-fantasy
+  reason: 'Era test, reader-browsing ruling: a book set purposely in the 1940s (events 1946-48, Wikipedia) does not shelve
+    under Contemporary (curator, phonemsg-01M52WDQCM1N6B2XRNGEV4X5NR, 2026-10-16 7:33 PM CEST). Leaf fit: postwar home front,
+    the war felt as weather (returning soldiers, an ex-RAF pilot) - Home front fantasy per the WWII fantasy Not line.'
+- date: '2026-12-16'
+  change: Folded the five other cycle novels (Lavondyss, The Hollowing, Merlin's Wood, Gate of Ivory Gate of Horn, Avilion)
+    into the one fiction under the shared-universe-is-one-fiction rule; The Bone Forest excluded as a novella collection.
+  reason: 'Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX. Shelf left at home-front-fantasy pending the
+    owner''s decision: the whole cycle spans 1946-1970s+ frames, which breaks Home front fantasy''s war-years definition,
+    while his 1944-browsing ruling (phonemsg-01M52WDQCM1N6B2XRNGEV4X5NR) weighs against Contemporary. Escalated to main 2026-12-16
+    with recommendation Modern Albion greenwood.'
+- date: '2026-12-16'
+  from: home-front-fantasy
+  to: electric-fantasy-chronicles
+  walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Period fantasy > Industrial age fantasy
+    > Electrified fantasy > Electric fantasy chronicles
+  reason: 'Whole-fiction rewalk across post-1900 decades, following a place and its families. The first book lives in the
+    aftermath of the war, but the war-years test does not hold for the cycle. The books that go deepest into the wood retain
+    the cycle’s later historical frame; its ancient figures and landscapes arise from myth, not a change to a pre-1900 outer-world
+    setting. This keeps the fiction in Historical, respecting the original Contemporary browsing ruling phonemsg-01M52WDQCM1N6B2XRNGEV4X5NR
+    and the related bulk rule phonemsg-01M52BETD579YERZZTANJ2807V. Little, Big is the precedent for a magical place and generations
+    across the twentieth century (phonemsg-01M538RK940XNYXJKGQQ2MNYCK). Standing single-fiction authority: phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
+    Removed one stale duplicate of the first book from the YAML mirror only. The six live book records are unchanged.'
+classification_sources:
+- https://robertholdstock.com/writing/the-mythago-wood-cycle/
+- https://robertholdstock.com/writing/the-mythago-wood-cycle/lavondyss/
+- https://robertholdstock.com/writing/the-mythago-wood-cycle/the-hollowing/
+- https://robertholdstock.com/writing/the-mythago-wood-cycle/merlins-wood/
+- https://robertholdstock.com/writing/the-mythago-wood-cycle/avilion/
+- https://robertholdstock.com/2015/06/11/intro-to-lavondyss/
+- https://en.wikipedia.org/wiki/Mythago_Wood
+- https://en.wikipedia.org/wiki/The_Hollowing
+- https://sf-encyclopedia.com/entry/holdstock_robert_p
+intake: MC08178 MC08180 MC08181 MC08183
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Period fantasy > Industrial age
+  fantasy > Electrified fantasy > Electric fantasy chronicles

@@ -3061,3 +3061,6 @@ Third child of Revisionist quest fantasy. One Damar fiction, four novels, in pub
 
 ### 2026-12-16: Zelazny gaslight intake
 A Night in the Lonesome October (1993) is a standalone fiction in Elder things in gaslight (5 to 6). No structural change.
+
+### 2026-12-16: Mythago Wood whole-fiction placement
+Moved the six-book Mythago Wood cycle from Home front fantasy to Electric fantasy chronicles (6 to 7). Home front now has three. The cycle stays Historical; six live books, no change to browser totals. Removed a redundant first-book line from its YAML mirror.
