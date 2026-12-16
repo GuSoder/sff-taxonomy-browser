@@ -5990,7 +5990,7 @@ MC08180	Lavondyss	Robert Holdstock	2004	FOLDED-cycle	walk-mc08178-83-mythago-cyc
 MC08181	Merlin's Wood	Robert Holdstock		FOLDED-cycle	walk-mc08178-83-mythago-cycle.md
 MC08182	The Broken Kings	Robert Holdstock	2007	PLACED-series	walk-mc08179-82-merlin-codex.md
 MC08183	The Hollowing	Robert Holdstock	2005	FOLDED-cycle	walk-mc08178-83-mythago-cycle.md
-MC08184	The Iron Grail	Robert Holdstock	2005	WALK	
+MC08184	The Iron Grail	Robert Holdstock	2005	FOLDED-merlin-codex	walk-mc08179-82-merlin-codex.md
 MC08185	FlashForward	Robert J Sawyer		WALK	
 MC08186	Wake	Robert J Sawyer		WALK	
 MC08187	Watch	Robert J Sawyer		WALK	
@@ -6002,14 +6002,14 @@ MC08192	Triggers	Robert J. Sawyer	2012	WALK
 MC08193	WWW: Wake	Robert J. Sawyer	2010	WALK	
 MC08194	WWW: Watch	Robert J. Sawyer	2011	WALK	
 MC08195	WWW: Wonder	Robert J. Sawyer	2011	WALK	
-MC08202	By Grace and Banners Fallen: Prologue to A Memory of Light	Robert Jordan	2012	WALK	
-MC08203	Distinctions: Prologue to Towers of Midnight	Robert Jordan	2010	WALK	
-MC08204	From The Two Rivers	Robert Jordan	2002	WALK	
+MC08202	By Grace and Banners Fallen: Prologue to A Memory of Light	Robert Jordan	2012	skip-excerpt	walk-mc08202-09-wot-ephemera.md
+MC08203	Distinctions: Prologue to Towers of Midnight	Robert Jordan	2010	skip-excerpt	walk-mc08202-09-wot-ephemera.md
+MC08204	From The Two Rivers	Robert Jordan	2002	skip-reissue	walk-mc08202-09-wot-ephemera.md
 MC08205	The Complete Wheel of Time	Robert Jordan	2014	skip-collection	
-MC08206	The Wheel of Time, Books 1-4	Robert Jordan	2016	WALK	
-MC08207	The Wheel of Time, Books 5-9	Robert Jordan	2017	WALK	
+MC08206	The Wheel of Time, Books 1-4	Robert Jordan	2016	skip-collection	walk-mc08202-09-wot-ephemera.md
+MC08207	The Wheel of Time, Books 5-9	Robert Jordan	2017	skip-collection	walk-mc08202-09-wot-ephemera.md
 MC08208	Warrior of the Altaii	Robert Jordan	2019	WALK	
-MC08209	The World of Robert Jordan's The Wheel of Time	Robert Jordan;	2017	WALK	
+MC08209	The World of Robert Jordan's The Wheel of Time	Robert Jordan;	2017	skip-reference	walk-mc08202-09-wot-ephemera.md
 MC08210	Shadow Raiders	Robert Krammes	2012	WALK	
 MC08211	Dragon's Egg	Robert L. Forward	2000	WALK	
 MC08212	Indistinguishable from Magic	Robert L. Forward	2006	WALK	

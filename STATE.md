@@ -3007,3 +3007,6 @@ MC08179/82 The Merlin Codex (three novels) placed as ninth Greek hero fantasy: a
 
 ### 2026-12-16: Mythago cycle folded into the one fiction
 MC08178/80/81/83 (Lavondyss, The Hollowing, Merlin's Wood, Avilion) plus Gate of Ivory Gate of Horn folded into the Mythago Wood card (six novels); The Bone Forest excluded as novellas. 1,052 genres / 3,394 fictions / 8,686 books. Shelf question (Home front fantasy vs Modern Albion greenwood) escalated to the owner; move pending his decision. Next MC08184+.
+
+### 2026-12-16: Warrior of the Altaii placed; WoT ephemera excluded
+MC08208 Warrior of the Altaii placed in Champion of Realm (5 to 6): Jordan's standalone first novel, a nomad war-leader fighting for his people. MC08184 The Iron Grail marked folded into the Merlin Codex card. MC08202/03 prologue excerpts, MC08204 From the Two Rivers split reissue, MC08206/07 bundles and MC08209 companion reference all excluded, no tree change. 1,052 genres / 3,395 fictions / 8,687 books. Next MC08185-95 Robert J. Sawyer block.
