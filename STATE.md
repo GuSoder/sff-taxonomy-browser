@@ -2983,3 +2983,6 @@ MC08154 1920: America's Great War (2013) in Alt WWI (3 to 4); MC08155 Germanica 
 
 ### 2026-12-16: Alt American Revolution seeded
 Owner approved phonemsg-01M9Z7E81C9X0Y3S37AFMGJDC0 (2026-12-16 11:47 CET), answering the explicit follow-up phonemsg-01M9Z7D2D06J4B930H9NKTXSBE on proposal phonemsg-01M9YPK6GXGE173DMGZPBZT0A2. Period alterations 8 to 9 children, original order preserved, seed MC08157 Liberty: 1784 (2014). Totals 1,048 genres / 3,386 fictions / 8,663 books. Next walk MC08158 Rising Sun.
+
+### 2026-12-16: Rising Sun and The Day After Gettysburg placed
+MC08158 Rising Sun (2012), Alt WWII 7 to 8. MC08159 Storm Front (2015), excluded as an ordinary thriller. MC08160 The Day After Gettysburg (2017), Robert Conroy and J. R. Dunn, Alt Civil War 5 to 6. No tree or definition change. 1,048 genres / 3,388 fictions / 8,665 books. Next MC08161 A Plunge into Space by Robert Cromie.
