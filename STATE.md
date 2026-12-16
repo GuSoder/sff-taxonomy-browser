@@ -3031,3 +3031,9 @@ A primary-text check confirms literal magic in The Mechanical Messiah. Moved the
 
 ### 2026-12-16: Parley with aliens split
 Owner approval phonemsg-01M9ZKRBT95AHPXN0XSTCFTRQ5. Alien culture shock (5) adds Rocheworld (five books); Alien war threats (5). Parent remains an empty umbrella. 1,054 genres, 3,413 fictions, 8,726 books.
+
+### 2026-12-16: Atherton corrected to Space station dystopias
+The satellite was built by humans, so the Alien megastructures gate fails. Moved one existing fiction, leaving Megastructure worlds at eight. Restored its missing first book The House of Power (2007); existing two later books preserved.
+
+### 2026-12-16: The Great Ship (MC08231, MC08235)
+One shared fiction, four published volumes; Megastructure worlds returns from eight to nine after the Atherton parent-gate correction. No split.

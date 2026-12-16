@@ -1,0 +1,54 @@
+id: atherton
+title: Atherton
+authors:
+- Patrick Carman
+first_published: 2007
+canonical_genre: space-station-dystopias
+placement_status: accepted
+placement_rationale: The Atherton trilogy centers on a human-built satellite whose residents are divided into sealed social
+  tiers. The ruling Highlands control the water and exploit agricultural workers; the physical collapse overturns that order.
+  The finale traces the closed society back to the dystopian Earth it was designed to escape. The first two books center
+  on the oppression and collapse of the satellite society, with the third returning to its roots; the structure is not alien-built.
+  No literal magic is responsible for the engineered refuge.
+books:
+- title: The House of Power
+  year: 2007
+  cover_url: https://www.hachette.co.uk/wp-content/uploads/2019/05/hbg-title-9780316166713-5.jpg?w=450
+  shows_english_title: true
+- title: Rivers of Fire
+  year: 2008
+  cover_url: https://www.hachettebookgroup.com/wp-content/uploads/2017/06/9780316166737.jpg
+- title: The Dark Planet
+  year: 2009
+  cover_url: https://www.hachettebookgroup.com/wp-content/uploads/2017/06/9780316166751.jpg
+cover_curation:
+  status: complete
+  source: Hachette jacket for the first volume, visually checked; existing later jackets retained.
+  selected_url: https://www.hachette.co.uk/wp-content/uploads/2019/05/hbg-title-9780316166713-5.jpg?w=450
+  visually_reviewed_on: '2026-12-16'
+  review_method: contact-sheet one-pass
+  record_url: https://www.hachette.co.uk/titles/patrick-carman/atherton-no-1-the-house-of-power/9780316166713/
+intake: ten-k walk v5 (queue ids MC07611, MC07612)
+placement_history:
+- date: '2026-10-04'
+  to: big-dumb-worlds
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-16'
+  from: big-dumb-worlds
+  to: space-station-dystopias
+  walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space dystopias > Space station dystopias
+  reason: The Atherton trilogy centers on a human-built satellite whose residents are divided into sealed social tiers. The
+    ruling Highlands control the water and exploit agricultural workers; the physical collapse overturns that order. The
+    finale traces the closed society back to the dystopian Earth it was designed to escape. The first two books center on
+    the oppression and collapse of the satellite society, with the third returning to its roots; the structure is not alien-built.
+    No literal magic is responsible for the engineered refuge.
+  authority: 'Standing single-fiction judgment: phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX. Restored missing first novel per publisher
+    and reviews.'
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space dystopias > Space station
+  dystopias
+classification_sources:
+- https://www.hbgacademic.com/series/patrick-carman/atherton/
+- https://patrickcarman.com/atherton
+- https://www.kirkusreviews.com/book-reviews/patrick-carman/atherton/
+- https://www.kirkusreviews.com/book-reviews/patrick-carman/rivers-of-fire/
+- https://www.hachette.co.uk/titles/patrick-carman/atherton-no-3-the-dark-planet/9780316166751/
