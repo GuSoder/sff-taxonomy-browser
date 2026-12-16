@@ -231,3 +231,6 @@ Speculative fiction > Science fiction > Modern day SF > Humorous science fiction
 
 ## Alt Gilded Age, 2026-12-16
 Owner approved phonemsg-01M9YP8284H156DAA34394HH7B (2026-12-16 06:47 CET), replying directly to the proposal phonemsg-01M9XNJYHGQ5JF5RD6PM5FAR8D. Eighth child of Period alterations, one fiction and one novel: 1882: Custer in Chains (Conroy, 2015). American Gilded Age alteration within living memory, starting at the 1876 Little Bighorn fork. No existing move or parent definition change. Portrait 1111-alt-gilded-age.webp; Kurt Miller jacket hotlinked.
+
+## Alt American Revolution, 2026-12-16
+Owner approved phonemsg-01M9Z7E81C9X0Y3S37AFMGJDC0 (2026-12-16 11:47 CET), answering the explicit follow-up phonemsg-01M9Z7D2D06J4B930H9NKTXSBE on proposal phonemsg-01M9YPK6GXGE173DMGZPBZT0A2. Ninth child of Period alterations, one fiction and one novel: Liberty: 1784 (Conroy, 2014). The changed 1781 outcome directly drives the 1784 resistance. No moves or parent definition change. Genre portrait 1112-alt-american-revolution.webp; first jacket hotlinked.
