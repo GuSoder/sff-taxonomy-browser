@@ -3046,3 +3046,6 @@ The Brion Brandd fiction (Planet of the Damned and Planet of No Return) moved to
 
 ### 2026-12-16: Two temporal corrections
 The Thousand Earths moves to Time distortion (8 to 9); The Way moves from Megastructure worlds (9 to 8) to Hard time travel (8 to 9), with Legacy (1995) restored. Both moves stand on the genre definitions, no split.
+
+### 2026-12-16: Benford bibliography repair
+Restored The Sunborn (2005) to The Martian Race card. The two expeditions remain one fiction in Planet expedition fiction (nine).
