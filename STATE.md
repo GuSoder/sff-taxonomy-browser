@@ -3043,3 +3043,6 @@ Damar is one two-novel fiction in Mystic warrior heroes (7 to 8). Spindle's End 
 
 ### 2026-12-16: Harrison correction and First Landing
 The Brion Brandd fiction (Planet of the Damned and Planet of No Return) moved to Pulp space war on the whole pair, leaving Planet expedition fiction at eight. First Landing (2001) is the ninth there. No split or definition change.
+
+### 2026-12-16: Two temporal corrections
+The Thousand Earths moves to Time distortion (8 to 9); The Way moves from Megastructure worlds (9 to 8) to Hard time travel (8 to 9), with Legacy (1995) restored. Both moves stand on the genre definitions, no split.
