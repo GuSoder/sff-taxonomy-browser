@@ -1,8 +1,8 @@
 id: a-company-of-heroes
 title: A Company of Heroes
-authors: &id001
+authors:
 - Ron Miller
-first_published: 2014
+first_published: 1991
 canonical_genre: steampunk-realms
 placement_status: accepted
 placement_walk: Speculative fiction > Fantasy > Fantasy realms > Sword and sorcery > Technofantasy > Steampunk realms
@@ -14,8 +14,12 @@ placement_rationale: 'Princess Bronwyn fights to recover a kingdom where steam r
   the first rocket program. The fifth volume shifts to the later spacefaring society, explicitly founded on Bronwyn’s pioneering
   flight; it is not a separate universe. Space is a through-line from book four, but steam-enabled invention in the fantasy
   kingdom is the stronger overall browsing promise than Space fantasy or separate labels for its court plot and space-cadet
-  sequel. The publisher’s five individually issued volumes are ordered by the numbered series, not alphabetically within their
-  shared 2014 publication year.'
+  sequel. The three Ace novels match the numbered Baen rewrites in order. Mermaids & Meteors and The Scientist share Bronwyn’s
+  fight against a mad scientist, mermaids and pioneering flight. Captain Judikah and The Space Cadet share the girl from the
+  Blavek slums and her rise to the patrol; the Baen edition explicitly places the story in the future of Bronwyn’s world.
+  Early publication dates come from ISFDB for the first three and Contemporary Authors for the latter two; The Encyclopedia
+  of Science Fiction agrees on 2002 for Mermaids and records a 2009 Lulu reissue of Captain Judikah. ISFDB lists a later 2004
+  publication for Mermaids. The encyclopedia is reference material, and the later retitled editions are not extra novels.'
 classification_sources:
 - https://www.baen.com/ron-miller-s-a-company-of-heroes-collection.html
 - https://black-cat-studios.com/black-cat-press/miller.html
@@ -28,36 +32,87 @@ classification_sources:
 - https://www.baen.com/Chapters/9781625793669/9781625793669___2.htm
 - https://www.baen.com/Chapters/9781625793683/9781625793683___3.htm
 - https://www.baen.com/Chapters/9781625793690/9781625793690___1.htm
+- https://black-cat-studios.com/biblio.html
+- https://sf-encyclopedia.com/entry/miller_ron
+- https://www.isfdb.org/cgi-bin/pe.cgi?23025=
+- https://www.isfdb.org/cgi-bin/pl.cgi?25554=
+- https://www.isfdb.org/cgi-bin/pl.cgi?30482=
+- https://www.isfdb.org/cgi-bin/title.cgi?16254=
+- https://www.encyclopedia.com/children/scholarly-magazines/miller-ron-1947
+- https://bookswholesale.myshopify.com/products/bronwyn-mermaids-meteors
+- https://bookswholesale.myshopify.com/products/captain-judikah
 books:
-- title: The Stonecutter
-  year: 2014
-  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793652-lg.jpg
+- title: Palaces and Prisons
+  year: 1991
+  cover_url: https://www.isfdb.org/wiki/images/a/ab/BKTG11557.jpg
+  shows_english_title: true
+  authors: &id001
+  - Ron Miller
+  alternate_titles:
+  - The Stonecutter
+  editions:
+  - title: The Stonecutter
+    cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793652-lg.jpg
+    shows_english_title: true
+    source_url: https://www.baen.com/a-company-of-heroes-book-one-the-stonecutter.html
+    note: Later Baen edition, not a separate novel.
+- title: Silk and Steel
+  year: 1992
+  cover_url: https://m.media-amazon.com/images/G/01/ciu/3e/f9/be9a224128a0e67acf6b8010.L.jpg
   shows_english_title: true
   authors: *id001
-- title: The Fabulist
-  year: 2014
-  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793669-lg.jpg
+  alternate_titles:
+  - The Fabulist
+  editions:
+  - title: The Fabulist
+    cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793669-lg.jpg
+    shows_english_title: true
+    source_url: https://www.baen.com/a-company-of-heroes-book-two-the-fabulist.html
+    note: Later Baen edition, not a separate novel.
+- title: Hearts and Armor
+  year: 1992
+  cover_url: https://www.isfdb.org/wiki/images/3/3f/BKTG11556.jpg
   shows_english_title: true
   authors: *id001
-- title: The Princess
-  year: 2014
-  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793676-lg.jpg
+  alternate_titles:
+  - The Princess
+  editions:
+  - title: The Princess
+    cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793676-lg.jpg
+    shows_english_title: true
+    source_url: https://www.baen.com/a-company-of-heroes-book-three-the-princess.html
+    note: Later Baen edition, not a separate novel.
+- title: Mermaids & Meteors
+  year: 2002
+  cover_url: https://bookswholesale.myshopify.com/cdn/shop/files/16ge5r-front-shortedge-384_05d6d68e-cb94-4a05-aa21-28f50c671b9c_300x300.jpg?v=1747342271
   shows_english_title: true
   authors: *id001
-- title: The Scientist
-  year: 2014
-  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793683-lg.jpg
+  alternate_titles:
+  - The Scientist
+  editions:
+  - title: The Scientist
+    cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793683-lg.jpg
+    shows_english_title: true
+    source_url: https://www.baen.com/a-company-of-heroes-book-four-the-scientist.html
+    note: Later Baen edition, not a separate novel.
+- title: Captain Judikah
+  year: 2005
+  cover_url: https://bookswholesale.myshopify.com/cdn/shop/files/1v6y7d-front-shortedge-384_300x300.jpg?v=1747342262
   shows_english_title: true
   authors: *id001
-- title: The Space Cadet
-  year: 2014
-  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793690-lg.jpg
-  shows_english_title: true
-  authors: *id001
+  alternate_titles:
+  - The Space Cadet
+  editions:
+  - title: The Space Cadet
+    cover_url: https://www.baen.com/media/catalog/product/9/7/9781625793690-lg.jpg
+    shows_english_title: true
+    source_url: https://www.baen.com/a-company-of-heroes-book-five-the-space-cadet.html
+    note: Later Baen edition, not a separate novel.
 cover_curation:
   status: complete
   selected_url: https://www.baen.com/media/catalog/product/9/7/9781625793652-lg.jpg
-  source: Publisher product jackets, all five visually checked.
+  source: Baen series-titled card jacket, Ace covers for books 1–3, original-title reissue jackets for books 4–5, later Baen
+    jackets retained as editions. All inspected.
   visually_reviewed_on: '2026-12-16'
 intake: MC08283, MC08285, MC08284, MC08282, MC08281
 placement_history:
@@ -65,3 +120,9 @@ placement_history:
   to: steampunk-realms
   walk: Speculative fiction > Fantasy > Fantasy realms > Sword and sorcery > Technofantasy > Steampunk realms
   reason: Root-down placement under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX; whole-fiction defining setting under phonemsg-01M6XKB91QD65FFYNC4FDMM2H4.
+- date: '2026-12-16'
+  to: steampunk-realms
+  reason: Restore first published titles and years; keep the later Baen variants as editions and preserve the fiction slug
+    and shelf.
+alternate_titles:
+- Bronwyn

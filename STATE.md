@@ -3070,3 +3070,6 @@ Five novels published in 2014, one fiction in Steampunk realms (7 to 8). No stru
 
 ### 2026-12-16: The Wind-up Garden intake
 The completed Rory Power duology, one fiction in Sorcerer dynasties (7 to 8). No structural changes.
+
+### 2026-12-16: Ron Miller publication cleanup and Bradamant intake
+Corrected A Company of Heroes to its five original titles and first dates, retaining the Baen edition jackets, fiction slug and shelf. Bradamant: The Iron Tempest (2000) is the second fiction in Frankish myth fantasy. Four collection rows excluded. No taxonomy structure changed.
