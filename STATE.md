@@ -3019,3 +3019,6 @@ MC08210 The Dragon Brigade to Aerial soldier fantasy (5-6). MC08211 The Cheela s
 
 ### 2026-12-16: Eddie Bear and Godshome
 MC08226/29 Eddie Bear (two novels) to Absurd realms (4-5); MC08237 Godshome to Mythic farce (6-7); MC08238-39 Silverberg anthologies excluded. 1,052 genres / 3,408 fictions / 8,711 books. Other Rankin and Stone rows still under review.
+
+### 2026-12-16: Devil Fish Girl and The World Inside
+MC08224/25/27/28 Japanese Devil Fish Girl series (four novels) to Overclockian (6-7); MC08244 The World Inside to Crowded dystopias (8-9); MC08240/41/45 excluded as anthology/collection. 1,052 genres / 3,410 fictions / 8,716 books.
