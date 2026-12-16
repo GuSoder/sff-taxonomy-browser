@@ -2989,3 +2989,6 @@ MC08158 Rising Sun (2012), Alt WWII 7 to 8. MC08159 Storm Front (2015), excluded
 
 ### 2026-12-16: Scientific adventure split
 Approval phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A. Original definition and portrait retained in the Scientific adventure umbrella. Proto 1st Contact (5) gains A Plunge into Space (MC08161, 1890), Science Expedition Fiction (5) takes the expedition-led fictions. 1,050 genres / 3,389 fictions / 8,666 books. Next MC08162 The Tourist by Robert Dickinson.
+
+### 2026-12-16: The Tourist placed
+MC08162 The Tourist (2016), Time agency mysteries 7 to 8. MC08163 The Founder Effect (2020), shared-world short-story anthology, excluded. No tree or definition change. 1,050 genres / 3,390 fictions / 8,667 books. Next MC08164 The Moon and the Desert (Bionic Frontier).
