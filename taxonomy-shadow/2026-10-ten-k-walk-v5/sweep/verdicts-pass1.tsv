@@ -6053,21 +6053,21 @@ MC08249	The River of Shadows	Robert V. S. Redick	2011	PLACED-series	walk-mc08247
 MC08250	The Ruling Sea	Robert V. S. Redick	2010	EDITION-duplicate	walk-mc08247-51-chathrand.md
 MC08251	The Rats and the Ruling Sea	Robert V.S. Redick		PLACED-series	walk-mc08247-51-chathrand.md
 MC08252	First Landing	Robert Zubrin	2001	WALK	
-MC08253	Bond of Blood	Roberta Gellis	2011	WALK	
-MC08254	Knight's Honor	Roberta Gellis	2011	WALK	
-MC08255	The Dragon and the Rose	Roberta Gellis	2011	WALK	
-MC08256	The Sword and the Swan	Roberta Gellis	2011	WALK	
+MC08253	Bond of Blood	Roberta Gellis	2011	skip-nonspec	walk-mc08253-56-gellis-exclusions.md
+MC08254	Knight's Honor	Roberta Gellis	2011	skip-nonspec	walk-mc08253-56-gellis-exclusions.md
+MC08255	The Dragon and the Rose	Roberta Gellis	2011	skip-nonspec	walk-mc08253-56-gellis-exclusions.md
+MC08256	The Sword and the Swan	Roberta Gellis	2011	skip-nonspec	walk-mc08253-56-gellis-exclusions.md
 MC08258	Forest Mage	Robin Hobb		WALK	
-MC08259	Legends II: Shadows, Gods, and Demons	Robin Hobb	2004	WALK	
-MC08260	The Rain Wilds Chronicles	Robin Hobb		WALK	
-MC08261	Dragon Keeper with Bonus Material	Robin Hobbmegan Lindholm		WALK	
-MC08262	The Inheritance	Robin Hobbmegan Lindholm		WALK	
+MC08259	Legends II: Shadows, Gods, and Demons	Robin Hobb	2004	skip-anthology	walk-mc08259-62-hobb-exclusions.md
+MC08260	The Rain Wilds Chronicles	Robin Hobb		skip-omnibus	walk-mc08259-62-hobb-exclusions.md
+MC08261	Dragon Keeper with Bonus Material	Robin Hobbmegan Lindholm		EDITION-duplicate	walk-mc08259-62-hobb-exclusions.md
+MC08262	The Inheritance	Robin Hobbmegan Lindholm		skip-collection	walk-mc08259-62-hobb-exclusions.md
 MC08263	Deerskin	Robin McKinley	2005	WALK	
 MC08264	Rose Daughter	Robin McKinley	2008	WALK	
 MC08265	Spindle's End	Robin McKinley	2010	WALK	
 MC08266	The Blue Sword	Robin McKinley	2007	WALK	
 MC08267	The Hero and the Crown	Robin McKinley	2007	WALK	
-MC08268	The Outlaws of Sherwood	Robin McKinley	2005	WALK	
+MC08268	The Outlaws of Sherwood	Robin McKinley	2005	skip-nonspec	walk-mc08268-sherwood-exclusion.md
 MC08271	Soul Music	Rock		WALK	
 MC08272	A Farce to Be Reckoned With	Roger Zelazny	1995	WALK	
 MC08273	A Night in the Lonesome October	Roger Zelazny		WALK	
