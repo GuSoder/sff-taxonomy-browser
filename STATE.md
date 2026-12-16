@@ -3058,3 +3058,6 @@ Rose Daughter (1997), one standalone fiction, in Fairytale mythology (8 to 9). I
 
 ### 2026-12-16: Heroine quest fantasy seed
 Third child of Revisionist quest fantasy. One Damar fiction, four novels, in publication order. Mystic warrior heroes 8 to 7; Fairytale damsel inversion 5 to 4.
+
+### 2026-12-16: Zelazny gaslight intake
+A Night in the Lonesome October (1993) is a standalone fiction in Elder things in gaslight (5 to 6). No structural change.
