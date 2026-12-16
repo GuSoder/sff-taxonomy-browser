@@ -3004,3 +3004,6 @@ MC08176 enters Time loops as its eighth fiction. Six prose novels, no structure 
 
 ### 2026-12-16: Merlin Codex placed; Foster reference excluded
 MC08179/82 The Merlin Codex (three novels) placed as ninth Greek hero fantasy: an immortal Merlin leads the retold Argonaut cycle. MC08177 Foster’s Complete Guide to Middle-earth excluded as a reference work. 1,052 genres / 3,394 fictions / 8,681 books. Next MC08178/80/81/83 Mythago cycle fold decision.
+
+### 2026-12-16: Mythago cycle folded into the one fiction
+MC08178/80/81/83 (Lavondyss, The Hollowing, Merlin's Wood, Avilion) plus Gate of Ivory Gate of Horn folded into the Mythago Wood card (six novels); The Bone Forest excluded as novellas. 1,052 genres / 3,394 fictions / 8,686 books. Shelf question (Home front fantasy vs Modern Albion greenwood) escalated to the owner; move pending his decision. Next MC08184+.
