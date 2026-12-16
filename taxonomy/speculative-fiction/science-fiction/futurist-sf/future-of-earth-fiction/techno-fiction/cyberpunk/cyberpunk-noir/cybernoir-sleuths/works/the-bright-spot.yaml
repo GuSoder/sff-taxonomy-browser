@@ -1,0 +1,40 @@
+id: the-bright-spot
+title: The Bright Spot
+authors: &id001
+- Robert Sydney
+first_published: 2005
+canonical_genre: cybernoir-sleuths
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction
+  > Cyberpunk > Cyberpunk noir > Cybernoir sleuths
+placement_rationale: Dennis Danvers published this standalone novel as Robert Sydney (the cover byline) in 2005;
+  2007 is the ebook issue. Nick and Luella’s time-travel engagement is staged and fraudulent, not literal travel.
+  The case exposes how workware lets unseen operators command workers’ bodies and erase memory; criminals can
+  exploit it to kill. Invasive technology as the means and evidence of the crime, amateur protagonists uncovering
+  a case in corrupt near-future power, and a hardboiled model (Danvers cites The Thin Man) point to Cybernoir
+  sleuths. Not Neural fiction, because the invasive control is the crime mechanism rather than a passage to an
+  experienced alternative world, and not Cybernoir fugitives, because solving the conspiracy, not a sustained
+  flight, governs the plot.
+books:
+- title: The Bright Spot
+  year: 2005
+  authors: *id001
+  cover_url: https://images4.penguinrandomhouse.com/cover/9780307418395
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://images4.penguinrandomhouse.com/cover/9780307418395
+  source: Publisher jacket; visually checked titles and bylines.
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/175845/the-bright-spot-by-robert-sydney/
+- https://www.isfdb.org/cgi-bin/pl.cgi?69925=
+- http://dennisdanvers.com/?page_id=6
+- http://agonycolumn.com/agony/reviews/2005/danvers-the_bright_spot.htm
+- https://klobetime.blogspot.com/2005/11/bright-spot-by-robert-sydney.html
+- https://sf-encyclopedia.com/entry/danvers_dennis
+intake: MC08246
+placement_history:
+- date: '2026-12-16'
+  to: cybernoir-sleuths
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

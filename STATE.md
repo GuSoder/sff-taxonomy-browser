@@ -3022,3 +3022,6 @@ MC08226/29 Eddie Bear (two novels) to Absurd realms (4-5); MC08237 Godshome to M
 
 ### 2026-12-16: Devil Fish Girl and The World Inside
 MC08224/25/27/28 Japanese Devil Fish Girl series (four novels) to Overclockian (6-7); MC08244 The World Inside to Crowded dystopias (8-9); MC08240/41/45 excluded as anthology/collection. 1,052 genres / 3,410 fictions / 8,716 books.
+
+### 2026-12-16: The Bright Spot and Chathrand Voyage
+MC08246 The Bright Spot to Cybernoir sleuths (5-6); MC08247-51 The Chathrand Voyage to Reimagined quest fantasy (8-9) as one fiction with four books; MC08250 is the US variant of book two. 1,052 genres / 3,412 fictions / 8,721 books.
