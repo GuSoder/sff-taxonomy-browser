@@ -2992,3 +2992,6 @@ Approval phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A. Original definition and portrait r
 
 ### 2026-12-16: The Tourist placed
 MC08162 The Tourist (2016), Time agency mysteries 7 to 8. MC08163 The Founder Effect (2020), shared-world short-story anthology, excluded. No tree or definition change. 1,050 genres / 3,390 fictions / 8,667 books. Next MC08164 The Moon and the Desert (Bionic Frontier).
+
+### 2026-12-16: Cyborgs split
+Approval phonemsg-01M9ZCVCEF7AK2JP6AH5SZV0ZP. Cyborgs retains its portrait and definition as umbrella. Prosthetic cyborg (7) includes Bionic Frontier (MC08164, two novels); Cyborg avatar (3) holds separate machine embodiment. 1,052 genres / 3,391 fictions / 8,669 books. Next MC08165 Bran Mak Morn: The Last King.

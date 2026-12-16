@@ -3,7 +3,7 @@ title: Brainships
 authors:
 - Anne McCaffrey
 first_published: 1969
-canonical_genre: cyborgs
+canonical_genre: cyborg-avatar
 placement_status: accepted
 placement_rationale: 'McCaffrey''s Brainship series (The Ship Who Sang 1969, with later volumes by Lackey, Stirling, Nye and
   others: The Ship Who Searched, The City Who Fought, The Ship Who Saved the Worlds, the Brain Ships omnibus, and The Ship
@@ -42,3 +42,10 @@ placement_history:
 - date: '2026-10-04'
   to: cyborgs
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-16'
+  from: cyborgs
+  to: cyborg-avatar
+  walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction > Technomorphosis
+    > Posthuman > Remade bodies > Cyborgs > Cyborg avatar
+  reason: A living human is wired into a shell and uses a ship or station as their working body.
+  ruling: phonemsg-01M9ZCVCEF7AK2JP6AH5SZV0ZP

@@ -1,17 +1,14 @@
 id: cyborgs
 label: Cyborgs
 parent: remade-bodies
-children: []
-works:
-- limbo
-- man-plus
-- jenny-casey
-- automatic-reload
-- brainships
-- lock-in
-- waste-tide
-- electric-forest
-- noor
+children:
+- prosthetic-cyborg
+- cyborg-avatar
+works: []
 image: 448-cyborgs.webp
 definition: Posthuman fiction where mechanical prostheses or cybernetic redesign transform human embodiment.
-status: accepted
+status: umbrella
+history:
+- date: '2026-12-16'
+  change: Original portrait and definition kept. Cyborgs becomes a pure umbrella with two approved leaves.
+  ruling: phonemsg-01M9ZCVCEF7AK2JP6AH5SZV0ZP

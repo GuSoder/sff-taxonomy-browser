@@ -314,3 +314,23 @@ Science Expedition Fiction (5):
 - Off on a Comet: A comet carries the travelers into space accidentally; surveying it, surviving and finding a way home carry the fiction.
 
 A Plunge into Space is the 1890 first edition by Robert Cromie, not the 2013 Ron Miller reissue. Original cloth cover hotlinked from https://www.lwcurrey.com/pages/books/172146/robert-cromie/a-plunge-into-space. New registered portraits 1113 and 1114.
+
+## Cyborgs split, 2026-12-16
+
+Owner approved phonemsg-01M9ZCVCEF7AK2JP6AH5SZV0ZP in response to the revised plan phonemsg-01M9ZCSDWJES4ZSSEGVG0CAF45 with casing corrected in phonemsg-01M9ZCTTCY3W2J255XC2T4C6M6. Cyborgs keeps its original portrait and definition, becomes an umbrella without direct works. The whole-fiction axis is where the machine sits relative to the living person. Bionic Frontier enters in the same change; Cyborgs never carried a tenth direct fiction. New portraits 1115 and 1116, no cover binaries.
+
+Prosthetic cyborg (7):
+- Limbo: Voluntary amputees use mechanized limbs affixed to their living bodies.
+- Man Plus: Torraway’s own body undergoes an extensive cybernetic and biological redesign so he can survive on Mars.
+- Jenny Casey: A veteran’s own body is extensively rebuilt with cybernetic hardware.
+- Automatic Reload: Mat replaces lost and then additional parts of his own body with prosthetic hardware.
+- Waste Tide: Discarded prosthetics and the merger with a giant exoskeleton physically transform Mimi.
+- Noor: AO’s attached prosthetics change her own body and shape her place in society.
+- Bionic Frontier: Shepard’s own body is rebuilt with working prosthetics and neural implants. Relearning how to use it and the rescues it alone enables connect both novels.
+
+Cyborg avatar (3):
+- Brainships: A living human is wired into a shell and uses a ship or station as their working body.
+- Lock In: A neural link lets living Hadens inhabit remote robotic threeps, without copying the person.
+- Electric Forest: Magdala’s living body is sustained in a cradle and controls a distinct robot, receiving its sensations.
+
+The Moon and the Desert is a 2023 novel, not 2020. The Sands of Mars is its 2026 sequel in the same fiction. Short stories and essays not cataloged as books.
