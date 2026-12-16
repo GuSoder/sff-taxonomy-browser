@@ -3052,3 +3052,6 @@ Restored The Sunborn (2005) to The Martian Race card. The two expeditions remain
 
 ### 2026-12-16: Defenders of Lore rewalk
 Moved Defenders of Lore from Fairytale mythology (9 to 8) to Fairytale epilogue (5 to 6), removed the existing stale Alliana YAML membership, corrected book one to 2022 and restored Lords of Oz (2025). No structural change.
+
+### 2026-12-16: Rose Daughter placed
+Rose Daughter (1997), one standalone fiction, in Fairytale mythology (8 to 9). It is a new telling of Beauty and the Beast, not a shared-fiction fold with the earlier Beauty.
