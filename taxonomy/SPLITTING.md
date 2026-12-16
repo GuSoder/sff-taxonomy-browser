@@ -352,3 +352,6 @@ Alien war threats
 - Probability trilogy: Humans and the Fallers are at war, and the attempt to reach the Fallers takes place under threat of mutual annihilation.
 - Limbo System: Contact with the Colonists happens under the threat of force over the humans’ faster-than-light drive and its consequences.
 - The Marsbound Trilogy: Humans send envoys amid mounting threats from the more powerful Others, who ultimately use overwhelming coercive force.
+
+## Heroine quest fantasy seed, 16 December 2026
+Owner approval phonemsg-01M9ZV570724BM25F4TZ6ZVGMC, answering the seed proposal phonemsg-01M9ZPS28EXBADRRPGBV3VP61E via follow-up phonemsg-01M9ZTQF9Q30HBZS9DM28A0SJH. Third child of Revisionist quest fantasy, seeded with one Damar fiction of four novels. The original portrait is 1119. No changes to existing genre definitions.

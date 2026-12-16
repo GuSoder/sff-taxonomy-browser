@@ -3055,3 +3055,6 @@ Moved Defenders of Lore from Fairytale mythology (9 to 8) to Fairytale epilogue 
 
 ### 2026-12-16: Rose Daughter placed
 Rose Daughter (1997), one standalone fiction, in Fairytale mythology (8 to 9). It is a new telling of Beauty and the Beast, not a shared-fiction fold with the earlier Beauty.
+
+### 2026-12-16: Heroine quest fantasy seed
+Third child of Revisionist quest fantasy. One Damar fiction, four novels, in publication order. Mystic warrior heroes 8 to 7; Fairytale damsel inversion 5 to 4.
