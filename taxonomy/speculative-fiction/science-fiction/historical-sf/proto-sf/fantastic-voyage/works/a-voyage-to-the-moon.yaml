@@ -1,0 +1,35 @@
+id: a-voyage-to-the-moon
+title: A Voyage to the Moon
+authors:
+- George Tucker
+first_published: 1827
+canonical_genre: fantastic-voyage
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Fantastic voyage
+placement_rationale: Joseph Atterley travels to the Moon in a craft lifted by a fictional mineral and visits societies whose
+  customs satirize life on Earth. George Tucker first published this novel as Joseph Atterley in 1827. The spacecraft enables
+  the voyage; the survey of several imagined societies drives it. The Encyclopedia of Science Fiction explicitly uses it as
+  an example of the fantastic-voyage tradition.
+classification_sources:
+- https://sf-encyclopedia.com/entry/atterley_joseph
+- https://sf-encyclopedia.com/entry/fantastic_voyages
+- https://www.gutenberg.org/ebooks/10005
+- https://www.isfdb.org/cgi-bin/title.cgi?21116=
+- https://www.baen.com/voyage-to-the-moon.html
+books:
+- title: A Voyage to the Moon
+  authors:
+  - George Tucker
+  year: 1827
+  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625790026-lg.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://www.baen.com/media/catalog/product/9/7/9781625790026-lg.jpg
+  source: English Baen reissue jacket, visually checked.
+  visually_reviewed_on: '2026-12-16'
+intake: MC08303
+placement_history:
+- date: '2026-12-16'
+  to: fantastic-voyage
+  reason: Root-down single-fiction placement under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
