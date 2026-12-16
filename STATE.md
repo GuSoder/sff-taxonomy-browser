@@ -2974,3 +2974,6 @@ MC08148 Julian Comstock: A Story of 22nd-Century America (2009) in Dystopian the
 
 ### 2026-12-15: The Affinities and Stapledon whole-fiction correction
 MC08150 The Affinities (2015) is the ninth fiction in Future history of Earth after an independently sourced correction. Last and First Men and Star Maker were folded into one Last and First Men fiction in Temporal telepathy (4 to 5), adding the missing Last Men in London (1932); Alien cosmic history drops from 5 to 4. No tree or definition change. 1,046 genres / 3,381 fictions / 8,658 books. Next walk row MC08152 Spin Saga; MC08151 is already marked skip-collection.
+
+### 2026-12-16: Alt Gilded Age seeded
+Owner approved phonemsg-01M9YP8284H156DAA34394HH7B (2026-12-16 06:47 CET), replying directly to the proposal phonemsg-01M9XNJYHGQ5JF5RD6PM5FAR8D. Period alterations 7 to 8 children, existing order preserved, seed MC08153 1882: Custer in Chains (2015). MC08152 Spin Saga is already the three-book Spin card in Time distortion, no duplicate or count change. Totals 1,047 genres / 3,382 fictions / 8,659 books. Next walk MC08154 1920: America's Great War.

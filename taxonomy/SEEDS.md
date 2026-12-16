@@ -228,3 +228,6 @@ Gustav approved phonemsg-01M9JB82VWWTG9YFDV81252MM6 (11 December 2026, 11:44 CET
 
 ## Satirical policy SF seed, 15 December 2026
 Speculative fiction > Science fiction > Modern day SF > Humorous science fiction > Satirical SF > Satirical policy SF. Owner approved the Fat-only seed and Satirical SF umbrella expansion in phonemsg-01M9XBZ421Z4KYS30RPV9P8T3B, replying to phonemsg-01M9WEWD0V6BK5AX3P64EAVEMT. Existing three children and all existing placements unchanged. Portrait 1103. One standalone: Fat (2006, MC08102).
+
+## Alt Gilded Age, 2026-12-16
+Owner approved phonemsg-01M9YP8284H156DAA34394HH7B (2026-12-16 06:47 CET), replying directly to the proposal phonemsg-01M9XNJYHGQ5JF5RD6PM5FAR8D. Eighth child of Period alterations, one fiction and one novel: 1882: Custer in Chains (Conroy, 2015). American Gilded Age alteration within living memory, starting at the 1876 Little Bighorn fork. No existing move or parent definition change. Portrait 1111-alt-gilded-age.webp; Kurt Miller jacket hotlinked.
