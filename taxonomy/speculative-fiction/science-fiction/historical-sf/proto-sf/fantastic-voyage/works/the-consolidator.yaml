@@ -1,0 +1,33 @@
+id: the-consolidator
+title: The Consolidator
+authors: &id001
+- Daniel Defoe
+first_published: 1705
+canonical_genre: fantastic-voyage
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Fantastic voyage
+placement_rationale: A traveler reaches an inhabited Moon in a feathered flying machine and reports on its society and inventions.
+  The machine and lunar devices let Defoe satirize politics and culture, rather than solve a scientific expedition. The lunar
+  visit and its report make this a fantastic voyage in the early Proto SF tradition.
+classification_sources:
+- https://sf-encyclopedia.com/entry/defoe_daniel
+- https://datb.cerl.org/estc/T66299
+- https://www.gutenberg.org/files/7089/7089-h/7089-h.htm
+- https://www.baen.com/the-consolidator.html
+- https://sf-encyclopedia.com/entry/fantastic_voyages
+books:
+- title: The Consolidator
+  authors: *id001
+  year: 1705
+  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625790255-lg.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://www.baen.com/media/catalog/product/9/7/9781625790255-lg.jpg
+  source: Baen illustrated reprint jacket, visually checked; not claimed as original jacket.
+  visually_reviewed_on: '2026-12-16'
+intake: MC08295
+placement_history:
+- date: '2026-12-16'
+  to: fantastic-voyage
+  reason: Root-down placement under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

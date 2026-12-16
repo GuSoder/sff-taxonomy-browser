@@ -1,0 +1,33 @@
+id: a-voyage-to-cacklogallinia
+title: A Voyage to Cacklogallinia
+authors: &id001
+- Samuel Brunt
+first_published: 1727
+canonical_genre: fantastic-voyage
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Fantastic voyage
+placement_rationale: A mariner encounters a society of giant talking birds and travels with them to the Moon. The imagined
+  nations and the trip expose the politics and trade of his own time. The rational birds are a satirical device, not magically
+  transformed animals. The Caribbean island is only one stop in a voyage that leads to another inhabited world; there is no
+  scientific investigation governing the plot.
+classification_sources:
+- https://sf-encyclopedia.com/entry/brunt_captain_samuel
+- https://www.gutenberg.org/ebooks/16202
+- https://www.baen.com/a-voyage-to-cacklogallinia.html
+- https://sf-encyclopedia.com/entry/fantastic_voyages
+books:
+- title: A Voyage to Cacklogallinia
+  authors: *id001
+  year: 1727
+  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625790064-lg.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://www.baen.com/media/catalog/product/9/7/9781625790064-lg.jpg
+  source: Baen illustrated reprint jacket, visually checked; not claimed as original jacket.
+  visually_reviewed_on: '2026-12-16'
+intake: MC08286
+placement_history:
+- date: '2026-12-16'
+  to: fantastic-voyage
+  reason: Root-down placement under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
