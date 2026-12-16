@@ -3049,3 +3049,6 @@ The Thousand Earths moves to Time distortion (8 to 9); The Way moves from Megast
 
 ### 2026-12-16: Benford bibliography repair
 Restored The Sunborn (2005) to The Martian Race card. The two expeditions remain one fiction in Planet expedition fiction (nine).
+
+### 2026-12-16: Defenders of Lore rewalk
+Moved Defenders of Lore from Fairytale mythology (9 to 8) to Fairytale epilogue (5 to 6), removed the existing stale Alliana YAML membership, corrected book one to 2022 and restored Lords of Oz (2025). No structural change.
