@@ -1,0 +1,40 @@
+id: eddie-bear
+title: Eddie Bear
+authors: &id001
+- Robert Rankin
+first_published: 2002
+canonical_genre: absurd-realms
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Comic fantasy realms > Absurd realms
+placement_rationale: The same investigators, Eddie Bear and Jack, return in the sequel, in the same Toy City.
+  The two books turn nursery-rhyme celebrities, animate toys, police, mayoral politics and Hollywood into the
+  workings of a satirical city. Both send up gumshoe stories, and the sequel adds alien-abduction and film jokes,
+  but no common borrowed fairy-tale or epic script organizes the pair. The changing cases play out against the
+  same sustained joke, the invented city and its institutions. Absurd realms fits; Comic noir fantasy requires
+  Earth, and the menace is played for comedy rather than Gothic suspense.
+books:
+- title: The Hollow Chocolate Bunnies of the Apocalypse
+  year: 2002
+  authors: *id001
+  cover_url: https://www.hachette.co.uk/wp-content/uploads/2018/07/hbg-title-the-hollow-chocolate-bunnies-of-the-apocalypse-3-57.jpg?w=438
+  shows_english_title: true
+- title: The Toyminator
+  year: 2006
+  authors: *id001
+  cover_url: https://www.hachette.co.uk/wp-content/uploads/2018/07/hbg-title-the-toyminator-3-30.jpg?w=439
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://www.hachette.co.uk/wp-content/uploads/2018/07/hbg-title-the-hollow-chocolate-bunnies-of-the-apocalypse-3-57.jpg?w=438
+  source: Publisher or SFE cover gallery; visually checked titles and bylines.
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://www.fantasticfiction.com/r/robert-rankin/
+- https://www.hachette.co.uk/titles/robert-rankin/the-hollow-chocolate-bunnies-of-the-apocalypse/9780575085435/
+- https://www.hachette.co.uk/titles/robert-rankin/the-toyminator/9780575085473/
+- https://www.kirkusreviews.com/book-reviews/robert-rankin/the-toyminator/
+intake: MC08226 MC08229
+placement_history:
+- date: '2026-12-16'
+  to: absurd-realms
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

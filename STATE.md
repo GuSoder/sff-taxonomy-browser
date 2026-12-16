@@ -3016,3 +3016,6 @@ MC08185 FlashForward to Time-spanning minds (3-4); MC08186/87/93/94/95 The WWW T
 
 ### 2026-12-16: Dragon Brigade, Cheela, Blood and Stone, Sister Alice; two split gates held
 MC08210 The Dragon Brigade to Aerial soldier fantasy (5-6). MC08211 The Cheela series to Alien cosmic history (4-5). MC08214-19 The Blood and Stone series (six novels) to Throwback fiend hunts (2-3). MC08232 Sister Alice to Posthuman spacers (7-8). MC08212 Indistinguishable from Magic skip-collection; MC08233/34 Reed Tor.com shorts skip-novella. HELD: MC08213 Rocheworld (Parley with aliens at nine, split approval needed) and MC08231/35 Great Ship (Big dumb worlds at nine, split approval needed). 1,052 genres / 3,406 fictions / 8,708 books. Next MC08220-30 Robert Rankin block.
+
+### 2026-12-16: Eddie Bear and Godshome
+MC08226/29 Eddie Bear (two novels) to Absurd realms (4-5); MC08237 Godshome to Mythic farce (6-7); MC08238-39 Silverberg anthologies excluded. 1,052 genres / 3,408 fictions / 8,711 books. Other Rankin and Stone rows still under review.
