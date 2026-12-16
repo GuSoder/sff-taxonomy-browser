@@ -14,14 +14,14 @@ cover:
   url: https://covers.openlibrary.org/b/id/418903-L.jpg
   shows_english_title: true
   beauty: 7.5
-  notes: 'Gold stars on deep blue above a Renaissance fresco strip; title in black band, red author band. Flat front, no marketing
-    copy. Card title = The Sparrow, literally shown in the art, so shows_english_title=true. 12 editions with covers on OL2732491W.
-    Rejected: 291258 Ballantine 1997 (award roundel + NYT review quote), 12658498 Black Swan (John Clute review quote + Arthur
-    C. Clarke Award callout line), 8261354 Ballantine 2004 and 14632996 20th Anniversary (review quotes, ''20th Anniversary
-    Edition'' banner), Brilliance/Nova audiobooks.'
+  notes: 'Gold stars on deep blue above a Renaissance fresco strip; title in black band, red author band. Flat front, no
+    marketing copy. Card title = The Sparrow, literally shown in the art, so shows_english_title=true. 12 editions with covers
+    on OL2732491W. Rejected: 291258 Ballantine 1997 (award roundel + NYT review quote), 12658498 Black Swan (John Clute review
+    quote + Arthur C. Clarke Award callout line), 8261354 Ballantine 2004 and 14632996 20th Anniversary (review quotes, ''20th
+    Anniversary Edition'' banner), Brilliance/Nova audiobooks.'
 deep_link: https://gusoder.github.io/sff-taxonomy-browser/#first-contact-fiction/the-sparrow
 date_added: 2026-09-14
-canonical_genre: parley-with-aliens
+canonical_genre: alien-culture-shock
 books:
 - title: The Sparrow
   year: 1996
@@ -42,3 +42,10 @@ placement_history:
     My source-grounded application of the approved definitions, not a curator ruling on this card. Meeting carries it: the
     Jesuit mission lives among the Runa and Jana''ata and the book alternates with the aftermath; Children of God stays with
     Rakhat (marydoriarussell.net interview, Kirkus).'
+- date: '2026-12-16'
+  to: alien-culture-shock
+  walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > First contact > Alien expedition > Xenological
+    expeditions > Parley with aliens > Alien culture shock
+  reason: Misreading Rakhat leads to disaster; the sequel returns to understand and repair the harm.
+  ruling: phonemsg-01M9ZKRBT95AHPXN0XSTCFTRQ5
+  from: parley-with-aliens

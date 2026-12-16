@@ -1,0 +1,38 @@
+id: limbo-system
+title: Limbo System
+authors:
+- Rick Cook
+first_published: 1989
+canonical_genre: alien-war-threats
+placement_status: accepted
+placement_walk: Speculative Fiction > Science Fiction > Futurist SF > Alien Fiction > First Contact > Alien Expedition >
+  Xenological Expeditions > Parley With Aliens
+placement_rationale: 'An Earth ship enters a star system believed lifeless and finds millions of aliens living in small space
+  habitats. The story lives in the contact itself: humans and this inimical people meet, probe, bargain and misunderstand
+  one another around the station, with the danger that the aliens could take the faster-than-light drive. The voyage only
+  delivers the crew; the meeting carries the book, so Parley with aliens rather than Voyages to aliens. First contact away
+  from Earth in a spacefaring future.'
+books:
+- title: Limbo System
+  year: 1989
+  cover_url: https://www.worldswithoutend.com/covers/rc_limbosys.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  source: First Baen paperback jackets matched to the Worlds Without End edition records and visually inspected.
+  selected_url: https://www.worldswithoutend.com/covers/rc_limbosys.jpg
+  visually_reviewed_on: '2026-12-15'
+classification_sources:
+- https://www.baen.com/limbo-system.html
+- https://sf-encyclopedia.com/entry/cook_rick
+- https://www.worldswithoutend.com/novel.asp?id=27396
+- https://www.isfdb.org/cgi-bin/pl.cgi?20404=
+intake: MC08073
+placement_history:
+- date: '2026-12-16'
+  to: alien-war-threats
+  walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > First contact > Alien expedition > Xenological
+    expeditions > Parley with aliens > Alien war threats
+  reason: Contact with the Colonists happens under the threat of force over the humans’ faster-than-light drive and its consequences.
+  ruling: phonemsg-01M9ZKRBT95AHPXN0XSTCFTRQ5
+  from: parley-with-aliens

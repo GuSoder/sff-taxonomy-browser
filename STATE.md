@@ -3028,3 +3028,6 @@ MC08246 The Bright Spot to Cybernoir sleuths (5-6); MC08247-51 The Chathrand Voy
 
 ### 2026-12-16: Correct Devil Fish Girl series to Alt steampunk fantasy
 A primary-text check confirms literal magic in The Mechanical Messiah. Moved the existing four-book Japanese Devil Fish Girl fiction from Overclockian (7-6) to Alt steampunk fantasy (2-3). No work, novel, cover or definition added or removed.
+
+### 2026-12-16: Parley with aliens split
+Owner approval phonemsg-01M9ZKRBT95AHPXN0XSTCFTRQ5. Alien culture shock (5) adds Rocheworld (five books); Alien war threats (5). Parent remains an empty umbrella. 1,054 genres, 3,413 fictions, 8,726 books.
