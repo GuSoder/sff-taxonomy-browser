@@ -1,0 +1,34 @@
+id: quantum-night
+title: Quantum Night
+authors: &id001
+- Robert J. Sawyer
+first_published: 2016
+canonical_genre: rewired-minds
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction
+  > Technomorphosis > Posthuman > Remade minds > Rewired minds
+placement_rationale: 'Experimental psychologist Jim Marchuk develops a flawless quantum-consciousness test for
+  psychopathy, discovers the afflicted are a large share of humanity, and the same quantum technique can alter
+  a mind in place. Remade-minds fiction where an existing mind is changed by treatment rather than copied or transferred:
+  Rewired minds, not Copied minds (no pattern is recorded or duplicated).'
+books:
+- title: Quantum Night
+  year: 2016
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/8539041-L.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/8539041-L.jpg
+  source: 'Open Library and Wikipedia first-edition jacket hotlinks, each visually checked: correct title and
+    Robert J. Sawyer byline.'
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://en.wikipedia.org/wiki/Quantum_Night
+- https://www.penguinrandomhouse.com/books/309173/quantum-night-by-robert-j-sawyer/
+- https://archeddoorway.com/2016/03/01/interview-with-robert-j-sawyer/
+intake: MC08189
+placement_history:
+- date: '2026-12-16'
+  to: rewired-minds
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

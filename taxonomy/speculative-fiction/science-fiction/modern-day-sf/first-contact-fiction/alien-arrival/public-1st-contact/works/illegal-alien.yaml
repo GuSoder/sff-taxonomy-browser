@@ -1,0 +1,34 @@
+id: illegal-alien
+title: Illegal Alien
+authors: &id001
+- Robert J. Sawyer
+first_published: 1997
+canonical_genre: public-1st-contact
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Modern day SF > Earthbound 1st contact > Alien arrival
+  > Public 1st contact
+placement_rationale: The Tosok arrive openly and the whole world knows they have come; when a human scientist
+  in their entourage is found mutilated, the alien Hask is tried for murder in a US court, with a planetary incident
+  at stake. The first consequential encounter happens on present-day Earth in full view, and the story turns on
+  humanity's public response - a trial - so Alien arrival, Public 1st contact, not Personal 1st contact.
+books:
+- title: Illegal Alien
+  year: 1997
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/283655-L.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/283655-L.jpg
+  source: 'Open Library and Wikipedia first-edition jacket hotlinks, each visually checked: correct title and
+    Robert J. Sawyer byline.'
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://en.wikipedia.org/wiki/Illegal_Alien_(Sawyer_novel)
+- https://sfwriter.com/syia.htm
+- https://sfwriter.com/blia.htm
+intake: MC08188
+placement_history:
+- date: '2026-12-16'
+  to: public-1st-contact
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

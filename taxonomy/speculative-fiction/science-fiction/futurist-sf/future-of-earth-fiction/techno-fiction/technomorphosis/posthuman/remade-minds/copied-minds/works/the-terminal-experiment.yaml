@@ -1,0 +1,34 @@
+id: the-terminal-experiment
+title: The Terminal Experiment
+authors: &id001
+- Robert J. Sawyer
+first_published: 1995
+canonical_genre: copied-minds
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction
+  > Technomorphosis > Posthuman > Remade minds > Copied minds
+placement_rationale: 'Peter Hobson''s brain scans produce three electronic simulations of his personality - one
+  with all knowledge of physical existence removed as an afterlife model, one an ageless spirit, one an unmodified
+  control - and one of the copies becomes a killer. A mind copied and living in information space: Copied minds,
+  not Rewired minds (Hobson''s original mind is not altered). Nebula Award winner 1995.'
+books:
+- title: The Terminal Experiment
+  year: 1995
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/44047-L.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/44047-L.jpg
+  source: 'Open Library and Wikipedia first-edition jacket hotlinks, each visually checked: correct title and
+    Robert J. Sawyer byline.'
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://en.wikipedia.org/wiki/The_Terminal_Experiment
+- https://sfwriter.com/scte.htm
+- https://www.sfwriter.com/syte.htm
+intake: MC08191
+placement_history:
+- date: '2026-12-16'
+  to: copied-minds
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

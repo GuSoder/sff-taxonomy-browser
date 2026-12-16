@@ -1,0 +1,38 @@
+id: flashforward
+title: FlashForward
+authors: &id001
+- Robert J. Sawyer
+first_published: 1999
+canonical_genre: time-spanning-minds
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Mind over time >
+  Time-spanning minds
+placement_rationale: 'A CERN particle experiment throws the consciousness of the entire human race twenty-one
+  years ahead for two minutes and seventeen seconds; the novel then works out the physics and the philosophy of
+  whether the glimpsed future is fixed. The time displacement is consciousness-only: minds perceive a moment of
+  their own future lives, an expanded lived consciousness across time (Mind over time), not a physical machine
+  journey, not an era exchange. Per the Atemporal routing rule, any time-travel element in SF routes to Atemporal;
+  within Time travel fiction the mode is mind-over-time, and the minds perceive moments of their own lives, which
+  is Time-spanning minds rather than temporal telepathy (no contact between people in separated eras) or psychic
+  time journeys (no willed expedition).'
+books:
+- title: FlashForward
+  year: 1999
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/6299965-L.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/6299965-L.jpg
+  source: 'Open Library and Wikipedia first-edition jacket hotlinks, each visually checked: correct title and
+    Robert J. Sawyer byline.'
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://flashforward.web.cern.ch/
+- https://sfwriter.com/essayff.htm
+- https://cds.cern.ch/journal/CERNBulletin/2009/41/News%20Articles/1209914
+intake: MC08185
+placement_history:
+- date: '2026-12-16'
+  to: time-spanning-minds
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

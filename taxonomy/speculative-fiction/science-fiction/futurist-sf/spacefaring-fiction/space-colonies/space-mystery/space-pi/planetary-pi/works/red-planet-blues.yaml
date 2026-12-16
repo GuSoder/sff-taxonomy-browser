@@ -1,0 +1,35 @@
+id: red-planet-blues
+title: Red Planet Blues
+authors: &id001
+- Robert J. Sawyer
+first_published: 2013
+canonical_genre: planetary-pi
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space colonies > Space
+  mystery > Space PI > Planetary PI
+placement_rationale: 'Alex Lomax is the one and only private eye on Mars, working the mean streets of New Klondike,
+  the domed frontier town raised by the Martian fossil rush; mind-transfer into new bodies is the town''s furniture,
+  not the engine. A private investigator whose cases stay on one settled world: Planetary PI, not Space cop (no
+  official badge) and not Interplanetary PI (the case never leaves Mars). Incorporates the novella Identity Theft;
+  one fiction.'
+books:
+- title: Red Planet Blues
+  year: 2013
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/8180934-L.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/8180934-L.jpg
+  source: 'Open Library and Wikipedia first-edition jacket hotlinks, each visually checked: correct title and
+    Robert J. Sawyer byline.'
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/309172/red-planet-blues-by-robert-j-sawyer/
+- https://www.sfwriter.com/exrp.htm
+- https://sfwriter.com/scrp.htm
+intake: MC08190
+placement_history:
+- date: '2026-12-16'
+  to: planetary-pi
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

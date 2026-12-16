@@ -3010,3 +3010,6 @@ MC08178/80/81/83 (Lavondyss, The Hollowing, Merlin's Wood, Avilion) plus Gate of
 
 ### 2026-12-16: Warrior of the Altaii placed; WoT ephemera excluded
 MC08208 Warrior of the Altaii placed in Champion of Realm (5 to 6): Jordan's standalone first novel, a nomad war-leader fighting for his people. MC08184 The Iron Grail marked folded into the Merlin Codex card. MC08202/03 prologue excerpts, MC08204 From the Two Rivers split reissue, MC08206/07 bundles and MC08209 companion reference all excluded, no tree change. 1,052 genres / 3,395 fictions / 8,687 books. Next MC08185-95 Robert J. Sawyer block.
+
+### 2026-12-16: Robert J. Sawyer block placed (7 fictions)
+MC08185 FlashForward to Time-spanning minds (3-4); MC08186/87/93/94/95 The WWW Trilogy to AI awakening (5-6), duplicates resolved; MC08188 Illegal Alien to Public 1st contact (4-5); MC08189 Quantum Night to Rewired minds (5-6); MC08190 Red Planet Blues to Planetary PI (7-8); MC08191 The Terminal Experiment to Copied minds (7-8); MC08192 Triggers to Psionic mind contact (5-6). 1,052 genres / 3,402 fictions / 8,696 books. Next MC08210+.

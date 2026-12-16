@@ -1,0 +1,45 @@
+id: the-www-trilogy
+title: The WWW Trilogy
+authors: &id001
+- Robert J. Sawyer
+first_published: 2009
+canonical_genre: ai-awakening
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction
+  > Machine minds > AI > AI awakening
+placement_rationale: 'Webmind, a vast intelligence that spontaneously emerges from the World Wide Web, comes to
+  be and finds a voice; blind teen Caitlin Decter, given sight by an implant, is the first to perceive it, and
+  across Watch and Wonder the Pentagon''s attempt to purge it forces the question of what the new mind is. The
+  machine mind coming to be is the story: AI awakening, not AI overlords (it never rules) and not Rogue AI (it
+  is never the enemy). Three novels, one fiction.'
+books:
+- title: Wake
+  year: 2009
+  authors: *id001
+  cover_url: https://upload.wikimedia.org/wikipedia/en/4/46/Wake_Sawyer.jpg
+  shows_english_title: true
+- title: Watch
+  year: 2010
+  authors: *id001
+  cover_url: https://upload.wikimedia.org/wikipedia/en/b/bd/Watch_robert_j_sawyer_novel_cover.jpg
+  shows_english_title: true
+- title: Wonder
+  year: 2011
+  authors: *id001
+  cover_url: https://upload.wikimedia.org/wikipedia/en/3/39/Wonder_Robert_J_Sawyer_novel_cover.png
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://upload.wikimedia.org/wikipedia/en/4/46/Wake_Sawyer.jpg
+  source: 'Open Library and Wikipedia first-edition jacket hotlinks, each visually checked: correct title and
+    Robert J. Sawyer byline.'
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://www.penguinrandomhouse.com/series/B7L/the-www-trilogy/
+- https://en.wikipedia.org/wiki/WWW_Trilogy
+- https://en.wikipedia.org/wiki/Wake_(Sawyer_novel)
+intake: MC08186 MC08187 MC08193 MC08194 MC08195
+placement_history:
+- date: '2026-12-16'
+  to: ai-awakening
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
