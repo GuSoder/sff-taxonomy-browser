@@ -1,0 +1,50 @@
+id: planet-of-the-damned
+title: Planet of the Damned
+authors:
+- Harry Harrison
+first_published: 1962
+canonical_genre: pulp-space-war
+placement_status: accepted
+placement_rationale: Brion Brandd travels to unfamiliar worlds, but not to solve their geology, climate or mission engineering.
+  In Planet of the Damned he is sent to prevent a suicidal planetary war; the parasite explains the aggression. In Planet
+  of No Return he goes into a live battlefield, breaks an automated war, and takes on the aftermath. In both, a pulp action
+  hero intervenes where war threatens a world. The second stands without rival states, and the first follows a field mission
+  rather than the people running a state or fleet. Pulp space war fits both as personal war adventures, rather than Pulp
+  space intrigue, Pulp space voyage or Planet expedition fiction.
+books:
+- title: Planet of the Damned
+  year: 1962
+  cover_url: https://covers.openlibrary.org/b/id/5542306-L.jpg
+- title: Planet of No Return
+  year: 1981
+  cover_url: https://covers.openlibrary.org/b/id/603572-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/5542306-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC03701, MC03700)
+placement_history:
+- date: '2026-10-04'
+  to: planet-expedition-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-16'
+  from: planet-expedition-fiction
+  to: pulp-space-war
+  walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space opera > Classic space opera > Pulp
+    space opera > Golden age space opera > Pulp space odyssey > Pulp space war
+  reason: Brion Brandd travels to unfamiliar worlds, but not to solve their geology, climate or mission engineering. In Planet
+    of the Damned he is sent to prevent a suicidal planetary war; the parasite explains the aggression. In Planet of No Return
+    he goes into a live battlefield, breaks an automated war, and takes on the aftermath. In both, a pulp action hero intervenes
+    where war threatens a world. The second stands without rival states, and the first follows a field mission rather than
+    the people running a state or fleet. Pulp space war fits both as personal war adventures, rather than Pulp space intrigue,
+    Pulp space voyage or Planet expedition fiction.
+  authority: 'Standing single-fiction judgment: phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.'
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space opera > Classic space opera
+  > Pulp space opera > Golden age space opera > Pulp space odyssey > Pulp space war
+classification_sources:
+- https://www.michaelowencarroll.com/hh/n03-01.htm
+- https://www.gutenberg.org/ebooks/21873
+- https://openroadmedia.com/ebook/planet-of-no-return/9781466823198
+- https://www.isfdb.org/cgi-bin/pe.cgi?26023=

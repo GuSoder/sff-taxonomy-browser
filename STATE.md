@@ -3040,3 +3040,6 @@ One shared fiction, four published volumes; Megastructure worlds returns from ei
 
 ### 2026-12-16: McKinley intake
 Damar is one two-novel fiction in Mystic warrior heroes (7 to 8). Spindle's End goes to Fairytale damsel inversion (4 to 5). Reconciled the genre.yaml list with the existing live Unbury Carol card before placement.
+
+### 2026-12-16: Harrison correction and First Landing
+The Brion Brandd fiction (Planet of the Damned and Planet of No Return) moved to Pulp space war on the whole pair, leaving Planet expedition fiction at eight. First Landing (2001) is the ninth there. No split or definition change.
