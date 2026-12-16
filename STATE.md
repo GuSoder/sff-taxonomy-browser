@@ -3025,3 +3025,6 @@ MC08224/25/27/28 Japanese Devil Fish Girl series (four novels) to Overclockian (
 
 ### 2026-12-16: The Bright Spot and Chathrand Voyage
 MC08246 The Bright Spot to Cybernoir sleuths (5-6); MC08247-51 The Chathrand Voyage to Reimagined quest fantasy (8-9) as one fiction with four books; MC08250 is the US variant of book two. 1,052 genres / 3,412 fictions / 8,721 books.
+
+### 2026-12-16: Correct Devil Fish Girl series to Alt steampunk fantasy
+A primary-text check confirms literal magic in The Mechanical Messiah. Moved the existing four-book Japanese Devil Fish Girl fiction from Overclockian (7-6) to Alt steampunk fantasy (2-3). No work, novel, cover or definition added or removed.
