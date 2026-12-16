@@ -12,3 +12,8 @@ The flat English Baen jacket for the 2013 edition was visually checked.
 - https://ufdc.ufl.edu/UF00002140/00001
 - https://www.baen.com/gulliver-joi.html
 - https://www.baen.com/media/catalog/product/9/7/9781625790019-lg.jpg
+
+Mobile proof after the fold exposed the unchanged Swift jacket as blank in Chrome. Replaced it with the visually checked English Standard Ebooks jacket; Swift’s title, date, authorship and shelf did not change.
+
+- https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels
+- https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels/downloads/cover.jpg
