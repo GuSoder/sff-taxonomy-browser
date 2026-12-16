@@ -3,7 +3,7 @@ title: Captain Nemo
 authors:
 - Jules Verne
 first_published: 1867
-canonical_genre: scientific-adventure
+canonical_genre: science-expedition-fiction
 placement_status: accepted
 placement_rationale: '# MC04985 Captain Nemo / Ayrton shared fiction - 2026-11-06
 
@@ -174,3 +174,11 @@ placement_history:
 - date: '2026-11-06'
   to: scientific-adventure
   reason: MC04985existingcard foldedwholeNemo/Ayrton3. ScientificAdventure8unchanged; primaryendingpositivecontinuity;no gateschanged.
+- date: '2026-12-16'
+  from: scientific-adventure
+  to: science-expedition-fiction
+  walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Scientific adventure > Science Expedition
+    Fiction
+  reason: Navigation, exploration, survival and rescue organize the linked fiction, with Nemo’s engineering a recurrent
+    driver.
+  ruling: phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A

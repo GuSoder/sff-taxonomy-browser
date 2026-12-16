@@ -3,7 +3,7 @@ title: A Journey in Other Worlds
 authors:
 - John Jacob Astor IV
 first_published: 1894
-canonical_genre: scientific-adventure
+canonical_genre: science-expedition-fiction
 placement_status: accepted
 placement_rationale: '1894 romance of scientific travel: an expedition to Jupiter and Saturn in the year 2000, built on speculation
   about engineering and planetary science.'
@@ -22,3 +22,11 @@ placement_history:
 - date: '2026-10-04'
   to: scientific-adventure
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-16'
+  from: scientific-adventure
+  to: science-expedition-fiction
+  walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Scientific adventure > Science Expedition
+    Fiction
+  reason: The exploratory scientific mission to Jupiter and Saturn links contrasting destinations; the Saturnian
+    spirits are one leg.
+  ruling: phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A

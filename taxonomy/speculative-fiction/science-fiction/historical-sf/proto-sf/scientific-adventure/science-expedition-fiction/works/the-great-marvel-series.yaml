@@ -3,7 +3,7 @@ title: The Great Marvel Series
 authors:
 - Howard R. Garis
 first_published: 1910
-canonical_genre: scientific-adventure
+canonical_genre: science-expedition-fiction
 placement_status: accepted
 placement_rationale: 'Root-down: Speculative fiction > Science fiction > Historical SF > Proto-SF > Scientific adventure.
   The Great Marvel series (Cupples and Leon, as by Roy Rockwood, a Stratemeyer house name; Howard R. Garis wrote the first
@@ -34,3 +34,11 @@ placement_history:
 - date: '2026-10-04'
   to: scientific-adventure
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-16'
+  from: scientific-adventure
+  to: science-expedition-fiction
+  walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Scientific adventure > Science Expedition
+    Fiction
+  reason: 'Invented craft, material discovery and safe return organize the series: the Mars expedition seeks Cardite,
+    the Moon trip seeks diamonds.'
+  ruling: phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A

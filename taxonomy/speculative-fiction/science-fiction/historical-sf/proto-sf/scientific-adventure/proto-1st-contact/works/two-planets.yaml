@@ -4,7 +4,7 @@ original_title: Auf zwei Planeten
 authors:
 - Kurd Lasswitz
 first_published: 1897
-canonical_genre: scientific-adventure
+canonical_genre: proto-1st-contact
 placement_status: accepted
 placement_rationale: 'Lasswitz''s 1897 novel: a German polar balloon expedition finds a Martian base at the North Pole, and the Martians'' spacecraft carry the story
   to Mars. Written in its own era, so it is Proto SF; a technological marvel and the voyage it enables make it Scientific adventure. Moved from Historical first contact
@@ -32,3 +32,9 @@ placement_history:
   from: historical-first-contact
   to: scientific-adventure
   ruling: the curator 15:05 "Execute" (Historical fold)
+- date: '2026-12-16'
+  from: scientific-adventure
+  to: proto-1st-contact
+  walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Scientific adventure > Proto 1st Contact
+  reason: The first Earth–Mars encounter develops into diplomacy, imperial occupation and revolt.
+  ruling: phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A

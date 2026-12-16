@@ -3,7 +3,7 @@ title: The First Men in the Moon
 authors:
 - H. G. Wells
 first_published: 1901
-canonical_genre: scientific-adventure
+canonical_genre: proto-1st-contact
 placement_status: accepted
 placement_rationale: 'Root-down: Speculative fiction > Science fiction > Historical > Proto SF > Scientific adventure. Two
   Englishmen, the businessman Bedford and the scientist Cavor, travel to the Moon in a sphere shielded by Cavor''s gravity-blocking
@@ -26,3 +26,9 @@ placement_history:
 - date: '2026-10-04'
   to: scientific-adventure
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-16'
+  from: scientific-adventure
+  to: proto-1st-contact
+  walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Scientific adventure > Proto 1st Contact
+  reason: First contact with the Selenites and their society drives the captivity, escape and final messages.
+  ruling: phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A

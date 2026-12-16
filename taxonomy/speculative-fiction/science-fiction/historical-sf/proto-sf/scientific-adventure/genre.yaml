@@ -1,24 +1,17 @@
 id: scientific-adventure
 label: Scientific adventure
 parent: proto-sf
-children: []
+children:
+- proto-1st-contact
+- science-expedition-fiction
 image: 70-scientific-adventure.webp
 definition: >-
   Early speculative fiction in the scientific-voyage tradition of Jules Verne and his contemporaries,
   including direct continuations of that early tradition. A technological marvel makes a fantastic voyage
   possible, or a natural marvel carries it, and scientific investigation or ingenuity drives the adventure.
   This excludes later space opera and modern recreations of the period.
-status: provisional
-works:
-- captain-nemo
-- two-planets
-- a-journey-in-other-worlds
-- a-honeymoon-in-space
-- the-first-men-in-the-moon
-- the-great-marvel-series
-- a-trip-to-venus
-- off-on-a-comet
-- across-the-zodiac
+status: umbrella
+works: []
 history:
 - date: '2026-09-23'
   change: Moved whole under proto-sf (Historical fold, the curator 15:05).
@@ -33,3 +26,6 @@ history:
     Gustav assented at 14:57 CET (phonemsg-01M9JPACK6582EH1AFX4DK5V7C) to the served block
     phonemsg-01M9JP6RGK632QSZ4G06298B9T after clarification phonemsg-01M9JP9NXDTCEQBF633W8X2XPA.
     The nine fictions, twelve books, portrait and structure stayed unchanged.
+- date: '2026-12-16'
+  change: Split with original definition and portrait preserved; both new leaves carry five fictions.
+  ruling: phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A

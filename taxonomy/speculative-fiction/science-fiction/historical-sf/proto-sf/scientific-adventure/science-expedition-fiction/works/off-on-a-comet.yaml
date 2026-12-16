@@ -4,7 +4,7 @@ authors:
 - Jules Verne
 first_published: 1877
 last_published: 1877
-canonical_genre: scientific-adventure
+canonical_genre: science-expedition-fiction
 placement_status: accepted
 books:
 - title: Off on a Comet
@@ -156,3 +156,11 @@ placement_history:
   to: scientific-adventure
   reason: 'MC04986 FORCEDfit: naturalcometjourney, builtballoonreturn/scientificsurvival. Substantialgatewobble explicit;
     nohonestdeeperhome; main forbids shallowseed/widening. No gateschanged. Owner singlefictiongrant verified.'
+- date: '2026-12-16'
+  from: scientific-adventure
+  to: science-expedition-fiction
+  walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Scientific adventure > Science Expedition
+    Fiction
+  reason: A comet carries the travelers into space accidentally; surveying it, surviving and finding a way home
+    carry the fiction.
+  ruling: phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A

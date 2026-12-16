@@ -3,7 +3,7 @@ title: A Honeymoon in Space
 authors:
 - George Griffith
 first_published: 1901
-canonical_genre: scientific-adventure
+canonical_genre: science-expedition-fiction
 placement_status: accepted
 placement_rationale: 'Root-down: Speculative fiction > Science fiction > Historical > Proto SF > Scientific adventure. George
   Griffith''s A Honeymoon in Space (1901, serialized in Pearson''s Magazine in 1900 as Stories of Other Worlds) sends the
@@ -29,3 +29,11 @@ placement_history:
 - date: '2026-10-04'
   to: scientific-adventure
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-16'
+  from: scientific-adventure
+  to: science-expedition-fiction
+  walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Scientific adventure > Science Expedition
+    Fiction
+  reason: The Astronef honeymoon tour links encounters on multiple worlds; no one encounter or aftermath carries
+    the whole fiction.
+  ruling: phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A

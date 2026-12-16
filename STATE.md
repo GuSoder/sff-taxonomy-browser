@@ -2986,3 +2986,6 @@ Owner approved phonemsg-01M9Z7E81C9X0Y3S37AFMGJDC0 (2026-12-16 11:47 CET), answe
 
 ### 2026-12-16: Rising Sun and The Day After Gettysburg placed
 MC08158 Rising Sun (2012), Alt WWII 7 to 8. MC08159 Storm Front (2015), excluded as an ordinary thriller. MC08160 The Day After Gettysburg (2017), Robert Conroy and J. R. Dunn, Alt Civil War 5 to 6. No tree or definition change. 1,048 genres / 3,388 fictions / 8,665 books. Next MC08161 A Plunge into Space by Robert Cromie.
+
+### 2026-12-16: Scientific adventure split
+Approval phonemsg-01M9ZBKWV58WG9KY9T9JK17E6A. Original definition and portrait retained in the Scientific adventure umbrella. Proto 1st Contact (5) gains A Plunge into Space (MC08161, 1890), Science Expedition Fiction (5) takes the expedition-led fictions. 1,050 genres / 3,389 fictions / 8,666 books. Next MC08162 The Tourist by Robert Dickinson.
