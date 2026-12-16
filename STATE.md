@@ -2977,3 +2977,6 @@ MC08150 The Affinities (2015) is the ninth fiction in Future history of Earth af
 
 ### 2026-12-16: Alt Gilded Age seeded
 Owner approved phonemsg-01M9YP8284H156DAA34394HH7B (2026-12-16 06:47 CET), replying directly to the proposal phonemsg-01M9XNJYHGQ5JF5RD6PM5FAR8D. Period alterations 7 to 8 children, existing order preserved, seed MC08153 1882: Custer in Chains (2015). MC08152 Spin Saga is already the three-book Spin card in Time distortion, no duplicate or count change. Totals 1,047 genres / 3,382 fictions / 8,659 books. Next walk MC08154 1920: America's Great War.
+
+### 2026-12-16: Three Robert Conroy standalones placed
+MC08154 1920: America's Great War (2013) in Alt WWI (3 to 4); MC08155 Germanica (2015) and MC08156 Himmler's War (2011) in Alt WWII (5 to 7). Separate continuities, no structure change. 1,047 genres / 3,385 fictions / 8,662 books. Next MC08157 Liberty: 1784.
