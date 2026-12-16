@@ -1,0 +1,77 @@
+id: gulliver-s-travels
+title: Gulliver's Travels
+authors:
+- Jonathan Swift
+- Elbert Perce
+- T. H. White
+first_published: 1726
+canonical_genre: historical-fantasy-voyages
+placement_status: accepted
+placement_rationale: Lemuel Gulliver and his descendant Joi voyage among extraordinary societies. In T. H. White's continuation,
+  a girl finds descendants of Lilliputians taken to England by the captain who brought Gulliver home. Swift explicitly depicts
+  literal necromancy in Part III, chapters VII and VIII. The historical Earth setting, voyages and their consequences connect
+  the three books. White follows the descendants of Captain Biddel’s captives and is a direct continuation, not a second fiction.
+books:
+- title: Gulliver's Travels
+  authors:
+  - Jonathan Swift
+  year: 1726
+  cover_url: https://www.gutenberg.org/cache/epub/65473/pg65473.cover.medium.jpg
+  shows_english_title: true
+- title: Gulliver Joi
+  alternate_titles:
+  - 'Gulliver Joi: His Three Voyages; Being an Account of his Marvelous Adventures in Kailoo, Hydrogenia and Ejario'
+  authors:
+  - Elbert Perce
+  year: 1851
+  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625790019-lg.jpg
+  shows_english_title: true
+- title: Mistress Masham's Repose
+  authors:
+  - T. H. White
+  year: 1946
+  cover_url: https://covers.openlibrary.org/b/id/898768-L.jpg
+  shows_english_title: true
+cover_curation:
+  selected_url: https://www.gutenberg.org/cache/epub/65473/pg65473.cover.medium.jpg
+  shows_english_title: true
+  source: Project Gutenberg illustrated English edition, visually checked. Tested from the live browser page before replacing
+    the non-rendering Standard Ebooks URL.
+  previous_url: https://archive.org/download/gulliverstravels00jona_0/page/cover.jpg
+  visually_reviewed_on: '2026-12-16'
+  rejected_url: https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels/downloads/cover.jpg
+provenance: Generated 2026-09-23 by mirror sync from live index.html card data; no reclassification.
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Historical fantasy voyages
+classification_sources:
+- https://sf-encyclopedia.com/entry/perce_elbert
+- https://sf-encyclopedia.com/entry/gulliver
+- https://www.baen.com/Chapters/9781625790019/9781625790019___2.htm
+- https://ufdc.ufl.edu/UF00002140/00001
+- https://www.baen.com/gulliver-joi.html
+- https://www.gutenberg.org/cache/epub/829/pg829.txt
+- https://www.penguinrandomhouse.com/books/643725/mistress-mashams-repose-by-th-white-illustrations-by-fritz-eichenberg/
+- https://www.lrb.co.uk/the-paper/v05/n17/claude-rawson/little-people
+placement_history:
+- date: '2026-12-16'
+  to: fantastic-voyage
+  reason: Fold MC08289 into shared fictional continuity under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
+- date: '2026-12-16'
+  from: fantastic-voyage
+  to: historical-fantasy-voyages
+  reason: Owner approval phonemsg-01MA085SZVJBZ48E89KJ12C55N. Fold White from Lost race; preserve all three book credits.
+folded_works:
+- id: mistress-mashams-repose
+  former_genre: lost-race
+  prior_placement_history:
+  - date: '2026-10-06'
+    reason: Split of Lost world fiction by what the explorers find; re-walked root-down into Lost race (curator "Approved"
+      (phonemsg-01M47YBY60B9NT4M3DX993DTAX, 2026-10-06 8:28 AM)).
+    from: lost-world-fiction
+    to: lost-race
+  cover_curation:
+    status: complete
+    source: Open Library (ACC Children's Classics 1998, Martin Hargreaves painting)
+    selected_url: https://covers.openlibrary.org/b/id/898768-L.jpg
+    shows_english_title: true
+    visually_reviewed_on: '2026-09-19'
+    review_method: one-pass work search, 12 editions visually reviewed

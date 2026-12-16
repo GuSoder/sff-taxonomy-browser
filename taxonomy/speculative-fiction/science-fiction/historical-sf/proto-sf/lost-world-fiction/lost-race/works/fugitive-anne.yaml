@@ -1,0 +1,37 @@
+id: fugitive-anne
+title: Fugitive Anne
+authors: &id001
+- Rosa Praed
+first_published: 1902
+canonical_genre: lost-race
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Historical SF > Proto SF > Lost world fiction > Lost race
+placement_rationale: An Australian expedition finds a living Acan civilization in the unexplored bush. Anne is made its priestess
+  and has to survive the struggle for control of the hidden community. The world is the authors’ historical Australia. The
+  coronation sign is sunlight focused onto an opal, not proof of literal magic. The epilogue describes the encounter as evidence
+  of past links between Australia and the Americas. The inhabited city, its customs and its power struggle sustain the novel;
+  the journey is how Anne reaches it. Mrs Campbell Praed is the first edition byline of Rosa Praed; Ron Miller edited the
+  reprint.
+books:
+- title: Fugitive Anne
+  authors: *id001
+  year: 1902
+  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625790637-lg.jpg
+  shows_english_title: true
+  alternate_titles:
+  - 'Fugitive Anne: A Romance of the Unexplored Bush'
+classification_sources:
+- https://gutenberg.net.au/ebooks06/0607221h.html
+- https://aiatsis.gov.au/collections/item/r000005392999
+- https://www.valancourtbooks.com/fugitive-anne-1902.html
+- https://www.baen.com/fugitive-anne.html
+cover_curation:
+  status: complete
+  selected_url: https://www.baen.com/media/catalog/product/9/7/9781625790637-lg.jpg
+  source: Flat English Baen jacket, visually checked; uses correct Rosa Praed byline.
+  visually_reviewed_on: '2026-12-16'
+intake: MC08309
+placement_history:
+- date: '2026-12-16'
+  to: lost-race
+  reason: Separate placement confirmed by scope following phonemsg-01MA085SZVJBZ48E89KJ12C55N.
