@@ -2995,3 +2995,6 @@ MC08162 The Tourist (2016), Time agency mysteries 7 to 8. MC08163 The Founder Ef
 
 ### 2026-12-16: Cyborgs split
 Approval phonemsg-01M9ZCVCEF7AK2JP6AH5SZV0ZP. Cyborgs retains its portrait and definition as umbrella. Prosthetic cyborg (7) includes Bionic Frontier (MC08164, two novels); Cyborg avatar (3) holds separate machine embodiment. 1,052 genres / 3,391 fictions / 8,669 books. Next MC08165 Bran Mak Morn: The Last King.
+
+### 2026-12-16: Robert E. Howard collections reconciled; God of War placed
+MC08165–74 excluded as collections, no missing eligible Conan novel identified. MC08175 God of War (three novels) placed as ninth Mythic power struggle. No tree changes. 1,052 genres / 3,392 fictions / 8,672 books. Next MC08176 Vor: The Maelstrom.
