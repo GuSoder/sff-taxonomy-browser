@@ -1,0 +1,33 @@
+id: sister-alice
+title: Sister Alice
+authors: &id001
+- Robert Reed
+first_published: 2003
+canonical_genre: posthuman-spacers
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space techno fiction
+  > Posthuman spacers
+placement_rationale: 'Reed''s fixup novel (2003; SFE reed_robert): Alice Chamberlain, a human being transfigured
+  over the aeons of her Family''s suzerainty over the galaxy-spanning human race until she is perhaps more AI
+  than human, returns to Earth, and the conflict among the near-godlike Chamberlains over humanity''s course is
+  fought through persons, not infrastructure. Technologically transformed personhood among the stars, where identity
+  and agency govern: Posthuman spacers, not Kardashev scaling (civilization-scale systems as the subject).'
+books:
+- title: Sister Alice
+  year: 2003
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/10304427-L.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/10304427-L.jpg
+  source: Open Library and Penguin Random House jacket hotlinks, each visually checked for correct title and byline.
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://sf-encyclopedia.com/entry/reed_robert
+- https://www.isfdb.org/cgi-bin/ea.cgi?Robert_Reed=
+intake: MC08232
+placement_history:
+- date: '2026-12-16'
+  to: posthuman-spacers
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

@@ -1,0 +1,40 @@
+id: the-cheela-series
+title: The Cheela series
+authors: &id001
+- Robert L. Forward
+first_published: 1980
+canonical_genre: alien-cosmic-history
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > Alien cosmic history
+placement_rationale: Forward's Cheela books (Dragon's Egg 1980, Starquake 1985; Wikipedia series listing) follow
+  the whole emergence and development of the cheela, intelligent life on a neutron star, from savagery to science
+  and spaceflight while one Earth hour passes as hundreds of their years; human scientists watch and eventually
+  meet them. The book's engine is a radically nonhuman civilization's emergence and development - Alien cosmic
+  history, on the Children of Time pattern already on that shelf. The extreme physics is the enabling constraint
+  rather than an investigation humans conduct (not Alien physics), and the humans are observers of an arc that
+  runs on cheela terms (not a Parley with aliens, whose clash of ways of life is the plot).
+books:
+- title: Dragon's Egg
+  year: 1980
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/209771-L.jpg
+  shows_english_title: true
+- title: Starquake
+  year: 1985
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/387097-L.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/209771-L.jpg
+  source: Open Library and Penguin Random House jacket hotlinks, each visually checked for correct title and byline.
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://en.wikipedia.org/wiki/Dragon%27s_Egg
+- https://www.kirkusreviews.com/book-reviews/a/robert-l-forward-4/dragons-egg-2/
+- https://www.penguinrandomhouse.com/books/54809/dragons-egg-by-robert-l-forward/
+intake: MC08211
+placement_history:
+- date: '2026-12-16'
+  to: alien-cosmic-history
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

@@ -1,0 +1,64 @@
+id: the-blood-and-stone-series
+title: The Blood and Stone series
+authors: &id001
+- Robert Newcomb
+first_published: 2002
+canonical_genre: throwback-fiend-hunts
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Quest fantasy > Classic quest
+  fantasy > Fellowship quest fantasy > Revival quest fantasy > Throwback quest fantasy > Throwback fiend hunts
+placement_rationale: 'Newcomb''s two linked trilogies - The Chronicles of Blood and Stone and The Destinies of
+  Blood and Stone (FictionDB series listing; Penguin Random House author and series pages) - form one continuous
+  fiction: the Coven of sorceresses exiled by the Directorate of Wizards returns after 327 years, and Prince Tristan
+  of the endowed blood with First Wizard Wigg must track down and confront the returned dark sisterhood itself,
+  in a deliberately classic style (Publishers Weekly: ''surprisingly original doorstopper'' epic in the Tolkien
+  line). Throwback fiend hunts: the company''s purpose is to confront the returned dark beings, not to escort
+  a person (not Throwback escort quests) or carry a decisive object (not Throwback relic quests). Six novels,
+  one fiction.'
+books:
+- title: The Fifth Sorceress
+  year: 2002
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/210407-L.jpg
+  shows_english_title: true
+- title: The Gates of Dawn
+  year: 2003
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/210409-L.jpg
+  shows_english_title: true
+- title: The Scrolls of the Ancients
+  year: 2004
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/210411-L.jpg
+  shows_english_title: true
+- title: Savage Messiah
+  year: 2005
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/211679-L.jpg
+  shows_english_title: true
+- title: A March into Darkness
+  year: 2007
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/1185476-L.jpg
+  shows_english_title: true
+- title: Rise of the Blood Royal
+  year: 2007
+  authors: *id001
+  cover_url: https://covers.openlibrary.org/b/id/6410596-L.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/210407-L.jpg
+  source: Open Library and Penguin Random House jacket hotlinks, each visually checked for correct title and byline.
+  visually_reviewed_on: '2026-12-16'
+classification_sources:
+- https://www.fictiondb.com/series/chronicles-of-blood-and-stone-robert-newcomb~3061.htm
+- https://www.penguinrandomhouse.com/authors/22033/robert-newcomb/
+- https://www.publishersweekly.com/978-0-345-44892-7
+- https://www.kirkusreviews.com/book-reviews/robert-newcomb/the-fifth-sorceress/
+- https://en.wikipedia.org/wiki/The_Fifth_Sorceress
+intake: MC08214 MC08215 MC08216 MC08217 MC08218 MC08219
+placement_history:
+- date: '2026-12-16'
+  to: throwback-fiend-hunts
+  reason: Standing single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
