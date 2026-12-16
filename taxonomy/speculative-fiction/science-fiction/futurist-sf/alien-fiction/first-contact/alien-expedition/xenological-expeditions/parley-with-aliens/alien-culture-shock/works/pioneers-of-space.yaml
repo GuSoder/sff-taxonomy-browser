@@ -1,0 +1,42 @@
+id: pioneers-of-space
+title: Pioneers of Space
+authors: &id001
+- George Adamski
+- Lucy McGinnis
+first_published: 1949
+canonical_genre: alien-culture-shock
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > First contact > Alien expedition > Xenological
+  expeditions > Parley with aliens > Alien culture shock
+placement_rationale: An Earth crew visits the Moon, Mars and Venus. Their hosts share unfamiliar ways of living and challenge
+  the crew's beliefs about human progress. Published under George Adamski's name and ghostwritten by Lucy McGinnis. The narrator's
+  Earth has radio, radar, television and the newly operational Palomar telescope, not a named future year. Nonetheless the
+  author imagines a first interplanetary mission and a system of inhabited worlds as the future of contemporary science, matching
+  the Futurist gate for unrealized, writer-present projections rather than a reenactment of late-1940s technology. The travelers'
+  exchanges with the lunar leaders and rebuke from Saturn's pilots, followed by Mars and Venus, carry the book; the actual
+  voyage is brief by comparison. What Earth visitors call magic is presented as physical or mental capability with its own
+  natural laws. Broadcasts to Earth report the meetings but the alien cultures, not the public response, are the story. Later
+  purported nonfiction is not folded into the novel.
+classification_sources:
+- https://www.gutenberg.org/cache/epub/71138/pg71138-images.html
+- https://sf-encyclopedia.com/entry/adamski_george
+- https://www.baen.com/pioneers-of-space.html
+- https://search.worldcat.org/title/317646658
+books:
+- title: Pioneers of Space
+  authors: *id001
+  year: 1949
+  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625790309-lg.jpg
+  shows_english_title: true
+  alternate_titles:
+  - 'Pioneers of Space: A Trip to the Moon, Mars and Venus'
+cover_curation:
+  status: complete
+  selected_url: https://www.baen.com/media/catalog/product/9/7/9781625790309-lg.jpg
+  source: Flat English illustrated Baen reprint jacket, visually checked.
+  visually_reviewed_on: '2026-12-16'
+intake: MC08292
+placement_history:
+- date: '2026-12-16'
+  to: alien-culture-shock
+  reason: Root-down single-fiction placement under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.

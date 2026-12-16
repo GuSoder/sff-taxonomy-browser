@@ -17,3 +17,8 @@ Mobile proof after the fold exposed the unchanged Swift jacket as blank in Chrom
 
 - https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels
 - https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels/downloads/cover.jpg
+
+Standard Ebooks was also blocked in the mobile browser. The selected Gutenberg cover was directly verified from the live taxonomy browser before publish.
+
+- https://www.gutenberg.org/ebooks/65473
+- https://www.gutenberg.org/cache/epub/65473/pg65473.cover.medium.jpg

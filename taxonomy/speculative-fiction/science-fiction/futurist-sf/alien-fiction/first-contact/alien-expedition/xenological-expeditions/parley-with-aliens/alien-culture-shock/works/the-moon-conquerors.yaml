@@ -1,0 +1,41 @@
+id: the-moon-conquerors
+title: The Moon Conquerors
+authors: &id001
+- R. H. Romans
+first_published: 1929
+canonical_genre: alien-culture-shock
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > First contact > Alien expedition > Xenological
+  expeditions > Parley with aliens > Alien culture shock
+placement_rationale: A giant telescope reveals life on the Moon. A human expedition makes contact with a wary Lunarian civilization
+  and has to live among its people before relations improve. Romans sends the expedition in 1945 and brings its survivors
+  and Lunarian visitors back in 1955, explicitly future dates at writing. The telescope and ship establish the reach of the
+  expedition but the second part is years of contact with a society whose memories make it hostile to Earth. The resolution
+  is coexistence and planned trade rather than interplanetary war. Nevins's broad Planetary Romance label describes the setting;
+  the dated trajectory and documented encounter distinguish it from Bell's lunar adventure. The Winter 1930 issue of Science
+  Wonder Quarterly was released December 15, 1929, with the complete novel. The War of the Planets (1930) is its companion
+  novella, not a second novel in the count.
+classification_sources:
+- https://www.baen.com/Chapters/9781625790262/9781625790262___9.htm
+- http://jessnevins.com/pulp/pulph/haverfield.html
+- https://sf-encyclopedia.com/entry/romans_r_h
+- https://www.isfdb.org/cgi-bin/pl.cgi?253580=
+- https://www.isfdb.org/cgi-bin/title.cgi?114141=
+- https://www.isfdb.org/cgi-bin/title.cgi?99569=
+- https://www.baen.com/the-moon-conquerors.html
+books:
+- title: The Moon Conquerors
+  authors: *id001
+  year: 1929
+  cover_url: https://www.baen.com/media/catalog/product/9/7/9781625790262-lg.jpg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  selected_url: https://www.baen.com/media/catalog/product/9/7/9781625790262-lg.jpg
+  source: Flat English illustrated Baen reprint jacket, visually checked.
+  visually_reviewed_on: '2026-12-16'
+intake: MC08300
+placement_history:
+- date: '2026-12-16'
+  to: alien-culture-shock
+  reason: Root-down single-fiction placement under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
