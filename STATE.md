@@ -3037,3 +3037,6 @@ The satellite was built by humans, so the Alien megastructures gate fails. Moved
 
 ### 2026-12-16: The Great Ship (MC08231, MC08235)
 One shared fiction, four published volumes; Megastructure worlds returns from eight to nine after the Atherton parent-gate correction. No split.
+
+### 2026-12-16: McKinley intake
+Damar is one two-novel fiction in Mystic warrior heroes (7 to 8). Spindle's End goes to Fairytale damsel inversion (4 to 5). Reconciled the genre.yaml list with the existing live Unbury Carol card before placement.
