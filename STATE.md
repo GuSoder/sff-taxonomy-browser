@@ -3067,3 +3067,6 @@ Moved the six-book Mythago Wood cycle from Home front fantasy to Electric fantas
 
 ### 2026-12-16: A Company of Heroes intake
 Five novels published in 2014, one fiction in Steampunk realms (7 to 8). No structural changes.
+
+### 2026-12-16: The Wind-up Garden intake
+The completed Rory Power duology, one fiction in Sorcerer dynasties (7 to 8). No structural changes.
