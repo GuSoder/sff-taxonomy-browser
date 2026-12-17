@@ -1,0 +1,42 @@
+id: echoes-of-the-great-song
+title: Echoes of the Great Song
+authors:
+- David Gemmell
+first_published: 1997
+canonical_genre: eldritch-invasions
+placement_status: accepted
+placement_rationale: The Almecs escape the destruction of a separate world. The Crystal Queen’s armies arrive when the
+  two moons appear and invade the Avatars’ lands. The Avatars’ failing immortality and the Vagar uprising drive the defenders’
+  side, but the war crosses a world boundary and is not chiefly a war against a local immortal power.
+books:
+- title: Echoes of the Great Song
+  year: 1997
+  cover_url: https://pictures.abebooks.com/isbn/9780552142557-us.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://pictures.abebooks.com/isbn/9780552142557-us.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC02347)
+placement_history:
+- date: '2026-10-04'
+  to: world-at-war-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-10-24'
+  from: world-at-war-fantasy
+  to: war-of-immortals
+  reason: Split of World-at-war fantasy at ten (curator "Approved" phonemsg-01M5Q31JC8YZZ7MTR9A9Y3NNZ7) by who wages
+    the war.
+- date: '2026-12-17'
+  from: war-of-immortals
+  to: eldritch-invasions
+  reason: The Almecs escape the destruction of a separate world. The Crystal Queen’s armies arrive when the two moons
+    appear and invade the Avatars’ lands. The Avatars’ failing immortality and the Vagar uprising drive the defenders’
+    side, but the war crosses a world boundary and is not chiefly a war against a local immortal power. Whole-fiction
+    correction under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Military fantasy > Army fantasy > World-at-war
+  fantasy > Eldritch invasions
+classification_sources:
+- https://davidgemmell.com/echoes-of-the-great-song/
+- https://sfreader.com/r/book-review/fantasy/echoes-of-the-great-song-by-david-gemmell/
