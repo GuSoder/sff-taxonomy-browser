@@ -1,5 +1,7 @@
 # Broken Empire and Abeth connected fiction,24November2026
 
+> The 2026-11-24 classification below was superseded at the Fantasy/SF root by [2026-12-17 re-walk](lawrence-root-correction-20261217.md). The fifteen-book bibliography and its prior source notes remain valid.
+
 ## Decision
 One connected fiction, Broken Empire and Abeth,15published novels2011-2022, in Hard time travel6to7. No structural change. The five trilogies are not separate cards under the owner's shared-universe rule. Moderate confidence in fine leaf, strong confidence in corpus unity and temporal ancestor. The familiar fantasy appearance is deliberately misleading; root classification follows established underlying explanation, not marketing.
 
