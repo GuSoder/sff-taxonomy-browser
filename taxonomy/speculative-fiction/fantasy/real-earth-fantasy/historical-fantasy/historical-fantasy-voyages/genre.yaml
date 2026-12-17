@@ -1,13 +1,18 @@
 id: historical-fantasy-voyages
-label: Historical fantasy voyages
+label: Proto fantasy
 parent: historical-fantasy
 children: []
 image: 1120-historical-fantasy-voyages.webp
-definition: Fantasy rooted in historical Earth where voyages to unfamiliar places and encounters with extraordinary societies
-  drive the fiction. Direct continuations can follow the consequences of those voyages.
+definition: Fantasy written before 1800 and rooted in the author's own era. It can take the form of satire, romance or other
+  early fiction. A voyage isn't required, and an older setting or a retold myth doesn't qualify on its own. Date a shared
+  fiction by its founding work, so later continuations stay with it.
 status: accepted
 works:
 - gulliver-s-travels
 portrait: 1120-historical-fantasy-voyages.webp
 ruling: Owner approved phonemsg-01MA085SZVJBZ48E89KJ12C55N, answering phonemsg-01MA01JD7SY5TG6DEWVEF7TKRP after follow-up
   phonemsg-01MA0831YMDFH4R6N2M3FS9W9D.
+history:
+- date: '2026-12-17'
+  change: Renamed and defined as Proto fantasy; preserved the original ID, link, portrait and whole-fiction placement. Owner
+    approved phonemsg-01MA17TCZA96Q9C89XYS98CG9P, exact proposal phonemsg-01MA0BCN9AJ2Y37WB4A2MYPTPK.
