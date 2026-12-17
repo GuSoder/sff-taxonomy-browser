@@ -1,5 +1,7 @@
 # Summoned into realm split and Noobtown
 
+> This split was retired after Noobtown moved to LitRPG. See the [later ruling](noobtown-litrpg-and-retire-realm-split-20261217.md). Restore reference `dfe9d893158f4bf31aa5f094ba038245677ebe9e`.
+
 Owner approved phonemsg-01MA1YD9BBHG357SS1W408B38H on served split phonemsg-01MA1J7SRJGCQKDD2YAHGZ7VMD.
 
 Speculative fiction > Fantasy > Portal fantasy > Fantasy rifts > Otherworld fantasy > Otherworld summonings > Summoned into realm. The admitted difference is whether the opening journey begins with the travelers accepting a known offer to cross or arriving before they agree. The previous leaf becomes an umbrella with no works.
