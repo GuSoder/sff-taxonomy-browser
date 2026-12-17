@@ -3,7 +3,7 @@ title: Oz
 authors:
 - L. Frank Baum
 first_published: 1900
-last_published: 1920
+last_published: 2006
 canonical_genre: invented-fairytale-kingdoms
 placement_status: accepted
 included_titles:
@@ -13,6 +13,8 @@ included_titles:
 - Dorothy and the Wizard in Oz
 - The Road to Oz
 - The Emerald City of Oz
+- The Sea Fairies
+- Sky Island
 - The Patchwork Girl of Oz
 - Tik-Tok of Oz
 - The Scarecrow of Oz
@@ -21,12 +23,49 @@ included_titles:
 - The Tin Woodman of Oz
 - The Magic of Oz
 - Glinda of Oz
+- The Royal Book of Oz
+- Kabumpo in Oz
+- The Cowardly Lion of Oz
+- Grampa in Oz
+- The Lost King of Oz
+- The Hungry Tiger of Oz
+- The Gnome King of Oz
+- The Giant Horse of Oz
+- Jack Pumpkinhead of Oz
+- The Yellow Knight of Oz
+- Pirates in Oz
+- The Purple Prince of Oz
+- Ojo in Oz
+- Speedy in Oz
+- The Wishing Horse of Oz
+- Captain Salt in Oz
+- Handy Mandy in Oz
+- The Silver Princess in Oz
+- Ozoplaning with the Wizard of Oz
+- The Wonder City of Oz
+- The Scalawagons of Oz
+- Lucky Bucky in Oz
+- The Magical Mimics in Oz
+- The Shaggy Man of Oz
+- The Hidden Valley of Oz
+- Merry Go Round in Oz
+- Yankee in Oz
+- The Enchanted Island of Oz
+- The Forbidden Fountain of Oz
+- The Ozmapolitan of Oz
+- The Wicked Witch of Oz
+- The Runaway in Oz
+- The Hidden Prince of Oz
+- The Rundelstone of Oz
+- Toto of Oz
 cover_curation:
   status: complete
-  source: Internet Archive and Open Library
+  source: Original English edition fronts and correctly attributed reprints, linked from Oz references, presses, and
+    libraries.
   shows_english_title: true
-  visually_reviewed_on: '2026-09-19'
-  review_method: one-pass complete classic John R. Neill-era series review
+  visually_reviewed_on: '2026-12-17'
+  review_method: Preserved the existing 14 individually reviewed jackets. Visually checked 37 additions, including Thompson’s
+    correctly credited Royal Book front.
   selected_covers:
   - title: The Wonderful Wizard of Oz
     url: https://archive.org/services/img/wonderfulwizardo00baumiala
@@ -40,6 +79,10 @@ cover_curation:
     url: https://covers.openlibrary.org/b/id/8243922-L.jpg
   - title: The Emerald City of Oz
     url: https://archive.org/services/img/TheEmeraldCityOfOz
+  - title: The Sea Fairies
+    url: https://www.gutenberg.org/cache/epub/48778/pg48778.cover.medium.jpg
+  - title: Sky Island
+    url: https://upload.wikimedia.org/wikipedia/commons/8/84/Sky_Island_%28cover%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20220523120947
   - title: The Patchwork Girl of Oz
     url: https://archive.org/services/img/bwb_Y0-AEF-389
   - title: Tik-Tok of Oz
@@ -56,36 +99,423 @@ cover_curation:
     url: https://covers.openlibrary.org/b/id/14919873-L.jpg
   - title: Glinda of Oz
     url: https://archive.org/services/img/glindaofoz0000unse
+  - title: The Royal Book of Oz
+    url: https://covers.openlibrary.org/b/id/709865-M.jpg
+  - title: Kabumpo in Oz
+    url: https://www.thewizardofoz.info/w/images/e/e1/16kabumpo.jpg
+  - title: The Cowardly Lion of Oz
+    url: https://www.thewizardofoz.info/w/images/4/43/17cowardly_lion.jpg
+  - title: Grampa in Oz
+    url: https://www.thewizardofoz.info/w/images/6/6f/18grampa.jpg
+  - title: The Lost King of Oz
+    url: https://www.thewizardofoz.info/w/images/3/38/19lost_king.jpg
+  - title: The Hungry Tiger of Oz
+    url: https://www.thewizardofoz.info/w/images/6/62/20hungry_tiger.jpg
+  - title: The Gnome King of Oz
+    url: https://www.thewizardofoz.info/w/images/f/fd/21gnome_king.jpg
+  - title: The Giant Horse of Oz
+    url: https://www.thewizardofoz.info/w/images/6/6f/22giant_horse.jpg
+  - title: Jack Pumpkinhead of Oz
+    url: https://www.thewizardofoz.info/w/images/8/8d/23jack_phead.jpg
+  - title: The Yellow Knight of Oz
+    url: https://www.thewizardofoz.info/w/images/c/c5/24yellow_knight.jpg
+  - title: Pirates in Oz
+    url: https://www.thewizardofoz.info/w/images/0/0f/25pirates.jpg
+  - title: The Purple Prince of Oz
+    url: https://ozclub.org/wp-content/uploads/2013/09/PurplePrince-212x300.jpg
+  - title: Ojo in Oz
+    url: https://www.thewizardofoz.info/w/images/e/ea/27ojo.jpg
+  - title: Speedy in Oz
+    url: https://www.thewizardofoz.info/w/images/4/47/28speedy.jpg
+  - title: The Wishing Horse of Oz
+    url: https://www.thewizardofoz.info/w/images/6/6e/29wishing_horse.jpg
+  - title: Captain Salt in Oz
+    url: https://www.thewizardofoz.info/w/images/4/40/30captain_salt.jpg
+  - title: Handy Mandy in Oz
+    url: https://www.thewizardofoz.info/w/images/3/3e/31handy_mandy.jpg
+  - title: The Silver Princess in Oz
+    url: https://www.thewizardofoz.info/w/images/1/16/32silver_princess.jpg
+  - title: Ozoplaning with the Wizard of Oz
+    url: https://www.thewizardofoz.info/w/images/e/e3/33ozoplaning.jpg
+  - title: The Wonder City of Oz
+    url: https://www.thewizardofoz.info/w/images/7/74/34wonder_city.jpg
+  - title: The Scalawagons of Oz
+    url: https://www.thewizardofoz.info/w/images/f/f3/35scalawagons.jpg
+  - title: Lucky Bucky in Oz
+    url: https://www.thewizardofoz.info/w/images/2/2a/36lucky_bucky.jpg
+  - title: The Magical Mimics in Oz
+    url: https://www.thewizardofoz.info/w/images/6/65/37magical_mimics.jpg
+  - title: The Shaggy Man of Oz
+    url: https://www.thewizardofoz.info/w/images/7/77/38shaggy_man.jpg
+  - title: The Hidden Valley of Oz
+    url: https://www.thewizardofoz.info/w/images/0/04/39hidden_valley.jpg
+  - title: Merry Go Round in Oz
+    url: https://www.thewizardofoz.info/w/images/7/7c/40merry-go-round.jpg
+  - title: Yankee in Oz
+    url: https://ozclub.org/wp-content/uploads/2021/04/YankeeMed.jpg
+  - title: The Enchanted Island of Oz
+    url: https://ozclub.org/wp-content/uploads/2021/06/176yqv5n-front-shortedge-384.jpg
+  - title: The Forbidden Fountain of Oz
+    url: https://ozclub.org/wp-content/uploads/2021/04/ForbiddenFountainLarge.jpg
+  - title: The Ozmapolitan of Oz
+    url: https://ozclub.org/wp-content/uploads/2021/04/OzmapolitanMed.jpg
+  - title: The Wicked Witch of Oz
+    url: https://hungrytigerpress.store/wp-content/uploads/2025/10/Wicked-Witch_cover-416x626.jpg
+  - title: The Runaway in Oz
+    url: https://booksofwonder.com/cdn/shop/files/RunawayinOz_Front_grande.jpg?v=1778618868
+  - title: The Hidden Prince of Oz
+    url: https://ozclub.org/wp-content/uploads/2021/04/HiddenPrince-Large.jpg
+  - title: The Rundelstone of Oz
+    url: https://hungrytigerpress.store/wp-content/uploads/2023/06/rundel_cover-416x610.jpg
+  - title: Toto of Oz
+    url: https://ozclub.org/wp-content/uploads/2021/04/TotoOzMed.jpg
 placement_history:
 - date: '2026-09-23'
-  note: 'Mirror sync: file moved from taxonomy/speculative-fiction/fantasy/fantasy-realms/portal-fantasy/whimsical-doors to
-    match live tree; placement unchanged on site.'
+  note: 'Mirror sync: file moved from taxonomy/speculative-fiction/fantasy/fantasy-realms/portal-fantasy/whimsical-doors
+    to match live tree; placement unchanged on site.'
   previous_canonical_genre: whimsical-doors
 - date: '2026-11-30'
   to: slip-into-realm
-  reason: 'Single-fiction re-walk during the Whimsical doors ten-fiction check, under the standing single-fiction move grant
-    phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs an anchored
-    physical threshold. Oz has none: Dorothy is carried to Oz by a cyclone that lifts her house, later books use a shipwr'
+  reason: 'Single-fiction re-walk during the Whimsical doors ten-fiction check, under the standing single-fiction move
+    grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (moved from Whimsical doors). Whimsical doors needs
+    an anchored physical threshold. Oz has none: Dorothy is carried to Oz by a cyclone that lifts her house, later books
+    use a shipwr'
   from: whimsical-doors
 - date: '2026-11-30'
   to: invented-fairytales
-  reason: 'Single-fiction re-walk during the Whimsical doors ten-fiction check, under the standing single-fiction move grant
-    phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (second move, replaces the Slip into realm placement, which stretched
-    the word ''epic''). Invented fairytales is ''fantasy that tells newly invented fairytales rather than revising a r'
+  reason: 'Single-fiction re-walk during the Whimsical doors ten-fiction check, under the standing single-fiction move
+    grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX: Re-walk 2026-11-30 (second move, replaces the Slip into realm placement,
+    which stretched the word ''epic''). Invented fairytales is ''fantasy that tells newly invented fairytales rather
+    than revising a r'
   from: slip-into-realm
 - date: '2026-12-01'
   from: invented-fairytales
   to: invented-fairytale-kingdoms
   reason: Re-walked into Invented fairytale kingdoms in the approved split of Invented fairytales (phonemsg-01M8SA8VFH64S64NBBW2NWF8ME).
-    My source-grounded application of the approved definitions, from reviews, summaries and publisher pages rather than a
-    whole-book read. The invented land of Oz, its rulers and its realms, across fourteen books.
-placement_rationale: 'Re-walk 2026-11-30 (second move, replaces the Slip into realm placement, which stretched the word ''epic'').
-  Invented fairytales is ''fantasy that tells newly invented fairytales rather than revising a recognizable inherited one.
-  Fable and enchantment logic organize the story, whether one tale, a linked cycle or a novel; a heroic quest or literal fairies
-  are not required.'' Baum''s own preface to The Wonderful Wizard of Oz calls it ''a modernized fairy tale, in which the wonderment
-  and joy are retained and the heartaches and nightmares are left out'' (Project Gutenberg text, preface dated April 1900);
-  the fiction is fourteen linked books, nearly all set inside Baum''s invented Oz, with no inherited tale retold (Wikipedia
-  List of Oz books; Simon & Schuster collection summary). That is a newly invented fairytale cycle, definition word for word.
-  Rejected: Whimsical doors (the cyclone is not an anchored threshold and most books have no crossing), Slip into realm (''invented
-  epic realm''; Oz is a fairy-tale land, not an epic one), Summoned into realm (nobody calls Dorothy). No definition is relaxed.
-  Evidence limit: preface text and book summaries, not a whole-series read.'
+    My source-grounded application of the approved definitions, from reviews, summaries and publisher pages rather than
+    a whole-book read. The invented land of Oz, its rulers and its realms, across fourteen books.
+- date: '2026-12-17'
+  to: invented-fairytale-kingdoms
+  reason: Re-walked and retained the existing genre. Folded the Thompson reprint intake into Oz, adding verified direct
+    continuations and dependent prequels under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
+placement_rationale: 'Across Ozma’s reign and the reigns of neighboring rulers, an invented fairy-tale land keeps its
+  identity through lost and restored monarchs, court struggles, and journeys among enchanted kingdoms. The original publisher’s
+  successors and the later direct continuations stay in the same Oz fiction. Baum describes the original novel as a modern
+  fairy tale. Its center is an invented realm and who rules it. Thompson’s continuing stories use the same Oz and often
+  turn on its crowns and courts: the Scarecrow’s imperial origins, Pajonia’s succession, an exiled ruler’s return, the
+  Ozma impersonation plot, and attempted rule of the Emerald City. Neill’s Wonder City features Ozma’s birthday and the
+  scramble for the throne; Lucky Bucky and the Snow pair return to Ozma’s world; Merry Go Round sends several parties
+  after the lost Circlets of Halidom. Some individual books pivot on a witch, an enchanted gift, or a visit across worlds,
+  but no one witch, magical object, or doorway holds this continuing cycle together. Keep the original shelf, whose positive
+  test is a central invented realm and its rulers, not an isolated magic item, antagonist or animal-world.'
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Fairytale fantasy > Invented fairytales > Invented fairytale
+  kingdoms
+books:
+- title: The Wonderful Wizard of Oz
+  year: 1900
+  cover_url: https://archive.org/services/img/wonderfulwizardo00baumiala
+  shows_english_title: true
+- title: The Marvelous Land of Oz
+  year: 1904
+  cover_url: https://covers.openlibrary.org/b/id/12648656-L.jpg
+  shows_english_title: true
+- title: Ozma of Oz
+  year: 1907
+  cover_url: https://covers.openlibrary.org/b/id/12648657-L.jpg
+  shows_english_title: true
+- title: Dorothy and the Wizard in Oz
+  year: 1908
+  cover_url: https://covers.openlibrary.org/b/id/12648659-L.jpg
+  shows_english_title: true
+- title: The Road to Oz
+  year: 1909
+  cover_url: https://covers.openlibrary.org/b/id/8243922-L.jpg
+  shows_english_title: true
+- title: The Emerald City of Oz
+  year: 1910
+  cover_url: https://archive.org/services/img/TheEmeraldCityOfOz
+  shows_english_title: true
+- title: The Sea Fairies
+  authors:
+  - L. Frank Baum
+  year: 1911
+  cover_url: https://www.gutenberg.org/cache/epub/48778/pg48778.cover.medium.jpg
+  shows_english_title: true
+- title: Sky Island
+  authors:
+  - L. Frank Baum
+  year: 1912
+  cover_url: https://upload.wikimedia.org/wikipedia/commons/8/84/Sky_Island_%28cover%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20220523120947
+  shows_english_title: true
+- title: The Patchwork Girl of Oz
+  year: 1913
+  cover_url: https://archive.org/services/img/bwb_Y0-AEF-389
+  shows_english_title: true
+- title: Tik-Tok of Oz
+  year: 1914
+  cover_url: https://covers.openlibrary.org/b/id/8243277-L.jpg
+  shows_english_title: true
+- title: The Scarecrow of Oz
+  year: 1915
+  cover_url: https://covers.openlibrary.org/b/id/431586-L.jpg
+  shows_english_title: true
+- title: Rinkitink in Oz
+  year: 1916
+  cover_url: https://archive.org/services/img/rinkitinkinoz00baum
+  shows_english_title: true
+- title: The Lost Princess of Oz
+  year: 1917
+  cover_url: https://covers.openlibrary.org/b/id/854819-L.jpg
+  shows_english_title: true
+- title: The Tin Woodman of Oz
+  year: 1918
+  cover_url: https://archive.org/services/img/tinwoodmanofoz0000lfra
+  shows_english_title: true
+- title: The Magic of Oz
+  year: 1919
+  cover_url: https://covers.openlibrary.org/b/id/14919873-L.jpg
+  shows_english_title: true
+- title: Glinda of Oz
+  year: 1920
+  cover_url: https://archive.org/services/img/glindaofoz0000unse
+  shows_english_title: true
+- title: The Royal Book of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1921
+  cover_url: https://covers.openlibrary.org/b/id/709865-M.jpg
+  shows_english_title: true
+- title: Kabumpo in Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1922
+  cover_url: https://www.thewizardofoz.info/w/images/e/e1/16kabumpo.jpg
+  shows_english_title: true
+- title: The Cowardly Lion of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1923
+  cover_url: https://www.thewizardofoz.info/w/images/4/43/17cowardly_lion.jpg
+  shows_english_title: true
+- title: Grampa in Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1924
+  cover_url: https://www.thewizardofoz.info/w/images/6/6f/18grampa.jpg
+  shows_english_title: true
+- title: The Lost King of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1925
+  cover_url: https://www.thewizardofoz.info/w/images/3/38/19lost_king.jpg
+  shows_english_title: true
+- title: The Hungry Tiger of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1926
+  cover_url: https://www.thewizardofoz.info/w/images/6/62/20hungry_tiger.jpg
+  shows_english_title: true
+- title: The Gnome King of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1927
+  cover_url: https://www.thewizardofoz.info/w/images/f/fd/21gnome_king.jpg
+  shows_english_title: true
+- title: The Giant Horse of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1928
+  cover_url: https://www.thewizardofoz.info/w/images/6/6f/22giant_horse.jpg
+  shows_english_title: true
+- title: Jack Pumpkinhead of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1929
+  cover_url: https://www.thewizardofoz.info/w/images/8/8d/23jack_phead.jpg
+  shows_english_title: true
+- title: The Yellow Knight of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1930
+  cover_url: https://www.thewizardofoz.info/w/images/c/c5/24yellow_knight.jpg
+  shows_english_title: true
+- title: Pirates in Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1931
+  cover_url: https://www.thewizardofoz.info/w/images/0/0f/25pirates.jpg
+  shows_english_title: true
+- title: The Purple Prince of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1932
+  cover_url: https://ozclub.org/wp-content/uploads/2013/09/PurplePrince-212x300.jpg
+  shows_english_title: true
+- title: Ojo in Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1933
+  cover_url: https://www.thewizardofoz.info/w/images/e/ea/27ojo.jpg
+  shows_english_title: true
+- title: Speedy in Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1934
+  cover_url: https://www.thewizardofoz.info/w/images/4/47/28speedy.jpg
+  shows_english_title: true
+- title: The Wishing Horse of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1935
+  cover_url: https://www.thewizardofoz.info/w/images/6/6e/29wishing_horse.jpg
+  shows_english_title: true
+- title: Captain Salt in Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1936
+  cover_url: https://www.thewizardofoz.info/w/images/4/40/30captain_salt.jpg
+  shows_english_title: true
+- title: Handy Mandy in Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1937
+  cover_url: https://www.thewizardofoz.info/w/images/3/3e/31handy_mandy.jpg
+  shows_english_title: true
+- title: The Silver Princess in Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1938
+  cover_url: https://www.thewizardofoz.info/w/images/1/16/32silver_princess.jpg
+  shows_english_title: true
+- title: Ozoplaning with the Wizard of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1939
+  cover_url: https://www.thewizardofoz.info/w/images/e/e3/33ozoplaning.jpg
+  shows_english_title: true
+- title: The Wonder City of Oz
+  authors:
+  - John R. Neill
+  year: 1940
+  cover_url: https://www.thewizardofoz.info/w/images/7/74/34wonder_city.jpg
+  shows_english_title: true
+- title: The Scalawagons of Oz
+  authors:
+  - John R. Neill
+  year: 1941
+  cover_url: https://www.thewizardofoz.info/w/images/f/f3/35scalawagons.jpg
+  shows_english_title: true
+- title: Lucky Bucky in Oz
+  authors:
+  - John R. Neill
+  year: 1942
+  cover_url: https://www.thewizardofoz.info/w/images/2/2a/36lucky_bucky.jpg
+  shows_english_title: true
+- title: The Magical Mimics in Oz
+  authors:
+  - Jack Snow
+  year: 1946
+  cover_url: https://www.thewizardofoz.info/w/images/6/65/37magical_mimics.jpg
+  shows_english_title: true
+- title: The Shaggy Man of Oz
+  authors:
+  - Jack Snow
+  year: 1949
+  cover_url: https://www.thewizardofoz.info/w/images/7/77/38shaggy_man.jpg
+  shows_english_title: true
+- title: The Hidden Valley of Oz
+  authors:
+  - Rachel R. Cosgrove
+  year: 1951
+  cover_url: https://www.thewizardofoz.info/w/images/0/04/39hidden_valley.jpg
+  shows_english_title: true
+- title: Merry Go Round in Oz
+  authors:
+  - Eloise Jarvis McGraw
+  - Lauren McGraw Wagner
+  year: 1963
+  cover_url: https://www.thewizardofoz.info/w/images/7/7c/40merry-go-round.jpg
+  shows_english_title: true
+- title: Yankee in Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1972
+  cover_url: https://ozclub.org/wp-content/uploads/2021/04/YankeeMed.jpg
+  shows_english_title: true
+- title: The Enchanted Island of Oz
+  authors:
+  - Ruth Plumly Thompson
+  year: 1976
+  cover_url: https://ozclub.org/wp-content/uploads/2021/06/176yqv5n-front-shortedge-384.jpg
+  shows_english_title: true
+- title: The Forbidden Fountain of Oz
+  authors:
+  - Eloise Jarvis McGraw
+  - Lauren Lynn McGraw
+  year: 1980
+  cover_url: https://ozclub.org/wp-content/uploads/2021/04/ForbiddenFountainLarge.jpg
+  shows_english_title: true
+- title: The Ozmapolitan of Oz
+  authors:
+  - Dick Martin
+  year: 1986
+  cover_url: https://ozclub.org/wp-content/uploads/2021/04/OzmapolitanMed.jpg
+  shows_english_title: true
+- title: The Wicked Witch of Oz
+  authors:
+  - Rachel Cosgrove Payes
+  year: 1993
+  cover_url: https://hungrytigerpress.store/wp-content/uploads/2025/10/Wicked-Witch_cover-416x626.jpg
+  shows_english_title: true
+- title: The Runaway in Oz
+  authors:
+  - John R. Neill
+  year: 1995
+  cover_url: https://booksofwonder.com/cdn/shop/files/RunawayinOz_Front_grande.jpg?v=1778618868
+  shows_english_title: true
+- title: The Hidden Prince of Oz
+  authors:
+  - Gina Wickwar
+  year: 2000
+  cover_url: https://ozclub.org/wp-content/uploads/2021/04/HiddenPrince-Large.jpg
+  shows_english_title: true
+- title: The Rundelstone of Oz
+  authors:
+  - Eloise Jarvis McGraw
+  year: 2001
+  cover_url: https://hungrytigerpress.store/wp-content/uploads/2023/06/rundel_cover-416x610.jpg
+  shows_english_title: true
+- title: Toto of Oz
+  authors:
+  - Gina Wickwar
+  year: 2006
+  cover_url: https://ozclub.org/wp-content/uploads/2021/04/TotoOzMed.jpg
+  shows_english_title: true
+classification_sources:
+- https://ozclub.org/oz/the-oz-books/
+- https://ozclub.org/oz/oz-timeline/1920-1938-ruth-plumly-thompson-the-second-royal-historian/
+- https://www.thewizardofoz.info/wiki/About_the_Oz_Books
+- https://www.isfdb.org/cgi-bin/pe.cgi?455+All=
+- https://isfdb.org/cgi-bin/title.cgi?13082=
+- https://openlibrary.org/books/OL8358192M/The_Royal_Book_of_Oz
+- https://sandiegohistory.org/journal/1998/october/oz/
+- https://ozclub.org/the-skies-of-enchantment-by-barbara-s-koelle/
+- https://ozclub.org/publications/iwoc-books/
+- https://booksofwonder.com/products/9780929605395
+- https://www.isfdb.org/cgi-bin/pl.cgi?330999=
+- https://hungrytigerpress.store/product/the-rundelstone-of-oz/
+- https://search.worldcat.org/title/49241951
+- https://www.isfdb.org/cgi-bin/pl.cgi?365005=
+- https://ozclub.org/about/l-frank-baum-memorial-award-winners/eloise-jarvis-mcgraw-and-lauren-lynn-mcgraw/
+- https://ozclub.org/gina-wickwar/
+- https://hungrytigerpress.store/product/the-wicked-witch-of-oz/
+continuity_scope: The 51-book reviewed set is the original publisher’s Famous Forty, Baum’s two sustained Trot and Cap’n
+  Bill prequels, seven direct Oz Club sequels, John R. Neill’s posthumous fourth novel, and Eloise Jarvis McGraw’s solo
+  continuation. The Club calls Sky Island a non-Oz novel by setting; its same Button-Bright and Polychrome cross over
+  from Baum’s Oz, its titular island is later named in The Magic of Oz, and its Trot and Cap’n Bill arc runs through
+  The Sea Fairies into The Scarecrow of Oz. This is sustained continuity, not a cameo. The reviewed set does not claim
+  to cover hundreds of other public-domain adaptations or sequels. Independent retellings (e.g. Volkov) and isolated
+  cameo crossovers are not merged here. Other substantiated continuous Oz novels should be checked against this same
+  card if they reach intake. Original story years are kept apart from the later reprint jackets. The same coauthor is
+  credited as Lauren McGraw Wagner in 1963 and Lauren Lynn McGraw in 1980, per edition; Rachel R. Cosgrove published
+  the 1993 continuation as Rachel Cosgrove Payes.
