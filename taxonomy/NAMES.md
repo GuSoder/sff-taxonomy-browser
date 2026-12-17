@@ -672,3 +672,6 @@ Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantas
 
 ## Xenopolitics seed, 11 December 2026
 Gustav approved phonemsg-01M9JB82VWWTG9YFDV81252MM6 (11 December 2026, 11:44 CET), answering the served block phonemsg-01M9JB4QCF7K6G9FRRJCJB6M9S. Attested critical term for political questions of what different intelligent species owe one another within an existing shared order. No exact catalog node or novel/game title collision found; exact word is used in scholarship and as a nonfiction site title. The label does not imply a formal retail category.
+
+## Spacefarer mutiny seed, 17 December 2026
+Approved by the curator on 2026-12-17 (proposal phonemsg-01MA2FPX5YK5CQ6R3EZKE1AFKP; "Approved" phonemsg-01MA2FQZ75ZB5T72RET7VJ2CH4). Seeded by moving only Goldilocks; no branch move or split. Spacefarer mutiny seeded under Space soap opera after a standalone-label workshop. Spacefarer is the established term for a person travelling in space; mutiny names the contested leadership, not a requirement of formal naval revolt. Spacefarer discoveries and Spacefarer survival were approved as words in the explored split but were not installed. The Hard sci-fi branch remained in place.
