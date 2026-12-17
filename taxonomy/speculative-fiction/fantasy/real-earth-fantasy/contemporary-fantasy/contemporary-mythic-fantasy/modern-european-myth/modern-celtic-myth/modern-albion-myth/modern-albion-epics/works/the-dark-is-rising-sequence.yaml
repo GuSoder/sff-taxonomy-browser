@@ -19,10 +19,9 @@ cover_curation:
   visually_reviewed_on: '2026-09-21'
   review_method: one complete-series search, single-pass review
 books:
-- title: Over Sea
-  Under Stone: null
+- title: 'Over Sea, Under Stone'
   first_published: 1965
-  cover_url: cover-over-sea-under-stone.webp
+  cover_url: https://covers.openlibrary.org/b/id/436197-L.jpg
 - title: The Dark Is Rising
   first_published: 1973
   cover_url: cover-the-dark-is-rising.webp
