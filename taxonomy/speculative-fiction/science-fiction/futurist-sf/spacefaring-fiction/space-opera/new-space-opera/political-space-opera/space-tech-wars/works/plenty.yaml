@@ -1,0 +1,51 @@
+id: plenty
+title: Plenty
+authors:
+- Colin Greenland
+first_published: 1990
+canonical_genre: space-tech-wars
+placement_status: accepted
+placement_rationale: 'Tabitha Jute breaks the Capellan monopoly on interstellar flight. Across the trilogy, who controls
+  the Frasque drive and the immense alien starship Plenty matters more than the police chase in the opening novel. Take
+  Back Plenty starts with a chase but turns on the Frasque drive that the Capellans want and their monopoly of access
+  beyond the Solar System. In Seasons of Plenty, Jute puts the newly freed ship to work on humanity’s first voyage to
+  another star, but seizing the ship did not settle control: mutiny and sabotage threaten her hold. In Mother of Plenty
+  the Guardians and their Seraphim allies hold the ship and its people; Jute seeks to regain it and expose the alien
+  powers’ plans. Ownership and use of strategic technology by opposing powers (the alien order versus the liberated ship
+  and its people) link the three novels; the middle book is the voyage and loss-of-control hinge, not a second arms race.
+  Alien secrets explain what the powers are doing, but the drive and the actual vessel give them power over travel and
+  people. This is neither chiefly first contact nor a political movement seeking the throne.'
+books:
+- title: Take Back Plenty
+  year: 1990
+  cover_url: https://covers.openlibrary.org/b/id/8442724-L.jpg
+- title: Seasons of Plenty
+  year: 1995
+  cover_url: https://covers.openlibrary.org/b/id/10602713-L.jpg
+- title: Mother of Plenty
+  year: 1998
+  cover_url: https://covers.openlibrary.org/b/id/236139-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/8442724-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC01913, MC01912, MC01911)
+placement_history:
+- date: '2026-10-04'
+  to: space-dash
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-17'
+  from: space-dash
+  to: space-tech-wars
+  reason: 'Independent re-walk of all three novels: the original rationale described the first book only. The continuing
+    struggle over the Frasque drive and ship is decisive. Single-fiction grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.'
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space opera > New space opera
+  > Political space opera > Space tech wars
+classification_sources:
+- https://www.ebsco.com/research-starters/literature-and-writing/take-back-plenty-colin-greenland/
+- https://www.newscientist.com/article/1836395-collected-works-5/
+- https://www-users.york.ac.uk/~ss44/books/pages/g/ColinGreenland.htm
+- https://www.harpercollins.com/products/mother-of-plenty-colin-greenland
+- https://sf-encyclopedia.com/entry/greenland_colin
