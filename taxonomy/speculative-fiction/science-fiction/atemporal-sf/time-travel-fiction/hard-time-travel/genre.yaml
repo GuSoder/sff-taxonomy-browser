@@ -1,17 +1,14 @@
 id: hard-time-travel
 label: Hard time travel
 parent: time-travel-fiction
-children: []
+children:
+- hard-time-signals
+- hard-time-crossings
 image: 103-hard-time-travel.webp
 definition: Time travel or communication made central through a rigorously developed physical mechanism.
-status: accepted
-works:
-- timescape
-- cowl
-- galactic-center-saga
-- noumenon
-- the-eschaton-novels
-- broken-empire-and-abeth
-- cusp
-- einsteins-bridge
-- the-way
+status: umbrella
+works: []
+ruling: Owner approved phonemsg-01MA1FDTSDGAPT0J40GBNGCMD3 on the sole served proposal phonemsg-01MA19YTZSZQCYRB5KKYPXTR8C.
+history:
+- date: '2026-12-17'
+  change: Split into Hard time signals and Hard time crossings; original portrait, path and definition retained.

@@ -1,0 +1,75 @@
+id: the-way
+title: The Way
+authors:
+- Greg Bear
+first_published: 1985
+canonical_genre: hard-time-crossings
+placement_status: accepted
+placement_rationale: In Eon, the human-built Thistledown reaches Earth before it was built. In Eternity, travelers go
+  to the end of time and others are sent back into history. The Way is a deliberately created relativistic continuum
+  whose physics, expansion and connections give access to very distant places and times. Legacy returns to the same continuum
+  and the preceding generation of gate users. Thistledown is a human construction, not the work of aliens. The Way is
+  not a naturally standing unexplained door, nor a neutral inn where travelers of different eras gather. Korzenowski
+  created it, but its users include the Hexamon, nonhuman groups and unauthorized colonists; removing any single administering
+  body leaves the continuum and users. It is not a private time machine or an agency dispatching travelers to maintain
+  history. Its worked physical mechanism and repercussions make Hard time travel more specific than the outward megastructure
+  setting.
+books:
+- title: Eon
+  year: 1985
+  cover_url: https://covers.openlibrary.org/b/id/603326-L.jpg
+- title: Eternity
+  year: 1988
+  cover_url: https://covers.openlibrary.org/b/id/1443353-L.jpg
+- title: Legacy
+  year: 1995
+  cover_url: https://betweenthecovers.cdn.bibliopolis.com/pictures/302331.jpg?width=768&height=1000&fit=bounds&auto=webp&v=1457632615
+  shows_english_title: true
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/603326-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+  legacy_record_url: https://www.betweenthecovers.com/pages/books/302331/greg-bear/legacy
+  legacy_visually_reviewed_on: '2026-12-16'
+intake: ten-k walk v5 (queue ids MC03537, MC03538)
+placement_history:
+- date: '2026-10-04'
+  to: big-dumb-objects
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-10-05'
+  reason: Split of Big dumb objects by what the object is to the people who go in; re-walked root-down into Big dumb
+    worlds (curator "Ok, approved" (phonemsg-01M46K9QKMFS5P99YSW8ZQFTSF, 2026-10-05 7:55 PM)).
+  from: big-dumb-objects
+  to: big-dumb-worlds
+- date: '2026-12-16'
+  from: big-dumb-worlds
+  to: hard-time-travel
+  walk: Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Hard time travel
+  reason: In Eon, the human-built Thistledown reaches Earth before it was built. In Eternity, travelers go to the end
+    of time and others are sent back into history. The Way is a deliberately created relativistic continuum whose physics,
+    expansion and connections give access to very distant places and times. Legacy returns to the same continuum and
+    the preceding generation of gate users. Thistledown is a human construction, not the work of aliens. The Way is not
+    a naturally standing unexplained door, nor a neutral inn where travelers of different eras gather. Korzenowski created
+    it, but its users include the Hexamon, nonhuman groups and unauthorized colonists; removing any single administering
+    body leaves the continuum and users. It is not a private time machine or an agency dispatching travelers to maintain
+    history. Its worked physical mechanism and repercussions make Hard time travel more specific than the outward megastructure
+    setting.
+  authority: 'Single-fiction judgment: phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX; SF time-travel root ruling: phonemsg-01M36M8K4DB3B8Y8T1GAQ6ARF0.'
+- date: '2026-12-17'
+  from: hard-time-travel
+  to: hard-time-crossings
+  reason: Owner approved phonemsg-01MA1FDTSDGAPT0J40GBNGCMD3 on the sole served proposal phonemsg-01MA19YTZSZQCYRB5KKYPXTR8C.
+    People physically use Bear’s engineered relativistic continuum to visit remote eras. The Way also serves as a route
+    across space.
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Hard time travel > Hard
+  time crossings
+classification_sources:
+- https://www.ebsco.com/research-starters/literature-and-writing/eon-and-eternity-greg-bear/
+- https://gregbear.com/books/eternity.php
+- https://www.gregbear.com/books/legacy.php
+- https://gregbear.com/books/series.php
+- https://sf-encyclopedia.com/entry/bear_greg
+- https://www.isfdb.org/cgi-bin/pl.cgi?20093=
+- https://www.betweenthecovers.com/pages/books/302331/greg-bear/legacy

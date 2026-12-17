@@ -1,0 +1,37 @@
+id: spaceland
+title: Spaceland
+authors: &id001
+- Rudy Rucker
+first_published: 2002
+canonical_genre: world-models
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Hard sci-fi > Hard conceptual SF > World models
+placement_rationale: Joe Cube learns to see and move in a fourth spatial dimension. To stop a new invention from destroying
+  his world, he must understand where his three-dimensional world fits inside the larger one. The fourth direction is
+  spatial, not time. Higher-dimensional cross-sections, a new axis of motion, and the position of our world between the
+  Kluppers and the Dronners govern both the invention and the threat. The mathematics is the working world model, not
+  a metaphor or a device for visiting another era. The first Tor edition was published in June 2002; the queue date reflects
+  the 2003 paperback.
+books:
+- title: Spaceland
+  year: 2002
+  authors: *id001
+  cover_url: https://rudyrucker.com/spaceland/images/spaceland.jpg
+  shows_english_title: true
+classification_sources:
+- https://www.rudyrucker.com/spaceland/html_edition/index.html
+- https://www.rudyrucker.com/pdf/spacelandnotesposted.pdf
+- https://www.ams.org/notices/200507/rev-trout.pdf
+- https://www.isfdb.org/cgi-bin/pl.cgi?31496=
+- https://www.kirkusreviews.com/book-reviews/rudy-rucker/spaceland/
+cover_curation:
+  status: complete
+  source: Original English Tor front from Rudy Rucker’s site, visually checked.
+  selected_url: https://rudyrucker.com/spaceland/images/spaceland.jpg
+  visually_reviewed_on: '2026-12-17'
+intake: MC08329
+placement_history:
+- date: '2026-12-17'
+  to: world-models
+  reason: Whole-fiction placement under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX after the approved Hard time travel split
+    resolved shelf capacity.
