@@ -1,0 +1,49 @@
+id: postsingular
+title: Postsingular
+authors: &id001
+- Rudy Rucker
+first_published: 2007
+canonical_genre: post-nano-society
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction > Technomorphosis
+  > Post-society > Post-society orders > Post-nano society
+placement_rationale: 'A planet-wide wave of nanotechnology gives people new ways to think and live together. When Earth itself
+  wakes up, the struggle over who can control its shared mind gets bigger. In Postsingular an attempt to convert the planet
+  and its people into a simulation is beaten back. A second release, the orphids, then transforms social life: public thought,
+  privacy, work, advertising and entertainment now operate through the network. Hylozoic follows the same people and changed
+  Earth; conscious matter and shared thought govern everyday life and allow alien powers to contest control of the new collective
+  order. The 1496 journey is over to the Hibrane, an independently advancing parallel world with a different date and rate,
+  and back to the next day in the Lobrane. The author explicitly moved Bosch to the other brane to avoid travel into the characters’
+  own past. This is not a journey along an Earth timeline or ordinary historical fiction, and the crossings do not replace
+  the transformation of life on Earth as the shared engine. Both books are one fiction by author evidence.'
+books:
+- title: Postsingular
+  authors: *id001
+  year: 2007
+  cover_url: https://rudyrucker.com/postsingular/postsingularcover.jpg
+  shows_english_title: true
+- title: Hylozoic
+  authors: *id001
+  year: 2009
+  cover_url: https://www.rudyrucker.com/blog/images/hylozoiccover.jpg
+  shows_english_title: true
+classification_sources:
+- https://rudyrucker.com/postsingular/
+- https://rudyrucker.com/hylozoic/
+- https://www.rudyrucker.com/books/
+- https://www.isfdb.org/cgi-bin/pl.cgi?207409=
+- https://rudyrucker.com/pdf/hylozoicnotesposted.pdf
+- https://fantasy-hive.co.uk/2021/02/postsingular-by-rudy-rucker-book-review/
+- https://gizmodo.com/rudy-ruckers-hylozoic-even-weirder-than-his-last-book-5309469
+cover_curation:
+  status: complete
+  source: Original English Tor jackets from the author, visually checked.
+  selected_url: https://rudyrucker.com/postsingular/postsingularcover.jpg
+  visually_reviewed_on: '2026-12-17'
+intake:
+- MC08328
+- MC08325
+placement_history:
+- date: '2026-12-17'
+  to: post-nano-society
+  reason: Whole-fiction placement under owner grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
