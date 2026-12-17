@@ -6274,10 +6274,10 @@ MC08476	The Sword of the Lady	S. M. Stirling	2010	placed-folded	Emberverse, term
 MC08477	The Tears of the Sun	S. M. Stirling	2012	placed-folded	Emberverse, terminal-wastelands
 MC08478	Theater of Spies	S. M. Stirling	2019	placed-folded	alt-wwi
 MC08479	To Turn the Tide	S. M. Stirling	2024	placed	homebrew-time-machines
-MC08480	Anything Resembling Love	S. Qiouyi Lu	2020	WALK	
-MC08481	In the Watchful City	S. Qiouyi Lu	2021	WALK	
-MC08482	A Dowry of Blood	S. T. Gibson		WALK	
-MC08483	An Education in Malice	S. T. Gibson		WALK	
+MC08480	Anything Resembling Love	S. Qiouyi Lu	2020	skip-short	skip-mc08480-81-lu-short-and-novella.md
+MC08481	In the Watchful City	S. Qiouyi Lu	2021	skip-novella	skip-mc08480-81-lu-short-and-novella.md
+MC08482	A Dowry of Blood	S. T. Gibson		skip-novella	walk-mc08482-83-gibson-vampire-companions.md
+MC08483	An Education in Malice	S. T. Gibson		PLACED	walk-mc08482-83-gibson-vampire-companions.md
 MC08484	Savage Blooms	S. T. Gibson		WALK	
 MC08485	Tangled Roots	S. T. Gibson		WALK	
 MC08489	Blood and Rust	S.A. Swiniarski	2007	WALK	
