@@ -1,0 +1,56 @@
+id: the-mither-mages
+title: The Mither Mages
+authors:
+- Orson Scott Card
+first_published: 2011
+canonical_genre: planetary-portal-fantasy
+placement_status: accepted
+placement_rationale: Mages from the physical planet Westil are stranded on Earth. Danny North can reopen the Great Gates,
+  whose crossings restore the exiles’ power and threaten the balance on both planets. Tor’s Gatefather chapter 1 explicitly
+  calls Westil another planet after the return trip. Series editor Beth Meacham specifies Earth and Westil as the two
+  worlds; the Earth-to-Westil crossings and back magnify actual magic. Contemporary coverage describes passage through
+  space-time even between planets. No third material universe or alternate version of Earth is established. Planetary
+  portal fantasy is the better match than Gateway multiverse; neither the dates, book titles, jackets nor the composition
+  of the three-novel fiction changed.
+books:
+- title: The Lost Gate
+  year: 2011
+  cover_url: https://covers.openlibrary.org/b/id/9315051-L.jpg
+- title: The Gate Thief
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/9317169-L.jpg
+- title: Gatefather
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/9317145-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/9315051-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC07496, MC07493, MC07468)
+placement_history:
+- date: '2026-10-04'
+  to: gateway-multiverse-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-10-10'
+  from: gateway-multiverse-fantasy
+  to: borderland-multiverse-fantasy
+  reason: 'Split of Gateway multiverse fantasy at ten (phonemsg-01M4K42F3EQDEGCNTQ1T3FWS29). Mages exiled from Westil
+    to Earth, gates between the two: fits.'
+- date: '2026-12-17'
+  from: borderland-multiverse-fantasy
+  to: planetary-portal-fantasy
+  reason: Tor’s Gatefather chapter 1 explicitly calls Westil another planet after the return trip. Series editor Beth
+    Meacham specifies Earth and Westil as the two worlds; the Earth-to-Westil crossings and back magnify actual magic.
+    Contemporary coverage describes passage through space-time even between planets. No third material universe or alternate
+    version of Earth is established. Planetary portal fantasy is the better match than Gateway multiverse; neither the
+    dates, book titles, jackets nor the composition of the three-novel fiction changed. Ordinary whole-fiction placement
+    scope phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
+placement_walk: Speculative fiction > Fantasy > Portal fantasy > Fantasy rifts > Planetary portal fantasy
+classification_sources:
+- https://www.torforgeblog.com/2015/09/23/sneak-peek-gatefather-by-orson-scott-card/
+- https://reactormag.com/read-orson-scott-cards-the-lost-gate-exclusive-preview/
+- https://torpublishinggroup.com/the-mither-mages-trilogy/?format=ebook&isbn=9780765399588
+- https://www.associationmormonletters.org/2013/11/mither-mages/
+- https://scotspec.blogspot.com/2010/12/book-review-lost-gate-by-orson-scott.html
