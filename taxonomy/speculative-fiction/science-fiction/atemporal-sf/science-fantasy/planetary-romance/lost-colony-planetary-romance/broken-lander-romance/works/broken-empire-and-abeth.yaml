@@ -3,22 +3,20 @@ title: Broken Empire and Abeth
 authors:
 - Mark Lawrence
 first_published: 2011
-canonical_genre: space-fantasy
+canonical_genre: broken-lander-romance
 placement_status: accepted
-placement_rationale: The Broken Empire has real necromancy amid the ruins of Earth. On Abeth, inherited powers shape
-  the later lives of Earth’s descendants on a settled world. All five connected trilogies stay together. The Builders
-  engineered a change to the world in which will can directly affect reality. In Emperor of Thorns, necromancers really
-  raise the dead without a machine performing the act. Those dead are distinct from the Builders’ data echoes, which
-  really are technological reproductions. The technological origin does not turn the subsequent will-based raising of
-  the dead into a technological imitation. The author’s description of the early novels as science fictional and the
-  explicit scientific time travel in Impossible Times remain valid evidence for those elements, but the owner’s literal-magic
-  root rule applies to the full connected fiction before any SF temporal route. No pseudoscience exception was applied.
-  Companion accounts differ on how broadly to call the Abeth powers science-based; the artificial moon, engineered gates
-  and old machinery are not themselves magic. Abeth is a major off-Earth world, with an Earth-descended population and
-  inherited powers at the heart of two complete trilogies. That meets the settled-world part of Sol & Sorcery, rather
-  than an Earth-only ruined-world leaf, an invented-universe leaf or a fiction whose crossing between Earth and Abeth
-  is its primary plot. Lawrence explicitly connects the fifteen books across five trilogies. No state of the works, covers
-  or book credits has been changed.
+placement_rationale: On icebound Abeth, the descendants of settlers live on the remnants of a technological lifeline
+  they cannot sustain. Shiphearts, inherited powers and an artificial moon shape their survival. The story links to the
+  Builders’ altered Earth and to Impossible Times; all five trilogies stay together. The curator asked to move the connected
+  fiction into Science fantasy (phonemsg-01MA1JNKPCXRHT6RXV1CPCBZP0) and clarified that his earlier real-magic reading
+  predated knowing the technology explains it (phonemsg-01MA1JT870JNB0EZB6MV27NV84). In this fiction, the Wheel of Osheim
+  is the causal technological alteration behind the supernatural-seeming effects; this does not make will-based raising
+  identical to a Builder data echo, or change the general real-magic boundary. Abeth’s descendants inhabit an icebound
+  colony and live with surviving shiphearts, inherited powers and manufactured infrastructure without a reproducible
+  technological lifeline. That is the Broken lander condition, not deliberate abandonment or leaders keeping the colony
+  isolated. The future-Earth trilogies and the earlier Impossible Times experiments are linked, but are not themselves
+  lost-colony stories. Abeth provides the positive planetary-romance fit within the requested Science fantasy classification;
+  cross-era travel remains canon.
 books:
 - title: Prince of Thorns
   year: 2011
@@ -83,6 +81,7 @@ books:
 cover_url: https://images4.penguinrandomhouse.com/cover/9781937007683
 shows_english_title: true
 classification_sources:
+- https://www.grimdarkmagazine.com/mark-lawrence-endings/
 - https://shaunalawless.com/2021/09/21/book-review-emperor-of-thorns-broken-empire-with-spoilers/
 - https://raymundsison.wordpress.com/2016/03/24/the-broken-empire-trilogy/
 - https://www.grimdarkmagazine.com/review-emperor-of-thorns-by-mark-lawrence/
@@ -90,7 +89,6 @@ classification_sources:
 - https://britishfantasysociety.org/the-girl-and-the-moon-by-mark-lawrence-from-harpercollinsuk-bookreview-fantasy-scifi/
 - https://www.publishersweekly.com/978-1-984806-05-5
 - https://www.tomkeplerswritingblog.com/2020/01/red-sister-grey-sister-and-holy-sister.html
-- https://www.grimdarkmagazine.com/mark-lawrence-endings/
 - https://kasmana.people.charleston.edu/MATHFICT/mfview.php?callnumber=mf1341
 - https://beforewegoblog.com/review-the-girl-and-the-moon-by-mark-lawrence/
 - https://www.marklawrence.buzz/2022/04/the-girl-and-moon-has-risen.html
@@ -161,4 +159,17 @@ placement_history:
   to: space-fantasy
   reason: Rewound root classification under owner’s confirmed magic-first instruction (phonemsg-01MA1GGHZZMSY6Z66PEPWZ436K)
     and standing whole-fiction judgment (phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX). No structure, labels, or mechanics changed.
-placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Future fantasy > Sol & Sorcery
+- date: '2026-12-17'
+  from: space-fantasy
+  to: broken-lander-romance
+  reason: The curator asked to move the connected fiction into Science fantasy (phonemsg-01MA1JNKPCXRHT6RXV1CPCBZP0)
+    and clarified that his earlier real-magic reading predated knowing the technology explains it (phonemsg-01MA1JT870JNB0EZB6MV27NV84).
+    In this fiction, the Wheel of Osheim is the causal technological alteration behind the supernatural-seeming effects;
+    this does not make will-based raising identical to a Builder data echo, or change the general real-magic boundary.
+    Abeth’s descendants inhabit an icebound colony and live with surviving shiphearts, inherited powers and manufactured
+    infrastructure without a reproducible technological lifeline. That is the Broken lander condition, not deliberate
+    abandonment or leaders keeping the colony isolated. The future-Earth trilogies and the earlier Impossible Times experiments
+    are linked, but are not themselves lost-colony stories. Abeth provides the positive planetary-romance fit within
+    the requested Science fantasy classification; cross-era travel remains canon.
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Science fantasy > Planetary romance > Lost-colony
+  planetary romance > Broken lander romance

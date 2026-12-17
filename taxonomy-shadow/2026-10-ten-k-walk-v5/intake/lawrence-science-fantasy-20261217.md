@@ -1,0 +1,7 @@
+# Broken Empire and Abeth: Science fantasy classification
+
+The curator asked to move the connected fiction into Science fantasy (phonemsg-01MA1JNKPCXRHT6RXV1CPCBZP0) and clarified that his earlier real-magic reading predated knowing the technology explains it (phonemsg-01MA1JT870JNB0EZB6MV27NV84). In this fiction, the Wheel of Osheim is the causal technological alteration behind the supernatural-seeming effects; this does not make will-based raising identical to a Builder data echo, or change the general real-magic boundary. Abeth’s descendants inhabit an icebound colony and live with surviving shiphearts, inherited powers and manufactured infrastructure without a reproducible technological lifeline. That is the Broken lander condition, not deliberate abandonment or leaders keeping the colony isolated. The future-Earth trilogies and the earlier Impossible Times experiments are linked, but are not themselves lost-colony stories. Abeth provides the positive planetary-romance fit within the requested Science fantasy classification; cross-era travel remains canon.
+
+Speculative fiction > Science fiction > Atemporal SF > Science fantasy > Planetary romance > Lost-colony planetary romance > Broken lander romance. Sol & Sorcery 6 to 5; Broken lander romance 4 to 5. All 15 books and their original metadata, cover URLs and order unchanged. No other work or genre was changed.
+
+Lawrence himself describes the loose threads across the five trilogies: https://www.grimdarkmagazine.com/mark-lawrence-endings/

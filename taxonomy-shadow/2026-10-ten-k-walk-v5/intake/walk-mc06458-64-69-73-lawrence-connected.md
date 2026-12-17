@@ -1,5 +1,7 @@
 # Broken Empire and Abeth connected fiction,24November2026
 
+> Current placement: [2026-12-17 curator clarification and move](lawrence-science-fantasy-20261217.md) to Broken lander romance. Corpus unchanged.
+
 > The 2026-11-24 classification below was superseded at the Fantasy/SF root by [2026-12-17 re-walk](lawrence-root-correction-20261217.md). The fifteen-book bibliography and its prior source notes remain valid.
 
 ## Decision
