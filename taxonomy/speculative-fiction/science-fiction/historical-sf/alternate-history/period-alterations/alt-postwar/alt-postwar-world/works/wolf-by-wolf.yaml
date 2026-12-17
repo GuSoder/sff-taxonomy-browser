@@ -1,0 +1,46 @@
+id: wolf-by-wolf
+title: Wolf by Wolf
+authors: &id001
+- Ryan Graudin
+first_published: 2015
+last_published: 2016
+canonical_genre: alt-postwar-world
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Historical SF > Alternate history > Period alterations > Alt
+  postwar > Alt postwar world
+placement_rationale: 'The Axis victory gives the two novels a material alternate postwar order: the Reich and Imperial
+  Japan govern across continents, and the main story is a resistance campaign within the changed 1950s. The first novel
+  uses an international race and the second follows the fallout and resistance; neither primarily replays the war itself.
+  Yael’s shapeshifting derives from the experiments and injections she received in the camps, not an independent supernatural
+  power. No included novel establishes an actual temporal crossing. It is the same Yael, same setting and direct plot
+  continuation in Blood for Blood. The tie-in Iron to Iron is an e-novella, not a third included novel.'
+books:
+- title: Wolf by Wolf
+  authors: *id001
+  year: 2015
+  cover_url: https://static.wixstatic.com/media/f387f2_27ac4b17545e4abcb6ee37c8c0e8312e.jpg/v1/fill/w_280,h_420,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f387f2_27ac4b17545e4abcb6ee37c8c0e8312e.jpg
+  shows_english_title: true
+- title: Blood for Blood
+  authors: *id001
+  year: 2016
+  cover_url: https://static.wixstatic.com/media/f387f2_614b00ccf4034ce6baa1779b0929f5ca.png/v1/fill/w_282,h_429,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f387f2_614b00ccf4034ce6baa1779b0929f5ca.png
+  shows_english_title: true
+classification_sources:
+- https://www.ryangraudin.com/wolf-by-wolf
+- https://www.ryangraudin.com/blood-for-blood
+- https://www.hbgacademic.com/series/ryan-graudin/wolf-by-wolf/
+- https://ew.com/article/2015/10/08/wolf-wolf-author-ryan-graudin-interview-excerpt/
+- https://sf-encyclopedia.com/entry/graudin_ryan
+- https://librarycatalog.ecu.edu/catalog/4363335
+- https://openlibrary.org/books/OL27222188M/Blood_for_blood
+- https://www.ryangraudin.com/iron-to-iron
+cover_curation:
+  status: complete
+  source: Two English publisher fronts as linked by Ryan Graudin, visually checked.
+  selected_url: https://static.wixstatic.com/media/f387f2_27ac4b17545e4abcb6ee37c8c0e8312e.jpg/v1/fill/w_280,h_420,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f387f2_27ac4b17545e4abcb6ee37c8c0e8312e.jpg
+  visually_reviewed_on: '2026-12-17'
+intake: MC08368,MC08372
+placement_history:
+- date: '2026-12-17'
+  to: alt-postwar-world
+  reason: Single connected fiction placed under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
