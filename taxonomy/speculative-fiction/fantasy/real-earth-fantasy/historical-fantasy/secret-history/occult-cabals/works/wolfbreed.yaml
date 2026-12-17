@@ -1,0 +1,46 @@
+id: wolfbreed
+title: Wolfbreed
+authors: &id001
+- S. A. Swann
+first_published: 2009
+canonical_genre: occult-cabals
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Secret history > Occult cabals
+placement_rationale: During the Northern Crusade the Teutonic Order secretly raises werewolves to fight for it. One escapes.
+  A century later, the Order’s hunters shelter with a young woman who has no idea she’s one of the creatures they’re
+  sworn to kill. The first book makes the Teutonic Order’s clandestine use of werewolves a hidden cause in historical
+  conquest; the second follows that same Order’s secret hunt for wolfbreed in fourteenth-century Poland. The author explicitly
+  binds the first thirteenth-century setting and the later characters in one universe. The persistent engine is the secret
+  institution’s use and persecution of the shapechangers, not an openly magic-powered alternate Europe.
+classification_sources:
+- https://www.penguinrandomhouse.com/series/A6R/wolfbreed/
+- https://www.sandrewswann.com/books-by-s-andrew-swann/wolfbreed/
+- https://www.sandrewswann.com/books-by-s-andrew-swann/wolfs-cross/
+- https://whatever.scalzi.com/2010/07/29/the-big-idea-s-a-swann/
+- https://www.werewolves.com/exclusive-interview-with-author-s-andrew-swann/
+- https://thefoundingfields.com/2013/09/wolfbreed-by-s-a-swann-review-lord-of-the-night/
+- https://historicalnovelsociety.org/reviews/wolfbreed/
+- https://historicalnovelsociety.org/reviews/wolfs-cross/
+- https://www.sffworld.com/2010/08/bookreview647/
+books:
+- title: Wolfbreed
+  authors: *id001
+  year: 2009
+  cover_url: https://images1.penguinrandomhouse.com/cover/9780553906882
+  shows_english_title: true
+- title: Wolf's Cross
+  authors: *id001
+  year: 2010
+  cover_url: https://images4.penguinrandomhouse.com/cover/9780345521729
+  shows_english_title: true
+cover_curation:
+  status: complete
+  source: Official Penguin Random House / Spectra English jackets, pixels inspected.
+  selected_url: https://images1.penguinrandomhouse.com/cover/9780553906882
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-17'
+intake: MC08390 and MC08391, one two-novel fiction.
+placement_history:
+- date: '2026-12-17'
+  to: occult-cabals
+  reason: Root-down whole-fiction intake under phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
