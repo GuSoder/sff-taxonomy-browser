@@ -1,0 +1,20 @@
+# Cleveland Portal, MC08396 and MC08403–04
+
+Two original novels by S. Andrew Swann, one shared world and one reporter across both. *The Dragons of the Cuyahoga* (2001) and *The Dwarves of Whiskey Island* (2005) use the exact title wording on the original DAW English artwork, ISFDB and publisher metadata. The first has the author's and publisher's October 1, 2001 date. For the second, keep 2005 in the record: the original DAW printing is marked October 2005 and the publisher lists October 4, versus March 4 on the author's current catalog page. The 2009 *Dragons and Dwarves* is explicitly the omnibus of those novels, not a third book, despite publisher series navigation returning three sale items. No separately published third Cleveland Portal novel verified. Marked is not linked to this world: reserved for its own assessment. Both official flat English book jackets, 265x450, visually inspected. No book cover images copied into the repository.
+
+**Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Publicly paranormal > Paranormal aftermath.** The Browns Stadium portal is an actual conduit between our Cleveland and another universe. The novels open a decade or more after the public rupture. The city's equipment failures, arrival of nonhumans, tourism, economic geography, local politics and a public police unit all grew out of the lasting influx. City Hall reporter Kline Maxwell investigates a dragon’s death and its political implications in book one, then the former council president’s death, a murdered dwarf and a new political upheaval in book two. The investigations look into the way Cleveland has adapted; they do not send the main plot to a foreign realm. The author’s first chapter of book two actually contrasts popular tourism inside Cleveland with historically paid passages into the other universe, and mentions federal control of who goes through. There is no basis to say nobody travels across, even though Maxwell's investigation stays in the city in the evidence. This makes World bleeds a serious rival but not a positive match for its no-travel and not-revealed restrictions; the other side is already publicly known and travel was a service, even if the novels concern the leaked magic. The original channel is not newly opened, discovered or explored as a journey during the narrative. Distinct from Paranormal bureau: the federal control handover, courts and police matter, but a newspaper reporter follows the aftermath for the city rather than working for an agency handling magic. Neighbours and minority communities matter, but the city's already remade social, technological and political order gives both plots their point. The two mysteries are investigated by a resident political journalist, not an occult investigator who takes a client’s case or a sworn detective. No secret-history claim about real-world historical events.
+
+https://www.penguinrandomhouse.com/series/C33/cleveland-portal/
+https://www.penguinrandomhouse.com/books/303906/dragons-and-dwarves-by-s-andrew-swann/
+https://www.penguinrandomhouse.com/books/333336/the-dragons-of-the-cuyahoga-by-s-andrew-swann/
+https://www.penguinrandomhouse.com/books/297328/the-dwarves-of-whiskey-island-by-s-andrew-swann/
+https://www.sandrewswann.com/books-by-s-andrew-swann/dragons-dwarves/
+https://www.sandrewswann.com/books-by-s-andrew-swann/dragons-of-the-cuyahoga/
+https://www.sandrewswann.com/books-by-s-andrew-swann/dwarves-of-whiskey-island/
+https://www.sandrewswann.com/writing-by-s-andrew-swann/dragons-of-the-cuyahoga-excerpt/
+https://www.sandrewswann.com/writing-by-s-andrew-swann/dwarves-of-whiskey-island-excerpt/
+https://www.isfdb.org/cgi-bin/pl.cgi?103141=
+https://www.isfdb.org/cgi-bin/pe.cgi?25256=
+https://www.errantdreams.com/2010/06/dragons-and-dwarves-by-s-andrew-swann/
+
+Both YAML and the exact prior public index had six Paranormal aftermath fiction cards, now seven. No structure change. Only MC08396, MC08403 and MC08404 were closed.
