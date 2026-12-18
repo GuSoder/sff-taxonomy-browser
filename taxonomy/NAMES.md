@@ -675,3 +675,7 @@ Gustav approved phonemsg-01M9JB82VWWTG9YFDV81252MM6 (11 December 2026, 11:44 CET
 
 ## Spacefarer mutiny seed, 17 December 2026
 Approved by the curator on 2026-12-17 (proposal phonemsg-01MA2FPX5YK5CQ6R3EZKE1AFKP; "Approved" phonemsg-01MA2FQZ75ZB5T72RET7VJ2CH4). Seeded by moving only Goldilocks; no branch move or split. Spacefarer mutiny seeded under Space soap opera after a standalone-label workshop. Spacefarer is the established term for a person travelling in space; mutiny names the contested leadership, not a requirement of formal naval revolt. Spacefarer discoveries and Spacefarer survival were approved as words in the explored split but were not installed. The Hard sci-fi branch remained in place.
+
+
+## Worldhopper split, 18 December 2026
+Speculative fiction > Fantasy > Portal fantasy > Fantasy rifts > Multiverse fantasy > Gateway multiverse fantasy > Worldhopper multiverse fantasy. Owner approved phonemsg-01MA47ECKEZDTFSK4514QW358W at 10:24 CET, after split-only proposal phonemsg-01MA47D4D7CYJG0MW35YNC2SDC. Fraying multiverse fantasy (5) and Multiverse quest fantasy (4). Singular multiverse signals that each fiction crosses separate worlds; fantasy supplies the magical register. Split only the nine existing fictions. Original portraits 1126 and 1127.

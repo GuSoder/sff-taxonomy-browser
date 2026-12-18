@@ -1,17 +1,10 @@
 id: worldhopper-multiverse-fantasy
 label: Worldhopper multiverse fantasy
 parent: gateway-multiverse-fantasy
-children: []
-works:
-- quantum-gravity
-- mode
-- the-incomplete-enchanter
-- the-invisible-library
-- the-keepers-six
-- the-magids
-- worldshapers
-- imajica
-- moorcock-multiverse
+children:
+- fraying-multiverse-fantasy
+- multiverse-quest-fantasy
+works: []
 definition: 'Gateway multiverse fantasy with no single home ground: the cast ranges across many realms, trekking, hunted,
   serving an institution, or entering world after world, and each crossing lands somewhere new. The multiverse itself is the
   stage.'
@@ -21,3 +14,7 @@ ruling: 'Split executed on the intake''s own judgment under the curator''s stand
   or ranges across the realms (5 + Deep Secret as the tenth). The nine existing cards were re-walked into their children.'
 image: 642-worldhopper-multiverse-fantasy.webp
 portrait: 642-worldhopper-multiverse-fantasy.webp
+history:
+- date: '2026-12-18'
+  change: Split into two children. Existing Worldhopper ancestor and Portal rulings retained; not a general gate change.
+    Owner approved phonemsg-01MA47ECKEZDTFSK4514QW358W at 10:24 CET, after split-only proposal phonemsg-01MA47D4D7CYJG0MW35YNC2SDC.
