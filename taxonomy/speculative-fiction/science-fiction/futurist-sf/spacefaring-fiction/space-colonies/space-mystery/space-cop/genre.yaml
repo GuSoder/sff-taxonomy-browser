@@ -1,24 +1,19 @@
 id: space-cop
 label: Space cop
 parent: space-mystery
-children: []
+children:
+- planetary-cop
+- interplanetary-cop
 image: 674-space-cop.webp
 portrait: 674-space-cop.webp
 definition: 'Space mystery in which an official investigator works the case: a station detective, an inspector,
   an ex-Guardian agent, a badge with the colony''s or the system''s authority behind it. Not Space PI (there the
   investigator works privately, for a client or on their own), not Space colony politics (the contest for power
-  is the story), not Colony life (the settled life itself is the story).'
-status: accepted
-works:
-- places-in-the-darkness
-- bitter-angels
-- '2312'
-- the-investigations-of-mossa-pleiti
-- consentiency
-- grasp-the-stars
-- the-proteus-series
-- stations-of-the-tide
-- great-north-road
+  is the story), not Colony life (the settled life itself is the story). Umbrella since 2026-12-18: Planetary cop
+  works the case in one settled place, and Interplanetary cop follows it across distinct worlds or habitats. Owner
+  approved phonemsg-01MA5BFNC5XN3CT65S08F45G72.'
+status: umbrella
+works: []
 ruling: 'Split of Space mystery at ten cards (The Elysium Commission the tenth), approved by the curator''s "Execute"
   (2026-10-12 11:34:03 AM CEST, phonemsg-01M4QQCJWFSNFTZMHSEJJ4DY5C, on his own names Space cop / Space PI), after
   the intake''s "Approve split?" question; names are the curator''s own. Axis: who works the case, an official investigator
@@ -30,3 +25,8 @@ history:
     on his own names Space cop / Space PI).
 - date: '2026-10-30'
   change: Normal intake Grasp the Stars2004, Space cop5->6. No definition change.
+- date: '2026-12-18'
+  change: Split by where the official investigation is worked. Planetary cop 4 and Interplanetary cop 6, with no
+    direct fictions.
+  approval_message: phonemsg-01MA5BFNC5XN3CT65S08F45G72
+  proposal_message: phonemsg-01MA58YZQD8M2YTPA16XAGDASE

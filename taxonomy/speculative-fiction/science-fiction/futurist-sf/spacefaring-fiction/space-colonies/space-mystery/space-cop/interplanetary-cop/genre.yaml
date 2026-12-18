@@ -1,0 +1,23 @@
+id: interplanetary-cop
+label: Interplanetary cop
+parent: space-cop
+children: []
+works:
+- bitter-angels
+- '2312'
+- the-investigations-of-mossa-pleiti
+- consentiency
+- the-proteus-series
+- great-north-road
+image: 1129-interplanetary-cop.webp
+portrait: 1129-interplanetary-cop.webp
+definition: Space cop fiction in which the official investigation follows the case between worlds or independent
+  habitats, with inquiries materially worked in more than one place. A trip to a single case site, or evidence transmitted
+  from another site, does not qualify on its own. The official authority behind the investigation distinguishes
+  both leaves from Space PI.
+status: accepted
+ruling: Owner approved phonemsg-01MA5BFNC5XN3CT65S08F45G72 (Approved, 18 December 2026 20:53:53 CET), in iMessage
+  after split proposal phonemsg-01MA58YZQD8M2YTPA16XAGDASE.
+history:
+- date: '2026-12-18'
+  change: Created by the approved Space cop split by where the investigation is worked.

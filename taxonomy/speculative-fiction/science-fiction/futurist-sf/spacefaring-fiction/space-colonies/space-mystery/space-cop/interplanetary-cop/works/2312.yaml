@@ -1,0 +1,43 @@
+id: '2312'
+title: '2312'
+authors:
+- Kim Stanley Robinson
+first_published: 2012
+canonical_genre: interplanetary-cop
+placement_status: accepted
+placement_rationale: 'Kim Stanley Robinson''s 2312 (2012, Nebula winner; Wikipedia, Hachette): in a solar system
+  of settled planets, moons and asteroid terraria, Swan Er Hong, an artist and former terrarium designer, grieving
+  her step-grandmother Alex on Mercury''s moving city Terminator, is drawn with the Saturnian Wahram into tracing
+  the attacks and the conspiracy behind Alex''s death. Walk: Science fiction > Futurist > Spacefaring > Space colonies
+  > Space mystery (a case across the settled worlds is the engine). Tried Colony life (the case, not the daily life,
+  drives it), Space colony politics, and Terraforming fiction (the Mars trilogy''s subject; here terraria are the
+  setting). Sources: Wikipedia and Hachette; I did not read it. Wobble: the book is also a tour of the system; alternative
+  Colony life.'
+books:
+- title: '2312'
+  year: 2012
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/7265302-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC05555)
+placement_history:
+- date: '2026-10-04'
+  to: space-mystery
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-10-12'
+  from: space-mystery
+  to: space-cop
+  reason: 'Space mystery split into Space cop / Space PI on the curator''s approval; re-walked: this card sits in
+    Space cop.'
+- date: '2026-12-18'
+  from_genre: space-cop
+  to_genre: interplanetary-cop
+  approval_message: phonemsg-01MA5BFNC5XN3CT65S08F45G72
+  root_down_reason: The Mercury death and subsequent attacks lead through a settled Solar System. Inspector Jean
+    Genette works the official case alongside civilian leads Swan and Wahram; the joint investigation is not purely
+    private.
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space colonies > Space
+  mystery > Space cop > Interplanetary cop

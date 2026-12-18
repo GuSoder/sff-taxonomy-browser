@@ -3,12 +3,13 @@ title: Great North Road
 authors:
 - Peter F. Hamilton
 first_published: 2013
-canonical_genre: space-cop
+canonical_genre: interplanetary-cop
 placement_status: accepted
 placement_rationale: 'speculative-fiction/science-fiction/futurist-sf/spacefaring-fiction/space-colonies/space-mystery/space-cop.
-  Newcastle detective Sidney Hurst officially works the North clone’s murder, and the case leads through the St Libra gateway
-  into a hunt for the alien Zanth. The badge drives the story. Wobble: the second half is an expedition across St Libra, but
-  it is the case’s pursuit, mounted by the investigators. Not space-pi (police, not a private operator).'
+  Newcastle detective Sidney Hurst officially works the North clone’s murder, and the case leads through the St
+  Libra gateway into a hunt for the alien Zanth. The badge drives the story. Wobble: the second half is an expedition
+  across St Libra, but it is the case’s pursuit, mounted by the investigators. Not space-pi (police, not a private
+  operator).'
 classification_sources:
 - https://www.panmacmillan.com/authors/peter-f-hamilton/great-north-road/9781509868758
 books:
@@ -27,3 +28,11 @@ placement_history:
 - date: '2026-12-10'
   to: space-cop
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-18'
+  from_genre: space-cop
+  to_genre: interplanetary-cop
+  approval_message: phonemsg-01MA5BFNC5XN3CT65S08F45G72
+  root_down_reason: The book works the connected killing across Newcastle and St Libra. The police work the Earth
+    end, while a Human Defense Alliance expedition follows the related old murders and the killer on St Libra.
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space colonies > Space
+  mystery > Space cop > Interplanetary cop
