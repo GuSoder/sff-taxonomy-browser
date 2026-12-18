@@ -679,3 +679,7 @@ Approved by the curator on 2026-12-17 (proposal phonemsg-01MA2FPX5YK5CQ6R3EZKE1A
 
 ## Worldhopper split, 18 December 2026
 Speculative fiction > Fantasy > Portal fantasy > Fantasy rifts > Multiverse fantasy > Gateway multiverse fantasy > Worldhopper multiverse fantasy. Owner approved phonemsg-01MA47ECKEZDTFSK4514QW358W at 10:24 CET, after split-only proposal phonemsg-01MA47D4D7CYJG0MW35YNC2SDC. Fraying multiverse fantasy (5) and Multiverse quest fantasy (4). Singular multiverse signals that each fiction crosses separate worlds; fantasy supplies the magical register. Split only the nine existing fictions. Original portraits 1126 and 1127.
+
+
+## Crown captive romantasy rename, 18 December 2026
+Speculative fiction > Fantasy > Fantasy realms > Heart fantasy > Romantasy > Enemies-to-lovers romantasy > Crown enemies romantasy > Crown captive romantasy. The curator approved the rename from Crown-slave romantasy and expansion to forced royal service in phonemsg-01MA52FB5H6ACMZEG6GFVAZ4HZ, responding to phonemsg-01MA52B7T4BMDYH6M4D6SDN4J9. Captivity must be the defining romantic barrier; existing ID, links and art retained. The Last Namsara and The Evermore Trilogy remain. The Faebound Trilogy is the first intake under the expanded name.
