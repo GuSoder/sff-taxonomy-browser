@@ -1,0 +1,50 @@
+id: the-grave-of-empires
+title: The Grave of Empires
+authors:
+- Sam Sykes
+first_published: 2019
+last_published: 2022
+canonical_genre: pulp-ss-hero
+placement_status: accepted
+placement_rationale: Betrayed and stripped of her magic, Sal the Cacophony hunts the mages who wronged her across the
+  Scar. An airship heist and an old bargain pull her into worse trouble, and the final fight is about who she can still
+  save. Sal carries the adventures throughout, even as her allies and goals change.
+classification_sources:
+- https://shop.hachettebookgroup.com/products/seven-blades-in-black-9780316363457
+- https://shop.hachettebookgroup.com/products/ten-arrows-of-iron-9780316363464
+- https://shop.hachettebookgroup.com/products/three-axes-to-fall
+- https://www.hbgacademic.com/series/sam-sykes/the-grave-of-empires/
+- https://www.isfdb.org/cgi-bin/pe.cgi?53498=
+- https://www.isfdb.org/cgi-bin/pl.cgi?921604=
+- https://shop.hachettebookgroup.com/products/the-gallows-black-9780316363594
+- https://shop.hachettebookgroup.com/products/the-iron-dirge-9780316363600
+- https://books.apple.com/us/book/the-iron-dirge/id1542569207
+- https://reactormag.com/a-rollicking-tale-of-revenge-sam-sykes-seven-blades-in-black/
+- https://www.strakul.com/blog/posts/book-review-ten-arrows-of-iron-by-sam-sykes/
+- https://www.publishersweekly.com/9780316363525
+- http://www.samsykes.com/author/sam/
+books:
+- title: Seven Blades in Black
+  year: 2019
+  cover_url: https://shop.hachettebookgroup.com/cdn/shop/files/9780316363457.jpg?v=1793660865
+  shows_english_title: true
+- title: Ten Arrows of Iron
+  year: 2020
+  cover_url: https://shop.hachettebookgroup.com/cdn/shop/files/9780316363464.jpg?v=1793639127
+  shows_english_title: true
+- title: Three Axes to Fall
+  year: 2022
+  cover_url: https://shop.hachettebookgroup.com/cdn/shop/files/O_8d8e6de8-bf53-441a-b69c-c2b58c16170b.jpg?v=1791346939
+  shows_english_title: true
+cover_curation:
+  status: complete
+  source: Orbit / Hachette Book Group
+  selected_url: https://shop.hachettebookgroup.com/cdn/shop/files/9780316363457.jpg?v=1793660865
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-19'
+  review_method: All three book jackets inspected individually for complete English title and author.
+intake: 'ten-k walk v5: MC08533, MC08534, MC08536, MC08537, MC08540'
+placement_history:
+- date: '2026-12-19'
+  to: pulp-ss-hero
+  reason: 'Whole-fiction placement: one continuing lead carries the action across three novels. No structural change.'
