@@ -3,7 +3,7 @@ title: The Egil & Nix series
 authors:
 - Paul S. Kemp
 first_published: 2013
-canonical_genre: pulp-sword-and-sorcery
+canonical_genre: pulp-ss-party
 placement_status: accepted
 placement_rationale: 'Root-down walk: magic and demons, so Fantasy > Fantasy realms > Sword and sorcery > Classic sword and
   sorcery > Pulp sword and sorcery: Egil and Nix, a priest-hammer-wielding bruiser and a reformed thief, are a deliberate
@@ -33,6 +33,11 @@ cover_curation:
   review_method: one-pass exact-title review
 intake: ten-k walk v5 (queue ids MC07671, MC07672, MC07673)
 placement_history:
+- date: '2026-12-19'
+  from_genre: pulp-sword-and-sorcery
+  to: pulp-ss-party
+  reason: Egil and Nix are the recurring adventuring duo. Owner approved phonemsg-01MA7S9ZKG096QGDZR1GESDP5T in iMessage,
+    replying to full-path split proposal phonemsg-01MA7S99AWFQ20PPDV8909R6CC.
 - date: '2026-12-10'
   to: pulp-sword-and-sorcery
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

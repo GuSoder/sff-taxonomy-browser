@@ -1,21 +1,16 @@
 id: pulp-sword-and-sorcery
 label: Pulp S&S
 parent: classic-sword-and-sorcery
-children: []
+children:
+- pulp-ss-hero
+- pulp-ss-party
 image: pulp-sword-and-sorcery.webp
-definition: Sword and Sorcery's pulp tradition, from the golden-age wave of Fafhrd and the Gray Mouser through The Black Company.
-  Golden Age and Revival sub-shelves hidden by the curator 2026-09-26; Revival left empty when Dark Star moved to Griot.
-status: provisional
-works:
-- imaro
-- fafhrd-and-the-gray-mouser
-- the-black-company
-- anji-kills-a-king
-- the-chronicles-of-hanuvar
-- sword-dancer-tiger-and-del
-- shadow-warrior-saga
-- the-lot-lands
-- egil-and-nix
+definition: 'Sword and Sorcery''s pulp tradition, from the golden-age wave of Fafhrd and the Gray Mouser through The Black
+  Company. Golden Age and Revival sub-shelves hidden by the curator 2026-09-26; Revival left empty when Dark Star moved
+  to Griot. Umbrella since 2026-12-19: Pulp S&S Hero follows one continuing lead, while Pulp S&S Party follows a recurring
+  duo or crew. Owner approved phonemsg-01MA7S9ZKG096QGDZR1GESDP5T.'
+status: umbrella
+works: []
 ruling: Golden Age + S&S Revival hidden and works pulled up under the curator's 19:52 ruling ('Pulp S&S only need to contain
   the works currently under Golden age').
 history:
@@ -23,4 +18,10 @@ history:
   change: Pusadia moved to Prehistoric fantasy (9 to 8 fictions). User Approved phonemsg-01M65YNHRGGQ2XMXG15VX8Q57F (2026-10-30
     09:26 CET), replying to proposal phonemsg-01M64V3RH65JSJSQR4S0DY9KZR.
 - date: '2026-10-30'
-  change: Normal intake Sword-Dancer / Tiger and Del, eight published novels, Pulp8->9. No structural or other-fiction change.
+  change: Normal intake Sword-Dancer / Tiger and Del, eight published novels, Pulp8->9. No structural or other-fiction
+    change.
+- date: '2026-12-19'
+  change: Owner-approved split by one continuing lead versus recurring duo or crew. Nine existing fictions retained in
+    two leaves; Lenk added to Pulp S&S Party.
+  approval: phonemsg-01MA7S9ZKG096QGDZR1GESDP5T
+  proposal: phonemsg-01MA7S99AWFQ20PPDV8909R6CC
