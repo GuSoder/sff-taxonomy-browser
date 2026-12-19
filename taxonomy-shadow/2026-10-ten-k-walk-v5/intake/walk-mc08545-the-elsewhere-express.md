@@ -10,6 +10,8 @@ Visionary thresholds is the strongest rival: the spaces materialize grief, guilt
 
 One existing leaf, eight to nine. No art, definition, other card, or deployment setting changed.
 
+The cover hotlink uses a higher-resolution copy from the Goodreads record for the same Del Rey hardcover ISBN. Checked the original publisher and replacement jackets visually.
+
 ## Sources
 - https://www.penguinrandomhouse.com/books/738847/the-elsewhere-express-by-samantha-sotto-yambao/9780593725023/
 - https://locusmag.com/2026/01/new-book-releases-january-20-2026/
@@ -21,3 +23,4 @@ One existing leaf, eight to nine. No art, definition, other card, or deployment 
 - https://www.barnesandnoble.com/blog/samantha-sotto-yambao-guest-post-the-elsewhere-express
 - https://www.rappler.com/people/author-samantha-sotto-yambao-book-elsewhere-express/
 - https://www.worldswithoutend.com/author.asp?id=9679
+- https://www.goodreads.com/book/show/231681790-the-elsewhere-express

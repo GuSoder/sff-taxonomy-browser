@@ -24,15 +24,15 @@ classification_sources:
 books:
 - title: The Elsewhere Express
   year: 2026
-  cover_url: https://images2.penguinrandomhouse.com/cover/9780593725023
+  cover_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1770389967i/231681790.jpg
   shows_english_title: true
 cover_curation:
   status: complete
-  source: Del Rey / Penguin Random House original hardcover, ISBN 9780593725023
-  selected_url: https://images2.penguinrandomhouse.com/cover/9780593725023
+  source: Del Rey original hardcover, ISBN 9780593725023, via Goodreads edition record
+  selected_url: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1770389967i/231681790.jpg
   shows_english_title: true
   visually_reviewed_on: '2026-12-19'
-  review_method: Original publisher jacket pixels inspected for English title and full author byline.
+  review_method: Matched the 1000-pixel jacket and ISBN to the original publisher edition; inspected the English title and full author byline.
 intake: 'ten-k walk v5: MC08545, one standalone novel; no shared continuity established with Water Moon.'
 placement_history:
 - date: '2026-12-19'
