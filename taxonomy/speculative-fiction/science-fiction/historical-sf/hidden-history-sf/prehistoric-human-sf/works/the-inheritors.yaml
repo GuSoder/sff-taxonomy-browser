@@ -3,10 +3,11 @@ title: The Inheritors
 authors:
 - William Golding
 first_published: 1955
-canonical_genre: hidden-history-sf
+canonical_genre: prehistoric-human-sf
 placement_status: accepted
-placement_rationale: 'Golding''s 1955 novel: a band of Neanderthals encounters the Homo sapiens who will displace them - a first contact between human kinds in prehistory,
-  before any record could exist. Hidden history SF (prehistoric setting). Moved from Historical first contact (retired) 2026-09-23 (the curator 16:35).'
+placement_rationale: 'Golding''s 1955 novel: a band of Neanderthals encounters the Homo sapiens who will displace them
+  - a first contact between human kinds in prehistory, before any record could exist. Hidden history SF (prehistoric setting).
+  Moved from Historical first contact (retired) 2026-09-23 (the curator 16:35).'
 classification_sources:
 - https://sf-encyclopedia.com/entry/golding_william
 - https://www.penguinrandomhouse.com/books/775828/the-inheritors-by-william-golding-foreword-by-ben-okri-suggestions-for-further-exploration-by-rachel-greenwald-smith/
@@ -23,3 +24,8 @@ placement_history:
   from: historical-first-contact
   to: hidden-history-sf
   ruling: the curator 16:35:22 "Execute"
+- date: '2026-12-19'
+  from: hidden-history-sf
+  to: prehistoric-human-sf
+  reason: The curator approved the six-leaf split (phonemsg-01MA7V6X4NKG2YS924ES70BYDK) of Speculative fiction > Science
+    fiction > Historical SF > Hidden history SF, exactly as served in phonemsg-01MA7V5K5E5GZ048VPBHQJYW1A.

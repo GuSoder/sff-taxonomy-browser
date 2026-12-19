@@ -3,15 +3,15 @@ title: A Hidden Place
 authors:
 - Robert Charles Wilson
 first_published: 1986
-canonical_genre: hidden-history-sf
+canonical_genre: uncanny-historical-visitors
 placement_status: accepted
-placement_walk: Speculative fiction > Science fiction > Historical SF > Hidden history SF
+placement_walk: Speculative fiction > Science fiction > Historical SF > Hidden history SF > Uncanny historical visitors
 placement_rationale: In an otherwise recognizable 1930s Depression town, Travis and Nancy learn that Anna and Bone are
   linked visitors from elsewhere and help reunite them. Their encounter remains outside the historical record. Historical
   first contact was folded into Hidden history SF, which already includes Eifelheim and Sarah Canary. The visitors' home
   has the quality of Faerie in SFE's discussion, but is presented in an SF idiom. Most of the book concerns two visitors
-  on historical Earth, not travel between developed parallel histories. No evidence of travel across historical eras. The
-  Depression is far from incidental, but the extraordinary event that history did not record is the defining classification
+  on historical Earth, not travel between developed parallel histories. No evidence of travel across historical eras.
+  The Depression is far from incidental, but the extraordinary event that history did not record is the defining classification
   rather than retro-futurist period style.
 books:
 - title: A Hidden Place
@@ -36,3 +36,8 @@ placement_history:
 - date: '2026-12-15'
   to: hidden-history-sf
   reason: Whole-fiction placement under the 10k walk standing owner grant phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
+- date: '2026-12-19'
+  from: hidden-history-sf
+  to: uncanny-historical-visitors
+  reason: The curator approved the six-leaf split (phonemsg-01MA7V6X4NKG2YS924ES70BYDK) of Speculative fiction > Science
+    fiction > Historical SF > Hidden history SF, exactly as served in phonemsg-01MA7V5K5E5GZ048VPBHQJYW1A.

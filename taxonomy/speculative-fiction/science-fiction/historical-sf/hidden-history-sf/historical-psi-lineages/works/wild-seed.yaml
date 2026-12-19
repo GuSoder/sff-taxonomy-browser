@@ -4,12 +4,12 @@ authors:
 - Octavia E. Butler
 first_published: 1980
 series: Patternist (book 1 by internal chronology)
-canonical_genre: hidden-history-sf
+canonical_genre: historical-psi-lineages
 placement_status: accepted
 placement_rationale: 'Butler''s 1980 Patternist novel (EBSCO, ISFDB): Doro, a body-jumping immortal, and Anyanwu, an Onitsha-Ibo
-  shapeshifter and healer, span 1690-1840 from Africa to the American colonies while Doro secretly breeds a people with psychic
-  powers. Psi, not magic (SF); extraordinary powers living inside documented centuries without ever entering the record: Hidden
-  history SF. Placed by the curator 2026-09-23 16:35. Survivor (1978, Patternist vol. 3 per Kirkus, kirkusreviews.com/book-reviews/octavia-e-butler/survivor-butler)
+  shapeshifter and healer, span 1690-1840 from Africa to the American colonies while Doro secretly breeds a people with
+  psychic powers. Psi, not magic (SF); extraordinary powers living inside documented centuries without ever entering the
+  record: Hidden history SF. Placed by the curator 2026-09-23 16:35. Survivor (1978, Patternist vol. 3 per Kirkus, kirkusreviews.com/book-reviews/octavia-e-butler/survivor-butler)
   folded in on 2026-12-06 under the shared-universe rule (11j): it is a Patternist novel set on an alien world where Missionaries
   meet the Tehkohn and Garkohn, so on its own it would read as planetary adventure; as a book of the one Patternist universe
   it stays on this card. Wobble: Butler later disowned it, and I read only the Kirkus review, not the novel.'
@@ -42,3 +42,9 @@ cover_curation:
   visually_reviewed_on: '2026-09-23'
   review_method: one-pass
 intake: folded MC07425
+placement_history:
+- date: '2026-12-19'
+  from: hidden-history-sf
+  to: historical-psi-lineages
+  reason: The curator approved the six-leaf split (phonemsg-01MA7V6X4NKG2YS924ES70BYDK) of Speculative fiction > Science
+    fiction > Historical SF > Hidden history SF, exactly as served in phonemsg-01MA7V5K5E5GZ048VPBHQJYW1A.
