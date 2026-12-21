@@ -1,0 +1,53 @@
+id: genellan
+title: Genellan
+authors:
+- Scott G. Gier
+first_published: 1995
+canonical_genre: space-command
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Military science fiction >
+  Space command
+placement_rationale: Sharl Buccari takes command of stranded civilians and marines, builds a defense with two alien peoples,
+  and brings an allied fleet to aid the defense of Earth. The sequence follows the officers who assemble and lead that
+  coalition
+classification_sources:
+- https://genellan.com/the_books.html
+- https://genellan.com/planetfall.html
+- https://locusmag.com/index/b190.htm
+- https://sf-encyclopedia.com/entry/gier_scott_g
+- https://www.isfdb.org/cgi-bin/pe.cgi?1544=
+- https://www.isfdb.org/cgi-bin/pl.cgi?15189=
+- https://www.isfdb.org/cgi-bin/title.cgi?3110=
+- https://www.fable.co/book/genellan-earth-siege-genellan-book-4-by-scott-g-gier-9781932657456
+- https://www.amazon.com/Genellan-Earth-Siege-Book/dp/1932657452
+- https://www.barnesandnoble.com/w/genellan-scott-g-gier/1100073399
+books:
+- title: 'Genellan: Planetfall'
+  year: 1995
+  cover_url: https://covers.openlibrary.org/b/isbn/9780345395092-L.jpg?default=false
+  shows_english_title: true
+- title: 'Genellan: In the Shadow of the Moon'
+  year: 1996
+  cover_url: https://covers.openlibrary.org/b/isbn/9780345404497-L.jpg?default=false
+  shows_english_title: true
+- title: 'Genellan: First Victory'
+  year: 1997
+  cover_url: https://covers.openlibrary.org/b/isbn/9780345404503-L.jpg?default=false
+  shows_english_title: true
+- title: 'Genellan: Earth Siege'
+  year: 2005
+  cover_url: https://img.fablecdn.net/images/cdn.fable.co/covers/9781932657456.jpg?w=3000
+  shows_english_title: true
+cover_curation:
+  status: complete
+  source: Original Del Rey paperback fronts and first-print Third Millennium cover, selected by ISBN
+  selected_url: https://covers.openlibrary.org/b/isbn/9780345395092-L.jpg?default=false
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC08664; corrected the seed to 1995 and folded three additional released novels in the same connected
+  fiction
+placement_history:
+- date: '2026-12-21'
+  to: space-command
+  reason: Sharl Buccari takes command of stranded civilians and marines, builds a defense with two alien peoples, and
+    brings an allied fleet to aid the defense of Earth. The sequence follows the officers who assemble and lead that coalition
