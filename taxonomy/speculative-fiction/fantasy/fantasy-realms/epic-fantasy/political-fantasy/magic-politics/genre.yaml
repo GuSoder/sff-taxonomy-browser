@@ -1,21 +1,20 @@
 id: magic-politics
 label: Magic politics
 parent: political-fantasy
-children: []
+children:
+- magic-prohibition
+- magic-monopolies
 image: 903-magic-politics.webp
 definition: 'Political fantasy whose governing contest is public authority over supernatural power: who may wield it, and
-  who suppresses or controls it. The regulation and control of supernatural power organize the whole fiction, not merely politically
-  active magicians. Court intrigue takes contests whose governing prize is the ruling house or court; Revolutionary fantasy
-  takes a governing overthrow or liberation movement; Election fantasy takes mass franchise.'
-status: accepted
-works:
-- the-tears-of-artamon
-- king-of-scars-duology
-- dragonvarld
-- the-corean-chronicles
-- noon-onyx
-- od-magic
-- the-stonewater-kingdom
-- empire-of-the-wolf
-- the-scorched-throne
+  who suppresses or controls it. The regulation and control of supernatural power organize the whole fiction, not merely
+  politically active magicians. Court intrigue takes contests whose governing prize is the ruling house or court; Revolutionary
+  fantasy takes a governing overthrow or liberation movement; Election fantasy takes mass franchise.'
+status: umbrella
+works: []
 ruling: Approved phonemsg-01M6RHKZ46K3FRD9QN028GH4RG on servedphonemsg-01M6RHFMFHDPTM16JZBFTJNXY3; ceiling one Artamonfiction7novels.
+history:
+- date: '2026-12-21'
+  change: Approved split by whether a kind of magic may be allowed versus who has authority to control it. Magic prohibition
+    5 and Magic monopolies 5. Parent portrait and definition preserved, no direct fictions.
+  approval_message: phonemsg-01MAD36VX9GH4TGKR4F81BTH49
+  proposal_message: phonemsg-01MAD2G4598EKCF99PN2TQBX20

@@ -1,0 +1,21 @@
+id: magic-monopolies
+label: Magic monopolies
+parent: magic-politics
+children: []
+works:
+- king-of-scars-duology
+- the-corean-chronicles
+- noon-onyx
+- the-stonewater-kingdom
+- empire-of-the-wolf
+definition: Political fantasy in which authorities or their challengers contest who owns, licenses or deploys a supernatural
+  power that society already uses. The governing fight is over who gets to control it, not whether the relevant magic should
+  be permitted to exist.
+status: accepted
+image: 1148-magic-monopolies.webp
+portrait: 1148-magic-monopolies.webp
+creation:
+  date: '2026-12-21'
+  split_from: magic-politics
+  approval_message: phonemsg-01MAD36VX9GH4TGKR4F81BTH49
+  proposal_message: phonemsg-01MAD2G4598EKCF99PN2TQBX20

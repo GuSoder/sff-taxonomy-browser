@@ -3,12 +3,19 @@ title: The Scorched Throne
 authors:
 - Sara Hashem
 first_published: 2023
-canonical_genre: magic-politics
+canonical_genre: magic-prohibition
 placement_status: accepted
-placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Magic politics
-placement_rationale: After Nizahl destroys Jasad and bans magic in the surviving kingdoms, a fugitive heir is forced into
-  a bargain with the prince enforcing that ban. When survivors ask her to restore Jasad, the fight turns on who gets to
-  wield magic and who can take it away.
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Magic politics > Magic
+  prohibition
+placement_rationale: 'The Jasad conquest is followed by explicit prohibition of magic across the kingdoms; a surviving wielder
+  and her kingdom fight over that ban.
+
+
+  Prior placement evidence (earlier destination superseded by the approved split):
+
+  After Nizahl destroys Jasad and bans magic in the surviving kingdoms, a fugitive heir is forced into a bargain with the
+  prince enforcing that ban. When survivors ask her to restore Jasad, the fight turns on who gets to wield magic and who
+  can take it away.'
 classification_sources:
 - https://www.hachette.co.uk/titles/sara-hashem/the-jasad-heir/9780356520391/
 - https://www.hachette.co.uk/titles/sara-hashem/the-jasad-heir/9780356521862/
@@ -42,3 +49,10 @@ placement_history:
   reason: After Nizahl destroys Jasad and bans magic in the surviving kingdoms, a fugitive heir is forced into a bargain
     with the prince enforcing that ban. When survivors ask her to restore Jasad, the fight turns on who gets to wield magic
     and who can take it away.
+- date: '2026-12-21'
+  to: magic-prohibition
+  reason: The Jasad conquest is followed by explicit prohibition of magic across the kingdoms; a surviving wielder and her
+    kingdom fight over that ban.
+  approval_message: phonemsg-01MAD36VX9GH4TGKR4F81BTH49
+  proposal_message: phonemsg-01MAD2G4598EKCF99PN2TQBX20
+  from: magic-politics

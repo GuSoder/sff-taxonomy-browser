@@ -1,0 +1,21 @@
+id: magic-prohibition
+label: Magic prohibition
+parent: magic-politics
+children: []
+works:
+- moontide-and-magic-rise
+- od-magic
+- the-scorched-throne
+- the-tears-of-artamon
+- dragonvarld
+definition: Political fantasy in which an authority tries to outlaw, extinguish or prevent the spread of a kind of magic.
+  The governing fight is whether that power may exist or be practised at all in the community affected by the ban. Not Magic
+  monopolies, where rival authorities want to own or use a power they expect to keep.
+status: accepted
+image: 1147-magic-prohibition.webp
+portrait: 1147-magic-prohibition.webp
+creation:
+  date: '2026-12-21'
+  split_from: magic-politics
+  approval_message: phonemsg-01MAD36VX9GH4TGKR4F81BTH49
+  proposal_message: phonemsg-01MAD2G4598EKCF99PN2TQBX20
