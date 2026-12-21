@@ -1,0 +1,45 @@
+id: heart-of-gold
+title: Heart of Gold
+authors: &id001
+- Sharon Shinn
+first_published: 2000
+canonical_genre: earthborn
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > Anthropological science fiction
+  > Earthborn
+placement_rationale: In a city shared by the matriarchal Indigo and patriarchal Gulden, a scientist and a woman raised
+  among the Gulden confront the prejudices, duties and loyalties that divide them.
+classification_sources:
+- https://www.sharonshinn.info/heartofgold.shtml
+- https://blog.geekitude.com/2020/05/12/sharon-shinn-guest-of-honor-interview-at-armadillocon-2004/
+- https://www.kirkusreviews.com/book-reviews/sharon-shinn/heart-of-gold-2/
+- https://publishersweekly.com/9780441006915
+- https://www.isfdb.org/cgi-bin/pl.cgi?16626=
+- https://hiddenscifi.com/book/9424/heart-of-gold/
+- https://www.fact.org/reading/?p=979
+- https://www.rachelneumeier.com/2016/12/15/recent-reading-heart-of-gold-and-blood-by-sharon-shinn/
+- https://www.sharonshinn.info/quatrain.shtml
+- https://www.penguinrandomhouse.com/books/296226/heart-of-gold-by-sharon-shinn/
+books:
+- title: Heart of Gold
+  authors: *id001
+  year: 2000
+  first_publication: 2000-04
+  cover_url: https://publishersweekly.com/cover/9780441006915
+  shows_english_title: true
+  edition:
+    publisher: Ace Books
+    isbn: '9780441006915'
+    format: trade paperback
+cover_curation:
+  status: complete
+  source: Publishers Weekly flat front for the first Ace trade edition; cover matched to Sharon Shinn’s identified original
+    jacket
+  selected_url: https://publishersweekly.com/cover/9780441006915
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC08799
+placement_history:
+- date: '2026-12-21'
+  to: earthborn
+  reason: In a city shared by the matriarchal Indigo and patriarchal Gulden, a scientist and a woman raised among the
+    Gulden confront the prejudices, duties and loyalties that divide them.
