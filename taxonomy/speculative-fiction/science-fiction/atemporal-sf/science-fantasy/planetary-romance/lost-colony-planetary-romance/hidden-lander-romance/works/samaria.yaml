@@ -1,0 +1,83 @@
+id: samaria
+title: Samaria
+authors: &id001
+- Sharon Shinn
+first_published: 1996
+canonical_genre: hidden-lander-romance
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Science fantasy > Planetary romance > Lost-colony
+  planetary romance > Hidden lander romance
+placement_rationale: A colony worships the ship that brought its ancestors there. Angels sing to it for help, while its
+  rulers guard the truth about their god and try to stop people from learning it.
+classification_sources:
+- https://www.sharonshinn.info/archangel.shtml
+- https://www.sharonshinn.info/jovahsangel.shtml
+- https://www.sharonshinn.info/allfiles.shtml
+- https://www.sharonshinn.info/angelica.shtml
+- https://www.sharonshinn.info/angelseeker.shtml
+- https://www.penguinrandomhouse.com/series/ANG/angel/
+- https://www.penguinrandomhouse.com/books/341928/archangel-by-sharon-shinn/
+- https://sfsite.com/04a/all30.htm
+- https://stevesreads.com/alleluia.html
+- https://www.isfdb.org/cgi-bin/pe.cgi?11670=
+- https://www.abebooks.com/first-edition/Archangel-Samaria-Book-1-Shinn-Sharon/30851461908/bd
+- https://www.bookstores.com/books/angelica-sharon-shinn/9780441010134
+- https://www.bookstores.com/books/angel-seeker-sharon-shinn/9780441011346
+books:
+- title: Archangel
+  authors: *id001
+  year: 1996
+  cover_url: https://pictures.abebooks.com/inventory/30851461908._SL300_.jpg
+  shows_english_title: true
+  first_edition:
+    publisher: Ace Books
+    isbn: '9780441003303'
+    format: trade paperback
+- title: Jovah's Angel
+  authors: *id001
+  year: 1997
+  cover_url: https://images1.penguinrandomhouse.com/cover/9780441005192
+  shows_english_title: true
+  first_edition:
+    publisher: Ace Books
+    isbn: '9780441004041'
+    format: trade paperback
+  cover_edition: Ace mass-market paperback, 9780441005192, retaining Palencar’s original illustration
+- title: The Alleluia Files
+  authors: *id001
+  year: 1998
+  cover_url: https://m.media-amazon.com/images/I/41FPK1ANDML.jpg
+  shows_english_title: true
+  first_edition:
+    publisher: Ace Books
+    isbn: '9780441005055'
+    format: trade paperback
+- title: Angelica
+  authors: *id001
+  year: 2003
+  cover_url: https://cdn.bookstores.com/t/9780441010134.jpg
+  shows_english_title: true
+  first_edition:
+    publisher: Ace Books
+    isbn: '9780441010134'
+    format: hardcover
+- title: Angel-Seeker
+  authors: *id001
+  year: 2004
+  cover_url: https://cdn.bookstores.com/t/9780441011346.jpg
+  shows_english_title: true
+  first_edition:
+    publisher: Ace Books
+    isbn: '9780441011346'
+    format: hardcover
+cover_curation:
+  status: complete
+  source: English Ace title-specific fronts; original Palencar art in later Ace paperback for Jovah’s Angel
+  selected_url: https://pictures.abebooks.com/inventory/30851461908._SL300_.jpg
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC08794–96, MC08802, MC08809
+placement_history:
+- date: '2026-12-21'
+  to: hidden-lander-romance
+  reason: A colony worships the ship that brought its ancestors there. Angels sing to it for help, while its rulers guard
+    the truth about their god and try to stop people from learning it.
