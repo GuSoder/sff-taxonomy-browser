@@ -1,0 +1,7 @@
+# MC08694–96: Three Sean Wallace anthologies
+
+All three queue rows are SKIP-anthology. Sean Wallace edited these multi-author short-fiction anthologies; the shared Mammoth Books branding does not turn them into one fictional universe or make their component stories novels. No shelf or catalog count changes.
+
+- MC08694: The Mammoth Book of Dieselpunk. Hachette UK lists April 2, 2015, UK paperback ISBN 9781472118752, and describes a collection of stories edited by Wallace. The separate Running Press US edition is later. https://www.hachette.co.uk/titles/sean-wallace/the-mammoth-book-of-dieselpunk/9781472118752/ | https://www.isfdb.org/cgi-bin/pl.cgi?518356=
+- MC08695: The Mammoth Book of Steampunk Adventures. Hachette UK lists September 18, 2014, UK paperback ISBN 9781472110619, and credits 25 contributors. It is distinct from the earlier Mammoth Book of Steampunk, also edited by Wallace. https://www.hachette.co.uk/titles/sean-wallace/mammoth-book-of-steampunk-adventures/9781472110619/ | https://www.publishersweekly.com/978-0-7624-5464-8
+- MC08696: The Mammoth Book of Warriors and Wizardry. Hachette UK and ISFDB give September 18, 2014 for the UK release, paperback ISBN 9781472110626. Hachette describes short fantasy fiction from many authors and ISFDB identifies Wallace as editor. https://www.hachette.co.uk/titles/sean-wallace/the-mammoth-book-of-warriors-and-wizardry/9781472110626/ | https://www.isfdb.org/cgi-bin/title.cgi?1761048=
