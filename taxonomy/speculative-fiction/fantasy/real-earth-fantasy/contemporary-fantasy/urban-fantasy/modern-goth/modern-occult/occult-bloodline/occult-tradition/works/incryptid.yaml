@@ -5,54 +5,104 @@ authors:
 first_published: 2012
 canonical_genre: occult-tradition
 placement_status: accepted
-placement_rationale: 'Seanan McGuire''s InCryptid series (DAW, then Tor, from Discount Armageddon, March 2012, to Butterfly
-  Effects, March 2026; seananmcguire.com InCryptid FAQ, Wikipedia bibliography): humanity is not alone, the ''ghoulies and
-  ghosties'' are real and cryptozoology is a real science, humans are only the dominant species thanks to centuries of work
-  by a monster-hunting organization, the Covenant of St. George, and the Price family, a multi-generational line of cryptozoologists
-  and monster-sympathizers (Verity, a ballroom dancer and urban cryptid specialist; Alex; Antimony), shelter the cryptids
-  the Covenant would kill. 15 novels folded into the first as one shared universe (rule 11j); the Ghost Roads books are set
-  in the same universe but are a separate series with their own heroine and sit as their own card. Walk: Fantasy > Real-earth
-  fantasy > Urban fantasy > Modern Gothic > Modern occult (occult systems inside contemporary life) > Occult bloodline (family
-  inheritance and practiced ancestral trade open the occult world). Tried: Occult institutions (the Covenant is the antagonist,
-  the story is the Price family), Occult PI (not hired cases) and Paranormal aftermath (the world is not publicly
-  remade). Wobble: the Price inheritance is trained craft and family loyalty more than ancestral magic.'
+placement_rationale: The Price-Healy family passes down the work of finding and protecting cryptids in a hidden world.
+  Ghost Roads follows Rose Marshall in the ghostly side of the same world.
 books:
 - title: Discount Armageddon
   year: 2012
-  cover_url: https://covers.openlibrary.org/b/id/7557331-L.jpg
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB01-295x475.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Midnight Blue-Light Special
   year: 2013
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB02-558x900.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Half-Off Ragnarok
   year: 2014
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB03-844x877.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Pocket Apocalypse
   year: 2015
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB04-368x600.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Chaos Choreography
   year: 2016
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB05-1400x2199.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Magic for Nothing
   year: 2017
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB06-465x750.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Tricks for Free
   year: 2018
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB07-992x1600.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: That Ain't Witchcraft
   year: 2019
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB08-1400x2289.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Imaginary Numbers
   year: 2020
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB09-1271x2048.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Calculated Risks
   year: 2021
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB10-635x1024.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Spelunking Through Hell
   year: 2022
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB11-1706x2560.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Backpacking through Bedlam
   year: 2023
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB12-1000x1500.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Aftermarket Afterlife
   year: 2024
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB13-1650x2475.png
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Installment Immortality
   year: 2025
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB14-971x1500.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
 - title: Butterfly Effects
   year: 2026
+  cover_url: https://seananmcguire.com/img/covers/InCryptidB15-1500x971.jpg
+  shows_english_title: true
+  publication_cycle: InCryptid
+- title: Sparrow Hill Road
+  year: 2014
+  cover_url: https://seananmcguire.com/img/covers/GhostB01-665x1024.jpg
+  shows_english_title: true
+  publication_cycle: Ghost Roads
+- title: The Girl in the Green Silk Gown
+  year: 2018
+  cover_url: https://seananmcguire.com/img/covers/GhostB02-1939x2775.jpg
+  shows_english_title: true
+  publication_cycle: Ghost Roads
+- title: Angel of the Overpass
+  year: 2021
+  cover_url: https://seananmcguire.com/img/covers/GhostB03-1000x1500.jpg
+  shows_english_title: true
+  publication_cycle: Ghost Roads
 cover_curation:
   status: complete
-  source: Open Library / publisher
-  selected_url: https://covers.openlibrary.org/b/id/7557331-L.jpg
-  visually_reviewed_on: '2026-10-04'
+  source: Author-hosted English fronts, visually checked; first design for Sparrow Hill Road
+  selected_url: https://seananmcguire.com/img/covers/InCryptidB01-295x475.jpg
+  visually_reviewed_on: '2026-12-21'
   review_method: contact-sheet one-pass
 intake: ten-k walk v5 (queue ids MC08708, MC08717, MC08711, MC08719, MC08706, MC08716, MC08730, MC08726, MC08712, MC08705,
   MC08725, MC08701, MC08698, MC08715, MC08704)
@@ -62,4 +112,42 @@ placement_history:
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
 - date: '2026-10-18'
   to: occult-tradition
-  reason: 'Split of Occult bloodline at ten cards by what the inheritance is (curator "Approved" (phonemsg-01M58A56D2EB20J6KARM8W6VR4, 2026-10-18 10:09 PM), on his rename steer phonemsg-01M584PQEAJ0KEHYDEWG9JVSEH). Re-walked root-down into Occult tradition.'
+  reason: Split of Occult bloodline at ten cards by what the inheritance is (curator "Approved" (phonemsg-01M58A56D2EB20J6KARM8W6VR4,
+    2026-10-18 10:09 PM), on his rename steer phonemsg-01M584PQEAJ0KEHYDEWG9JVSEH). Re-walked root-down into Occult tradition.
+- date: '2026-12-21'
+  to: occult-tradition
+  reason: Folded author-confirmed Ghost Roads into the same universe without changing the host genre or book count. Curator
+    rule phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Modern Goth
+  > Modern occult > Occult bloodline > Occult tradition
+publication_note: 15 InCryptid novels and three Ghost Roads books, grouped by series. Sparrow Hill Road (2014) reworks
+  the earlier short-story cycle as one book.
+classification_sources:
+- https://seananmcguire.com/incryptidfaq.php
+- https://www.seananmcguire.com/incryptid.php
+- https://www.seananmcguire.com/ghostroads.php
+- https://seananmcguire.com/other.php
+- https://www.penguinrandomhouse.com/series/GR2/ghost-roads/
+- https://www.penguinrandomhouse.com/series/BBS/incryptid/
+- https://seananmcguire.com/TobyB20.php
+- https://reactormag.com/book-review-sparrow-hill-road-seanan-mcguire/
+- https://www.publishersweekly.com/pw/authorpage/seanan-mcguire.html
+series_groups:
+- InCryptid
+- Ghost Roads
+folded_fictions:
+- id: ghost-roads
+  from_genre: vengeful-spirits
+  prior_rationale: 'Seanan McGuire''s Ghost Roads (DAW: Sparrow Hill Road, May 2014; The Girl in the Green Silk Gown,
+    July 2018; Angel of the Overpass, May 2021; seananmcguire.com/ghostroads.php): Rose Marshall, killed at sixteen in
+    1952 on Sparrow Hill Road as the first victim of Bobby Cross, the man who sold his soul to live forever, is the Phantom
+    Prom Date of the urban legend and has run the ghostroads ever since, still furious about how she died and working
+    toward stopping Bobby Cross and being avenged. Three novels in one series. Walk: Fantasy > Real-earth fantasy > Nocturne
+    fantasy > Supernatural fantasy > Ghost stories > Revenants (a specific dead person remains as a purposeful presence)
+    > Vengeful spirits (returning dead with purpose turned outward, justice-seeking and settling scores). Tried: Unfinished
+    business (the living do not finish her story, she fights her own killer) and Ghost speakers (she is the ghost, not
+    a medium).'
+  prior_history:
+  - date: '2026-10-04'
+    to: vengeful-spirits
+    reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
