@@ -1,0 +1,50 @@
+id: the-tomorrow-log
+title: The Tomorrow Log
+authors: &id001
+- Sharon Lee
+- Steve Miller
+first_published: 2002
+canonical_genre: space-caper
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space opera > New space opera
+  > Space adventure > Space caper
+placement_rationale: A planetary crime lord forces Gem, an electronics expert and thief, into stealing an artifact. He
+  has to work with allies to get it and survive the fallout.
+classification_sources:
+- https://splinteruniverse.com/?page_id=1564
+- https://sharonleewriter.com/lee-and-miller-handy-clickable-catalog-of-books/
+- https://www.baen.com/the-tomorrow-log-and-dragon-tide.html
+- https://www.baen.com/Chapters/1892065878/1892065878___1.htm
+- https://www.baen.com/Chapters/1892065878/1892065878___5.htm
+- https://www-users.york.ac.uk/~ss44/books/pages/l/SharonLee.htm
+- https://hikeeba.com/project/the-tomorrow-log/
+- https://obnb.uk/p13567994-the-tomorrow-log
+- https://isfdb.stoecker.eu/cgi-bin/title.cgi?854671=
+- https://isfdb.stoecker.eu/cgi-bin/pl.cgi?51948
+- https://rolanni.dreamwidth.org/tag/srm+publisher
+books:
+- title: The Tomorrow Log
+  authors: *id001
+  year: 2002
+  first_publication: '2002'
+  first_edition:
+    publisher: Embiid Publishing
+    format: ebook
+  cover_url: https://isfdb.stoecker.eu/images/8/87/TMRRWLG2003.jpg
+  shows_english_title: true
+  cover_edition:
+    publisher: Meisha Merlin
+    first_publication: 2003-02
+    isbn: 1-892065-86-X
+    format: hardcover
+cover_curation:
+  status: complete
+  source: ISFDB original Meisha Merlin print front (2003); first publication electronic (2002)
+  selected_url: https://isfdb.stoecker.eu/images/8/87/TMRRWLG2003.jpg
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC08790, separate title from the mixed bundle
+placement_history:
+- date: '2026-12-21'
+  to: space-caper
+  reason: A planetary crime lord forces Gem, an electronics expert and thief, into stealing an artifact. He has to work
+    with allies to get it and survive the fallout.
