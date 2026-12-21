@@ -1,0 +1,49 @@
+id: moonworlds-saga
+title: Moonworlds Saga
+authors:
+- Sean McMullen
+first_published: 2002
+canonical_genre: magitech
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Sword and sorcery > Technofantasy > Magitech
+placement_rationale: On two invented moons, sorcerers and sailors face the machines that put magic to work, from a weapon
+  that wipes out a continent to the devices that carry an invasion across space and reach into time.
+classification_sources:
+- https://seanmcmullen.net.au/voyage-of-the-shadowmoon/
+- https://seanmcmullen.net.au/glass-dragons/
+- https://seanmcmullen.net.au/voidfarer/
+- https://seanmcmullen.net.au/time-engine/
+- https://strangehorizons.com/wordpress/non-fiction/articles/interview-sean-mcmullen/
+- https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?23+742=
+- https://www.isfdb.org/cgi-bin/pe.cgi?7690=
+- https://sf-encyclopedia.com/entry/mcmullen_sean
+books:
+- title: Voyage of the Shadowmoon
+  year: 2002
+  cover_url: https://seanmcmullen.net.au/wp-content/uploads/2018/09/book-cover3-voyage-of-the-shadowmoon.jpeg
+  shows_english_title: true
+- title: Glass Dragons
+  year: 2004
+  cover_url: https://seanmcmullen.net.au/wp-content/uploads/2018/09/book-cover3-glass-dragons.jpeg
+  shows_english_title: true
+- title: Voidfarer
+  year: 2006
+  cover_url: https://seanmcmullen.net.au/wp-content/uploads/2018/09/book-cover3-voidfarer.jpeg
+  shows_english_title: true
+- title: The Time Engine
+  year: 2008
+  cover_url: https://seanmcmullen.net.au/wp-content/uploads/2018/09/book-cover3-time-engine.jpeg
+  shows_english_title: true
+cover_curation:
+  status: complete
+  source: Verified original Tor hardcover jacket fronts, author-hosted; artists Doug Beekman, Todd Lockwood and Julie
+    Bell
+  selected_url: https://seanmcmullen.net.au/wp-content/uploads/2018/09/book-cover3-voyage-of-the-shadowmoon.jpeg
+  shows_english_title: false
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC08679, MC08682–84; complete four published novels
+placement_history:
+- date: '2026-12-21'
+  to: magitech
+  reason: On two invented moons, sorcerers and sailors face the machines that put magic to work, from a weapon that wipes
+    out a continent to the devices that carry an invasion across space and reach into time.
