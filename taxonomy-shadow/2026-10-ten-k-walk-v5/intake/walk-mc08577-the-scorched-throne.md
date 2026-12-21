@@ -1,0 +1,18 @@
+# MC08577 and MC08578: The Scorched Throne
+
+One completed two-novel fiction by Sara Hashem, expressly called a duology in Orbit's description of its conclusion. The Jasad Heir was first published on 18 July 2023 (Kirkus, US Orbit, OverDrive and the UK ebook list this date; some UK print editions followed on 20 July). The Jasad Crown followed on 15 July 2025 in the US and UK. Anchor MC08577 (The Jasad Crown) PLACED; MC08578 (The Jasad Heir) FOLDED. Books are listed in publication order. The 2027 Merciful Carnage remains separately logged as a forthcoming new duology; no shared cast or setting is established. No other published volume is attached to this fiction. Both live cover links are complete Hachette UK jackets, not assumed to be first-edition art.
+
+**Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Magic politics.** The setting is an invented group of kingdoms sharing a history of magic, not historical Egypt or a retelling of a preexisting myth. The massacre and suppression at the start extend across countries, and the sequel follows both the Jasadi resistance and the heir to the power enforcing the prohibition. In The Jasad Heir, Jasad was destroyed as the last kingdom whose people still wielded magic; the public ban enforced by Nizahl reaches the other kingdoms. Sylvia's visible use of forbidden power lets Arin pressure her into becoming a champion and bait for hidden survivors. He acts as the ban's enforcer, and the deal is about who may use or keep that power in public. In The Jasad Crown, the Urabi need Sylvia and her magic to restore Jasad, while Arin is caught between putting down the people his state has suppressed and what he learns about his family's justification for its policy. The public contest over whether this group may wield magic, and what happens to the wider order once rulers lose their monopoly on that decision, links both volumes. Grishaverse and The Stonewater Kingdom are useful comparators for political bargains and coercion organized around who controls supernatural power.
+
+The other viable lenses were tested before checking space. The hidden-heir arc and the relationship between rival heirs are prominent. But the politics do not turn principally on a false appearance after the first book; her identity no longer supplies the mechanism in the second. The restored kingdom involves who gets to use magic, not simply installing the rightful ruler. Nor does a single road quest carry the story; a tournament, public restrictions and the bargaining between competing societies do. The cross-crown romance matters, but the caster ban, the organized pursuit of Jasad's survivors and the eventual political contest do not depend on a romance becoming possible. Broad revolt is ascendant in the conclusion; it does not organize the first volume in the way the magic ban and its enforcement do. Magic politics moves from eight to nine without a definition or portrait change.
+
+- https://www.hachette.co.uk/titles/sara-hashem/the-jasad-heir/9780356520391/
+- https://www.hachette.co.uk/titles/sara-hashem/the-jasad-heir/9780356521862/
+- https://www.hachette.co.uk/titles/sara-hashem/the-jasad-crown/9780356525464/
+- https://www.isfdb.org/cgi-bin/title.cgi?3482687=
+- https://www.kirkusreviews.com/book-reviews/sara-hashem/jasad-heir/
+- https://www.overdrive.com/media/9384280/the-jasad-heir
+- https://locusmag.com/review/archita-mittra-reviews-the-jasad-heir-by-sara-hashem/
+- https://reactormag.com/book-review-the-jasad-heir-by-sara-hashem/
+- https://fantasy-hive.co.uk/2023/07/interview-with-sarah-hashem-the-jasad-heir/
+- https://www.thawra.co.uk/essay-review/the-scorched-throne-duology
