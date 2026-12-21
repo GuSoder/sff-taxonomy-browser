@@ -20,3 +20,5 @@ War and caste are crucial conditions, but the protagonist serves near the army r
 - https://www.thriftbooks.com/w/wildfire_sarah-micklem/792211/
 - https://www.chronogram.com/arts/cottage-industry-2192474/
 - https://psychopomp.com/fantasy/miscellaneous/book-review-wildfire-by-sarah-micklem/
+
+Cover delivery: the flat Wildfire retailer thumbnail decoded independently but not in the deployed 390px browser. Use the clean, matching original jacket design from Scribner’s own image feed for its ebook record, not a changed first-publication date or a newly photographed copy.
