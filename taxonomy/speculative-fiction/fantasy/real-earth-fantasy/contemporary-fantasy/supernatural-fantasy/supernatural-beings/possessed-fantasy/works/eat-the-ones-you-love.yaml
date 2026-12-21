@@ -7,8 +7,9 @@ canonical_genre: possessed-fantasy
 placement_status: accepted
 placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Supernatural fantasy > Supernatural
   beings > Possessed fantasy
-placement_rationale: An uncanny orchid infiltrates the thoughts and bodies of people in a Dublin mall. It draws Shell
-  into its plan to take over Neve, and the final rescue attempt confronts what their merger has made.
+placement_rationale: Two connected Irish novels. In the first, an uncanny orchid infiltrates the minds and bodies of people
+  at a Dublin mall and tries to take over Neve. Strange Is the Light follows a different presence that turns a childhood
+  game and long-held secrets against a circle of friends on Valentia Island.
 classification_sources:
 - https://torpublishinggroup.com/eat-the-ones-you-love/?format=hardback&isbn=9781250910691
 - https://www.isfdb.org/cgi-bin/pl.cgi?1050422=
@@ -19,10 +20,30 @@ classification_sources:
 - https://www.supersummary.com/eat-the-ones-you-love/summary/
 - https://www.washingtonindependentreviewofbooks.com/bookreview/eat-the-ones-you-love-a-novel
 - https://www.publishersweekly.com/9781250910691
+- https://torpublishinggroup.com/strange-is-the-light/?format=hardback&isbn=9781250910882
+- https://titanbooks.com/71695-strange-is-the-light/
+- https://bryonywoods.co.uk/books/strange-is-the-light/
+- https://locusmag.com/2026/09/new-book-releases-sep-8-2026/
+- https://www.netgalley.com/catalog/book/805531
+- https://www.jellybooks.com/cloud_reader/excerpts/strange-is-the-light_9781803366791-ex/54w4Q
+- https://www.libraryjournal.com/review/strange-is-the-light--100013953
+- https://britishfantasysociety.org/review/strange-is-the-light-by-sarah-maria-griffin/
+- https://gnofhorror.com/strange-is-the-light/
+- https://smittenforfiction.ca/2026/09/06/strange-is-the-light-by-sarah-maria-griffin/
+- https://www.goodreads.com/book/show/244947367
+- https://stellar.ie/trending/by-the-book-sarah-maria-griffin-refuses-to-define-genre/151823
+- https://podcast.show/turnthepage/turn-the-page-episode-420f-sarah-maria-griffin/
+- http://turnthepage.blubrry.net/2026/09/17/turn-the-page-episode-420f/
+- https://titanbooks.com/creators/sarah-maria-griffin/
+- https://booksupstairs.ie/all-events/launch-strange-is-the-light-by-sarah-maria-griffin/
 books:
 - title: Eat the Ones You Love
   year: 2025
   cover_url: https://www.publishersweekly.com/cover/9781250910691
+  shows_english_title: true
+- title: Strange Is the Light
+  year: 2026
+  cover_url: https://covers.bksh.co/cover805531-medium.png
   shows_english_title: true
 cover_curation:
   status: complete
@@ -30,9 +51,14 @@ cover_curation:
   selected_url: https://www.publishersweekly.com/cover/9781250910691
   shows_english_title: true
   visually_reviewed_on: '2026-12-21'
-intake: ten-k walk v5 MC08630; first published 2025-04-22
+intake: ten-k walk v5 MC08630 and MC08631; Tor originals 2025-04-22 and 2026-09-08 (the latter simultaneous with Titan
+  UK)
 placement_history:
 - date: '2026-12-21'
   to: possessed-fantasy
   reason: An uncanny orchid infiltrates the thoughts and bodies of people in a Dublin mall. It draws Shell into its plan
     to take over Neve, and the final rescue attempt confronts what their merger has made.
+- date: '2026-12-21'
+  to: possessed-fantasy
+  reason: Folded Strange Is the Light after author confirmation of an on-page returning character. Kept the established
+    leaf for the defining takeover in the first novel; the second has a different supernatural mechanism.
