@@ -1,0 +1,17 @@
+id: subterranean-world-portals
+label: Subterranean world portals
+parent: uncanny-thresholds
+definition: 'This shelf describes the destination in uncanny portal fictions: an inhabited underground world with its own
+  society and material life, not a realm of the dead. It carries inherited placements and does not widen the existing Portal
+  fantasy crossing gate or make an ordinary cave a portal.'
+status: accepted
+children: []
+image: 1144-subterranean-world-portals.webp
+works:
+- the-green-child
+- the-coming-race
+creation:
+  date: '2026-12-21'
+  approval_message: phonemsg-01MACAMN2AJW3NX42H6ARPVY9F
+  proposal_message: phonemsg-01MACA7JJBBYB5A4R8ZCER5MWN
+  split_from: uncanny-thresholds

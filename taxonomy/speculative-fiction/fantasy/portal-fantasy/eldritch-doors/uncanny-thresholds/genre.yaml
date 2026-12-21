@@ -1,17 +1,29 @@
 id: uncanny-thresholds
 label: Uncanny thresholds
 parent: eldritch-doors
-definition: 'Pure umbrella for uncanny anchored-threshold fantasy, partitioned by what the crossing is for: Visionary thresholds
-  (vision, reckoning and contemplation) or Quest thresholds (an outward mission, rescue or chase). Includes solemn, philosophical
-  and Gothic encounters; work-specific curator rulings are preserved.'
+definition: Dark or adult portal fantasy whose uncanny destination has a distinctive order of its own. The threshold opens
+  onto a world shaped by the dead, inner life, myth, enchanted institutions, hidden ancestry, impossible architecture or
+  subterranean society. Browse by what is on the other side rather than by what the traveler sets out to do. Established
+  work-specific crossing caveats are preserved.
 status: umbrella
 ruling: the curator, 2026-09-22 15:05 CEST
 children:
-- visionary-thresholds
-- quest-thresholds
+- underworld-portals
+- mind-shaped-realm-portals
+- myth-shaped-realm-portals
+- enchanted-civilization-portals
+- hidden-homeland-portals
+- impossible-house-portals
+- subterranean-world-portals
 image: 282-uncanny-thresholds.webp
 works: []
 history:
 - date: '2026-10-07'
   change: Split with umbrella at ten fictions; approved 5/5 axis and names amended to thresholds by curator phonemsg-01M4BCDQRD3XSZM9P4P00M1S9Q,
     16:31:34 CEST.
+- date: '2026-12-21'
+  change: Replaced the Visionary and Quest hierarchy with seven destinations and no direct works; prior node and work-specific
+    rulings remain recorded.
+  approval_message: phonemsg-01MACAMN2AJW3NX42H6ARPVY9F
+  proposal_message: phonemsg-01MACA7JJBBYB5A4R8ZCER5MWN
+  clarification_message: phonemsg-01MACAKR2QNB37DRJS0R4QK7CV

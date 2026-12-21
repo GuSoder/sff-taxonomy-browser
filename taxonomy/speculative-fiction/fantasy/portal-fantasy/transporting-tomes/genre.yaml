@@ -3,8 +3,8 @@ label: Transporting tomes
 parent: portal-fantasy
 children: []
 image: 128-transporting-tomes.webp
-definition: Portal fantasy whose crossing is carried by a book, text or act of reading. Text includes cartographic maps, not only prose. The child-story-rooted name
-  guides the user; the textual mechanism governs.
+definition: Portal fantasy whose crossing is carried by a book, text or act of reading. Text includes cartographic maps,
+  not only prose. The child-story-rooted name guides the user; the textual mechanism governs.
 status: provisional
 works:
 - the-neverending-story
@@ -15,3 +15,8 @@ works:
 - maggie-the-undying
 - the-little-country
 - a-princess-of-roumania
+- the-book-of-doors
+history:
+- date: '2026-12-21'
+  change: 'Approved move in the Uncanny thresholds destination redesign: The Book of Doors'
+  approval_message: phonemsg-01MACAMN2AJW3NX42H6ARPVY9F

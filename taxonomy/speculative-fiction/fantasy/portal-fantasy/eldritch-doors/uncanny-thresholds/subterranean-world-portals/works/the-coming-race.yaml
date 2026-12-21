@@ -1,0 +1,50 @@
+id: the-coming-race
+title: The Coming Race
+authors:
+- Edward Bulwer-Lytton
+first_published: 1871
+canonical_genre: subterranean-world-portals
+placement_status: accepted
+placement_rationale: 'Speculative fiction > Fantasy > Portal fantasy > Eldritch doors > Uncanny thresholds > Subterranean
+  world portals
+
+
+  The Vril-ya are a subterranean civilization whose order and powers contrast with the world above. Preserved as an explicitly
+  approved inherited Portal placement, not evidence that Hollow Earth is a separate dimension or that a descent alone is
+  a portal.
+
+
+  Prior placement evidence (preserved for provenance; any old shelf mentioned above is superseded):
+
+  Source-read root-down: Speculative fiction > Fantasy > Portal fantasy > Eldritch doors > Uncanny thresholds > Visionary
+  thresholds. The traveler observes the subterranean Vril-ya social order at length. The utopian-satirical encounter governs
+  over the danger and escape coda.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/bulwer_lytton_edward
+- https://gutenberg.org/files/1951/1951-h/1951-h.htm
+cover_curation:
+  status: complete
+  selected_url: cover-the-coming-race.webp
+  shows_english_title: true
+  review_method: existing reviewed cover; held cards one-pass official cover
+placement_history:
+- date: '2026-10-07'
+  to: uncanny-thresholds
+  reason: 'Pre-split placement rationale preserved: Actual-tree walk: Speculative fiction -> Fantasy -> Portal fantasy ->
+    Eldritch doors. A mine chasm and cavern descent physically anchor the crossing into the Vril-ya world; the subterranean
+    encounter is solemn and uncanny. Split re-walk: Speculative fiction -> Fantasy -> Portal fantasy -> Eldritch doors ->
+    Uncanny thresholds; its solemn, philosophical, Gothic or ontologically strange crossing governs.'
+- date: '2026-10-07'
+  from: uncanny-thresholds
+  to: visionary-thresholds
+  reason: 'Source-read root-down: Speculative fiction > Fantasy > Portal fantasy > Eldritch doors > Uncanny thresholds >
+    Visionary thresholds. The traveler observes the subterranean Vril-ya social order at length. The utopian-satirical encounter
+    governs over the danger and escape coda. Curator split naming ruling phonemsg-01M4BCDQRD3XSZM9P4P00M1S9Q'
+- date: '2026-12-21'
+  to: subterranean-world-portals
+  reason: The Vril-ya are a subterranean civilization whose order and powers contrast with the world above. Preserved as
+    an explicitly approved inherited Portal placement, not evidence that Hollow Earth is a separate dimension or that a
+    descent alone is a portal.
+  approval_message: phonemsg-01MACAMN2AJW3NX42H6ARPVY9F
+  proposal_message: phonemsg-01MACA7JJBBYB5A4R8ZCER5MWN
+  from: visionary-thresholds

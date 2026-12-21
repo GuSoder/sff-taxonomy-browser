@@ -1,0 +1,18 @@
+id: underworld-portals
+label: Underworld portals
+parent: uncanny-thresholds
+definition: Anchored-threshold fantasy where crossing goes into a country of the dead or a spiritual underworld. The dead,
+  their custodians, or infernal powers make this a place with rules of its own. An underground society, an incidental ghost,
+  and a predatory dream are different.
+status: accepted
+children: []
+image: 1138-underworld-portals.webp
+works:
+- dead-set-kadrey
+- the-sword-of-michael
+- the-whispering-dark
+creation:
+  date: '2026-12-21'
+  approval_message: phonemsg-01MACAMN2AJW3NX42H6ARPVY9F
+  proposal_message: phonemsg-01MACA7JJBBYB5A4R8ZCER5MWN
+  split_from: uncanny-thresholds

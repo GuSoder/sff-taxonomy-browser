@@ -1,0 +1,48 @@
+id: lilith
+title: Lilith
+authors:
+- George MacDonald
+first_published: 1895
+canonical_genre: myth-shaped-realm-portals
+placement_status: accepted
+placement_rationale: 'Speculative fiction > Fantasy > Portal fantasy > Eldritch doors > Uncanny thresholds > Myth-shaped
+  realm portals
+
+
+  The region reached through the mirror gives Biblical and adjacent mythic figures material lives, using its geography to
+  think about death and salvation rather than merely staging a visit to the dead.
+
+
+  Prior placement evidence (preserved for provenance; any old shelf mentioned above is superseded):
+
+  Source-read root-down: Speculative fiction > Fantasy > Portal fantasy > Eldritch doors > Uncanny thresholds > Visionary
+  thresholds. Mirror crossings lead to a spiritual pilgrimage of repentance, death and redemption; inner reckoning governs
+  over adventure.'
+classification_sources:
+- https://www.eerdmans.com/9780802860613/lilith/
+- https://www.gutenberg.org/ebooks/1640
+cover_curation:
+  status: complete
+  selected_url: https://eerdmans-publishing-us.imgix.net/covers/9780802860613.jpg?auto=format&w=1200
+  shows_english_title: true
+  review_method: existing reviewed cover; held cards one-pass official cover
+placement_history:
+- date: '2026-10-07'
+  to: uncanny-thresholds
+  reason: 'Pre-split placement rationale preserved: Actual-tree re-walk: Speculative fiction -> Fantasy -> Portal fantasy
+    -> Eldritch doors. The library mirror is anchored; the adult metaphysical story is solemn and dark. Split re-walk: Speculative
+    fiction -> Fantasy -> Portal fantasy -> Eldritch doors -> Uncanny thresholds; its solemn, philosophical, Gothic or ontologically
+    strange crossing governs.'
+- date: '2026-10-07'
+  from: uncanny-thresholds
+  to: visionary-thresholds
+  reason: 'Source-read root-down: Speculative fiction > Fantasy > Portal fantasy > Eldritch doors > Uncanny thresholds >
+    Visionary thresholds. Mirror crossings lead to a spiritual pilgrimage of repentance, death and redemption; inner reckoning
+    governs over adventure. Curator split naming ruling phonemsg-01M4BCDQRD3XSZM9P4P00M1S9Q'
+- date: '2026-12-21'
+  to: myth-shaped-realm-portals
+  reason: The region reached through the mirror gives Biblical and adjacent mythic figures material lives, using its geography
+    to think about death and salvation rather than merely staging a visit to the dead.
+  approval_message: phonemsg-01MACAMN2AJW3NX42H6ARPVY9F
+  proposal_message: phonemsg-01MACA7JJBBYB5A4R8ZCER5MWN
+  from: visionary-thresholds

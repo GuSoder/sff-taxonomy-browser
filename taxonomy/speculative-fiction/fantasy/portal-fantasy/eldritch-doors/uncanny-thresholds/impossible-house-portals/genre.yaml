@@ -1,0 +1,17 @@
+id: impossible-house-portals
+label: Impossible house portals
+parent: uncanny-thresholds
+definition: Anchored-threshold fantasy where the architecture is itself an otherworld or its defining form. Beyond the door
+  or stairs a house has more space, time or physical possibility than its ordinary exterior allows, rather than merely holding
+  a way into an unrelated country.
+status: accepted
+children: []
+image: 1143-impossible-house-portals.webp
+works:
+- piranesi
+- the-haunted-woman
+creation:
+  date: '2026-12-21'
+  approval_message: phonemsg-01MACAMN2AJW3NX42H6ARPVY9F
+  proposal_message: phonemsg-01MACA7JJBBYB5A4R8ZCER5MWN
+  split_from: uncanny-thresholds

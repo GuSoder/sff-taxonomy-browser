@@ -1,0 +1,20 @@
+id: enchanted-civilization-portals
+label: Enchanted civilization portals
+parent: uncanny-thresholds
+definition: Anchored-threshold fantasy into a society whose public rules and institutions are shaped by how magic is used
+  or controlled. The place has its own organized life rather than being a dream, a personal refuge or an embodiment of inherited
+  myth.
+status: accepted
+children: []
+image: 1141-enchanted-civilization-portals.webp
+works:
+- the-eldarn-sequence
+- the-lion-of-farside
+- the-books-of-barakhai
+- a-peculiar-peril
+- of-sorcery-and-science
+creation:
+  date: '2026-12-21'
+  approval_message: phonemsg-01MACAMN2AJW3NX42H6ARPVY9F
+  proposal_message: phonemsg-01MACA7JJBBYB5A4R8ZCER5MWN
+  split_from: uncanny-thresholds
