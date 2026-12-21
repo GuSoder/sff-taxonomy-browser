@@ -5,29 +5,66 @@ authors:
 first_published: 2010
 canonical_genre: town-fae-heritage
 placement_status: accepted
-placement_rationale: 'Sharon Lee''s Carousel books (Baen: Carousel Tides, 2010; Carousel Sun, 2014; Carousel Seas, 2015; Baen,
-  Simon & Schuster, sharonleewriter.com ''About the Carousel Books''): in the small Maine resort town of Archers Beach, Kate
-  Archer comes home after years away when her grandmother vanishes and leaves her the family carousel and the Land, with the
-  powers and duties of its guardian, in a hidden world of Black Dogs, selkies and the spirits of land and sea. Three novels
-  in one setting folded into the first (rule 11j). Walk: Fantasy > Real-earth fantasy > Urban fantasy > Fae founders (old
-  Faerie peoples, courts and bargains survive into and shape the modern world) > Small-town fae (Faerie peoples living on
-  in a village or county where everyone knows everyone). Tried: Occult bloodline (the inheritance is a guardianship of one
-  town''s land, not urban occult life) and Paranormal neighbours (the beings are not publicly known). Wobble: the beings are
-  selkies, spirits and Black Dogs rather than a Faerie court; Small-town fae is the nearest honest home.'
+placement_rationale: Kate Archer returns to her own Maine seaside town and inherits guardianship of the family carousel
+  and its land. The old fae duty follows her through all three novels.
 books:
 - title: Carousel Tides
   year: 2010
-  cover_url: https://covers.openlibrary.org/b/id/6667571-L.jpg
+  authors:
+  - Sharon Lee
+  cover_url: https://isfdb.stoecker.eu/images/b/b1/CRSLTDSJVJ2010.jpg
+  shows_english_title: true
+  first_publication_source: https://isfdb.stoecker.eu/cgi-bin/title.cgi?1170681
+  first_edition:
+    publisher: Baen Books
+    format: ebook
+    isbn: 978-1-61824-791-9
+  cover_edition:
+    publisher: Baen Books
+    year: 2010
+    format: trade paperback
+    isbn: 978-1-4391-3395-8
+    source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?330955
 - title: Carousel Sun
   year: 2014
+  authors:
+  - Sharon Lee
+  cover_url: https://isfdb.stoecker.eu/images/6/60/CRSLSNFHZJ2014.jpg
+  shows_english_title: true
+  first_publication_source: https://isfdb.stoecker.eu/cgi-bin/title.cgi?1673216
+  first_edition:
+    publisher: Baen Books
+    format: ebook
+    isbn: 978-1-62579-245-7
+  cover_edition:
+    publisher: Baen Books
+    year: 2014
+    format: trade paperback
+    isbn: 978-1-4767-3623-5
+    source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?435451
 - title: Carousel Seas
-  year: 2015
+  year: 2014
+  authors:
+  - Sharon Lee
+  cover_url: https://isfdb.stoecker.eu/images/4/40/CRSLSSRCHR2015.jpg
+  shows_english_title: true
+  first_publication_source: https://isfdb.stoecker.eu/cgi-bin/title.cgi?1795717
+  first_edition:
+    publisher: Baen Books
+    format: ebook
+    isbn: 978-1-62579-341-6
+  cover_edition:
+    publisher: Baen Books
+    year: 2015
+    format: trade paperback
+    isbn: 978-1-4767-3696-9
+    source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?490744
+  first_publication: '2014-12-09'
 cover_curation:
   status: complete
-  source: Open Library / publisher
-  selected_url: https://covers.openlibrary.org/b/id/6667571-L.jpg
-  visually_reviewed_on: '2026-10-04'
-  review_method: contact-sheet one-pass
+  source: ISFDB, original Baen design for each title
+  selected_url: https://isfdb.stoecker.eu/images/b/b1/CRSLTDSJVJ2010.jpg
+  visually_reviewed_on: '2026-12-21'
 intake: ten-k walk v5 (queue ids MC08764, MC08763, MC08762)
 placement_history:
 - date: '2026-10-04'
@@ -36,6 +73,23 @@ placement_history:
 - date: '2026-12-09'
   from: small-town-fae
   to: town-fae-heritage
-  reason: 'Small-town fae split at ten works on the owner''s approval phonemsg-01M9D3AAFRB9T3Q3Q7FPWX4AYC of the served Small-town
-    fae split block, re-served with the names Town fae arrivals / Town fae heritage; axis: whether the story opens with an
-    arrival from outside or the fae bond is the town''s own inheritance.'
+  reason: 'Small-town fae split at ten works on the owner''s approval phonemsg-01M9D3AAFRB9T3Q3Q7FPWX4AYC of the served
+    Small-town fae split block, re-served with the names Town fae arrivals / Town fae heritage; axis: whether the story
+    opens with an arrival from outside or the fae bond is the town''s own inheritance.'
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Fae founders
+  > Small-town fae > Town fae heritage
+prior_placement_rationale: 'Sharon Lee''s Carousel books (Baen: Carousel Tides, 2010; Carousel Sun, 2014; Carousel Seas,
+  2015; Baen, Simon & Schuster, sharonleewriter.com ''About the Carousel Books''): in the small Maine resort town of Archers
+  Beach, Kate Archer comes home after years away when her grandmother vanishes and leaves her the family carousel and
+  the Land, with the powers and duties of its guardian, in a hidden world of Black Dogs, selkies and the spirits of land
+  and sea. Three novels in one setting folded into the first (rule 11j). Walk: Fantasy > Real-earth fantasy > Urban fantasy
+  > Fae founders (old Faerie peoples, courts and bargains survive into and shape the modern world) > Small-town fae (Faerie
+  peoples living on in a village or county where everyone knows everyone). Tried: Occult bloodline (the inheritance is
+  a guardianship of one town''s land, not urban occult life) and Paranormal neighbours (the beings are not publicly known).
+  Wobble: the beings are selkies, spirits and Black Dogs rather than a Faerie court; Small-town fae is the nearest honest
+  home.'
+classification_sources:
+- https://sharonleewriter.com/2024/01/about-the-carousel-books/
+- https://carouseltides.com/2014/12/17/carousel-seas-ebook-and-audio-news/
+- https://www.isfdb.org/cgi-bin/title.cgi?1795717=
+- https://www.baen.com/carousel-seas.html
