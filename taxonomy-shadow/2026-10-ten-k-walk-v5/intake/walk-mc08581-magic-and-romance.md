@@ -1,0 +1,15 @@
+# MC08581 and MC08582: Magic and Romance
+
+One Sara Raasch fiction with two published novels: The Entanglement of Rival Wizards (Bramble, 26 August 2025), and The Fake Divination Offense (Bramble, 19 May 2026). Tor catalogs both as its Magic and Romance series, and Raasch confirms Orok is the same best friend from book one and star athlete in book two. Orok's sports career is already a subplot in the first. The second novel follows a new main couple but continues these characters and the same magical Philadelphia. The publisher's site alternates the series branding “Magic and Romance” and “Magic & Romance”; use the official series-page name. No third published novel from publisher bibliography, and no continuity with Royals and Romance or Heroes and Romance. MC08581 PLACED, MC08582 FOLDED. Full English covers from Hoboken Public Library's coverage, which displays the proper book fronts rather than a sprayed-edge mock-up.
+
+**Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Publicly paranormal > Paranormal neighbours.** Modern Philadelphia is the same city the books reimagine with public magic and nonhuman residents in its institutions. The first couple are rival graduate wizards whose competing evocation and conjuration labs have to share a university research grant. Half-giant Orok is a longtime friend and potential pro athlete. In the second, Orok is a public figure playing for the Philadelphia Hellhounds. His rescue of a cheerleader attracts ordinary fans and his team puts the couple in a staged relationship to manage public attention. The open-vs-secret test does not turn on any one character's secret: the wizards' careers and nonhuman players are ordinary, visible parts of the city, across both campus and professional sports. Like Gifted & Talented and Asylum Tales, the individual dramas explore work and relationships in a publicly magical community. The official branding and two romance plots are real, but the Fantasy realms gate for Romantasy fails. The second book is not about growing into magic in a school; even the first follows established adult graduate practitioners competing for research. The jokes and romance do not come from a supernatural thing scrambling the lovers' ordinary lives. No police/investigation or clandestine organization is the through-line. Shelf eight to nine; no definition or portrait changes.
+
+- https://torpublishinggroup.com/series/a-magic-and-romance-novel/
+- https://torpublishinggroup.com/the-entanglement-of-rival-wizards/?format=trade&isbn=9781250333230
+- https://torpublishinggroup.com/the-fake-divination-offense/
+- https://www.overdrive.com/media/12213279/the-fake-divination-offense
+- https://www.isfdb.org/cgi-bin/pl.cgi?1110495=
+- https://thenerddaily.com/sara-raasch-the-entanglement-of-rival-wizards-author-interview/
+- https://www.metroweekly.com/2026/03/sara-raasch-queer-romance-fantasy/
+- https://strangehorizons.com/wordpress/non-fiction/the-entanglement-of-rival-wizards-by-sara-raasch/
+- https://hobokenlibrary.blog/tag/sara-raasch/
