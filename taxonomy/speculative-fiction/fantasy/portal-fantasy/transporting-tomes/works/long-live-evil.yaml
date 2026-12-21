@@ -5,11 +5,22 @@ authors:
 first_published: 2024
 canonical_genre: transporting-tomes
 placement_status: accepted
-placement_rationale: A young woman with cancer is offered a way into her favorite fantasy series and wakes as its villainess (Kirkus, Paste). The crossing runs through
-  the book.
+placement_rationale: A magical bargain carries Rae into the world of her favorite fantasy books, where she wakes as a
+  villainess. All Hail Chaos continues in the same book-world as the changes she made to its story put her and her friends
+  in greater danger.
 classification_sources:
 - https://www.kirkusreviews.com/book-reviews/sarah-rees-brennan/long-live-evil-time-of-iron-1/
 - https://www.pastemagazine.com/books/fantasy-books/long-live-evil-is-a-deliciously-subversive-celebration-of-everything-we-love-about-fantasy-romance
+- https://www.hachette.co.uk/titles/sarah-rees-brennan/all-hail-chaos-time-of-iron-book-2/9780356525426/
+- https://www.netgalley.com/catalog/book/792503
+- https://msscarlet.substack.com/p/all-hail-chaos-cover-reveal
+- https://www.isfdb.org/cgi-bin/title.cgi?3328547=
+- https://www.hachette.co.uk/titles/sarah-rees-brennan/long-live-evil/9780356522494/
+- https://www.hachette.co.uk/titles/sarah-rees-brennan/enemies-to-worse/9780356532271/
+- https://shop.hachettebookgroup.com/products/from-enemies-to-worse-9780316619608
+- https://www.waterstones.com/book/kill-your-darlings/sarah-rees-brennan/9780356525457
+- https://www.amazon.co.uk/Kill-Your-Darlings-Time-Iron/dp/0356525457
+- https://www.goodreads.com/series/393047-time-of-iron
 intake: 'gap-2022 awards tier #57 ()'
 cover_curation:
   status: complete
@@ -17,3 +28,16 @@ cover_curation:
   selected_url: https://covers.openlibrary.org/b/id/14810053-L.jpg
   visually_reviewed_on: '2026-09-23'
   review_method: contact-sheet one-pass
+books:
+- title: Long Live Evil
+  year: 2024
+  cover_url: https://covers.openlibrary.org/b/id/14810053-L.jpg
+  shows_english_title: true
+- title: All Hail Chaos
+  year: 2026
+  cover_url: https://www.hachette.co.uk/wp-content/uploads/2025/03/hbg-title-all-hail-chaos-time-of-iron-book-2-3-17.jpg?w=436
+  shows_english_title: true
+placement_history:
+- date: '2026-12-21'
+  to: transporting-tomes
+  reason: Fold the published second Time of Iron novel into this existing fiction and retain its leaf.
