@@ -1,0 +1,20 @@
+id: nuclear-aftermath-fantasy
+label: Nuclear aftermath fantasy
+parent: fantasy-after-disaster
+children: []
+works:
+- millennium-varley
+- days-of-future-past
+- empire-of-the-east
+- chronicles-of-ynis-aielle
+definition: Fantasy after Disaster where nuclear warfare or a technological intervention directly tied to a nuclear exchange
+  materially brings down old civilization. Real magic shapes the aftermath. Environmental and social damage can follow or
+  compound the original nuclear catastrophe.
+status: accepted
+image: 1146-nuclear-aftermath-fantasy.webp
+portrait: 1146-nuclear-aftermath-fantasy.webp
+creation:
+  date: '2026-12-21'
+  split_from: fantasy-after-disaster
+  approval_message: phonemsg-01MACN15QXX923ZK2C9TKYFEFB
+  proposal_message: phonemsg-01MACGFMM9E2PDMPG24TREAYDY

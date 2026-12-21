@@ -4,13 +4,18 @@ authors:
 - Rebecca Roanhorse
 first_published: 2018
 last_published: 2019
-canonical_genre: fantasy-after-disaster
+canonical_genre: ecological-aftermath-fantasy
 placement_status: accepted
 included_titles:
 - Trail of Lightning
 - Storm of Locusts
-placement_rationale: 'Rebecca Roanhorse''s Sixth World as one fiction: a drowned world remade around Dinetah, where Navajo
-  gods and monsters walk beside the monster hunters.
+placement_rationale: 'Apocalyptic climate change causes the Big Water. Navajo gods and monsters act in the world that follows.
+
+
+  Prior placement evidence (earlier destination superseded by the approved split):
+
+  Rebecca Roanhorse''s Sixth World as one fiction: a drowned world remade around Dinetah, where Navajo gods and monsters
+  walk beside the monster hunters.
 
 
   Root-down whole-fiction split walk 2026-11-06: Speculative fiction > Fantasy > Real earth fantasy > Future fantasy > Post-apocalyptic
@@ -58,6 +63,12 @@ placement_history:
     aid preserves Dinetah afterward, not proof gods caused the flood. Mixed collection and malformed history row correction
     remain separate. Owner Approved phonemsg-01M6R1CA7FDFP5DZYVRHYQC4C3; cause axis, no root/ancestor gate changes and no
     bibliography repairs bundled.'
+- date: '2026-12-21'
+  to: ecological-aftermath-fantasy
+  reason: Apocalyptic climate change causes the Big Water. Navajo gods and monsters act in the world that follows.
+  approval_message: phonemsg-01MACN15QXX923ZK2C9TKYFEFB
+  proposal_message: phonemsg-01MACGFMM9E2PDMPG24TREAYDY
+  from: fantasy-after-disaster
 books:
 - title: Trail of Lightning
   year: 2018
@@ -65,3 +76,5 @@ books:
 - title: Storm of Locusts
   year: 2019
   cover_url: https://covers.openlibrary.org/b/id/8795608-L.jpg
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Future fantasy > Post-apocalyptic fantasy > Fantasy
+  after Disaster > Ecological aftermath fantasy

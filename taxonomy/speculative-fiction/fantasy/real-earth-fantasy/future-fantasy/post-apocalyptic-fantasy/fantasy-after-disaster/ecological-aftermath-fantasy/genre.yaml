@@ -1,0 +1,22 @@
+id: ecological-aftermath-fantasy
+label: Ecological aftermath fantasy
+parent: fantasy-after-disaster
+children: []
+works:
+- vampirates-universe
+- the-sixth-world
+- the-dragon-quartet
+- the-tear-collector
+- the-stormlord-trilogy
+- clean-air
+definition: Fantasy after Disaster where climate disruption, ecosystem damage or a biologically driven environmental catastrophe
+  brings down old civilization. Real magic shapes the aftermath; later conflicts do not change the cause of the original
+  collapse.
+status: accepted
+image: 1145-ecological-aftermath-fantasy.webp
+portrait: 1145-ecological-aftermath-fantasy.webp
+creation:
+  date: '2026-12-21'
+  split_from: fantasy-after-disaster
+  approval_message: phonemsg-01MACN15QXX923ZK2C9TKYFEFB
+  proposal_message: phonemsg-01MACGFMM9E2PDMPG24TREAYDY
