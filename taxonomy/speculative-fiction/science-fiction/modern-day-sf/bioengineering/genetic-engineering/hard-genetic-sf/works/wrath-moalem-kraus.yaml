@@ -1,0 +1,42 @@
+id: wrath-moalem-kraus
+title: Wrath
+authors: &id001
+- Shäron Moalem
+- Daniel Kraus
+first_published: 2022
+canonical_genre: hard-genetic-sf
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Modern day SF > Bioengineering > Genetic engineering > Hard genetic
+  SF
+placement_rationale: A biotech startup’s attempt to sell an unusually intelligent pet rat turns against its researchers
+  when Sammy escapes the lab and organizes other rats.
+classification_sources:
+- https://www.unionsquareandco.com/9781454945222/wrath-by-sharon-moalem/
+- https://www.danielkraus.com/books/wrath/
+- https://catalog.ocls.org/Record/.b24076260
+- https://bingebooks.com/book/wrath-9
+- https://www.publishersweekly.com/9781454945222
+- https://bibliosanctum.com/2022/11/03/scifimonth-book-review-wrath-by-sharon-moalem-and-daniel-kraus/
+- https://frictionlit.org/a-review-of-wrath-by-sharon-moalem-and-daniel-kraus/
+books:
+- title: Wrath
+  authors: *id001
+  year: 2022
+  first_publication: '2022-10-11'
+  cover_url: https://www.danielkraus.com/files/2022/05/Wrath-cover-scaled.jpg
+  shows_english_title: true
+  edition:
+    publisher: Union Square & Co.
+    isbn: '9781454945222'
+    format: hardcover
+cover_curation:
+  status: complete
+  source: First US hardcover jacket hosted by coauthor Daniel Kraus
+  selected_url: https://www.danielkraus.com/files/2022/05/Wrath-cover-scaled.jpg
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC08793
+placement_history:
+- date: '2026-12-21'
+  to: hard-genetic-sf
+  reason: A biotech startup’s attempt to sell an unusually intelligent pet rat turns against its researchers when Sammy
+    escapes the lab and organizes other rats.
