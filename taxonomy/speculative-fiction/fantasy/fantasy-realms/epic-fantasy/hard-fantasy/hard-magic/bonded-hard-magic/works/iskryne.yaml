@@ -1,25 +1,57 @@
 id: iskryne
 title: Iskryne
 authors:
-- Elizabeth Bear
 - Sarah Monette
-first_published: 2011
+- Elizabeth Bear
+first_published: 2007
 canonical_genre: bonded-hard-magic
 placement_status: accepted
-placement_rationale: In the frozen north of Iskryne, wolfcarls are telepathically bonded to trellwolves, whose pack law rules
-  their mating and their fights against trolls and elves (The Tempering of Men); the bond and its terms are the engine.
+placement_rationale: In Iskryne, people and trellwolves share a pack-sense that binds emotion, duties and kinship. Isolfr
+  and his wolfcarls live under its rules, and his daughter Alfgyfa changes who can belong to the pack.
 books:
+- title: A Companion to Wolves
+  year: 2007
+  cover_url: https://x.sf-encyclopedia.com/gal/sf_site/BearE-CompWolves.jpg
+  shows_english_title: true
 - title: The Tempering of Men
   year: 2011
   cover_url: https://covers.openlibrary.org/b/id/10368416-L.jpg
+  shows_english_title: true
+- title: An Apprentice to Elves
+  year: 2015
+  cover_url: https://cdn.thestorygraph.com/4ymrdgk5mw4cvpyere9y1ueznjmc
+  shows_english_title: true
 cover_curation:
   status: complete
-  source: Open Library / publisher
-  selected_url: https://covers.openlibrary.org/b/id/10368416-L.jpg
-  visually_reviewed_on: '2026-10-04'
-  review_method: contact-sheet one-pass
-intake: ten-k walk v5 (queue ids MC02820)
+  source: Original Tor book one hardcover, Cliff Nielsen front via the Encyclopedia of Science Fiction; remaining Tor
+    originals verified individually
+  selected_url: https://x.sf-encyclopedia.com/gal/sf_site/BearE-CompWolves.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC02820, MC08634, MC08635; all three published original Tor books, 2007-10-16, 2011-08-16, 2015-10-13
 placement_history:
 - date: '2026-10-04'
   to: bonded-hard-magic
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-21'
+  to: bonded-hard-magic
+  reason: Completed the existing fiction and corrected first publication to 2007 and coauthor display to original jacket
+    byline order. The pack bond remains consequential across all three novels.
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Bonded hard
+  magic
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pe.cgi?30719=
+- https://www.isfdb.org/cgi-bin/pl.cgi?207213=
+- https://biblio.co.uk/9780765318169
+- https://telltalebooks.com/bookdetail.php?id=51520
+- https://locusmag.com/2015/10/new-books-13-october-2015/
+- https://catalog.ocls.org/Record/.b20729960
+- https://sf-encyclopedia.com/entry/bear_elizabeth
+- https://sf-encyclopedia.com/gallery.php?id=BearE-CompWolves.jpg
+- https://app.thestorygraph.com/series/11834
+- https://www.publishersweekly.com/9780765318169
+- https://reactormag.com/wolves-and-brothers-a-review-of-the-tempering-of-men-by-sarah-monette-a-elizabeth-bear/
+- https://reactormag.com/book-reviews-an-apprentice-to-elves-by-elizabeth-beat-and-sarah-monette/
+- https://locusmag.com/review/faren-miller-reviews-sarah-monette-elizabeth-bear/
+cover_url: https://x.sf-encyclopedia.com/gal/sf_site/BearE-CompWolves.jpg
+shows_english_title: true
