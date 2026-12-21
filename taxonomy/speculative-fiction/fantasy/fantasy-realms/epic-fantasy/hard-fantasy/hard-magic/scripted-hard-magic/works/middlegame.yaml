@@ -5,32 +5,110 @@ authors:
 first_published: 2019
 canonical_genre: scripted-hard-magic
 placement_status: accepted
-placement_rationale: Tor centers an alchemist’s engineered twins embodying language and mathematics, a plan to raise them
-  to a higher power, and an attainable path to godhood; Publishers Weekly identifies their powers as incarnating the Doctrine
-  of Ethos and commanding nature. Its alchemy is an explicit system of powers, creation, ascent and cost.
+placement_rationale: In Alchemical Journeys, language and mathematics are powers that can remake reality. The Impossible
+  City was built by the alchemist Asphodel Baker and written into the stories that became The Up-and-Under.
 classification_sources:
-- https://torpublishinggroup.com/middlegame/?format=trade&isbn=9781250234209
-- https://www.publishersweekly.com/9781250195524
-- https://sf-encyclopedia.com/entry/mcguire_seanan
+- https://seananmcguire.com/alchemical.php
+- https://www.denofgeek.com/books/seanan-mcguire-talks-alchemy-and-the-writing-process/
+- https://reactormag.com/excerpts-inkpot-gods-by-seanan-mcguire/
+- https://reactormag.com/cover-reveal-tidal-creatures-by-seanan-mcguire/
+- https://locusmag.com/2026/06/new-books-releases-june-9-2026/
+- https://torpublishinggroup.com/the-up-and-under-series-2/?format=trade&isbn=9781250460189
+- https://www.isfdb.org/cgi-bin/title.cgi?2528993=
 cover_curation:
   status: complete
-  source: SFE gallery
-  selected_url: https://x.sf-encyclopedia.com/gal/dreamhaven/McGuire-Middlegame.jpg
+  source: Author-hosted English fronts
+  selected_url: https://seananmcguire.com/img/covers/AlchemicalB01-900x1381.jpg
   shows_english_title: true
-  visually_reviewed_on: '2026-09-19'
+  visually_reviewed_on: '2026-12-21'
   review_method: one-pass exact-title review
 placement_history:
 - date: '2026-10-04'
   from: hard-magic
   to: scripted-hard-magic
   reason: Split of Hard magic at ten cards, split-with-umbrella, by what the magic is made of; curator approval phonemsg-01M43VWQAZ3X7ZJ70CR7P44B2X.
+- date: '2026-12-21'
+  to: scripted-hard-magic
+  reason: Folded the four Up-and-Under books into the same universe, linked by the Impossible City. No book count or genre
+    definition changes. Curator rule phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
 books:
 - title: Middlegame
   year: 2019
+  cover_url: https://seananmcguire.com/img/covers/AlchemicalB01-900x1381.jpg
+  shows_english_title: true
+  authors:
+  - Seanan McGuire
+  publication_cycle: Alchemical Journeys
 - title: Seasonal Fears
   year: 2022
+  cover_url: https://seananmcguire.com/img/covers/AlchemicalB02-1650x2550.jpg
+  shows_english_title: true
+  authors:
+  - Seanan McGuire
+  publication_cycle: Alchemical Journeys
 - title: Tidal Creatures
   year: 2024
+  cover_url: https://seananmcguire.com/img/covers/AlchemicalB03-900x1361.jpg
+  shows_english_title: true
+  authors:
+  - Seanan McGuire
+  publication_cycle: Alchemical Journeys
 - title: Inkpot Gods
   year: 2026
+  cover_url: https://seananmcguire.com/img/covers/AlchemicalB04-990x1500.jpg
+  shows_english_title: true
+  authors:
+  - Seanan McGuire
+  publication_cycle: Alchemical Journeys
+- title: Over the Woodward Wall
+  year: 2020
+  cover_url: https://seananmcguire.com/img/covers/BakerB01-926x1500.jpg
+  shows_english_title: true
+  authors:
+  - A. Deborah Baker
+  publication_cycle: The Up-and-Under
+- title: Along the Saltwise Sea
+  year: 2021
+  cover_url: https://seananmcguire.com/img/covers/BakerB02-740x1179.jpg
+  shows_english_title: true
+  authors:
+  - A. Deborah Baker
+  publication_cycle: The Up-and-Under
+- title: Into the Windwracked Wilds
+  year: 2022
+  cover_url: https://seananmcguire.com/img/covers/BakerB03-740x1183.jpg
+  shows_english_title: true
+  authors:
+  - A. Deborah Baker
+  publication_cycle: The Up-and-Under
+- title: Under the Smokestrewn Sky
+  year: 2023
+  cover_url: https://seananmcguire.com/img/covers/BakerB04-740x1175.jpg
+  shows_english_title: true
+  authors:
+  - A. Deborah Baker
+  publication_cycle: The Up-and-Under
 last_published: 2026
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Scripted hard
+  magic
+publication_note: Four Alchemical Journeys novels and four companion books originally published as A. Deborah Baker. Both
+  cycles lead to the Impossible City.
+series_groups:
+- Alchemical Journeys
+- The Up-and-Under
+folded_fictions:
+- id: over-the-woodward-wall
+  from_genre: whimsical-doors
+  prior_rationale: 'Publishers Weekly calls Seanan McGuire''s novel (written as A. Deborah Baker, originating inside her
+    Middlegame) a delightful, fable-like portal fantasy: two ordinary children climb a wall that appears on their street
+    and pass into the Up-and-Under, an enchanted realm of talking trees and impossible bargains. The crossing is a playful
+    enchanted threshold into a fairy-tale other realm, matching Whimsical doors - shelfmates Alice in Wonderland, Narnia,
+    Oz, Coraline and McGuire''s own Wayward Children.'
+  prior_history:
+  - date: '2026-09-23'
+    note: 'Mirror sync: file moved from taxonomy/speculative-fiction/fantasy/real-earth-fantasy/portal-fantasy/whimsical-doors
+      to match live tree; placement unchanged on site.'
+    previous_canonical_genre: whimsical-doors
+  - date: '2026-10-05'
+    note: 'Intake from the 10k list: Along the Saltwise Sea, Into the Windwracked Wilds and Under the Smokestrewn Sky
+      added to the existing series card (one card per series); placement unchanged.'
