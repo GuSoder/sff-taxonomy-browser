@@ -1,0 +1,43 @@
+id: jenna-starborn
+title: Jenna Starborn
+authors: &id001
+- Sharon Shinn
+first_published: 2002
+canonical_genre: forbidden-space-love
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space opera > New space opera
+  > Space soap opera > Space romance > Forbidden space love
+placement_rationale: A half-citizen from the gen-tanks travels off-world to work at a remote estate, where her employer’s
+  hidden past stands between them and a lawful marriage.
+classification_sources:
+- https://www.sharonshinn.info/jennastarborn.shtml
+- https://www.penguinrandomhouse.com/books/290230/jenna-starborn-by-sharon-shinn/
+- https://www.publishersweekly.com/978-0-441-00900-8
+- https://rambles.net/shinn_jenna02.html
+- https://allaboutromance.com/book-review/jenna-starborn/
+- https://smartbitchestrashybooks.com/reviews/jenna-starborn-a-guest-review-by-carries/
+- https://authorwars.com/publications/jenna-starborn-18953.html
+- https://data.nesfa.org/reviews/Carey/jenna.htm
+- https://www.eyrie.org/%7eeagle/reviews/books/0-441-01029-6.html
+books:
+- title: Jenna Starborn
+  authors: *id001
+  year: 2002
+  first_publication: '2002-04-02'
+  cover_url: https://images1.penguinrandomhouse.com/cover/9780441009008
+  shows_english_title: true
+  edition:
+    publisher: Ace Books
+    isbn: '9780441009008'
+    format: trade paperback
+cover_curation:
+  status: complete
+  source: Penguin Random House flat front keyed to the original Ace trade edition ISBN
+  selected_url: https://images1.penguinrandomhouse.com/cover/9780441009008
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC08800
+placement_history:
+- date: '2026-12-21'
+  to: forbidden-space-love
+  reason: A half-citizen from the gen-tanks travels off-world to work at a remote estate, where her employer’s hidden
+    past stands between them and a lawful marriage.

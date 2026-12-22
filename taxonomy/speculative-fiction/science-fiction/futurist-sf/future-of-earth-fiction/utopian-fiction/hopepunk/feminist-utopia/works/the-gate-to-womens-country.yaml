@@ -1,0 +1,42 @@
+id: the-gate-to-womens-country
+title: The Gate to Women's Country
+authors: &id001
+- Sheri S. Tepper
+first_published: 1988
+canonical_genre: feminist-utopia
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Utopian fiction > Hopepunk
+  > Feminist utopia
+placement_rationale: After civilization destroys itself in war, Stavia discovers the bargain that keeps women’s walled
+  towns and the warriors’ garrisons apart.
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pl.cgi?40404=
+- https://sf-encyclopedia.com/gallery.php?id=Tepper-Gate.jpg
+- https://www.penguinrandomhouse.com/books/177286/the-gate-to-womens-country-by-sheri-s-tepper/
+- https://doi.org/10.1525/sfs.19.1.032
+- https://link.springer.com/chapter/10.1007/978-1-349-62832-2_12
+- https://journals.univie.ac.at/index.php/oezg/article/download/4291/4052/8378
+- https://sf-encyclopedia.com/entry/tepper_sheri_s
+books:
+- title: The Gate to Women's Country
+  authors: *id001
+  year: 1988
+  cover_url: https://x.sf-encyclopedia.com/gal/clute/Tepper-Gate.jpg
+  shows_english_title: true
+  first_publication: 1988-09
+  first_edition:
+    publisher: Doubleday Foundation
+    isbn: '9780385247092'
+    format: hardcover
+  jacket_artist: Rafał Olbiński
+cover_curation:
+  status: complete
+  source: The first Doubleday Foundation jacket from the Clute Science Fiction Library gallery
+  selected_url: https://x.sf-encyclopedia.com/gal/clute/Tepper-Gate.jpg
+  visually_reviewed_on: '2026-12-22'
+intake: ten-k walk v5 MC08832
+placement_history:
+- date: '2026-12-22'
+  to: feminist-utopia
+  reason: After civilization destroys itself in war, Stavia discovers the bargain that keeps women’s walled towns and
+    the warriors’ garrisons apart.

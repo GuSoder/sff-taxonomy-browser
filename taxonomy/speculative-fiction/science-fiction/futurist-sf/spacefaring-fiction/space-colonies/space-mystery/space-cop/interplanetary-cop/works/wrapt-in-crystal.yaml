@@ -1,0 +1,39 @@
+id: wrapt-in-crystal
+title: Wrapt in Crystal
+authors: &id001
+- Sharon Shinn
+first_published: 1999
+canonical_genre: interplanetary-cop
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space colonies > Space mystery
+  > Space cop > Interplanetary cop
+placement_rationale: An intergalactic investigator follows a trail off Semay and back as he investigates killings that
+  target two very different orders of priestesses.
+classification_sources:
+- https://sharonshinn.info/wraptincrystal.shtml
+- https://www.kirkusreviews.com/book-reviews/a/sharon-shinn-6/wrapt-in-crystal-2/
+- https://www.isfdb.org/cgi-bin/title.cgi?19700=
+- https://www.penguinrandomhouse.com/books/342054/wrapt-in-crystal-by-sharon-shinn/
+- https://www.abebooks.com/9780441006168/Wrapt-Crystal-Ace-Science-Fiction-0441006167/plp
+books:
+- title: Wrapt in Crystal
+  authors: *id001
+  year: 1999
+  first_publication: '1999-05-01'
+  cover_url: https://covers.openlibrary.org/b/isbn/9780441006168-L.jpg?default=false
+  shows_english_title: true
+  first_edition:
+    publisher: Ace Books
+    isbn: '9780441006168'
+    format: trade paperback
+cover_curation:
+  status: complete
+  source: Flat Open Library front keyed to first Ace trade ISBN, visually matched to the author’s reproduction.
+  selected_url: https://covers.openlibrary.org/b/isbn/9780441006168-L.jpg?default=false
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC08816
+placement_history:
+- date: '2026-12-21'
+  to: interplanetary-cop
+  reason: An intergalactic investigator follows a trail off Semay and back as he investigates killings that target two
+    very different orders of priestesses.

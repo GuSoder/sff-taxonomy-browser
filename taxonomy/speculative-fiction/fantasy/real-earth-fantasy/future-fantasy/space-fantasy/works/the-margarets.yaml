@@ -1,0 +1,42 @@
+id: the-margarets
+title: The Margarets
+authors: &id001
+- Sheri S. Tepper
+first_published: 2007
+canonical_genre: space-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Future fantasy > Sol & Sorcery
+placement_rationale: A girl from Phobos divides into different selves, each living on a separate world, as rival powers
+  and guiding gods contend over humanity’s future.
+classification_sources:
+- https://www.kirkusreviews.com/book-reviews/sheri-s-tepper/the-margarets/
+- https://www.publishersweekly.com/978-0-06-117065-2
+- https://strangehorizons.com/wordpress/non-fiction/reviews/two-views-the-margarets-by-sheri-s-tepper/
+- https://gizmodo.com/the-woman-who-saves-humanity-from-itself-in-the-margar-5210702
+- https://kara.reviews/the-margarets/
+- https://sf-encyclopedia.com/entry/tepper_sheri_s
+- https://www.isfdb.org/cgi-bin/pl.cgi?99031=
+- https://johnpicacio.com/the-margarets/
+books:
+- title: The Margarets
+  authors: *id001
+  year: 2007
+  cover_url: https://covers.openlibrary.org/b/isbn/9780061170652-L.jpg?default=false
+  shows_english_title: true
+  first_publication: 2007-06
+  first_edition:
+    publisher: Eos (HarperCollins)
+    isbn: '9780061170652'
+    format: hardcover
+  jacket_artist: John Picacio
+cover_curation:
+  status: complete
+  source: Flat first hardcover front by ISBN, cover art confirmed by John Picacio who corrected the publisher’s credit
+  selected_url: https://covers.openlibrary.org/b/isbn/9780061170652-L.jpg?default=false
+  visually_reviewed_on: '2026-12-22'
+intake: ten-k walk v5 MC08825
+placement_history:
+- date: '2026-12-22'
+  to: space-fantasy
+  reason: A girl from Phobos divides into different selves, each living on a separate world, as rival powers and guiding
+    gods contend over humanity’s future.

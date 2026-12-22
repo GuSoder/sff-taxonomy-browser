@@ -1,0 +1,40 @@
+id: summers-at-castle-auburn
+title: Summers at Castle Auburn
+authors: &id001
+- Sharon Shinn
+first_published: 2001
+canonical_genre: invented-fairytale-kingdoms
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Fairytale fantasy > Invented fairytales > Invented fairytale
+  kingdoms
+placement_rationale: An aristocrat’s daughter grows out of her admiration for a prince as his pending marriage and the
+  court’s treatment of its captive fairy folk force her to act.
+classification_sources:
+- https://www.sharonshinn.info/castleauburn.shtml
+- https://www.publishersweekly.com/978-0-441-00803-2
+- https://openlibrary.org/books/OL6790838M/Summers_at_Castle_Auburn
+- https://allaboutromance.com/book-review/summers-at-castle-auburn-sharon-shinn/
+- https://fantasyliterature.com/reviews/summers-at-castle-auburn/
+- https://archive.nesfa.org/reviews/Carey/summers.htm
+books:
+- title: Summers at Castle Auburn
+  authors: *id001
+  year: 2001
+  first_publication: 2001-04
+  cover_url: https://covers.openlibrary.org/b/isbn/9780441008032-L.jpg?default=false
+  shows_english_title: true
+  first_edition:
+    publisher: Ace Books
+    isbn: '9780441008032'
+    format: trade paperback
+cover_curation:
+  status: complete
+  source: Flat Open Library scan identified by first Ace trade ISBN and matched to Sharon Shinn’s posted front.
+  selected_url: https://covers.openlibrary.org/b/isbn/9780441008032-L.jpg?default=false
+  visually_reviewed_on: '2026-12-21'
+intake: ten-k walk v5 MC08808
+placement_history:
+- date: '2026-12-21'
+  to: invented-fairytale-kingdoms
+  reason: An aristocrat’s daughter grows out of her admiration for a prince as his pending marriage and the court’s treatment
+    of its captive fairy folk force her to act.

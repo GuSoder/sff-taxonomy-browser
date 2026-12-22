@@ -1,0 +1,54 @@
+id: the-2500-magic-lantern-express
+title: The 25:00 Magic Lantern Express
+authors: &id001
+- Shim Eunjung
+- Choi Hyunyu
+original_title: 기억을 비추는 환등열차
+original_title_romanized: Gieogeul Bichuneun Hwandeungyeolcha
+original_byline: &id002
+- 심은정
+- 최현유
+original_publisher: 안전가옥
+original_publication_isbn: '9791193024843'
+first_published: 2024
+canonical_genre: afterreal-worlds
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Supernatural fantasy > Supernatural
+  dead > Surreal afterlife > Afterreal worlds
+placement_rationale: After a fatal accident leaves him in the Korean world of the dead, Suhan joins a reaper to recover
+  stolen memories from the afterlife train.
+classification_sources:
+- https://bnk.kpipa.or.kr/home/v3/addition/adiPromoMetaDataView01/seq_20240924160036494293
+- https://library.ltikorea.or.kr/originalworks/416252
+- https://product.kyobobook.co.kr/detail/S000214409466
+- https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=348159890
+- https://www.penguinrandomhouse.com/books/838605/the-2500-magic-lantern-express-by-shim-eunjung-and-choi-hyunyu-translated-by-gene-png/
+- https://library.ltikorea.or.kr/translatedbooks/416339
+books:
+- title: The 25:00 Magic Lantern Express
+  authors: *id001
+  year: 2024
+  cover_url: https://bnk.kpipa.or.kr/files/onix/2024/09/24/s_20240924160019-7057410715594386499.jpg
+  shows_english_title: false
+  first_publication: '2024-09-25'
+  original_title: 기억을 비추는 환등열차
+  original_title_romanized: Gieogeul Bichuneun Hwandeungyeolcha
+  original_byline: *id002
+  original_language: Korean
+  first_edition:
+    publisher: 안전가옥
+    isbn: '9791193024843'
+    format: paperback
+cover_curation:
+  status: complete
+  source: KPIPA BookNet, publisher-supplied flat 600x913 Korean first edition front
+  selected_url: https://bnk.kpipa.or.kr/files/onix/2024/09/24/s_20240924160019-7057410715594386499.jpg
+  cover_edition_isbn: '9791193024843'
+  shows_english_title: false
+  visually_reviewed_on: '2026-12-22'
+intake: ten-k walk v5 MC08844
+placement_history:
+- date: '2026-12-22'
+  to: afterreal-worlds
+  reason: After a fatal accident leaves him in the Korean world of the dead, Suhan joins a reaper to recover stolen memories
+    from the afterlife train.

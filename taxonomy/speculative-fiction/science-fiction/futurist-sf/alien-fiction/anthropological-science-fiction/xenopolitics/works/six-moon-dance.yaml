@@ -1,0 +1,40 @@
+id: six-moon-dance
+title: Six Moon Dance
+authors:
+- Sheri S. Tepper
+first_published: 1998
+canonical_genre: xenopolitics
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > Anthropological science fiction
+  > Xenopolitics
+placement_rationale: A Council of Worlds arbiter must decide what the human colony on Newholme owes the native beings
+  its settlers have refused to recognize.
+classification_sources:
+- https://www.kirkusreviews.com/book-reviews/sheri-s-tepper/six-moon-dance/
+- https://link.springer.com/article/10.1007/s11059-022-00665-7
+- https://sf-encyclopedia.com/entry/tepper_sheri_s
+- https://www.isfdb.org/cgi-bin/pl.cgi?30643=
+- https://locusmag.com/1998/Books/Latest0722.html
+books:
+- title: Six Moon Dance
+  authors:
+  - Sheri S. Tepper
+  year: 1998
+  cover_url: https://covers.openlibrary.org/b/isbn/9780380974795-L.jpg?default=false
+  shows_english_title: true
+  first_edition:
+    publisher: Avon Eos
+    isbn: '9780380974795'
+    format: hardcover
+  jacket_artist: J. K. Potter
+cover_curation:
+  status: complete
+  source: Flat Open Library scan via first hardcover ISBN
+  selected_url: https://covers.openlibrary.org/b/isbn/9780380974795-L.jpg?default=false
+  visually_reviewed_on: '2026-12-22'
+intake: ten-k walk v5 MC08823
+placement_history:
+- date: '2026-12-22'
+  to: xenopolitics
+  reason: A Council of Worlds arbiter must decide what the human colony on Newholme owes the native beings its settlers
+    have refused to recognize.
