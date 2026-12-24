@@ -1,0 +1,37 @@
+id: city-of-the-iron-fish
+title: City of the Iron Fish
+authors: &id001
+- Simon Ings
+first_published: 1994
+canonical_genre: isolationist-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Gothic realms > Isolationist
+  fantasy
+placement_rationale: In a sealed city sustained by the iron fish ceremony, Thomas
+  and Blythe test a boundary that unmakes what crosses it and the customs that keep
+  the inhabitants from questioning it.
+classification_sources:
+- https://sfbook.com/city-of-the-iron-fish.htm
+- https://pressbooks.pub/firstimpressions/chapter/city-of-the-iron-fish/
+- https://lareviewofbooks.org/article/finding-plot-simon-ings-british-boom/
+- https://sf-encyclopedia.com/gallery.php?id=Ings-IronFish.jpg
+- https://www.isfdb.org/cgi-bin/pl.cgi?7232=
+- https://www.locusmag.com/index/t590.htm
+books:
+- title: City of the Iron Fish
+  authors: *id001
+  year: 1994
+  cover_url: https://x.sf-encyclopedia.com/gal/robinson/Ings-IronFish.jpg
+  shows_english_title: true
+  first_publication: '1994'
+  first_edition:
+    publisher: HarperCollins UK
+    isbn: '9780006476535'
+    format: paperback
+cover_curation:
+  status: complete
+  selected_url: https://x.sf-encyclopedia.com/gal/robinson/Ings-IronFish.jpg
+  source: 'SF Encyclopedia Roger Robinson collection: HarperCollins first paperback
+    front'
+  visually_reviewed_on: '2026-12-22'
+intake: ten-k walk v5 MC08858

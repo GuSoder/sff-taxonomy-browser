@@ -1,0 +1,36 @@
+# MC08821 / MC08827 / MC08828 / MC08833: The True Game / Plague of Angels
+
+Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Time machines > Time travel agency > Time agency thrillers > Time agency missions. One fiction, twelve original novels. No structure or other placement changed. The exact primary passage positively establishes agency modules as the temporal apparatus. The 2011 ledger item for A Plague of Angels is a reprint of the 1993 Bantam Spectra original. The 1996 True Game collects the original Peter novels and adds zero. The placement is made under the curator's standing individual-fiction/shared-world grant.
+
+## Positive method evidence
+
+- Primary text p69: https://poetry.library.land/sheri-s-tepper/page,69,52274-fish_tails.html . Galactic Officer Balytaniwassinot (Fixit) thinks out trips a thousand Earth years into the past, explicitly using a setting where agency modules are equipped for time travel. The narration explains the approval limits for worlds with links that might pass on changes. Fixit decides that Earth and Lom have no relevant later physical involvement, clears logs and actually makes a millennial jump to prepare the covert species-saving intervention. He makes sure there is a retrospective extermination order and amendment in institutional records; in the ancient period he also sets Earth's plea to Lom in motion. The book describes the agency and its permissions. The mission is Fixit's, not officially sanctioned, but the apparatus is not shown as personally built, invented or private. His access to an official module is the positive reading. This passage is decisive regardless of the exact apparatus fetching the packet.
+- Primary text p31: https://poetry.library.land/sheri-s-tepper/page,31,52274-fish_tails.html . Fixit admits deliberately jumping by centuries to observe the sea-people operation, despite the prohibition, and concealing it in the logs. He separately claims the dream transmission as his own unlogged invention. Crew ownership test favors institutional apparatus for time, not an invented private dream method. No involuntary natural slips.
+- Primary pp80–81: https://whosread.com/12728/350610 and https://poetry.library.land/sheri-s-tepper/page,81,52274-fish_tails.html . Same scene narrates wing healing with the portable device and, distinctly, a packet said to have required time travel. Abasio calls the packet necessary to guarantee success. The portable medical machine isn't the evidence for time hardware.
+- Primary p87 author's note: https://poetry.library.land/sheri-s-tepper/page,87,52274-fish_tails.html . Formal joined saga, Earth's world-spirit summons three from Lom to prepare sapient creations such as the Griffins for the transformed Earth. Official HarperCollins https://www.harpercollins.ca/9780062304582/fish-tails/ confirms Fixit is a time traveler and recruits Mavin, Jinian and Silkhands from the nine True Game novels to intervene; don't overstate the catalog as demonstrating the date for each crossing. Independent reviews https://www.sfrevu.com/php/Review-id.php?id=15724 and https://reactormag.com/the-mystery-of-bao-in-a-drowning-world-fish-tails-by-sheri-s-tepper/ confirm the crossover/rescue focus, secondary to p69 on the mechanism.
+
+## Root-down exclusions and sibling checks
+
+- SF time travel trumps a thematic geography. A mapped wormhole moves the floodwater, https://whosread.com/12728/350312; it's not identified as a time portal. Aliens, psi, physical tech, and the corporate/galactic modules are separate from fantasy-surface descriptions. See earlier ontology memo for nuance on the world spirits. Not a tiny dispensable blip: centuries of monitoring, covert orders installed in the past, and arranging the Earth rescue causally depend on it.
+- Time gates (Time door/Time crossroads) fail: no standing temporal passage or junction. Time disruptions (Time loops/Time distortion/Time collapse) fail: no repeated interval, unequal time rate or time itself stopping governs the story. Timeslips (Time strays/TIme bleeds/Time tangles) fail: controlled and repeated module jumps, not involuntary and natural, no one or group stranded, and eras do not leach by themselves. Mind over time (Time-spanning minds/Temporal telepathy/Psychic time journeys) fails as governing temporal mechanism: Fixit separates dream and time channels; https://whosread.com/12728/350476 is reciprocal cross-world dream contact, not proof of separate eras; no actual temporal immersion by mental effort, no concurrent lived time. Ancestors don't choose the destination, no intrinsic illness or biology causes time motion, and no tonic is taken for temporal motion. Hard time signals fails physically; Hard time crossings fails because module permissions and risks are explained, not a rigorous physical time mechanism.
+- Time machines passes. Time travel agency passes despite unauthorized use. Neither private DIY rewind nor Overclockian passes. The linked mission handles a situation threatening a world rather than catching a person or investigating a mystery. Published in 2014, but Time agency revival is not simply a date shelf: the agency structure here supplies the rescue/intervention, not chiefly a romance or literary meditation about agency. Classic time agencies denotes a period/sensibility; the decisive travel-containing installment is later and the covert rescue/intervention most resembles the action mission shelf. Nearby analogues are existing Acorna (an institutional portable device used without permission, temporal rescue late in a broad 10-book fiction) and Space: 1889 (one late temporal intervention in a wider seven-novel fiction). Time's Tapestry also has dream events distinct from the built temporal apparatus.
+
+## First editions and covers
+
+| Original | First edition | Selected full front |
+|---|---|---|
+| King's Blood Four | 1983 Ace Fantasy 0-441-44524-1 | https://x.sf-encyclopedia.com/gal/clute/Tepper-KingsBlood.jpg |
+| Necromancer Nine | 1983 Ace Fantasy 0-441-56853-X | https://people.uncw.edu/smithms/Ace%20singles/s5N-series/56853-X.jpg |
+| Wizard's Eleven | 1984 Ace Fantasy 0-441-90208-1 | https://people.uncw.edu/smithms/Ace%20singles/s5N-series/90208-1.jpg |
+| The Song of Mavin Manyshaped | 1985 Ace Fantasy 0-441-77523-3 | https://people.uncw.edu/smithms/Ace%20singles/s5N-series/77523-3.jpg |
+| The Flight of Mavin Manyshaped | 1985 Ace Fantasy 0-441-24092-5 | https://x.sf-encyclopedia.com/gal/clute/Tepper-MavinFlight.jpg |
+| The Search of Mavin Manyshaped | 1985 Ace Fantasy 0-441-75712-X | https://people.uncw.edu/smithms/Ace%20singles/s5N-series/75712-X.jpg |
+| Jinian Footseer | 1985 Tor 9780812556100 | https://isfdb.stoecker.eu/images/e/e5/JINFOOT1985.jpg |
+| Dervish Daughter | 1986 Tor 9780812556124 | https://covers.openlibrary.org/b/isbn/9780812556124-L.jpg?default=false |
+| Jinian Star-Eye | 1986 Tor 9780812556148 | https://www.isfdb.org/wiki/images/d/d1/JNNSTRE1986.jpg |
+| A Plague of Angels | 1993 Bantam Spectra hardcover 9780553095135 | https://x.sf-encyclopedia.com/gal/clute/Tepper-Plague.jpg |
+| The Waters Rising | 2010 Eos hardcover 9780061958878 | https://www.publishersweekly.com/cover/9780061958878 |
+| Fish Tails | 2014-10-21 Harper Voyager hardcover 9780062304582 | https://i.harperapps.com/covers/9780062304582.jpg |
+
+
+All covers hotlinked only.
