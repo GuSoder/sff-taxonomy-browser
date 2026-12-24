@@ -1,0 +1,18 @@
+# MC08826: The Visitor
+
+Sheri S. Tepper, standalone novel. First Eos hardcover (New York, 2002), ISBN 9780380979059. The library lists it as first edition and ISFDB reports the full number line. Contemporary reviews differ between a late-March on-sale date and an April listing, so preserve 2002 without inventing more precision. The Clute collection scan of the Greg Spalenka jacket, 600×907, is the exact first front and was read directly. The older Kirkus catalog date is inconsistent with title and first-edition records.
+
+- https://www.isfdb.org/cgi-bin/pl.cgi?49391=
+- http://catalog.freelibrary.org/Record/28305
+- https://sf-encyclopedia.com/gallery.php?id=Tepper-Visitor.jpg
+- https://www.publishersweekly.com/9780380979059
+
+**Placement: Speculative fiction > Fantasy > Real Earth fantasy > Future fantasy > Post-apocalyptic fantasy > Post Magicalypse > Myth-ravaged Earth.** The settlement of Bastion is a future remnant of Earth after an asteroid impact, not a different world. Dismé’s path through the remnant society, the Guardians’ intervention, and the truth about the catastrophe are the story. The material impact was not secular: the being who describes herself as a temporary deity of evolving races explicitly claims to have brought the asteroid, comparing it with her earlier dinosaur-extinction intervention. She acts within the story and independently discusses miracles and the supernatural creation she serves. The confirming retrospective treats her statement as the disclosed event, and the skeptics dispute her morality and their own readiness to believe rather than establishing an alternate collision cause. Her use of a physical object, some biological manipulation and surviving machines do not explain away the active deity or make the impact accidental. The direct act of a supernatural being breaks the old order, not humanity wielding sorcery or a magical change in the laws of reality. Existing leaf four to five in index and YAML. No structure changed.
+
+- https://poetry.library.land/sheri-s-tepper/page,45,52283-the_vistor.html : Dismé and Nell meet the shape-changing Visitor in the godland. She explains her species and direct role in the paired extinction impacts.
+- https://poetry.library.land/sheri-s-tepper/page,46,52283-the_vistor.html : continued direct account of the deity, miracles and separate communities.
+- https://poetry.library.land/sheri-s-tepper/page,48,52283-the_vistor.html : material manipulation of embryos and Guardians; does not explain the deity away.
+- https://poetry.library.land/sheri-s-tepper/page,49,52283-the_vistor.html : later narration confirms the god’s admission of responsibility and the separate secular scientists’ response.
+- https://sheri-s-tepper.com/about/the-visitor/ : author website confirms the Earth impact premise and remnant, keeps the late explanation hidden.
+
+The science-fiction post-holocaust route and Fantasy after Disaster both fail the disclosed divine-causation test. Magic-darkened Earth requires civilization ending because everyday physical rules change. Sorcery-scarred Earth requires people or their wielded magic, not an independently acting deity. End-times fantasy requires the particular biblical end-of-days structure rather than nonbiblical extinction and selective rebuilding. The order around the old regime is a subplot of the aftermath, not a reason to classify by the political enclosure alone. No evidence that the link between the early astronomer and the remnant setting involves SF time travel: long survival and memory, not a separate temporal mechanism. In any event actual supernatural agency sets the root before a time test.
