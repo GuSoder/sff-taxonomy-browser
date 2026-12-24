@@ -1,0 +1,48 @@
+id: stars-and-stripes
+title: Stars and Stripes
+authors:
+- Harry Harrison
+first_published: 1998
+canonical_genre: alt-civil-war
+placement_status: accepted
+placement_rationale: The 1861 Trent Affair takes a different course when Prince Albert dies early. Britain intervenes
+  in the American Civil War, and the former Union and Confederate armies fight the ensuing conflict through the 1860s.
+  The alternate war and its immediate aftermath are governing in all three novels; even the precursor in 1852 is well
+  within the characters' lifetimes.
+books:
+- title: Stars and Stripes Forever
+  year: 1998
+  cover_url: https://covers.openlibrary.org/b/id/203108-L.jpg
+- title: Stars and Stripes in Peril
+  year: 2000
+  cover_url: https://covers.openlibrary.org/b/id/208707-L.jpg
+- title: Stars and Stripes Triumphant
+  year: 2002
+  cover_url: https://covers.openlibrary.org/b/id/203110-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/203108-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids MC03703, MC03704, MC03705)
+placement_history:
+- date: '2026-10-04'
+  to: machine-age-alterations
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-12-24'
+  from: machine-age-alterations
+  to: alt-civil-war
+  reason: The 1861 Trent Affair takes a different course when Prince Albert dies early. Britain intervenes in the American
+    Civil War, and the former Union and Confederate armies fight the ensuing conflict through the 1860s. The alternate
+    war and its immediate aftermath are governing in all three novels; even the precursor in 1852 is well within the characters'
+    lifetimes.
+  scope: Existing whole-fiction correction; books and cover URLs unchanged.
+placement_walk: Speculative fiction > Science fiction > Historical SF > Alternate history > Period alterations > Alt Civil
+  War
+classification_sources:
+- https://www.uchronia.net/label/harrstarsa.html
+- https://www.penguinrandomhouse.com/books/75879/stars-and-stripes-forever-by-harry-harrison/
+- https://www.penguinrandomhouse.com/books/75881/stars-and-stripes-in-peril-by-harry-harrison/
+- https://www.penguinrandomhouse.com/books/75882/stars-and-stripes-triumphant-by-harry-harrison/
+- https://sf-encyclopedia.com/entry/harrison_harry
