@@ -3,7 +3,7 @@ title: Sargassa
 authors:
 - Sophie Burnham
 first_published: 2024
-canonical_genre: antique-alterations
+canonical_genre: roman-empire-alteration
 placement_status: accepted
 placement_rationale: 'Root-down: Science fiction -> Historical -> Alternate history -> Deep alterations. Rome never fell:
   a centuries-deep transformed world order spanning a colonized North America (sophieburnham.com; Astra jacket): alteration
@@ -35,3 +35,11 @@ placement_history:
     "Ok, approved" (phonemsg-01M46DWQZMXRC77R59XP4QV3TA, 2026-10-05 6:21 PM)).
   from: deep-alterations
   to: antique-alterations
+- date: '2026-12-25'
+  from_genre: antique-alterations
+  to: roman-empire-alteration
+  reason: Augustan Roman explorers cross the Atlantic; the resulting Roman North America persists into a modern-analogue
+    age.
+  source_message: phonemsg-01MAQFX8ZTCRHY8FHMV87F9HN8
+placement_walk: Speculative fiction > Science fiction > Historical SF > Alternate history > Deep alterations > Antique
+  alterations > Roman Empire Alteration

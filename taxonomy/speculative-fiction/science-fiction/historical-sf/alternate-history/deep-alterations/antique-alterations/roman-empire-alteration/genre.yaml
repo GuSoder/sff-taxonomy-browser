@@ -1,0 +1,19 @@
+id: roman-empire-alteration
+label: Roman Empire Alteration
+parent: antique-alterations
+children: []
+image: 1152-roman-empire-alteration.webp
+definition: 'Deep alternate history whose enduring divergence materially changes the Roman imperial order: its formation,
+  expansion, survival, or course in the East or West. The fork need not start on Roman territory or carry Rome into a
+  later era. Roman imagery alone is not enough.'
+status: accepted
+works:
+- three-princes
+- sargassa
+- romanitas
+- wolfs-empire
+- belisarius
+history:
+- date: '2026-12-25'
+  change: Curator approved the 2 / 5 / 3 split in phonemsg-01MAQFX8ZTCRHY8FHMV87F9HN8, as served in phonemsg-01MAQFNS27HDS37R6MCQQGKW71.
+  source_message: phonemsg-01MAQFX8ZTCRHY8FHMV87F9HN8

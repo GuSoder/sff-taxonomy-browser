@@ -3,7 +3,7 @@ title: The Years of Rice and Salt
 authors:
 - Kim Stanley Robinson
 first_published: 2002
-canonical_genre: antique-alterations
+canonical_genre: medieval-deep-alterations
 placement_status: accepted
 placement_rationale: ''
 books:
@@ -20,3 +20,10 @@ placement_history:
     "Ok, approved" (phonemsg-01M46DWQZMXRC77R59XP4QV3TA, 2026-10-05 6:21 PM)).
   from: deep-alterations
   to: antique-alterations
+- date: '2026-12-25'
+  from_genre: antique-alterations
+  to: medieval-deep-alterations
+  reason: A much deadlier fourteenth-century Black Death reshapes many centuries of world history.
+  source_message: phonemsg-01MAQFX8ZTCRHY8FHMV87F9HN8
+placement_walk: Speculative fiction > Science fiction > Historical SF > Alternate history > Deep alterations > Antique
+  alterations > Medieval deep alterations
