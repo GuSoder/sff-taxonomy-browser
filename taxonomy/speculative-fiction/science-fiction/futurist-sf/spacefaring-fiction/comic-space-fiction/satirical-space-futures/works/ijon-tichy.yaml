@@ -2,7 +2,7 @@ id: ijon-tichy
 title: Ijon Tichy
 authors:
 - Stanisław Lem
-first_published: 1985
+first_published: 1982
 canonical_genre: satirical-space-futures
 placement_status: accepted
 placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Comic space future > Satirical
@@ -10,7 +10,12 @@ placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefarin
 placement_rationale: Earth’s governments export their arms race to the Moon and let the arsenals develop autonomously. Tichy’s
   off-world investigation and split-brain aftermath expose the consequences of the policy. Military hardware is the instrument
   of the social experiment, not a service comedy; the investigation is neither negotiations between peoples nor the misadventure
-  of a mismatched crew. No literal magic or time travel. The Moon is necessary to the premise, not incidental scenery.
+  of a mismatched crew. No literal magic or time travel. The Moon is necessary to the premise, not incidental scenery. In
+  Wizja lokalna, Tichy visits Encja to test contradictory reports and encounters rival technological and political approaches
+  to safety and civilization. One society uses ubiquitous technology to prevent harm itself, converting a social theory
+  into lived absurdity. The same investigative structure exposes the disarmament scheme in Fred på jorden; the future off-world
+  social orders, rather than a cadet, envoy or gang, sustain the existing shelf’s satire. The archival models reconstruct
+  or forecast history; they do not transport people through time.
 classification_sources:
 - https://lem.pl/en/works/novels/peace-on-earth
 - https://www.lem.wiki/w/Peace_on_Earth_Swedish_Brombergs_1985
@@ -18,7 +23,31 @@ classification_sources:
 - https://www.kirkusreviews.com/book-reviews/stanislaw-lem/peace-on-earth/
 - https://www.lem.wiki/w/Peace_on_Earth_Polish_WL_1987
 - https://doi.org/10.4000/books.ledizioni.10627
+- https://lem.pl/en/works/novels/inspection-at-the-scene-of-the-crime
+- https://www.lem.wiki/w/Inspection_at_the_Scene_of_the_Crime_Polish_WL_1982
+- https://www.czasopisma.uni.lodz.pl/polonica/article/download/27217/26848/68076
+- https://ctlgs.org/c/books/edition/703283/wizja-lokalna/
+- https://doi.org/10.31338/2657-599x.ph.2023-3.4
 books:
+- title: Wizja lokalna
+  authors:
+  - Stanisław Lem
+  year: 1982
+  alternate_titles:
+  - Inspection at the Scene of the Crime
+  - Observation on the Spot
+  cover_url: https://lem.pl/lemimg/okladki/inspection-at-the-scene-of-the-crime-polish-wl-1982-400.jpg
+  shows_english_title: false
+  first_edition:
+    publisher: Wydawnictwo Literackie
+    place: Kraków
+    language: Polish
+    cover_artist: Władysław Targosz
+    isbn: 83-08-00742-2
+    source: https://www.lem.wiki/w/Inspection_at_the_Scene_of_the_Crime_Polish_WL_1982
+  cover_source: https://lem.pl/en/works/novels/inspection-at-the-scene-of-the-crime
+  edition_note: Exact front of the 1982 original Polish edition, with original title and byline. English renderings of the
+    title are finding aids, not editions added to the catalogue.
 - title: Fred på jorden
   authors:
   - Stanisław Lem
@@ -41,7 +70,7 @@ books:
     Swedish first front, bearing the first published title and Lem’s byline.
 cover_curation:
   status: complete
-  selected_url: https://lem.pl/lemimg/okladki/peace-on-earth-swedish-brombergs-1985-400.jpg
+  selected_url: https://lem.pl/lemimg/okladki/inspection-at-the-scene-of-the-crime-polish-wl-1982-400.jpg
   shows_english_title: false
   visually_reviewed_on: '2026-12-26'
 placement_history:
@@ -53,3 +82,8 @@ placement_history:
     of a mismatched crew. No literal magic or time travel. The Moon is necessary to the premise, not incidental scenery.
   source_message: phonemsg-01MAT3D249Q14GT542F93GZTES
 intake: ten-k walk v5 MC08929
+book_intake:
+- date: '2026-12-26'
+  title: Wizja lokalna
+  action: folded into the existing Ijon Tichy fiction, no new genre or fiction
+  source_message: phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX
