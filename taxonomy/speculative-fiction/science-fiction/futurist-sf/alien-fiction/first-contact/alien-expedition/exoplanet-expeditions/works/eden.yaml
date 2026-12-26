@@ -1,0 +1,44 @@
+id: eden
+title: Eden
+authors:
+- Stanisław Lem
+first_published: 1959
+canonical_genre: exoplanet-expeditions
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > First contact > Alien expedition >
+  Exoplanet expeditions
+placement_rationale: A navigational error sends a human spacecraft into Eden’s atmosphere and strands its scientific crew.
+  Their field excursions across the uncharted planet uncover indigenous technology, biology and a civilization that is hard
+  for the humans to interpret. Their first conversations with a local scientist do not turn the accidental expedition into
+  a planned mission to find an alien society; they explore a world and meet the intelligence that lives there. The crash
+  and repairs frame the story, but hazards and mission engineering alone do not carry it. The central difficulty is first
+  contact and the limits of drawing human conclusions about alien society, not sustained translation work or an established
+  shared political order.
+classification_sources:
+- https://lem.pl/en/works/novels/eden
+- https://lem.pl/ksiazki/beletrystyka/eden
+- https://www.solaris.lem.pl/ksiazki/beletrystyka/eden/69-fragment-eden
+- https://culture.pl/en/work/eden-stanislaw-lem
+- https://dbn.bn.org.pl/descriptor-details/a0000002299805
+- https://one.bid/en/books-and-manuscripts-lem-stanislaw-eden-first-edition-1959-ill-maciej-hibner/3272185
+books:
+- title: Eden
+  authors:
+  - Stanisław Lem
+  year: 1959
+  cover_url: https://lem.pl/lemimg/okladki/eden-polish-iskry-1959-336.jpg
+  shows_english_title: true
+  first_edition:
+    publisher: Iskry
+    place: Warsaw
+    language: Polish
+    source: https://dbn.bn.org.pl/descriptor-details/a0000002299805
+  cover_source: https://lem.pl/en/works/novels/eden
+  edition_note: Original Iskry wrapper designed by Maciej Hibner; the first front shows Eden and St. Lem. The title is unchanged
+    in the English translation.
+cover_curation:
+  status: complete
+  selected_url: https://lem.pl/lemimg/okladki/eden-polish-iskry-1959-336.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-26'
+intake: ten-k walk v5 MC08921
