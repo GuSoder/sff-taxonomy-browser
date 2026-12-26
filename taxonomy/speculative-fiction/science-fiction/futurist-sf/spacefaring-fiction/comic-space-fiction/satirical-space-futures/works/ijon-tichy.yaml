@@ -28,6 +28,7 @@ classification_sources:
 - https://www.czasopisma.uni.lodz.pl/polonica/article/download/27217/26848/68076
 - https://ctlgs.org/c/books/edition/703283/wizja-lokalna/
 - https://doi.org/10.31338/2657-599x.ph.2023-3.4
+- https://www.isfdb.org/cgi-bin/pl.cgi?25783=
 books:
 - title: Wizja lokalna
   authors:
@@ -55,8 +56,8 @@ books:
   alternate_titles:
   - Pokój na Ziemi
   - Peace on Earth
-  cover_url: https://lem.pl/lemimg/okladki/peace-on-earth-swedish-brombergs-1985-400.jpg
-  shows_english_title: false
+  cover_url: https://lem.pl/lemimg/okladki/peace-on-earth-english-harcourt-1994-400.jpg
+  shows_english_title: true
   first_edition:
     publisher: Brombergs
     place: Stockholm
@@ -66,8 +67,18 @@ books:
     isbn: 91-7608-270-9
     source: https://www.lem.wiki/w/Peace_on_Earth_Swedish_Brombergs_1985
   cover_source: https://lem.pl/en/works/novels/peace-on-earth
-  edition_note: First published in Swedish translation in 1985; the original Polish-language edition followed in 1987. Exact
-    Swedish first front, bearing the first published title and Lem’s byline.
+  edition_note: First published in Swedish translation in 1985 by Brombergs; the Polish-language edition followed in 1987.
+    The displayed front is the 1994 Harcourt Brace first English hardcover, with English title and byline. The displayed
+    edition does not change the work’s first-publication title or year.
+  selected_cover_edition:
+    title: Peace on Earth
+    publisher: Harcourt Brace
+    year: 1994
+    language: English
+    format: hardcover
+    isbn: 0-15-171554-8
+    translator: Elinor Ford with Michael Kandel
+    source: https://www.isfdb.org/cgi-bin/pl.cgi?25783=
 cover_curation:
   status: complete
   selected_url: https://lem.pl/lemimg/okladki/inspection-at-the-scene-of-the-crime-polish-wl-1982-400.jpg
@@ -87,3 +98,12 @@ book_intake:
   title: Wizja lokalna
   action: folded into the existing Ijon Tichy fiction, no new genre or fiction
   source_message: phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX
+cover_revision_history:
+- date: '2026-12-26'
+  title: Fred på jorden
+  change: Replaced the selected Swedish front with the first English front; original bibliographic metadata unchanged.
+  source_messages:
+  - phonemsg-01MAT3SMHQYHK6ABBM8J7K2017
+  - phonemsg-01MAT3TH0SJ357EB6R49M410GM
+  selected_url: https://lem.pl/lemimg/okladki/peace-on-earth-english-harcourt-1994-400.jpg
+  visually_reviewed_on: '2026-12-26'
