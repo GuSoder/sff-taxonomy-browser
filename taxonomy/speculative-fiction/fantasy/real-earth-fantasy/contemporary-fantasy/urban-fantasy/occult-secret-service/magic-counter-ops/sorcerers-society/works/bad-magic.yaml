@@ -1,0 +1,43 @@
+id: bad-magic
+title: Bad Magic
+authors: &id001
+- Stephan Zielinski
+first_published: 2004
+canonical_genre: sorcerers-society
+placement_status: accepted
+placement_rationale: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Occult
+  secret service > Magic counter ops > Sorcerer's society. In contemporary San Francisco the Opposition is a clandestine
+  cell of independent magic practitioners. Its shared work is stopping the Vulture Cult from sacrificing ordinary people
+  to power an occult spell; the cult’s undead and other creatures are part of the crisis, not independent cosmic powers
+  or a war with Hell. Like Twenty Palaces, the practitioners work outside police and government and move against other
+  practitioners who would use public lives as fuel for magic. Their defense of an unaware public is not a case taken
+  for a client or a monster-hunting contract.
+classification_sources:
+- https://isfdb.stoecker.eu/cgi-bin/pl.cgi?67706=
+- https://www.publishersweekly.com/978-0-312-87862-7
+- https://www.kirkusreviews.com/book-reviews/stephan-zielinski/bad-magic/
+- https://sfrevu.com/Review-id.php?id=2145
+- http://stephan-zielinski.com/dwa/bad-magic/
+- http://agonycolumn.com/agony/reviews/2005/zielinski-bad_magic.htm
+- https://locusmag.com/index/yr2004/t75.htm
+books:
+- title: Bad Magic
+  authors: *id001
+  year: 2004
+  cover_url: https://www.publishersweekly.com/cover/9780312878627
+  shows_english_title: true
+  first_edition:
+    publisher: Tor
+    year: 2004
+    language: English
+    format: hardcover
+    isbn: 978-0-312-87862-7
+    date: '2004-12-01'
+    source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?67706=
+  cover_source: https://www.publishersweekly.com/978-0-312-87862-7
+  edition_note: Flat front of the 2004 Tor hardcover, with full title and byline. Art by Jon Foster.
+cover_curation:
+  selected_url: https://www.publishersweekly.com/cover/9780312878627
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-26'
+provenance: MC08946, original standalone novel. Corrected 2014 queue date to 2004.
