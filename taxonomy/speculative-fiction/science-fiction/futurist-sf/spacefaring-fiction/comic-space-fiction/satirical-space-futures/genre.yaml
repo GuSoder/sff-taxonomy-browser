@@ -1,0 +1,23 @@
+id: satirical-space-futures
+label: Satirical space futures
+parent: comic-space-fiction
+children: []
+image: 1165-satirical-space-futures.webp
+definition: Comic science fiction in a spacefaring future whose satire runs on a society putting a big idea into practice
+  and living with the absurd results. The comic engine is an invented social order or public scheme and what happens when
+  it is put to work beyond Earth.
+status: accepted
+works:
+- ijon-tichy
+approval:
+  date: '2026-12-26'
+  proposal: phonemsg-01MAT30VHFTXM7PYM9R5VPBKP5
+  scope: phonemsg-01MAT30WRZK5SR35EP0A15TK9A
+  approval: phonemsg-01MAT3D249Q14GT542F93GZTES
+history:
+- date: '2026-12-26'
+  change: Added Satirical space futures as the fourth child. Existing children, definition, portrait and order are unchanged.
+    The Spacefaring fiction umbrella remains at eight children.
+  source_message: phonemsg-01MAT3D249Q14GT542F93GZTES
+  proposal_message: phonemsg-01MAT30VHFTXM7PYM9R5VPBKP5
+  scope_message: phonemsg-01MAT30WRZK5SR35EP0A15TK9A

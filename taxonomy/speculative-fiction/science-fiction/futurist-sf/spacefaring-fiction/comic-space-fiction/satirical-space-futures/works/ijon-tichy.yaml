@@ -1,0 +1,55 @@
+id: ijon-tichy
+title: Ijon Tichy
+authors:
+- Stanisław Lem
+first_published: 1985
+canonical_genre: satirical-space-futures
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Comic space future > Satirical
+  space futures
+placement_rationale: Earth’s governments export their arms race to the Moon and let the arsenals develop autonomously. Tichy’s
+  off-world investigation and split-brain aftermath expose the consequences of the policy. Military hardware is the instrument
+  of the social experiment, not a service comedy; the investigation is neither negotiations between peoples nor the misadventure
+  of a mismatched crew. No literal magic or time travel. The Moon is necessary to the premise, not incidental scenery.
+classification_sources:
+- https://lem.pl/en/works/novels/peace-on-earth
+- https://www.lem.wiki/w/Peace_on_Earth_Swedish_Brombergs_1985
+- https://bibliotekskatalogen.se/works/fred-pa-jorden-bb_6wzdk6ccjgs57
+- https://www.kirkusreviews.com/book-reviews/stanislaw-lem/peace-on-earth/
+- https://www.lem.wiki/w/Peace_on_Earth_Polish_WL_1987
+- https://doi.org/10.4000/books.ledizioni.10627
+books:
+- title: Fred på jorden
+  authors:
+  - Stanisław Lem
+  year: 1985
+  alternate_titles:
+  - Pokój na Ziemi
+  - Peace on Earth
+  cover_url: https://lem.pl/lemimg/okladki/peace-on-earth-swedish-brombergs-1985-400.jpg
+  shows_english_title: false
+  first_edition:
+    publisher: Brombergs
+    place: Stockholm
+    language: Swedish
+    translator: Martin von Zweigbergk
+    cover_artist: Pia Forsberg
+    isbn: 91-7608-270-9
+    source: https://www.lem.wiki/w/Peace_on_Earth_Swedish_Brombergs_1985
+  cover_source: https://lem.pl/en/works/novels/peace-on-earth
+  edition_note: First published in Swedish translation in 1985; the original Polish-language edition followed in 1987. Exact
+    Swedish first front, bearing the first published title and Lem’s byline.
+cover_curation:
+  status: complete
+  selected_url: https://lem.pl/lemimg/okladki/peace-on-earth-swedish-brombergs-1985-400.jpg
+  shows_english_title: false
+  visually_reviewed_on: '2026-12-26'
+placement_history:
+- date: '2026-12-26'
+  to: satirical-space-futures
+  reason: Earth’s governments export their arms race to the Moon and let the arsenals develop autonomously. Tichy’s off-world
+    investigation and split-brain aftermath expose the consequences of the policy. Military hardware is the instrument of
+    the social experiment, not a service comedy; the investigation is neither negotiations between peoples nor the misadventure
+    of a mismatched crew. No literal magic or time travel. The Moon is necessary to the premise, not incidental scenery.
+  source_message: phonemsg-01MAT3D249Q14GT542F93GZTES
+intake: ten-k walk v5 MC08929
