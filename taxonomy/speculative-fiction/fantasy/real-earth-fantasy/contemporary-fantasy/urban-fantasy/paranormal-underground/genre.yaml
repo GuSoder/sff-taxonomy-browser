@@ -1,29 +1,27 @@
 id: paranormal-underground
 label: Paranormal underground
 parent: urban-fantasy
-children: []
-works:
-- the-shambling-guides
-- highlander-the-measure-of-a-man
-- jinn-and-juice
-- succubus-in-the-city
-- dr-greta-helsing
-- the-messenger-series
-- masters-of-death
-- allay
-- djinn-city
+children:
+- infernal-underground
+- djinn-underground
+- gothic-underground
+- folkmix-underground
+- invented-paranormal-underground
+works: []
 image: 1031-paranormal-underground.webp
 portrait: portrait.webp
-definition: Urban fantasy in which supernatural creatures live hidden among ordinary people as a society of their own, with
-  its own places, trades and rules, out of the public's sight. The creatures keep to themselves and do not control the humans
-  around them. Not Publicly paranormal (the supernatural is known to the public), not Occult secret service (a hidden service
-  that contains occult threats for the state) and not Corporate fantasy (magic run as a business).
+definition: Urban fantasy in which supernatural creatures live hidden among ordinary people as a society of their own,
+  with its own places, trades and rules, out of the public's sight. The creatures keep to themselves and do not control
+  the humans around them. Not Publicly paranormal (the supernatural is known to the public), not Occult secret service
+  (a hidden service that contains occult threats for the state) and not Corporate fantasy (magic run as a business).
+  Its children distinguish what literary or folkloric tradition supplies the rules of the hidden society, including societies
+  built from multiple traditions and those organized by the fiction’s own inventions.
 status: accepted
-ruling: 'Seed approved by the owner on 30 November 2026, phonemsg-01M8PWH6B3ADQKRPS3GKANMYKS (relayed by the main agent at
-  7:47 PM CET; the original was not yet in the observation index when executed), on the latest served seed block under Urban
-  fantasy; the first serve was phonemsg-01M8PM95WZVF84WB716RPM1FEV (5:23 PM CET). Name Paranormal underground is his, renamed
-  from Hidden paranormal society; definition his: supernatural creatures hidden among ordinary people, a society of their
-  own, not controlling humans. First fiction: The Shambling Guides (Mur Lafferty, 2013 and 2014).'
+ruling: 'Seed approved by the owner on 30 November 2026, phonemsg-01M8PWH6B3ADQKRPS3GKANMYKS (relayed by the main agent
+  at 7:47 PM CET; the original was not yet in the observation index when executed), on the latest served seed block under
+  Urban fantasy; the first serve was phonemsg-01M8PM95WZVF84WB716RPM1FEV (5:23 PM CET). Name Paranormal underground is
+  his, renamed from Hidden paranormal society; definition his: supernatural creatures hidden among ordinary people, a
+  society of their own, not controlling humans. First fiction: The Shambling Guides (Mur Lafferty, 2013 and 2014).'
 history:
 - date: '2026-11-30'
   change: Seeded under Urban fantasy for The Shambling Guides on owner approval phonemsg-01M8PWH6B3ADQKRPS3GKANMYKS.
@@ -31,3 +29,7 @@ history:
   change: Dr. Greta Helsing moved in from the dissolved Paranormal fantasy (owner phonemsg-01M95HFHH228MSY21MJMHX1PWN).
 - date: '2026-12-06'
   change: The Messenger Series moved in from the dissolved Paranormal fantasy (owner phonemsg-01M95HFHH228MSY21MJMHX1PWN).
+- date: '2026-12-26'
+  change: Curator approved the five-way literary-tradition split, 1 / 2 / 1 / 3 / 3, in phonemsg-01MASW1FPW7H4S4RE39WGBTXCC,
+    as served in phonemsg-01MASW0P9SBA0T2Q1QTHR4VVGE. The earlier activity split was superseded.
+  source_message: phonemsg-01MASW1FPW7H4S4RE39WGBTXCC

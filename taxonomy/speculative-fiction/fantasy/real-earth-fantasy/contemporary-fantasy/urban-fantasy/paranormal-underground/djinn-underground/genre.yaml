@@ -1,0 +1,18 @@
+id: djinn-underground
+label: Djinn Underground
+name: Djinn Underground
+parent: paranormal-underground
+children: []
+image: 1156-djinn-underground.webp
+definition: A hidden supernatural society organized around inherited jinn lore, as found in Arabic, Islamic and Persian
+  storytelling and its later local traditions. Jinn kinship, binding or power structures shape the society. Not infernal
+  lore.
+status: accepted
+works:
+- djinn-city
+- jinn-and-juice
+history:
+- date: '2026-12-26'
+  change: Curator approved the five-way literary-tradition split, 1 / 2 / 1 / 3 / 3, in phonemsg-01MASW1FPW7H4S4RE39WGBTXCC,
+    as served in phonemsg-01MASW0P9SBA0T2Q1QTHR4VVGE. The earlier activity split was superseded.
+  source_message: phonemsg-01MASW1FPW7H4S4RE39WGBTXCC

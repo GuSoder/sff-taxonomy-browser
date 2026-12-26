@@ -4,14 +4,14 @@ authors:
 - S. L. Wright
 author_credit_note: Susan Wright writing as S. L. Wright, the name on both original Roc covers.
 first_published: 2009
-canonical_genre: paranormal-underground
+canonical_genre: invented-paranormal-underground
 placement_status: accepted
 placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Paranormal
-  underground
+  underground > Invented paranormal underground
 placement_rationale: In recognizable modern New York, Allay is the only human-demon hybrid. She tends a Lower East Side
   bar, where she feeds from and eases customers’ existing distress rather than ruling their lives. The first novel puts
-  her between rival demon clans and a hunter targeting demons. The second turns on her brokering a truce and hiding
-  with the city's secret demon society as its factions head toward war. The hidden beings have their own rules, alliances
+  her between rival demon clans and a hunter targeting demons. The second turns on her brokering a truce and hiding with
+  the city's secret demon society as its factions head toward war. The hidden beings have their own rules, alliances
   and places alongside unsuspecting humans. The title's underground is this society and a refuge, not a separate metaphysical
   double city. Allay is not the police or a state occult operative. No evidence either novel takes place in a setting
   where supernatural beings are a publicly recognized fact.
@@ -40,3 +40,10 @@ cover_curation:
   visually_reviewed_on: '2026-12-18'
 intake: MC08494 and MC08495. Both publisher pages, Susan Wright's bibliography, the Orange County Library System series
   catalog and ISFDB support the same two-novel sequence. No third published novel found; no placeholder.
+placement_history:
+- date: '2026-12-26'
+  from_genre: paranormal-underground
+  to: invented-paranormal-underground
+  reason: The contemporary hidden demon clans and the books’ emotion-feeding mechanics are the organizing fictional rules;
+    no inherited Hell cosmology governs the clans.
+  source_message: phonemsg-01MASW1FPW7H4S4RE39WGBTXCC

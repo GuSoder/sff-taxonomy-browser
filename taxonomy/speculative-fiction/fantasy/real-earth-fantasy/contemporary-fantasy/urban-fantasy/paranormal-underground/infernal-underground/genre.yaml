@@ -1,0 +1,16 @@
+id: infernal-underground
+label: Infernal Underground
+name: Infernal Underground
+parent: paranormal-underground
+children: []
+image: 1155-infernal-underground.webp
+definition: A hidden supernatural society organized around the inherited literary lore of devils, Hell and its hierarchy,
+  such as Satan’s Chosen. Not just a society that calls its invented beings demons.
+status: accepted
+works:
+- succubus-in-the-city
+history:
+- date: '2026-12-26'
+  change: Curator approved the five-way literary-tradition split, 1 / 2 / 1 / 3 / 3, in phonemsg-01MASW1FPW7H4S4RE39WGBTXCC,
+    as served in phonemsg-01MASW0P9SBA0T2Q1QTHR4VVGE. The earlier activity split was superseded.
+  source_message: phonemsg-01MASW1FPW7H4S4RE39WGBTXCC
