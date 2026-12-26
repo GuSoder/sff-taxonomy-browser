@@ -21,3 +21,9 @@ Del Rey hardcover, 30 June 2026, ISBN 9780593983362. Designer proof is the front
 - https://www.sarahahorgan.com/coverdesign
 
 Next ledger row: MC08895.
+
+## Subsequent approved rework
+
+Owner approved the five-shelf rework in phonemsg-01MASXGGA32PJYTEK8ZFW73T4A, explicitly identified as the Paranormal underground rework in phonemsg-01MASXHHEXA5KTSDVYDQ4MVKGK, as served in phonemsg-01MASXBVSZEA30NYYZV4YYPJ0R. Gothic becomes Vampiric with Allay; The Winged Game joins Folkmix; Highlander remains under Paranormal underground in the Immortal shelf replacing Invented. No fiction or book was added or removed.
+
+The Winged Game now sits in Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Paranormal underground > Folkmix Underground. Several inherited creature traditions actively shape the same hidden institution: English-heraldic wyverns and Greek Stymphalian birds organize rival clubs and their distinctive tactics. There is a medieval cockatrice at the match as well. The invented league rules and rune magic do not make these traditions incidental. Its first edition and cover were not changed. MC08895 was not touched.

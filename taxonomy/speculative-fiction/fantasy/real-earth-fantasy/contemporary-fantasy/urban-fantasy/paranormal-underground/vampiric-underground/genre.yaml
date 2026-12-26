@@ -1,0 +1,24 @@
+id: vampiric-underground
+label: Vampiric underground
+name: Vampiric underground
+parent: paranormal-underground
+children: []
+image: 1160-vampiric-underground.webp
+definition: A hidden supernatural society whose way of life is shaped by vampirism, whether the classic literary blood-drinker
+  or the psychic feeder who draws sustenance from human emotions. The feeders and how they coexist in secret matter to
+  the community, not just one vampire appearing in a mixed cast.
+status: accepted
+works:
+- dr-greta-helsing
+- allay
+history:
+- date: '2026-12-26'
+  change: Curator approved the five-way literary-tradition split, 1 / 2 / 1 / 3 / 3, in phonemsg-01MASW1FPW7H4S4RE39WGBTXCC,
+    as served in phonemsg-01MASW0P9SBA0T2Q1QTHR4VVGE. The earlier activity split was superseded.
+  source_message: phonemsg-01MASW1FPW7H4S4RE39WGBTXCC
+- date: '2026-12-26'
+  change: Owner approved the five-shelf rework in phonemsg-01MASXGGA32PJYTEK8ZFW73T4A, explicitly identified as the Paranormal
+    underground rework in phonemsg-01MASXHHEXA5KTSDVYDQ4MVKGK, as served in phonemsg-01MASXBVSZEA30NYYZV4YYPJ0R. Gothic
+    becomes Vampiric with Allay; The Winged Game joins Folkmix; Highlander remains under Paranormal underground in the
+    Immortal shelf replacing Invented. No fiction or book was added or removed.
+  source_message: phonemsg-01MASXHHEXA5KTSDVYDQ4MVKGK
