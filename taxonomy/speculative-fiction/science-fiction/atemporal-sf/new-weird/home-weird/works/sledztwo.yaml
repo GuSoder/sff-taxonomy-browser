@@ -1,0 +1,72 @@
+id: sledztwo
+title: Śledztwo
+authors: &id001
+- Stanisław Lem
+first_published: 1958
+first_publication: &id003
+  title: Śledztwo
+  publisher: Przekrój
+  language: Polish
+  year: 1958
+  format: magazine serialization
+  issues: 698–711
+  first_installment: '1958-08-24'
+  last_installment: '1958-11-23'
+  source: https://przekroj.pl/archiwum/artykuly/36493
+  complete_serial_source: http://bvi.rusf.ru/lem/lb_rassl.htm
+alternate_titles: &id002
+- The Investigation
+canonical_genre: home-weird
+placement_status: accepted
+placement_rationale: 'Speculative fiction > Science fiction > Atemporal SF > New Weird > Home weird. Bodies turn up
+  displaced or missing around recognizable England; the most disturbing mortuary case leaves physical traces consistent
+  with an unaided corpse moving. A statistician predicts where the pattern will surface next and offers a genuinely
+  speculative natural mechanism; the case’s rival human story leaves out the troublesome incident and is never established
+  as the truth. The novel sustains bodily horror, scientific conjecture and the suggestion of the miraculous without
+  resolving them into one mode. No actual spell, supernatural agent, or time travel is established. Modern-day or historical
+  settings alone would not repay that hybrid experience: the setting has an Earth anchor, but the uncertain physical
+  reality is the governing gate, like the unresolved evidentiary clash in Bad Glass. Not a postulated epidemic worked
+  through to societal breakdown or an established species of reanimated dead. Unlike Katar, it refuses to confirm one
+  working model and has a separate cast and setting.'
+classification_sources:
+- https://przekroj.pl/archiwum/artykuly/36493
+- http://bvi.rusf.ru/lem/lb_rassl.htm
+- https://www.solaris.lem.pl/ksiazki/beletrystyka/sledztwo
+- https://www.lem.pl/en/works/novels/the-investigation
+- https://sf-encyclopedia.com/entry/lem_stanislaw
+- https://www.ebsco.com/research-starters/literature-and-writing/investigation-stanislaw-lem/
+- https://unisapressjournals.co.za/index.php/jls/article/download/24001/9444/120812
+- https://culture.pl/en/work/the-investigation-stanislaw-lem
+- https://steamthing.com/2021/02/bayesian-realism.html
+books:
+- title: Śledztwo
+  authors: *id001
+  year: 1958
+  alternate_titles: *id002
+  cover_url: https://www.lem.pl/lemimg/okladki/investigation-english-seabury-press-1974-400.jpg
+  shows_english_title: true
+  first_publication: *id003
+  first_edition:
+    publisher: Wydawnictwo Ministerstwa Obrony Narodowej
+    place: Warszawa
+    language: Polish
+    year: 1959
+    format: standalone book
+    source: https://www.solaris.lem.pl/ksiazki/beletrystyka/sledztwo
+  selected_cover_edition:
+    title: The Investigation
+    publisher: Seabury Press
+    year: 1974
+    language: English
+    format: hardcover
+    translator: Adele Milch
+    source: https://sf-encyclopedia.com/entry/lem_stanislaw
+  cover_source: https://www.lem.pl/en/works/novels/the-investigation
+  edition_note: First published as the complete Polish novel in 14 installments in Przekrój, August to November 1958.
+    The first Polish book edition followed in 1959. The selected flat cover is the 1974 Seabury Press English hardcover.
+cover_curation:
+  selected_url: https://www.lem.pl/lemimg/okladki/investigation-english-seabury-press-1974-400.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-26'
+  note: First English hardcover flat front, with title and byline intact; inked double fits the ambiguity of the investigation.
+provenance: MC08934, complete original shelf-length work; first serial precedes first standalone edition.
