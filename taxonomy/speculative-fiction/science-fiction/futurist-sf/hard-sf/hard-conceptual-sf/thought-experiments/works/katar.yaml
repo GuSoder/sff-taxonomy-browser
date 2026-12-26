@@ -1,0 +1,62 @@
+id: katar
+title: Katar
+authors: &id001
+- Stanisław Lem
+first_published: 1976
+alternate_titles: &id002
+- The Chain of Chance
+canonical_genre: thought-experiments
+placement_status: accepted
+placement_rationale: Speculative fiction > Science fiction > Futurist SF > Hard sci-fi > Hard conceptual SF > Thought
+  experiments. The alternative near future includes a crewed expedition that found vegetation on Mars, not a deliberately
+  retold historical event. On Earth, an investigator tries to make an improbable series of deaths recur by rerunning
+  a victim’s itinerary under observation, then checks a competing explanation against what happens when the test’s uncontrolled
+  variables recur. The narrative is built as a single experiment in whether the pattern needs an intentional agent or
+  can arise from rare interactions in a dense technological society. That formal test is the fit for Thought experiments,
+  not a claim that ordinary probability is an invented physical law. No actual time travel or magic. The Mars discovery
+  explains the investigator’s departure from the space program but the novel is neither a space voyage nor alien contact.
+  The acute change in perception is an observed result, not the governing subject. No security system or containment
+  crisis carries the case. Sources that describe it as a detective novel are compatible with the experimental structure
+  and the near-future setting.
+classification_sources:
+- https://www.lem.wiki/w/Chain_of_Chance_Polish_WL_1976
+- https://www.lem.pl/en/works/novels/the-chain-of-chance
+- https://www.newyorker.com/magazine/1979/02/26/1979-02-26-115-tny-cards-000116400
+- https://www.thecrimson.com/article/1979/4/17/murder-by-chance-pbtbhe-worlds-best-selling/
+- https://sf-encyclopedia.com/entry/lem_stanislaw
+- https://www.ebsco.com/research-starters/literature-and-writing/chain-chance-stanislaw-lem/
+- https://www.cambridge.org/core/books/abs/stanislaw-lem-philosopher-of-the-future/beachbook-for-intellectuals/756F08C9F2E8839064A69AAC67E01CD6
+- https://unisapressjournals.co.za/index.php/jls/article/download/24001/9444/120812
+books:
+- title: Katar
+  authors: *id001
+  year: 1976
+  alternate_titles: *id002
+  cover_url: https://www.lem.pl/lemimg/okladki/chain-of-chance-english-hbj-1978-400.jpg
+  shows_english_title: true
+  first_edition:
+    publisher: Wydawnictwo Literackie
+    place: Kraków
+    language: Polish
+    format: softcover
+    cover_artist: Lech Przybylski
+    source: https://www.lem.wiki/w/Chain_of_Chance_Polish_WL_1976
+  selected_cover_edition:
+    title: The Chain of Chance
+    publisher: Harcourt Brace Jovanovich
+    year: 1978
+    language: English
+    format: hardcover
+    translator: Louis Iribarne
+    cover_artist: Wendell Minor
+    source: https://sf-encyclopedia.com/entry/lem_stanislaw
+  cover_source: https://www.lem.pl/en/works/novels/the-chain-of-chance
+  edition_note: First published in Kraków as Katar in 1976. The selected flat front is the 1978 US English hardcover;
+    the title and byline are both visible and the original bibliographic title and date are unchanged.
+cover_curation:
+  selected_url: https://www.lem.pl/lemimg/okladki/chain-of-chance-english-hbj-1978-400.jpg
+  shows_english_title: true
+  visually_reviewed_on: '2026-12-26'
+  note: Flat illustrated front with the full title and author legible at card size. Original Polish first-edition metadata
+    is retained independently.
+provenance: MC08932, original standalone novel.
