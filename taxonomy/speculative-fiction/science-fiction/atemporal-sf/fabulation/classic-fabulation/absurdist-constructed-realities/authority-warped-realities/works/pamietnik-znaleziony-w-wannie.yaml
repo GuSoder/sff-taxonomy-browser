@@ -1,0 +1,52 @@
+id: pamietnik-znaleziony-w-wannie
+title: Pamiętnik znaleziony w wannie
+authors:
+- Stanisław Lem
+first_published: 1961
+alternate_titles:
+- Memoirs Found in a Bathtub
+canonical_genre: authority-warped-realities
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Fabulation > Classic fabulation > Absurdist constructed
+  realities > Authority-warped realities
+placement_rationale: The anonymous Building’s circular instructions and permissions make a recruit’s mission unknowable.
+  The institution dictates what he can see and do, and apparent clues only reproduce its logic. The introduction’s dated
+  future history is itself called apocryphal; the manuscript’s survival frames the story rather than driving it. No operative
+  magic, explained technology, or actual espionage objective governs the book.
+classification_sources:
+- https://lem.pl/ksiazki/beletrystyka/pamietnik
+- https://www.lem.pl/en/works/novels/memoirs-found-in-a-bathtub
+- https://www.isfdb.org/cgi-bin/title.cgi?9714=
+- https://lem.wiki/w/Memoirs_Found_in_a_Bathtub_Polish_WL_1961
+- https://repozytorium.umk.pl/server/api/core/bitstreams/1a048a33-e8f1-4d4b-86f6-121bb24f8677/content
+books:
+- title: Pamiętnik znaleziony w wannie
+  authors:
+  - Stanisław Lem
+  year: 1961
+  alternate_titles:
+  - Memoirs Found in a Bathtub
+  cover_url: https://www.lem.pl/lemimg/okladki/memoirs-found-in-a-bathtub-polish-wl-1961-400.jpg
+  shows_english_title: false
+  first_edition:
+    publisher: Wydawnictwo Literackie
+    place: Kraków
+    language: Polish
+    source: https://lem.wiki/w/Memoirs_Found_in_a_Bathtub_Polish_WL_1961
+  cover_source: https://www.lem.pl/en/works/novels/memoirs-found-in-a-bathtub
+  edition_note: Original 1961 front by Daniel Mróz, with Polish title and byline. The English translation first appeared
+    in 1973.
+cover_curation:
+  status: complete
+  selected_url: https://www.lem.pl/lemimg/okladki/memoirs-found-in-a-bathtub-polish-wl-1961-400.jpg
+  shows_english_title: false
+  visually_reviewed_on: '2026-12-26'
+intake: ten-k walk v5 MC08924
+placement_history:
+- date: '2026-12-26'
+  to: authority-warped-realities
+  reason: The anonymous Building’s circular instructions and permissions make a recruit’s mission unknowable. The institution
+    dictates what he can see and do, and apparent clues only reproduce its logic. The introduction’s dated future history
+    is itself called apocryphal; the manuscript’s survival frames the story rather than driving it. No operative magic,
+    explained technology, or actual espionage objective governs the book.
+  source_message: phonemsg-01MAT296PXXJ763KPR3QAVR2E7

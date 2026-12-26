@@ -1,17 +1,17 @@
 id: absurdist-constructed-realities
 label: Absurdist constructed realities
 parent: classic-fabulation
-children: []
-works:
-- the-dead-father
-- the-castle
-- the-malacia-tapestry
-- the-sinful-ones
-- the-unpleasant-profession-of-jonathan-hoag
-- when-we-were-real
-- corey-fah-does-social-mobility
-- the-thing-in-the-snow
-- the-book-of-records
+children:
+- authority-warped-realities
+- impossible-world-rules
+works: []
 image: 285-absurdist-constructed-realities.webp
-definition: Fabulations whose reality is governed by an impossible figure, institution or city sustained as the world’s ruling condition.
-status: accepted
+definition: Fabulations whose reality is governed by an impossible figure, institution or city sustained as the world’s
+  ruling condition.
+status: umbrella
+history:
+- date: '2026-12-26'
+  change: Split the former leaf into Authority-warped realities and Impossible world rules, five fictions each including
+    Lem’s newly placed novel. Kept this node and portrait as the umbrella with no direct fictions.
+  source_message: phonemsg-01MAT296PXXJ763KPR3QAVR2E7
+  proposal_message: phonemsg-01MAT1RPJ0N5FHVC0B0GHDSQV7
