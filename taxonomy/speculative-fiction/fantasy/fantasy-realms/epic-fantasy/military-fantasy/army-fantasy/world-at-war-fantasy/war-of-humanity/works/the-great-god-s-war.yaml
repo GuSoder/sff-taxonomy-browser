@@ -1,0 +1,63 @@
+id: the-great-god-s-war
+title: The Great God's War
+authors: &id001
+- Stephen R. Donaldson
+first_published: 2017
+canonical_genre: war-of-humanity
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Military fantasy > Army fantasy > World-at-war
+  fantasy > War of humanity
+placement_rationale: 'Two human kingdoms, Belleger and Amika, spend generations fighting each other until they learn that
+  the armies and sorcery of the Great God Rile are coming through them to destroy the Last Repository, an immense hidden library.
+  The trilogy is the war that follows: cannon and Magisters against black ships and priests, King Bifalt''s hatred of sorcery
+  against his wife''s gift, and the alliance of former enemies to hold a bay. Every power in it is a human realm and its priesthood,
+  so the world-at-war engine is human states fighting over rule, survival and knowledge.'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/552196/the-killing-god-by-stephen-r-donaldson/
+- https://www.isfdb.org/cgi-bin/title.cgi?3088232=
+- https://openlibrary.org/search.json?title=Seventh+Decimate&author=Stephen+Donaldson
+books:
+- title: Seventh Decimate
+  authors: *id001
+  year: 2017
+  cover_url: https://m.media-amazon.com/images/P/039958613X.01.L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780399586132'
+    isbn10: 039958613X
+    source: https://openlibrary.org/search.json?title=Seventh+Decimate&author=Stephen+Donaldson
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The War Within
+  authors: *id001
+  year: 2019
+  cover_url: https://m.media-amazon.com/images/P/0399586164.01.L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780399586163'
+    isbn10: 0399586164
+    source: https://openlibrary.org/search.json?title=The+War+Within&author=Stephen+Donaldson
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Killing God
+  authors: *id001
+  year: 2022
+  cover_url: https://m.media-amazon.com/images/P/0399586199.01.L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780399586194'
+    isbn10: 0399586199
+    source: https://www.penguinrandomhouse.com/books/552196/the-killing-god-by-stephen-r-donaldson/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/039958613X.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09033, MC09034, MC09037)
+placement_history:
+- date: '2026-12-27'
+  to: war-of-humanity
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

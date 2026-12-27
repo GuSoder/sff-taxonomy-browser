@@ -1,0 +1,42 @@
+id: foreign-bodies
+title: Foreign Bodies
+authors: &id001
+- Stephen Dedman
+first_published: 1999
+canonical_genre: timeline-interventions
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Time machines > Time travel agency
+  > Classic time agencies > Timeline interventions
+placement_rationale: 'A future faction sends minds back into flatlined bodies, and the novel turns on who was sent and what
+  the crossing was meant to change: Mike Galloway wakes in 2014 San Francisco inside the body of the street waif who slept
+  on his balcony, the traveller in his body is from a future where a racist takeover of the western US was possible, and a
+  second traveller is building a bomb to make sure it never happens. The organized crossing used to steer one change in history
+  is the engine, and only minds make the trip.'
+classification_sources:
+- https://www.kirkusreviews.com/book-reviews/stephen-dedman/foreign-bodies/
+- https://www.publishersweekly.com/9780312868642
+- https://www.fantasticfiction.com/d/stephen-dedman/foreign-bodies.htm
+books:
+- title: Foreign Bodies
+  authors: *id001
+  year: 1999
+  cover_url: https://m.media-amazon.com/images/P/0312868642.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Tor
+    language: English
+    isbn: '9780312868642'
+    isbn10: 0312868642
+    source: https://www.publishersweekly.com/9780312868642
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0312868642.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09031)
+placement_history:
+- date: '2026-12-27'
+  to: timeline-interventions
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
