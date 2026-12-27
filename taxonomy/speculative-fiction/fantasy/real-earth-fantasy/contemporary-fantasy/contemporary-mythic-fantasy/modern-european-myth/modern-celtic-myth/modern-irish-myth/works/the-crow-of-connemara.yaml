@@ -1,0 +1,40 @@
+id: the-crow-of-connemara
+title: The Crow of Connemara
+authors: &id001
+- Stephen Leigh
+first_published: 2015
+canonical_genre: modern-irish-myth
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Contemporary mythic fantasy >
+  Modern European myth > Modern Celtic myth > Modern Irish myth
+placement_rationale: 'Colin Doyle, an Irish-American musician, comes back to a Connemara village and finds the old powers
+  of Irish myth still awake there, working through the people he meets and the crow that follows him. The ancient myth is
+  not a memory or a retelling in its own age: it acts inside present-day Ireland and Chicago, which is this leaf''s gate.'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/316588/the-crow-of-connemara-by-stephen-leigh/
+- https://farrellworlds.com/crow.html
+- https://nkytribune.com/2015/08/don-then-the-crow-of-connemara-is-a-celtic-fantasy-that-was-surprisingly-more-believable-than-most/
+books:
+- title: The Crow of Connemara
+  authors: *id001
+  year: 2015
+  cover_url: https://m.media-amazon.com/images/P/0756409373.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW
+    language: English
+    isbn: '9780756409371'
+    isbn10: 0756409373
+    source: https://openlibrary.org/search.json?title=The+Crow+of+Connemara&author=Stephen+Leigh
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0756409373.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09049)
+placement_history:
+- date: '2026-12-27'
+  to: modern-irish-myth
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
