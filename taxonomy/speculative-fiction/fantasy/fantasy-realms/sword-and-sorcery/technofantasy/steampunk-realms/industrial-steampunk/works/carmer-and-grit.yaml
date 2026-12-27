@@ -3,9 +3,10 @@ title: Carmer and Grit
 authors:
 - Sarah Jean Horwitz
 first_published: 2017
-canonical_genre: steampunk-realms
+canonical_genre: industrial-steampunk
 placement_status: accepted
-placement_walk: Speculative fiction > Fantasy > Fantasy realms > Sword and sorcery > Technofantasy > Steampunk realms
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Sword and sorcery > Technofantasy > Steampunk realms > Industrial
+  steampunk
 placement_rationale: In steam-powered Skemantis, a magician's apprentice and a one-winged faerie princess trace disappearances
   to inventions that mix magic and machinery. Their next adventure follows a flying circus and a string of airship disasters.
 classification_sources:
@@ -40,5 +41,10 @@ intake: ten-k walk v5 MC08609–MC08610; one linked two-novel fiction; dates and
 placement_history:
 - date: '2026-12-21'
   to: steampunk-realms
-  reason: In steam-powered Skemantis, a magician's apprentice and a one-winged faerie princess trace disappearances to
-    inventions that mix magic and machinery. Their next adventure follows a flying circus and a string of airship disasters.
+  reason: In steam-powered Skemantis, a magician's apprentice and a one-winged faerie princess trace disappearances to inventions
+    that mix magic and machinery. Their next adventure follows a flying circus and a string of airship disasters.
+- date: '2026-12-27'
+  from: steampunk-realms
+  to: industrial-steampunk
+  reason: 'Steampunk realms split, curator approved: the fiction runs on the machine at work'
+  source_message: phonemsg-01MAW0141MNSQCCDFH08DNCKS4

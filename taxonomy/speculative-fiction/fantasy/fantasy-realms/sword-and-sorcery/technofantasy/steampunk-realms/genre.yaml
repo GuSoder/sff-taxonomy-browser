@@ -1,23 +1,24 @@
 id: steampunk-realms
 label: Steampunk realms
 parent: technofantasy
-children: []
+children:
+- airship-fantasy
+- industrial-steampunk
 image: 844-steampunk-realms.webp
-definition: Adventure-forward fantasy in independent fantasy worlds where steam-powered technology is central to
-  the worldbuilding or story. Magic may coexist; steam plus magic remains here rather than Magitech.
+definition: 'Adventure-forward fantasy in independent fantasy worlds where steam-powered technology is central to the worldbuilding
+  or story. Magic may coexist; steam plus magic remains here rather than Magitech. Umbrella divided by what the steam powers:
+  Airship fantasy (the vessel in the air) and Industrial steampunk (the machine at work).'
 status: accepted
-works:
-- the-books-of-babel
-- the-clockwork-dagger
-- the-cinder-spires
-- the-incorruptibles
-- starfinder
-- the-emilie-adventures
-- the-half-made-world
-- a-company-of-heroes
-- carmer-and-grit
+works: []
 history:
 - date: '2026-10-28'
-  change: 'Curator Execute phonemsg-01M62829EPMQX2VJ5NKE1TNKYE on proposal phonemsg-01M6281DBDVP6D9HFMZ9PSKBN4,
-    2026-10-28: three mechanism children, five existing fictions moved, existing book lists unchanged; no general
-    intake.'
+  change: 'Curator Execute phonemsg-01M62829EPMQX2VJ5NKE1TNKYE on proposal phonemsg-01M6281DBDVP6D9HFMZ9PSKBN4, 2026-10-28:
+    three mechanism children, five existing fictions moved, existing book lists unchanged; no general intake.'
+- date: '2026-12-27'
+  change: 'Curator Approved 2026-12-27 (phonemsg-01MAW0141MNSQCCDFH08DNCKS4) of the served split agentmsg-01MAVZ4SSDMV49YPVM53A9V3EV:
+    Steampunk realms divided by what the steam powers into Airship fantasy and Industrial steampunk. Both names are the curator''s
+    own: Industrial steampunk instead of the dry ''Steam industry'' (phonemsg-01MAVZVE4VHNPQP5MDFVWPDR18), and Airship fantasy
+    over ''Airships'' to keep the genre word and set it apart from SF (phonemsg-01MAW007NZS1PRVZ2SYRB870JW). Nine existing
+    fictions moved; Jack Cloudie placed in Airship fantasy.'
+  source_message: phonemsg-01MAW0141MNSQCCDFH08DNCKS4
+  proposal_message: agentmsg-01MAVZ4SSDMV49YPVM53A9V3EV

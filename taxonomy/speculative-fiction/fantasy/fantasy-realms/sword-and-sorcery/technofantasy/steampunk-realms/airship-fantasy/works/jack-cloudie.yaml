@@ -1,0 +1,41 @@
+id: jack-cloudie
+title: Jack Cloudie
+authors: &id001
+- Stephen Hunt
+first_published: 2011
+canonical_genre: airship-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Sword and sorcery > Technofantasy > Steampunk realms > Airship
+  fantasy
+placement_rationale: 'Jack Keats, a thief, is pressed into the Royal Aerostatical Navy and flies south into a war aboard an
+  airship, in a Victorian-style invented world whose power and trade run on the sky fleets. The vessel in the air carries
+  the story: an airship navy, its officers and its battles, which is this leaf''s gate. It is the fifth Jackelian novel; the
+  others are not on this queue and are not yet in the tree.'
+classification_sources:
+- https://sfcrowsnest.info/steampunk-field-guide/entries/jack-cloudie.html
+- https://www.isfdb.org/cgi-bin/pl.cgi?353453=
+- https://sf-encyclopedia.com/entry/hunt_stephen
+books:
+- title: Jack Cloudie
+  authors: *id001
+  year: 2011
+  cover_url: https://m.media-amazon.com/images/P/0765369400.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Harper Voyager
+    language: English
+    isbn: '9780007289646'
+    isbn10: 0007289642
+    source: https://www.isfdb.org/cgi-bin/pl.cgi?353453=
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0765369400.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09040)
+placement_history:
+- date: '2026-12-27'
+  to: airship-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

@@ -3,9 +3,10 @@ title: A Company of Heroes
 authors:
 - Ron Miller
 first_published: 1991
-canonical_genre: steampunk-realms
+canonical_genre: industrial-steampunk
 placement_status: accepted
-placement_walk: Speculative fiction > Fantasy > Fantasy realms > Sword and sorcery > Technofantasy > Steampunk realms
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Sword and sorcery > Technofantasy > Steampunk realms > Industrial
+  steampunk
 placement_rationale: 'Princess Bronwyn fights to recover a kingdom where steam railways, engines and calculating machines
   stand beside changelings and fairy magic. Her fourth adventure brings that world to its first spaceflight; the fifth follows
   the interstellar society that grows from it. An invented world with literal fairy magic, not altered Earth or scientific
@@ -124,5 +125,10 @@ placement_history:
   to: steampunk-realms
   reason: Restore first published titles and years; keep the later Baen variants as editions and preserve the fiction slug
     and shelf.
+- date: '2026-12-27'
+  from: steampunk-realms
+  to: industrial-steampunk
+  reason: 'Steampunk realms split, curator approved: the fiction runs on the machine at work'
+  source_message: phonemsg-01MAW0141MNSQCCDFH08DNCKS4
 alternate_titles:
 - Bronwyn
