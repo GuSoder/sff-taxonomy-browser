@@ -1,0 +1,54 @@
+id: mictlan
+title: Mictlan
+authors: &id001
+- Stephen Leigh
+first_published: 1998
+canonical_genre: surface-colony-generations
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space colonies > Colony life >
+  Surface colony life > Surface colony generations
+placement_rationale: 'The colony ship strands its people on Mictlan, and the two novels live inside the society their descendants
+  make there: the native Mictlanese, the humans'' own changed biology, and the prejudice that decides who belongs. Dark Water''s
+  Embrace is the first generation after the stranding; Speaking Stones returns a hundred years on, when the descendants''
+  peace with the native inhabitants is coming apart over race and memory. A colony''s life generations on is the through-line,
+  with the founding itself only the first book''s ground.'
+classification_sources:
+- https://openlibrary.org/search.json?title=Dark+Water%27s+Embrace&author=Stephen+Leigh
+- https://www.fantasticfiction.com/l/stephen-leigh/speaking-stones.htm
+- https://leftfield.org/~rawdon/books/sf/leigh_stephen/
+books:
+- title: Dark Water's Embrace
+  authors: *id001
+  year: 1998
+  cover_url: https://m.media-amazon.com/images/P/0380794780.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Avon Eos
+    language: English
+    isbn: '9780380794782'
+    isbn10: 0380794780
+    source: https://openlibrary.org/search.json?title=Dark+Water%27s+Embrace&author=Stephen+Leigh
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Speaking Stones
+  authors: *id001
+  year: 1999
+  cover_url: https://m.media-amazon.com/images/P/0380799146.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Avon Eos
+    language: English
+    isbn: '9780380799145'
+    isbn10: 0380799146
+    source: https://openlibrary.org/search.json?title=Speaking+Stones&author=Stephen+Leigh
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0380794780.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09048)
+placement_history:
+- date: '2026-12-27'
+  to: surface-colony-generations
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

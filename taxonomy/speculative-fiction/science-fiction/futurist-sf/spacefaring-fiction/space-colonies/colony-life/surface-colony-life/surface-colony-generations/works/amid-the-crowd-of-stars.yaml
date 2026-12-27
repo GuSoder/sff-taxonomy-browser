@@ -1,0 +1,39 @@
+id: amid-the-crowd-of-stars
+title: Amid the Crowd of Stars
+authors: &id001
+- Stephen Leigh
+first_published: 2020
+canonical_genre: surface-colony-generations
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space colonies > Colony life >
+  Surface colony life > Surface colony generations
+placement_rationale: 'Generations after the colony ships left an Earth that then went silent, the settled worlds are on their
+  own, and the novel puts a visiting scientist inside one colony''s established life: its families, its quarrels and the alien
+  biology the settlers have learned to live with. The community generations on is the story, not the crossing or the founding.'
+classification_sources:
+- https://farrellworlds.com/amid.html
+- https://www.penguinrandomhouse.com/books/622876/amid-the-crowd-of-stars-by-stephen-leigh/
+books:
+- title: Amid the Crowd of Stars
+  authors: *id001
+  year: 2020
+  cover_url: https://m.media-amazon.com/images/P/0756415691.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW
+    language: English
+    isbn: '9780756415693'
+    isbn10: 0756415691
+    source: https://openlibrary.org/search.json?title=Amid+the+Crowd+of+Stars&author=Stephen+Leigh
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0756415691.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09045)
+placement_history:
+- date: '2026-12-27'
+  to: surface-colony-generations
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
