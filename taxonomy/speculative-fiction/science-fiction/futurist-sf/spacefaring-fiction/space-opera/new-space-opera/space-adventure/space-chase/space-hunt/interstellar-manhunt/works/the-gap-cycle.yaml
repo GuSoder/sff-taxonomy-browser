@@ -1,0 +1,64 @@
+id: the-gap-cycle
+title: The Gap Cycle
+authors: &id001
+- Stephen R. Donaldson
+first_published: 1990
+canonical_genre: interstellar-manhunt
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Space opera > New space opera
+  > Space adventure > Space chase > Space hunt > Interstellar manhunt
+placement_rationale: 'Whole-fiction test: every novel turns on a hunt for a person. Morn Hyland is taken by the pirate Angus
+  Thermopyle, escapes with Nick Succorso carrying what the UMCP wants, and the service rebuilds Angus as a cyborg and sends
+  him after them; the last two books run the same pursuit through the Amnion crisis. The trail leads to a who, which is the
+  leaf gate. Not Space dash (there the prey''s flight is the story, and the fiction keeps switching which side is hunted);
+  not Space combat (battles serve the chase, they are not its engine); not Penal spaceship (the ship is a setting, not the
+  premise).'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/ea.cgi?Stephen_R._Donaldson
+- https://openlibrary.org/books/OL7825365M
+- https://openlibrary.org/books/OL7825494M
+- https://openlibrary.org/books/OL22945984M
+- https://openlibrary.org/books/OL7829725M
+- https://openlibrary.org/books/OL788656M
+books:
+- title: The Real Story
+  authors: *id001
+  year: 1990
+  cover_url: https://covers.openlibrary.org/b/id/369254-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Forbidden Knowledge
+  authors: *id001
+  year: 1991
+  cover_url: https://covers.openlibrary.org/b/id/369284-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: A Dark and Hungry God Arises
+  authors: *id001
+  year: 1992
+  cover_url: https://covers.openlibrary.org/b/id/7086922-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Chaos and Order
+  authors: *id001
+  year: 1994
+  cover_url: https://covers.openlibrary.org/b/id/372398-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: This Day All Gods Die
+  authors: *id001
+  year: 1996
+  cover_url: https://covers.openlibrary.org/b/id/367917-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/369254-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09059, MC09062, MC09065, MC09071, MC09073)
+placement_history:
+- date: '2026-12-27'
+  to: interstellar-manhunt
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
