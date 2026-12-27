@@ -16,3 +16,5 @@ Sources:
 - https://www.penguinrandomhouse.com/authors/21492/stephen-r-lawhead/
 
 Next ledger row: MC09052.
+
+Second fiction from the same block: The Celtic Crusades -> Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Period fantasy > Antique times fantasy > Dark age fantasy > Medieval fantasy > Medieval Spiritual. Three novels: The Iron Lance (1998), The Black Rood (2000), The Mystic Rose (2000). The Douglas family carries three relics across the crusades and faith is the operative reality - visions direct the journeys and the relics work - so Medieval Spiritual rather than Medieval Folklore or Medieval Haunting. Leaf 4 to 5. Covers are the Open Library series fronts, 323x500, 332x500, 329x500.

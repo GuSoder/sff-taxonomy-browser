@@ -1,0 +1,62 @@
+id: the-celtic-crusades
+title: The Celtic Crusades
+authors: &id001
+- Stephen R. Lawhead
+first_published: 1998
+canonical_genre: medieval-spiritual
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Period fantasy > Antique times fantasy
+  > Dark age fantasy > Medieval fantasy > Medieval Spiritual
+placement_rationale: 'A Scottish family carries three relics across the crusades: the Iron Lance taken at Jerusalem, the Black
+  Rood, and the Mystic Rose. Faith is not decoration here but the operative reality: visions direct the journeys, the relics
+  work, and the books argue the divine order through the Douglas line''s generations, which is this leaf''s gate rather than
+  folk legend or haunting.'
+classification_sources:
+- https://openlibrary.org/search.json?title=The+Iron+Lance&author=Stephen+Lawhead
+- https://openlibrary.org/search.json?title=The+Black+Rood&author=Stephen+Lawhead
+- https://www.penguinrandomhouse.com/authors/21492/stephen-r-lawhead/
+books:
+- title: The Iron Lance
+  authors: *id001
+  year: 1998
+  cover_url: https://covers.openlibrary.org/b/id/1165894-L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780310217824'
+    isbn10: 0310217829
+    source: https://openlibrary.org/search.json?title=The+Iron+Lance&author=Stephen+Lawhead
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Black Rood
+  authors: *id001
+  year: 2000
+  cover_url: https://covers.openlibrary.org/b/id/43900-L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780061144066'
+    isbn10: '0061144061'
+    source: https://openlibrary.org/search.json?title=The+Black+Rood&author=Stephen+Lawhead
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Mystic Rose
+  authors: *id001
+  year: 2000
+  cover_url: https://covers.openlibrary.org/b/id/43895-L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780061143571'
+    isbn10: 006114357X
+    source: https://openlibrary.org/search.json?title=The+Mystic+Rose&author=Stephen+Lawhead
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/1165894-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09056, MC09057, MC09058)
+placement_history:
+- date: '2026-12-27'
+  to: medieval-spiritual
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
