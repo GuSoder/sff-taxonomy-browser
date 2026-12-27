@@ -1,0 +1,23 @@
+id: fairytale-bargains
+label: Fairytale bargains
+parent: fairytale-quests
+children: []
+image: 1166-fairytale-bargains.webp
+definition: Original-world fairytale quests driven by a binding deal with an enchanted or immortal power, where the price
+  or terms set the task. Not Fairytale rescue when retrieving a person governs the whole quest, and not Fairytale curselifts
+  when breaking an enchantment is itself the errand rather than one consequence of the bargain.
+status: accepted
+works:
+- caraval
+portrait: 1166-fairytale-bargains.webp
+approval:
+  date: '2026-12-27'
+  proposal: phonemsg-01MAT65JDW8KDFDTYNMPQ0DK54
+  scope: phonemsg-01MAT65KQTE592757QC2DD3X65
+  approval: phonemsg-01MAVC961AK85FQKPK7MGTSXEA
+history:
+- date: '2026-12-27'
+  change: Added Fairytale bargains as the third child. Existing children, definition and portrait are unchanged.
+  source_message: phonemsg-01MAVC961AK85FQKPK7MGTSXEA
+  proposal_message: phonemsg-01MAT65JDW8KDFDTYNMPQ0DK54
+  scope_message: phonemsg-01MAT65KQTE592757QC2DD3X65

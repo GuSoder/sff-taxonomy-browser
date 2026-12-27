@@ -239,3 +239,8 @@ Owner approved phonemsg-01M9Z7E81C9X0Y3S37AFMGJDC0 (2026-12-16 11:47 CET), answe
 ## Satirical space futures seed, 26 December 2026
 
 Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Comic space future > Satirical space futures. Comic science fiction in a spacefaring future whose satire runs on a society putting a big idea into practice and living with the absurd results. The comic engine is an invented social order or public scheme and what happens when it is put to work beyond Earth. Curator approval phonemsg-01MAT3D249Q14GT542F93GZTES, following proposal phonemsg-01MAT30VHFTXM7PYM9R5VPBKP5 and scope phonemsg-01MAT30WRZK5SR35EP0A15TK9A. Ijon Tichy seeds the leaf with Fred på jorden. Comic space future gains one child (three to four); the direct Spacefaring fiction list stays at eight. No other changes.
+
+
+## Fairytale bargains seed, 27 December 2026
+
+Speculative fiction > Fantasy > Fantasy realms > Fairytale fantasy > Fairytale quests > Fairytale bargains. Original-world fairytale quests driven by a binding deal with an enchanted or immortal power, where the price or terms set the task. Not Fairytale rescue when retrieving a person governs the whole quest, and not Fairytale curselifts when breaking an enchantment is itself the errand rather than one consequence of the bargain. Curator approval phonemsg-01MAVC961AK85FQKPK7MGTSXEA, following proposal phonemsg-01MAT65JDW8KDFDTYNMPQ0DK54 and scope phonemsg-01MAT65KQTE592757QC2DD3X65. Caraval by Stephanie Garber, one shared world and six original novels, is the only seed fiction. Fairytale quests goes from two to three children.
