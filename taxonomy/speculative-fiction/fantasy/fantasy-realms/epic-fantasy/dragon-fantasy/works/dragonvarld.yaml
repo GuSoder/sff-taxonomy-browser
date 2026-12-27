@@ -1,0 +1,70 @@
+id: dragonvarld
+title: Dragonvarld
+authors:
+- Margaret Weis
+first_published: 2003
+last_published: 2005
+canonical_genre: dragon-fantasy
+placement_status: accepted
+placement_rationale: 'The Parliament of Dragons is the world''s governing power: twelve dragon factions keep a law that forbids
+  killing humans or meddling in human affairs, and the trilogy turns on a dragon breaking that law, breeding a half-dragon
+  heir, and on who then controls dragon magic in the human realms. The order of the world is dragon law and the fight is over
+  dragon power, so the dragon is the engine rather than the magic being the subject: Magic prohibition takes a human polity
+  banning magic, which is not what this world runs on.'
+books:
+- title: Mistress of Dragons
+  year: 2003
+  cover_url: https://book-assets.openroadmedia.com/9781429915182.jpg
+  shows_english_title: true
+- title: The Dragon's Son
+  year: 2004
+  cover_url: https://book-assets.openroadmedia.com/9781429915199.jpg
+  shows_english_title: true
+- title: Master of Dragons
+  year: 2005
+  cover_url: https://book-assets.openroadmedia.com/9781429915205.jpg
+  shows_english_title: true
+intake: ten-k walk v5 MC06333 MC06334 MC06342 whole3
+classification_confidence: moderate-to-high political fit; moderate invented-world root; unsourced Earth-name conflict recorded
+classification_sources:
+- https://openroadmedia.com/ebook/mistress-of-dragons/9781429915182
+- https://www.hoopladigital.com/ebook/the-dragons-son-margaret-weis/13989656
+- https://www.hoopladigital.com/ebook/master-of-dragons-margaret-weis/13983523
+- https://openroadmedia.com/ebook/master-of-dragons/9781429915205
+- https://www.publishersweekly.com/9780765304681
+- https://www.publishersweekly.com/9780765304698
+- https://www.publishersweekly.com/9780765304704
+- https://www.sfrevu.com/ISSUES/2003/0306/Book%20-%20Mistress%20of%20Dragons/Review.htm
+- https://fantasyliterature.com/reviews/the-dragons-son/
+- https://fantasyliterature.com/reviews/master-of-dragons/
+- https://journal.finfar.org/articles/margaret-weis-a-literary-biography/
+- https://locusmag.com/index/yr2003/b55.htm
+- https://www.locusmag.com/index/yr2004/t73.htm
+- https://www.locusmag.com/index/yr2005/t46.htm
+- https://en.wikipedia.org/wiki/Dragonvarld
+- https://tvtropes.org/pmwiki/pmwiki.php/Literature/Dragonvarld
+cover_curation:
+  status: complete
+  selected_urls:
+  - https://book-assets.openroadmedia.com/9781429915182.jpg
+  - https://book-assets.openroadmedia.com/9781429915199.jpg
+  - https://book-assets.openroadmedia.com/9781429915205.jpg
+  visually_reviewed_on: '2026-11-23'
+  review_method: Three actual flat English Open Road fronts pixel-inspected; hotlinked only, live QA pending.
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Dragon fantasy
+placement_history:
+- date: '2026-12-21'
+  to: magic-prohibition
+  reason: Dragon Parliament's policy bars interference with humans and especially illicit transfer of dragon magic; the rogue
+    spread of that power drives all three.
+  approval_message: phonemsg-01MAD36VX9GH4TGKR4F81BTH49
+  proposal_message: phonemsg-01MAD2G4598EKCF99PN2TQBX20
+  from: magic-politics
+- date: '2026-12-27'
+  from: magic-prohibition
+  to: dragon-fantasy
+  reason: 'The Parliament of Dragons is the world''s governing power: twelve dragon factions keep a law that forbids killing
+    humans or meddling in human affairs, and the trilogy turns on a dragon breaking that law, breeding a half-dragon heir,
+    and on who then controls dragon magic in the human realms. The order of the world is dragon law and the fight is over
+    dragon power, so the dragon is the engine rather t'
+  source: curator request, dragon audit of Fantasy realms (phonemsg-01MAVYRNT195GQ71Y89VFG8YA8)
