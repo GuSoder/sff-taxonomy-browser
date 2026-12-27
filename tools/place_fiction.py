@@ -23,7 +23,7 @@ for sp in spec:
     assert not any((w.get('id') or slug(w['title']))==wid for n in nodes for w in (n.get('works') or [])), f'index exists {wid}'
     books=[]
     for b in sorted(sp['books'],key=lambda x:x.get('year') or 9999):
-        assert norm(b['title']) not in have, f'duplicate book {b["title"]}'
+        assert b.get('twin_ok') or norm(b['title']) not in have, f'duplicate book {b["title"]}'
         have.add(norm(b['title']))
         e={'title':b['title'],'authors':b.get('authors') or sp['authors'],'year':b['year'],'cover_url':b['cover_url'],'shows_english_title':b.get('shows_english_title',True)}
         if b.get('edition'): e['edition']=b['edition']

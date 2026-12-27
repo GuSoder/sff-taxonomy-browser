@@ -1,0 +1,83 @@
+id: the-pendragon-cycle
+title: The Pendragon Cycle
+authors: &id001
+- Stephen R. Lawhead
+first_published: 1987
+canonical_genre: arthur-classic
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Mythic retelling > Chivalric myth
+  fantasy > Arthurian fantasy > Arthur classic
+placement_rationale: 'Lawhead tells the legend straight and in its own mode, from Atlantis and Taliesin''s bardic line through
+  Merlin, Arthur''s court and the Grail, with the passing of the court as the arc. It is not a reshaping that argues with
+  the legend, which is the neighbouring leaf, and not a retelling in a real historical age: this is Camelot''s own story told
+  as the cycle.'
+classification_sources:
+- https://www.stephenlawhead.com/
+- https://www.penguinrandomhouse.com/authors/21492/stephen-r-lawhead/
+- https://openlibrary.org/search.json?title=Taliesin&author=Stephen+Lawhead
+- https://isfdb.org/cgi-bin/ea.cgi?1139
+books:
+- title: Taliesin
+  authors: *id001
+  year: 1987
+  cover_url: https://covers.openlibrary.org/b/id/169327-L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780745913094'
+    isbn10: 0745913091
+    source: https://openlibrary.org/search.json?title=Taliesin&author=Stephen+Lawhead
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Merlin
+  authors: *id001
+  year: 1988
+  cover_url: https://covers.openlibrary.org/b/id/169328-L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780745913100'
+    isbn10: 0745913105
+    source: https://openlibrary.org/search.json?title=Merlin&author=Stephen+Lawhead
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Arthur
+  authors: *id001
+  year: 1989
+  cover_url: https://covers.openlibrary.org/b/id/169331-L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780060732936'
+    isbn10: 0060732938
+    source: https://openlibrary.org/search.json?title=Arthur&author=Stephen+Lawhead
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Pendragon
+  authors: *id001
+  year: 1994
+  cover_url: https://covers.openlibrary.org/b/id/9386098-L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    source: https://openlibrary.org/search.json?title=Pendragon&author=Stephen+Lawhead
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Grail
+  authors: *id001
+  year: 1997
+  cover_url: https://covers.openlibrary.org/b/id/237695-L.jpg
+  shows_english_title: true
+  edition:
+    language: English
+    isbn: '9780380781041'
+    isbn10: 0380781041
+    source: https://openlibrary.org/search.json?title=Grail&author=Stephen+Lawhead
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/169327-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09051, MC09053, MC09054, MC09055, MC09079)
+placement_history:
+- date: '2026-12-27'
+  to: arthur-classic
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
