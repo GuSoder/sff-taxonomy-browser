@@ -17,3 +17,7 @@ Sources:
 - https://openlibrary.org/books/OL788656M
 
 Next ledger row: MC09060 (A Man Rides Through, Mordant's Need 2 of 2; The Mirror of Her Dreams is MC09070, so that fiction is whole in the queue).
+
+## Covenant rows folded, not placed
+
+MC09061, MC09064, MC09066, MC09069, MC09072, MC09074 and MC09075 are book-level rows of a card that is already whole: "The Chronicles of Thomas Covenant the Unbeliever" sits at Portal fantasy > Fantasy rifts > Otherworld fantasy > Otherworld summonings > Summoned into realm > Taken into realms with all ten novels at their original years (Lord Foul's Bane 1977 to The Last Dark 2013). The queue's years are reprint years. Nothing was added or moved; the seven rows are folded against the existing card.

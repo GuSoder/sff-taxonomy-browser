@@ -1,0 +1,10 @@
+# MC09076-09126: Lawhead's Eirlandia through the Steve White block
+
+One fiction placed, one row folded, four rows held on other work.
+
+- The Host (Stephenie Meyer, 2008) -> Speculative fiction > Science fiction > Modern day SF > Alien invasion fiction > Alien infiltration fiction > Bodysnatcher fiction (now 6). Wanderer, a soul inserted into Melanie Stryder's body, finds Melanie still awake inside; the takeover steals human bodies and the people around them are no longer themselves. Not Hidden alien fiction (these invaders do not keep their own skins), not Alien conquest (nothing is fought openly).
+- MC09083 The Host: A Novel: Booktrack Edition is the same novel in a soundtracked edition; folded.
+- MC09076-09078 Eirlandia (Stephen R. Lawhead: In the Region of the Summer Stars 2018, In the Land of the Everliving 2019, In the Kingdom of All Tomorrows 2020) held. The whole fiction is Celtic fantasy: Iron Age Ireland, the Dalriada, Rome's shadow and the Tuatha De Danann as real powers, which is that leaf's gate, but Celtic fantasy already holds nine (Sevenwaters universe, Sistersong, The Buried Giant, The Sorceress's Tale, Men Went to Cattraeth, Prince of the Sidhe, King's Son Magic's Son, Bridei Chronicles, The Greener Shore) and all nine read true to the leaf. A tenth card needs a split, and the Taken into realms decision is still open, so this one waits behind it rather than opening a second structural question. Not Irish myth fantasy (that leaf needs an inherited cycle to govern, and Eirlandia is Lawhead's own story in an Irish Iron Age).
+- MC09084-09085 Hiero's Journey (1973) and The Unforsaken Hiero (1983) held for a cover, not a placement. The two-novel fiction belongs in Dystopian futures > Ruined Earth > Lost knowledge > Lost knowledge quest, but only Hiero's Journey has a usable flat front; every The Unforsaken Hiero image found is a title page or a missing-file placeholder, and a card is not shipped with a title page as its cover.
+
+Next rows: MC09080 Bound to a Single Sun, MC09081 Pod, MC09086 onward, then Englehart and Perry, then the Steve White block.

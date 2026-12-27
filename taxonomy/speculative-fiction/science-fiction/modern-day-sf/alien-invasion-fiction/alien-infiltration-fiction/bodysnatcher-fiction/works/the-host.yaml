@@ -1,0 +1,34 @@
+id: the-host
+title: The Host
+authors: &id001
+- Stephenie Meyer
+first_published: 2008
+canonical_genre: bodysnatcher-fiction
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Modern day SF > Alien invasion fiction > Alien infiltration fiction
+  > Bodysnatcher fiction
+placement_rationale: Wanderer, one of the souls that have quietly taken over humanity, is inserted into Melanie Stryder's
+  body and finds the previous owner still awake inside her. The takeover steals human bodies and the people around them are
+  no longer themselves, which is this leaf's gate. Not Hidden alien fiction (the invaders here do not keep their own skins)
+  and not Alien conquest (nothing is fought openly on the streets).
+classification_sources:
+- https://openlibrary.org/books/OL12503949M
+- https://www.hachettebookgroup.com/titles/stephenie-meyer/the-host/9780316068048/
+books:
+- title: The Host
+  authors: *id001
+  year: 2008
+  cover_url: https://m.media-amazon.com/images/P/0316068047.01.L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0316068047.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09082)
+placement_history:
+- date: '2026-12-27'
+  to: bodysnatcher-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
