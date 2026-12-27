@@ -8,6 +8,7 @@ children:
 - hard-fantasy
 - mythological-fantasy
 - military-fantasy
+- dragon-fantasy
 image: 11-epic-fantasy.webp
 definition: 'Fantasy driven by worldbuilding at epic scale: long journeys, wars, political stakes, large geographies, cosmic
   systems and invented gods.'
@@ -18,3 +19,8 @@ history:
   change: Seeded Tournament fantasy under it for The Wild Huntress.
 - date: '2026-10-10'
   change: Tournament fantasy moved out to Sword and sorcery (curator veto and approval).
+- date: '2026-12-27'
+  change: Added Dragon fantasy as the seventh child of Epic fantasy. Existing children, their order, definitions and portraits
+    are unchanged.
+  source_message: phonemsg-01MAVD575QYWNA1G14V2ZXM4WS
+  proposal_message: agentmsg-01MAVCT0BEZQFAGT6VZM6R7G0F

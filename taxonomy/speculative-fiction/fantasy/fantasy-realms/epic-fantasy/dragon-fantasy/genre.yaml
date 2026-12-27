@@ -1,0 +1,22 @@
+id: dragon-fantasy
+label: Dragon fantasy
+parent: epic-fantasy
+children: []
+image: 1167-dragon-fantasy.webp
+definition: 'Epic fantasy whose world is organized around dragons as the engine of power: bred, bound, drugged or bargained
+  with, they are what thrones, armies and trade rest on, and the fight over who commands them - and what they do when they
+  wake - is the story. Not Aerial soldier fantasy (one airborne unit at war), not War of humanity (human powers fighting
+  each other), not Contemporary dragons (real earth), not Mythological fantasy (invented gods).'
+status: accepted
+works:
+- the-memory-of-flames
+approval:
+  date: '2026-12-27'
+  proposal: agentmsg-01MAVCT0BEZQFAGT6VZM6R7G0F
+  approval: phonemsg-01MAVD575QYWNA1G14V2ZXM4WS
+history:
+- date: '2026-12-27'
+  change: Added Dragon fantasy as the seventh child of Epic fantasy. Existing children, their order, definitions and portraits
+    are unchanged.
+  source_message: phonemsg-01MAVD575QYWNA1G14V2ZXM4WS
+  proposal_message: agentmsg-01MAVCT0BEZQFAGT6VZM6R7G0F

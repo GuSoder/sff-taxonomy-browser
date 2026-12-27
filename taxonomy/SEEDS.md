@@ -244,3 +244,8 @@ Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Comi
 ## Fairytale bargains seed, 27 December 2026
 
 Speculative fiction > Fantasy > Fantasy realms > Fairytale fantasy > Fairytale quests > Fairytale bargains. Original-world fairytale quests driven by a binding deal with an enchanted or immortal power, where the price or terms set the task. Not Fairytale rescue when retrieving a person governs the whole quest, and not Fairytale curselifts when breaking an enchantment is itself the errand rather than one consequence of the bargain. Curator approval phonemsg-01MAVC961AK85FQKPK7MGTSXEA, following proposal phonemsg-01MAT65JDW8KDFDTYNMPQ0DK54 and scope phonemsg-01MAT65KQTE592757QC2DD3X65. Caraval by Stephanie Garber, one shared world and six original novels, is the only seed fiction. Fairytale quests goes from two to three children.
+
+
+## Dragon fantasy seed, 27 December 2026
+
+Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Dragon fantasy. Epic fantasy whose world is organized around dragons as the engine of power: bred, bound, drugged or bargained with, they are what thrones, armies and trade rest on, and the fight over who commands them - and what they do when they wake - is the story. Not Aerial soldier fantasy (one airborne unit at war), not War of humanity (human powers fighting each other), not Contemporary dragons (real earth), not Mythological fantasy (invented gods). Curator approval phonemsg-01MAVD575QYWNA1G14V2ZXM4WS, following proposal agentmsg-01MAVCT0BEZQFAGT6VZM6R7G0F. Stephen Deas's Memory of Flames world, ten original novels, seeds the leaf. Epic fantasy goes from six to seven children.
