@@ -1,0 +1,35 @@
+id: saint-antony-s-fire
+title: Saint Antony's Fire
+authors: &id001
+- Steve White
+first_published: 2008
+canonical_genre: age-of-sail-alterations
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Historical SF > Alternate history > Deep alterations > Age of sail
+  alterations
+placement_rationale: 'The fork is Ponce de Leon''s 1521 discovery in Florida of a crashed alien craft rather than the fountain
+  of youth, and the changed world is lived in: eighty-five years later the Spanish Armada sails with alien lasers and an alien
+  posing as Father Jeronimo works for a takeover. A deep alternate history whose fork lies in the age of sail and whose altered
+  world, empire and religion carry the story. The engine is alien technology, so it stays on the SF side rather than alternate
+  history fantasy.'
+classification_sources:
+- https://www.baen.com/saint-antony-s-fire.html
+- https://www.publishersweekly.com/9781416555988
+books:
+- title: Saint Antony's Fire
+  authors: *id001
+  year: 2008
+  cover_url: https://www.baen.com/media/catalog/product/1/4/1416555986-lg.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://www.baen.com/media/catalog/product/1/4/1416555986-lg.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09120)
+placement_history:
+- date: '2026-12-27'
+  to: age-of-sail-alterations
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
