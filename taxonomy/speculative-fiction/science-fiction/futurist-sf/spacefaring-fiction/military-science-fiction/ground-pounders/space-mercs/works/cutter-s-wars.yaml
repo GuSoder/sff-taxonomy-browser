@@ -1,0 +1,48 @@
+id: cutter-s-wars
+title: Cutter's Wars
+authors: &id001
+- Steve Perry
+first_published: 2012
+canonical_genre: space-mercs
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Military science fiction > Ground-pounders
+  > Space mercs
+placement_rationale: 'By the close of the twenty-fourth century wars are fought by contract: each side hires a mercenary company
+  to fight in a designated area and the winner takes the spoils. Rags Cutter''s Cutter Force Initiative takes those jobs,
+  from the kidnapping of a rajah''s daughter on Ramal to the Vastalimi job and the Tejano contract. The outfit''s contract,
+  pay and loyalty drive the books, which is this leaf''s gate. Not Space marine corps (no service tradition) and not Space
+  command (the view stays with the hired unit in the field).'
+classification_sources:
+- https://www.penguinrandomhouse.com/series/AR9/cutters-wars/
+- https://www.publishersweekly.com/9780425256626
+- https://thenamelesszine.org/Books-2014/Vastalimi_Gambit.php
+books:
+- title: The Ramal Extraction
+  authors: *id001
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/7788756-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Vastalimi Gambit
+  authors: *id001
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/10819707-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Tejano Conflict
+  authors: *id001
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/10598172-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/7788756-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09101, MC09102, MC09103)
+placement_history:
+- date: '2026-12-27'
+  to: space-mercs
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
