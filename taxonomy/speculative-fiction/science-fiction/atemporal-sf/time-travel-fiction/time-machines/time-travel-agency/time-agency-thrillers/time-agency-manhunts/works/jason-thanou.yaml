@@ -1,0 +1,66 @@
+id: jason-thanou
+title: Jason Thanou
+authors: &id001
+- Steve White
+first_published: 2006
+canonical_genre: time-agency-manhunts
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Time machines > Time travel agency
+  > Time agency thrillers > Time agency manhunts
+placement_rationale: 'Jason Thanou is a special operations officer of the Temporal Regulatory Authority, and every novel is
+  a pursuit: Transhumanist agents and their Teloi allies have crossed into an era to change it, and Thanou''s team goes after
+  them (the Santorini eruption in Blood of the Heroes, the Vatican in 1978 in Gods of Dawn). The quarry drives the book, which
+  is this leaf''s gate. Not Time agency missions (there the expedition or intervention is the engine, not a specific fugitive)
+  and not Time agency mysteries (no inquiry into an unexplained event).'
+classification_sources:
+- https://www.baen.com/categories/books-by-series-list/jason-thanou-by-steve-white.html
+- https://www.isfdb.org/cgi-bin/pe.cgi?33062=
+- https://www.baen.com/gods-of-dawn.html
+books:
+- title: Blood of the Heroes
+  authors: *id001
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/759636-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Sunset of the Gods
+  authors: *id001
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/10811115-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Pirates of the Timestream
+  authors: *id001
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/8292409-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Ghosts of Time
+  authors: *id001
+  year: 2014
+  cover_url: https://www.baen.com/media/catalog/product/9/7/9781476736570-lg.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Soldiers Out of Time
+  authors: *id001
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/8429130-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Gods of Dawn
+  authors: *id001
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/8506321-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/759636-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09104, MC09122, MC09118, MC09111, MC09121, MC09112)
+placement_history:
+- date: '2026-12-27'
+  to: time-agency-manhunts
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
