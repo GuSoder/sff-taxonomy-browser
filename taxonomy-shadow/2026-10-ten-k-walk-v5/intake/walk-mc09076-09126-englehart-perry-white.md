@@ -34,3 +34,9 @@ Order for the next pass: finish Pod's structural question only after the two ope
 
 - Saint Antony's Fire (2008) -> Speculative fiction > Science fiction > Historical SF > Alternate history > Deep alterations > Age of sail alterations (now 7). Ponce de Leon's 1521 Florida expedition finds a crashed alien craft instead of the fountain of youth, and the changed world is lived in: eighty-five years later the Armada sails with alien lasers while an alien posing as Father Jeronimo works for a takeover. The fork sits in the age of sail and the altered empire and religion carry the story, which is this leaf's gate. Alien technology, not magic, keeps it on the SF side rather than Alt Renaissance fantasy.
 - Note for later rows: titles with an apostrophe need the app's slug form (saint-antony-s-fire, cutter-s-wars), not the apostrophe-stripped form the placement script writes, or the card silently fails to route.
+
+## Steve White: Prince of Sunset placed
+
+- Prince of Sunset (two novels: Prince of Sunset 1998, Emperor of Dawn 1999) -> Speculative fiction > Science Fiction > Space opera > Pulp space opera > Golden age space opera > Pulp space empire > Pulp space throne (now 5). Both books put the imperial seat at stake: Basil Castellan's doomed stand to hold the Empire, then a weak emperor, rebellion, an assassination, a general declaring himself Emperor and a trio of heroes who resemble Castellan centuries on. Not Pulp space intrigue (schemes rather than the throne) and not Pulp space armada (fleets).
+- Queue years 2006 and 2002 are reprints; original years from ISFDB and fantasticfiction.
+- Extremis (2010) is a Starfire novel by White and Gannon, like Oblivion, so it joins the Starfire book list rather than a new fiction.
