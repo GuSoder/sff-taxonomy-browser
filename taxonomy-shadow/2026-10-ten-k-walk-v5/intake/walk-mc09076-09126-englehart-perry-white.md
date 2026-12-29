@@ -40,3 +40,8 @@ Order for the next pass: finish Pod's structural question only after the two ope
 - Prince of Sunset (two novels: Prince of Sunset 1998, Emperor of Dawn 1999) -> Speculative fiction > Science Fiction > Space opera > Pulp space opera > Golden age space opera > Pulp space empire > Pulp space throne (now 5). Both books put the imperial seat at stake: Basil Castellan's doomed stand to hold the Empire, then a weak emperor, rebellion, an assassination, a general declaring himself Emperor and a trio of heroes who resemble Castellan centuries on. Not Pulp space intrigue (schemes rather than the throne) and not Pulp space armada (fleets).
 - Queue years 2006 and 2002 are reprints; original years from ISFDB and fantasticfiction.
 - Extremis (2010) is a Starfire novel by White and Gannon, like Oblivion, so it joins the Starfire book list rather than a new fiction.
+
+## Starfire corpus repair (MC09109, MC09115, MC09117)
+
+- The Starfire card held four novels and dated The Shiva Option 1993. ISFDB series 3809 lists eight: Insurrection 1990, Crusade 1992, In Death Ground 1997, The Shiva Option 2002, Exodus 2007, Extremis 2011, Imperative 2017, Oblivion 2018. The card now carries all eight in that order, with Charles E. Gannon added as author and each missing cover inspected as a flat front.
+- The queue's Extremis, Imperative and Oblivion rows are these novels, so they fold into the card rather than becoming new fictions. No placement change: the card stays in Starbridge.
