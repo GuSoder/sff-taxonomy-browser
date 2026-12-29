@@ -3,24 +3,12 @@ title: The Wandering Inn
 authors:
 - pirateaba
 first_published: 2018
-canonical_genre: taken-into-realms
+canonical_genre: summoned-into-myth
 placement_status: accepted
-placement_rationale: 'A failed hero-summoning ritual scatters people from Earth across Innworld, an invented realm. Erin
-  Solstice takes over an abandoned inn; other arrivals become couriers, healers, rulers and performers. Their lives and
-  the changes they bring to Innworld continue across the main books and the Singer of Terandria novels. Classes, levels
-  and skills are laws of this magical world, not a computer simulation.
-
-
-  Speculative fiction > Fantasy > Portal fantasy > Fantasy rifts > Otherworld fantasy > Otherworld summonings > Summoned
-  into realm. The author’s Great Ritual chapter explicitly identifies the Blighted Kingdom’s intentionally cast spell
-  and says it scattered the intended heroes. Erin experiences the crossing as a stumble, and the opening withholds its
-  cause; neither overrides the series’ later account. A rift is how the spell opens the way, not an accidental crossing
-  or a repeatable doorway anchored to Erin’s bathroom. One sustained destination, Innworld, organizes the whole; its
-  continents and local magical thresholds are not a many-world journey. Even the Singer books follow Cara O’Sullivan,
-  another Earth arrival from the same events. The LitRPG description is accurate, but the current node named LitRPG is
-  explicitly Cyberpunk; no qualifying science-fiction technology governs these books. Not exclusively cozy: survival,
-  war and the arrivals’ growing impact persist alongside innkeeping. This classification uses the creator’s chapters,
-  the publisher’s case, reviews and the catalog; no full-series read claimed.'
+placement_rationale: 'Innworld was built as a joint project by gods and pantheons, some of which moved there and brought their
+  followers, with Oberon and the fae among its allies, and its peoples include centaurs, cyclopes, djinn and jinn. Its population
+  is drawn from traditional myth, so the fiction belongs in Summoned into myth under the curator''s gate of 29 Dec 2026 (phonemsg-01MB0P6BKCCQQ1MAJ8H9SFE481):
+  "If the secondary world or its creatures are traditionally mythical we go to summoned into myth."'
 books:
 - title: The Wandering Inn
   year: 2018
@@ -118,8 +106,8 @@ books:
   year: 2024
   cover_url: https://wiki.wanderinginn.com/images/d/dc/Ghostsong_cover.jpg
   shows_english_title: true
-  edition_note: Edited Yonder serialization began in September 2024 and completed in April 2025; selected cover is the
-    2025 unabridged edition.
+  edition_note: Edited Yonder serialization began in September 2024 and completed in April 2025; selected cover is the 2025
+    unabridged edition.
 cover_curation:
   status: complete
   source: Authors’ catalog, project wiki archive, and approved publisher editions
@@ -174,19 +162,24 @@ placement_history:
 - date: '2026-12-17'
   from: summoned-into-realm
   to: taken-into-realms
-  reason: Owner approved phonemsg-01MA1YD9BBHG357SS1W408B38H on served split phonemsg-01MA1J7SRJGCQKDD2YAHGZ7VMD. The
-    deliberate hero-summoning ritual malfunctions and scatters Earth people across Innworld before any of them agree
-    to cross.
+  reason: Owner approved phonemsg-01MA1YD9BBHG357SS1W408B38H on served split phonemsg-01MA1J7SRJGCQKDD2YAHGZ7VMD. The deliberate
+    hero-summoning ritual malfunctions and scatters Earth people across Innworld before any of them agree to cross.
 - date: '2026-12-17'
   from: taken-into-realms
   to: summoned-into-realm
-  reason: Owner phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW authorized retirement because the nine remaining fictions fit the
-    restored leaf. Original approved split and portraits are recoverable from dfe9d893158f4bf31aa5f094ba038245677ebe9e.
+  reason: Owner phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW authorized retirement because the nine remaining fictions fit the restored
+    leaf. Original approved split and portraits are recoverable from dfe9d893158f4bf31aa5f094ba038245677ebe9e.
 - date: '2026-12-17'
   from: summoned-into-realm
   to: taken-into-realms
-  reason: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from
-    dfe9d893158f4bf31aa5f094ba038245677ebe9e) under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent
-    would be the tenth. Noobtown remains in LitRPG.
+  reason: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from dfe9d893158f4bf31aa5f094ba038245677ebe9e)
+    under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent would be the tenth. Noobtown remains in LitRPG.
+- date: '2026-12-29'
+  from: taken-into-realms
+  to: summoned-into-myth
+  reason: 'Innworld was built by gods and pantheons who brought their followers, with the fae and Oberon among its allies
+    and centaurs, cyclopes and djinn among its peoples. Curator gate, 29 Dec 2026 (phonemsg-01MB0P6BKCCQQ1MAJ8H9SFE481): "If
+    the secondary world or its creatures are traditionally mythical we go to summoned into myth."'
+  source: curator gate on traditionally mythical worlds and creatures (phonemsg-01MB0P6BKCCQQ1MAJ8H9SFE481)
 placement_walk: Speculative fiction > Fantasy > Portal fantasy > Fantasy rifts > Otherworld fantasy > Otherworld summonings
-  > Summoned into realm > Taken into realms
+  > Summoned into myth

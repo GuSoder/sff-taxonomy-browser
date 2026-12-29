@@ -1,0 +1,68 @@
+id: seven-circles
+title: Seven Circles
+authors:
+- Douglas Niles
+first_published: 2000
+canonical_genre: summoned-into-myth
+placement_status: accepted
+placement_rationale: 'The Seven Circles are peopled by the full spectrum of Faerie: elves, dwarves, gnomes, goblins, trolls,
+  giants, centaurs and fairies, ruled from the elves'' city of Nayve, with the Earth warriors summoned in as latecomers. Its
+  creatures are the traditional ones, so the fiction belongs in Summoned into myth under the curator''s gate of 29 Dec 2026
+  (phonemsg-01MB0P6BKCCQQ1MAJ8H9SFE481): "If the secondary world or its creatures are traditionally mythical we go to summoned
+  into myth."'
+books:
+- title: Circle at Center
+  year: 2000
+  cover_url: https://covers.openlibrary.org/b/id/283845-L.jpg
+- title: World Fall
+  year: 2001
+  cover_url: https://covers.openlibrary.org/b/id/283937-L.jpg
+- title: The Goddess Worldweaver
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/284055-L.jpg
+cover_curation:
+  status: complete
+  source: Open Library / publisher
+  selected_url: https://covers.openlibrary.org/b/id/283845-L.jpg
+  visually_reviewed_on: '2026-10-04'
+  review_method: contact-sheet one-pass
+intake: ten-k walk v5 (queue ids circle-at-center)
+placement_history:
+- date: '2026-10-04'
+  to: otherworld-summonings
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-11-29'
+  from: otherworld-summonings
+  to: summoned-into-realm
+  reason: Re-walked into Summoned into realm in the approved split of Otherworld summonings (phonemsg-01M8KNK7AZ2CD8GAF1T12Z2MSC).
+    My source-grounded application of the approved definitions, not a curator ruling on this card. Setting is the invented
+    Circles.
+- date: '2026-12-17'
+  from: summoned-into-realm
+  to: taken-into-realms
+  reason: Owner approved phonemsg-01MA1YD9BBHG357SS1W408B38H on served split phonemsg-01MA1J7SRJGCQKDD2YAHGZ7VMD. The druids
+    bring Earth warriors into Nayve. Natac goes willingly to what he understands as a sacrifice and passage to Mictlan, not
+    to this otherworld by invitation.
+- date: '2026-12-17'
+  from: taken-into-realms
+  to: summoned-into-realm
+  reason: Owner phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW authorized retirement because the nine remaining fictions fit the restored
+    leaf. Original approved split and portraits are recoverable from dfe9d893158f4bf31aa5f094ba038245677ebe9e.
+- date: '2026-12-17'
+  from: summoned-into-realm
+  to: taken-into-realms
+  reason: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from dfe9d893158f4bf31aa5f094ba038245677ebe9e)
+    under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent would be the tenth. Noobtown remains in LitRPG.
+- date: '2026-12-29'
+  from: taken-into-realms
+  to: summoned-into-myth
+  reason: 'The Seven Circles are peopled by the full spectrum of Faerie: elves, dwarves, gnomes, goblins, trolls, giants,
+    centaurs and fairies. Curator gate, 29 Dec 2026 (phonemsg-01MB0P6BKCCQQ1MAJ8H9SFE481): "If the secondary world or its
+    creatures are traditionally mythical we go to summoned into myth."'
+  source: curator gate on traditionally mythical worlds and creatures (phonemsg-01MB0P6BKCCQQ1MAJ8H9SFE481)
+corpus_completion:
+  date: '2026-11-28'
+  note: 'Whole shared universe completed on the card (novels only), within the standing single-fiction grant; sources: Wikipedia,
+    Goodreads/Encyclopedia.com (Seven Circles), Open Library individual covers.'
+placement_walk: Speculative fiction > Fantasy > Portal fantasy > Fantasy rifts > Otherworld fantasy > Otherworld summonings
+  > Summoned into myth

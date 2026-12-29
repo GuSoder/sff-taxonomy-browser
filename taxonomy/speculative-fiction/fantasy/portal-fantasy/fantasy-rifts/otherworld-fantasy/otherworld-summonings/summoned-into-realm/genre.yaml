@@ -7,9 +7,8 @@ children:
 works: []
 image: 1016-summoned-into-realm.webp
 portrait: portrait.webp
-definition: Otherworld summonings in which the world the called people arrive in is an author's own invention and its people
-  are the author's own too, so nothing in it is drawn from traditional myths. Not Summoned into myth (the world or its inhabitants
-  draw from traditional myths).
+definition: Otherworld summonings in which the secondary world and the creatures in it are the author's own invention rather
+  than traditional myth. Not Summoned into myth (the world or its creatures are traditionally mythical).
 status: umbrella
 ruling: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from dfe9d893158f4bf31aa5f094ba038245677ebe9e)
   under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent would be the tenth. Noobtown remains in LitRPG.
@@ -29,3 +28,6 @@ history:
   change: 'Contradictory clause removed after the owner widened Summoned into myth (phonemsg-01MB0MB1ND2FFYW8CJ895R49A0):
     the old line ''Borrowed myth, legend or monsters inside it do not make it a myth world'' argued the opposite of the new
     gate. The leaf now reads as worlds and peoples wholly invented, with the contrast restated.'
+- date: '2026-12-29'
+  change: 'Definition restated to the curator gate (phonemsg-01MB0P6BKCCQQ1MAJ8H9SFE481): the world or its creatures are traditionally
+    mythical (myth leaf) or wholly the author''s invention (realm leaf).'
