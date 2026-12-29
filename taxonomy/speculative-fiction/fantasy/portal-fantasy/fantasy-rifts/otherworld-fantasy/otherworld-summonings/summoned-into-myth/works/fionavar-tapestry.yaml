@@ -1,0 +1,65 @@
+id: fionavar-tapestry
+title: The Fionavar Tapestry
+authors:
+- Guy Gavriel Kay
+first_published: 1984
+canonical_genre: summoned-into-myth
+placement_status: accepted
+placement_rationale: 'Fionavar is Kay''s own invented world, but what the world is is the place where the myths of our own
+  tradition live: the five summoned from Earth arrive in a realm whose substance is those old tales, and the story is their
+  meeting with them. Curator ruling, 29 Dec 2026 (phonemsg-01MB0JG04SXFC57NT7MX5TNBMS): "happens to host every myth" fits
+  Summoned into myth, so it moves out of Invited into realms, which keeps The Pumpkin Princess alone.'
+classification_sources:
+- https://brightweavings.com/books/books/the-fionavar-tapestry/
+books:
+- title: The Summer Tree
+  year: 1984
+  cover_url: https://covers.openlibrary.org/b/id/295003-L.jpg
+- title: The Wandering Fire
+  year: 1986
+  cover_url: https://covers.openlibrary.org/b/id/295006-L.jpg
+- title: The Darkest Road
+  year: 1986
+  cover_url: https://covers.openlibrary.org/b/id/295011-L.jpg
+cover_curation:
+  status: complete
+  selected_url: https://covers.openlibrary.org/b/id/295003-L.jpg
+  shows_english_title: true
+  review_method: existing reviewed cover; held cards one-pass official cover
+placement_history:
+- date: '2026-10-04'
+  from: otherworld-fantasy
+  to: otherworld-summonings
+  reason: Split of Otherworld fantasy at ten cards, split-with-umbrella, by how the hidden world is reached; curator approval
+    phonemsg-01M43V766YS0W3Z2NVW9CY6NTJ.
+- date: '2026-11-29'
+  from: otherworld-summonings
+  to: summoned-into-realm
+  reason: Re-walked into Summoned into realm in the approved split of Otherworld summonings (phonemsg-01M8KNK7AZ2CD8GAF1T12Z2MSC).
+    My source-grounded application of the approved definitions, not a curator ruling on this card. Setting is Fionavar, Kay's
+    invented first world; Arthur, Guinevere and Lancelot come from our legend and the Celtic and Norse names are borrowed
+    (brightweavings.com/worldbuilding; Kay interview d.lib.rochester.edu).
+- date: '2026-12-17'
+  from: summoned-into-realm
+  to: invited-into-realms
+  reason: Owner approved phonemsg-01MA1YD9BBHG357SS1W408B38H on served split phonemsg-01MA1J7SRJGCQKDD2YAHGZ7VMD. Loren explains
+    that he wants to take the students from Toronto to Fionavar. The group accepts that offer to cross; Dave balks at the
+    last instant and lands separately.
+- date: '2026-12-17'
+  from: invited-into-realms
+  to: summoned-into-realm
+  reason: Owner phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW authorized retirement because the nine remaining fictions fit the restored
+    leaf. Original approved split and portraits are recoverable from dfe9d893158f4bf31aa5f094ba038245677ebe9e.
+- date: '2026-12-17'
+  from: summoned-into-realm
+  to: invited-into-realms
+  reason: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from dfe9d893158f4bf31aa5f094ba038245677ebe9e)
+    under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent would be the tenth. Noobtown remains in LitRPG.
+- date: '2026-12-29'
+  from: invited-into-realms
+  to: summoned-into-myth
+  reason: 'Curator: "happens to host every myth" fits Summoned into myth; Fionavar hosts every tradition''s myth as its own
+    substance.'
+  source: curator ruling on the Fionavar question (phonemsg-01MB0JG04SXFC57NT7MX5TNBMS)
+placement_walk: Speculative fiction > Fantasy > Portal fantasy > Fantasy rifts > Otherworld fantasy > Otherworld summonings
+  > Summoned into myth
