@@ -43,3 +43,11 @@ One corpus repaired (Malazan, five novels added), eleven rows folded or skipped,
 - MC09158 The Incrementalists (2013) with MC09162 The Skill of Our Hands (2017): one two-book fiction about a secret society that edits human memory to nudge history. Occult cabals is full at nine and the society is not an agency policing magic, so the leaf needs deciding before the card is built.
 - MC09157 The Gypsy (1992, with Megan Lindholm): urban police procedural crossed with a horror fable about a Romani family in Minneapolis. The occult-cop leaves are full or narrowly gated (folklore cop, monster cop, cult cop, curse cop), so this needs a walk of that subtree rather than a quick call.
 - MC09163 The Sun, the Moon, and the Stars (1987): a painter's block set against a Hungarian fairy tale. The contemporary folktale leaves hold no obvious gate for a novel about art and storytelling, so it needs its own walk.
+
+## Seed built: Secret vampire, with Agyar (MC09136)
+
+- Curator approved the seed on 29 December 2026 (phonemsg-01MB1S3Y4DZGT8RG7A737JHCGQ) after rejecting Hidden elder for not saying vampires and Hidden vampire for sounding stored away; the name Secret vampire was confirmed in phonemsg-01MB1S4SA5JBTZJ2ECJ1SFK6W5.
+- New leaf: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Supernatural fantasy > Supernatural beings > Vampire fantasy > Secret vampire, a fourth child beside Vampire hunt, Vampire world and Vampire fringe. Portrait 1170-secret-vampire.webp, 1024x1536, made for this leaf and checked full size and as a small tile.
+- Gate: an ancient vampire living concealed among humans, alone, with no house, court or hunt carrying the story; the long life kept secret is the story. Not Vampire world (the world knows), not Oldfangs fantasy (a dynasty to belong to), not Vampire fringe (a formal variation or an unresolved vampire).
+- Agyar (Brust, 1993) placed as the first card: John Agyar, an old vampire passing as an ordinary man in a modern American city, and the book never says the word. Cover is the 1993 Tor hardcover front, Open Library id 524447, inspected.
+- No other card moved in this pass, per the instruction; The Vampire Tapestry stays where it is in Cryptid horror.
