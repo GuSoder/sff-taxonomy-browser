@@ -26,3 +26,20 @@ One corpus repaired (Malazan, five novels added), eleven rows folded or skipped,
 - MC09175 Rejoice, a Knife to the Heart (Erikson, 2018): a standalone first-contact novel, not Malazan, still to place.
 - MC09182-09184 Willful Child, The Wrath of Betty, The Search for Spark: Erikson's three-book Star Trek parody, one fiction, still to place.
 - MC09185-09190 Steven Gould (Jumper and its sequels, 7th Sigma), MC09191-09200 Steven L. Kent (the ten-novel Clone series), MC09202-09203 Steven R. Boyett (Ariel, Elegy Beach), MC09205 Steven Utley, MC09206-09210 Storm Constantine.
+
+## Steven Brust: Good Guys placed (MC09143)
+
+- Good Guys (2018) -> Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Occult secret service > Magic counter ops > Spook fantasy (now 8). Donovan, Marci and Susan are agents of the Foundation, the secret agency that polices magic in the modern world, and they do it for minimum wage inside a red-taped bureaucracy that cannot afford them. The agency and its agents' work carry the book, the same company as The Rook Files, Jaz Parks, Nola O'Grady and The Commission. Not Occult cabals (the hand behind history is not the story) and not the occult-cop leaves (no police case drives it).
+- Cover: Open Library id 8600794, a flat front with the title and Brust's name.
+
+## Steven Brust: Freedom and Necessity placed (MC09142)
+
+- Freedom and Necessity (with Emma Bull, 1997) -> Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Secret history > Untold magic (now 9). 1849 in letters and journals: James Cobham, Chartist and confidant of Engels, wakes in a Portsmouth inn presumed drowned, and the plot that took his memory runs through the Chartist movement he served, a magical conspiracy in his own family and occultists paid by foreign power-brokers to discredit the revolution. Magic works inside a real historical movement and the record never shows it, which is the leaf's gate. Not Occult cabals, which is full at nine in any case, and not a period mystery.
+- Years from the publisher and ISFDB: 1997, not the queue's 2007 reprint year. Cover: Open Library id 182536, a flat front with the full title and both authors; the other Open Library record crops the title at the edge, so it is not used.
+
+## Held in this block, with the reason
+
+- MC09136 Agyar (1993): a lone old vampire living secretly in a modern American city, written without the word vampire. The vampire leaves are hunt (manhunt, nest hunt), world (oldfangs dynasty and court, fangs out, newfangs) and fringe, whose gate is a non-blood hunger or a vampire whose reality stays unresolved. Agyar is none of those: no house, no court, no hunt, not out in the open, and not ambiguous. No honest leaf, so it waits rather than being forced.
+- MC09158 The Incrementalists (2013) with MC09162 The Skill of Our Hands (2017): one two-book fiction about a secret society that edits human memory to nudge history. Occult cabals is full at nine and the society is not an agency policing magic, so the leaf needs deciding before the card is built.
+- MC09157 The Gypsy (1992, with Megan Lindholm): urban police procedural crossed with a horror fable about a Romani family in Minneapolis. The occult-cop leaves are full or narrowly gated (folklore cop, monster cop, cult cop, curse cop), so this needs a walk of that subtree rather than a quick call.
+- MC09163 The Sun, the Moon, and the Stars (1987): a painter's block set against a Hungarian fairy tale. The contemporary folktale leaves hold no obvious gate for a novel about art and storytelling, so it needs its own walk.
