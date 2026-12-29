@@ -45,3 +45,14 @@ Order for the next pass: finish Pod's structural question only after the two ope
 
 - The Starfire card held four novels and dated The Shiva Option 1993. ISFDB series 3809 lists eight: Insurrection 1990, Crusade 1992, In Death Ground 1997, The Shiva Option 2002, Exodus 2007, Extremis 2011, Imperative 2017, Oblivion 2018. The card now carries all eight in that order, with Charles E. Gannon added as author and each missing cover inspected as a flat front.
 - The queue's Extremis, Imperative and Oblivion rows are these novels, so they fold into the card rather than becoming new fictions. No placement change: the card stays in Starbridge.
+
+## Steve White: Eagle Against the Stars placed (Lokaran duology)
+
+- Eagle Against the Stars (2000) and Wolf Among the Stars (2011) -> Speculative fiction > Science fiction > Modern day SF > Alien invasion fiction > Alien conquest fiction > Fallen Earth > Occupied Earth (now 4). The Lokaron arrive and hand America, already victorious in the long twentieth-century war, the job of administering the planet for them: rule through a trade regime backed by irresistible weapons and an American puppet government rather than through battle. The stage is life under that settled alien rule, collaboration and the slow turning of the tables from inside it; the sequel opens on an Earth that has shaken the colonization off and is drawn into Lokaron galactic politics. Not Earth resistance (the human fight is played through the Lokaron's own trade rules, not an organized guerrilla war), not Fall of Earth (the defeat is never the story).
+- Years 2000 and 2011 (Baen; ISFDB series "Lokaran / The Stars", fantasticfiction "Stars"). Eagle's cover is the Open Library flat front for the 2000 Baen paperback; Wolf's is the Baen product front, because the Open Library record for that ISBN is a title page. Both inspected at full size.
+- Card id eagle-against-the-stars, titled by its first book as the Prince of Sunset duology is.
+
+## Rows folded into existing cards
+
+- MC09101 The Ramal Extraction, MC09102 The Tejano Conflict, MC09103 The Vastalimi Gambit: the three Cutter's Wars novels, already on that card.
+- MC09104 Blood of the Heroes, MC09111 Ghosts of Time, MC09112 Gods of Dawn, MC09118 Pirates of the Timestream, MC09121 Soldiers Out of Time, MC09122 Sunset of the Gods: the six Jason Thanou novels, already on that card.
