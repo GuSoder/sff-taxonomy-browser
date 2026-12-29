@@ -1,5 +1,3 @@
-# Split approved in phonemsg-01MA1YD9BBHG357SS1W408B38H; restored now under phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW.
-# Original approved split and portraits: dfe9d893158f4bf31aa5f094ba038245677ebe9e.
 id: summoned-into-realm
 label: Summoned into realm
 parent: otherworld-summonings
@@ -9,22 +7,25 @@ children:
 works: []
 image: 1016-summoned-into-realm.webp
 portrait: portrait.webp
-definition: Otherworld summonings in which the world the called people arrive in is an author's own invented world. Borrowed
-  myth, legend or monsters inside it do not make it a myth world. Not Summoned into myth.
+definition: Otherworld summonings in which the world the called people arrive in is an author's own invention and its people
+  are the author's own too, so nothing in it is drawn from traditional myths. Not Summoned into myth (the world or its inhabitants
+  draw from traditional myths).
 status: umbrella
-ruling: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from
-  dfe9d893158f4bf31aa5f094ba038245677ebe9e) under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent
-  would be the tenth. Noobtown remains in LitRPG.
+ruling: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from dfe9d893158f4bf31aa5f094ba038245677ebe9e)
+  under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent would be the tenth. Noobtown remains in LitRPG.
 history:
 - date: '2026-11-29'
   change: Created by the approved split of Otherworld summonings by the kind of world the called people arrive in (phonemsg-01M8KNK7AZ2CD8GAF1T12Z2MSC).
 - date: '2026-12-17'
-  change: Split by whether travelers accept an offer before the opening crossing. Existing parent definition and genre
-    portrait retained.
+  change: Split by whether travelers accept an offer before the opening crossing. Existing parent definition and genre portrait
+    retained.
 - date: '2026-12-17'
-  change: Owner phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW authorized retirement because the nine remaining fictions fit the
-    restored leaf. Original approved split and portraits are recoverable from dfe9d893158f4bf31aa5f094ba038245677ebe9e.
+  change: Owner phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW authorized retirement because the nine remaining fictions fit the restored
+    leaf. Original approved split and portraits are recoverable from dfe9d893158f4bf31aa5f094ba038245677ebe9e.
 - date: '2026-12-17'
-  change: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from
-    dfe9d893158f4bf31aa5f094ba038245677ebe9e) under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent
-    would be the tenth. Noobtown remains in LitRPG.
+  change: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from dfe9d893158f4bf31aa5f094ba038245677ebe9e)
+    under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent would be the tenth. Noobtown remains in LitRPG.
+- date: '2026-12-29'
+  change: 'Contradictory clause removed after the owner widened Summoned into myth (phonemsg-01MB0MB1ND2FFYW8CJ895R49A0):
+    the old line ''Borrowed myth, legend or monsters inside it do not make it a myth world'' argued the opposite of the new
+    gate. The leaf now reads as worlds and peoples wholly invented, with the contrast restated.'
