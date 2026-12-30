@@ -1,15 +1,23 @@
 id: summoned-into-realm
 label: Summoned into realm
 parent: otherworld-summonings
-children:
-- taken-into-realms
-works: []
+works:
+- red-moon-and-black-mountain
+- library-of-the-sapphire-wind
+- the-chronicles-of-thomas-covenant-the-unbeliever
+- a-course-in-magic
+- the-warslayer
+- broken-crescent
+- projections
+- seven-circles
+- mordant-s-need
 image: 1016-summoned-into-realm.webp
-portrait: portrait.webp
-definition: Otherworld summonings in which the secondary world and the creatures in it are the author's own invention rather
-  than traditional myth. Elves, dwarfs and dragons are fantasy furniture and do not make a myth world. Not Summoned into myth
-  (the world or its creatures are traditionally mythical).
-status: umbrella
+portrait: 1016-summoned-into-realm.webp
+definition: 'Otherworld summonings in which the secondary world and the creatures in it are the author''s own invention
+  rather than traditional myth, however the travelers arrive: summoned, invited, or carried across by magic before
+  they agree to go. Elves, dwarfs and dragons are fantasy furniture and do not make a myth world. Not Summoned into
+  myth (the world or its creatures are traditionally mythical).'
+status: accepted
 ruling: Restored the already-approved split (phonemsg-01MA1YD9BBHG357SS1W408B38H; exact portraits and definitions from dfe9d893158f4bf31aa5f094ba038245677ebe9e)
   under owner contingency phonemsg-01MA1ZS4MZZ9ZHKAX335B3SJXW; Broken Crescent would be the tenth. Noobtown remains in LitRPG.
 history:
@@ -36,3 +44,7 @@ history:
     traditionally mythical means myth material, not the fantasy furniture of elves, dwarfs and dragons.'
 - date: '2026-12-30'
   change: 'Empty child leaf Invited into realms retired on the owner''s approval (phonemsg-01MB42CNS33JFM8GBYRN189ES0). Its only fiction, The Pumpkin Princess, had moved to Summoned into myth when he ruled it myth, leaving the leaf with no cards and no children.'
+- date: '2026-12-30'
+  change: 'Folded back to a single leaf on the owner''s objection to a genre holding one subgenre (phonemsg-01MB42N969GTTVS7WQY47E16NK).
+    Taken into realms retired and its nine fictions moved up here; the retired route redirects to this leaf in the app.
+    Portrait 1016 (1024x1536) kept over 1124 (800x1200).'
