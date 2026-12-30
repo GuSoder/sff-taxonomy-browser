@@ -1,0 +1,35 @@
+id: rejoice-a-knife-to-the-heart
+title: Rejoice, a Knife to the Heart
+authors: &id001
+- Steven Erikson
+first_published: 2018
+canonical_genre: near-future-first-contact
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > First contact > Near-future first contact
+placement_rationale: 'First contact without contact: exclusion zones appear around the world, no aliens ever show themselves,
+  every weapon stops working and violence, borders and crime end overnight, and the book is about what a recognizable near-future
+  humanity does with a transformation nobody explained. Alien presence transforms a near-future Earth, which is this leaf''s
+  gate. Not Public 1st contact (that leaf needs the visitors to arrive, and here none do) and not Alien message (there is
+  no decipherable signal, only an effect).'
+classification_sources:
+- https://www.promontorypress.com/books/rejoice-a-knife-to-the-heart/
+- https://www.publishersweekly.com/9781773740126
+- https://openlibrary.org/search.json?q=rejoice+a+knife+to+the+heart
+books:
+- title: Rejoice, a Knife to the Heart
+  authors: *id001
+  year: 2018
+  cover_url: https://covers.openlibrary.org/b/id/8792710-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/8792710-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09175)
+placement_history:
+- date: '2026-12-27'
+  to: near-future-first-contact
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
