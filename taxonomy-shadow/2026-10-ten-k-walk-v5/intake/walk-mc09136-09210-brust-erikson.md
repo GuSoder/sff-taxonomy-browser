@@ -51,3 +51,10 @@ One corpus repaired (Malazan, five novels added), eleven rows folded or skipped,
 - Gate: an ancient vampire living concealed among humans, alone, with no house, court or hunt carrying the story; the long life kept secret is the story. Not Vampire world (the world knows), not Oldfangs fantasy (a dynasty to belong to), not Vampire fringe (a formal variation or an unresolved vampire).
 - Agyar (Brust, 1993) placed as the first card: John Agyar, an old vampire passing as an ordinary man in a modern American city, and the book never says the word. Cover is the 1993 Tor hardcover front, Open Library id 524447, inspected.
 - No other card moved in this pass, per the instruction; The Vampire Tapestry stays where it is in Cryptid horror.
+
+## The Gypsy (Brust & Lindholm, 1992) -> Demon cop
+Held earlier because Folklore cop looked wrong: the magic belongs to a man, not a mythic species. Kirkus supplies the actual engine: Csucskari, a Hungarian Roma man who lives in both the physical and spirit worlds, hunts Luci, the Fair Lady, "a horrid female devil" who has ensorcelled young people and threatens to drown the world in darkness, with the climax a battle on the spiritual plane. A named devil and her thralls drive the case, so Demon cop is the honest leaf (2 -> 3). Not Folklore cop, not Curse cop.
+
+## Storm Constantine, Chronicles of Magravandias (1999-2001) -> Dragon fantasy
+Sea dragons ruled Caradore before Magravandias swallowed it; the Palindrake bloodline still carries them and its heirs take dragon form. Whole trilogy on the card (Sea Dragon Heir, The Crown of Silence, The Way of Light) although the queue carried only the first two rows. dragon-fantasy 2 -> 3.
+Gotcha: the app keys cards by slug(title), so the work id must be the-chronicles-of-magravandias, not chronicles-of-magravandias. QA fails with "Cannot read properties of undefined (reading 'querySelector')" when the id is short.
