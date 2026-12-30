@@ -1,0 +1,36 @@
+id: 7th-sigma
+title: 7th Sigma
+authors: &id001
+- Steven Gould
+first_published: 2011
+canonical_genre: post-nano-society
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction > Technomorphosis
+  > Post-society > Post-society orders > Post-nano society
+placement_rationale: 'Self-replicating, metal-eating machine bugs take the metal out of New Mexico and Arizona, and thirty
+  years on the territory lives in the remade aftermath: metal-free towns of adobe and rammed earth, obsidian flakes and ceramic
+  blades, messages carried by hand or flashed by heliograph, and buried bunkers linked by fibre optics to balloons above the
+  bugs'' flight ceiling. A nanotech event rewrote the landscape and the social order, which is this leaf''s gate. Not Post-infestation
+  survival, which needs Earth-native organisms; these are machines.'
+classification_sources:
+- https://whatever.scalzi.com/2011/07/05/stevengould/
+- https://blogs.slj.com/adult4teen/2011/07/07/7th-sigma/
+- https://openlibrary.org/search.json?title=7th+sigma
+books:
+- title: 7th Sigma
+  authors: *id001
+  year: 2011
+  cover_url: https://m.media-amazon.com/images/P/0765375001.01.L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0765375001.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09185)
+placement_history:
+- date: '2026-12-27'
+  to: post-nano-society
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
