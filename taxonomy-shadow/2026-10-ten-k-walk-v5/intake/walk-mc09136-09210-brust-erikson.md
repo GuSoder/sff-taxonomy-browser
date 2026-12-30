@@ -58,3 +58,6 @@ Held earlier because Folklore cop looked wrong: the magic belongs to a man, not 
 ## Storm Constantine, Chronicles of Magravandias (1999-2001) -> Dragon fantasy
 Sea dragons ruled Caradore before Magravandias swallowed it; the Palindrake bloodline still carries them and its heirs take dragon form. Whole trilogy on the card (Sea Dragon Heir, The Crown of Silence, The Way of Light) although the queue carried only the first two rows. dragon-fantasy 2 -> 3.
 Gotcha: the app keys cards by slug(title), so the work id must be the-chronicles-of-magravandias, not chronicles-of-magravandias. QA fails with "Cannot read properties of undefined (reading 'querySelector')" when the id is short.
+
+## The Incrementalists + The Skill of Our Hands (Brust & White, 2013/2017) -> Immortal underground
+Two-book fiction, one card. A hidden society of two hundred with an unbroken lineage: a member's memories and personality are seeded into a new body at death, kept in a shared mental Garden, and the group lives by rules governing the transfer, the Garden and quarrels between peers. That matches Immortal underground's gate (long lives among ordinary people, rules governing death, conflict and the survival of their powers) better than Occult cabals, which is the historical branch. Leaf 1 -> 2. Queue rows MC09158 and MC09162 both PLACED.
