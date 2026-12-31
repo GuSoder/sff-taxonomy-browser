@@ -1,0 +1,45 @@
+id: the-midgard-series
+title: The Midgard series
+authors: &id001
+- Susan Krinard
+first_published: 2013
+canonical_genre: modern-norse-myth
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Contemporary mythic fantasy >
+  Modern European myth > Modern Norse myth
+placement_rationale: Valkyrie Mist wakes in present-day San Francisco with no memory of the gods, and the Norse powers and
+  monsters of the old North come back into ordinary life around her as Ragnarok gathers. The myth's gods and valkyries are
+  active inside a contemporary city, which is this leaf's gate; not Norse fantasy, where the myth is retold in its own age.
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pe.cgi?34635=
+- https://en.wikipedia.org/wiki/Susan_Krinard
+books:
+- title: Mist
+  authors: *id001
+  year: 2013
+  cover_url: https://m.media-amazon.com/images/P/0765332086.01.L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Black Ice
+  authors: *id001
+  year: 2014
+  cover_url: https://m.media-amazon.com/images/P/0765332094.01.L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Battlestorm
+  authors: *id001
+  year: 2016
+  cover_url: https://m.media-amazon.com/images/P/0765332108.01.L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0765332086.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09230, MC09231, MC09233)
+placement_history:
+- date: '2026-12-27'
+  to: modern-norse-myth
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
