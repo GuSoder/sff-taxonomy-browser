@@ -1,0 +1,20 @@
+id: psi-teleportation
+label: Psi teleportation
+name: Psi teleportation
+parent: psi-powers
+children: []
+image: 1172-psi-teleportation.webp
+portrait: 1172-psi-teleportation.webp
+definition: 'Psi powers in which the gift is movement: a person carries their body from one place to another by talent alone,
+  with no machine and no magic, whether the story calls it jaunting, jumping or folding. The reach of the gift, its cost,
+  who knows about it and who gets to use it are the story. Not Psi telekinesis (mind moving objects or other bodies) and
+  not Time travel fiction (movement in time rather than space).'
+status: accepted
+works:
+- jumper
+history:
+- date: '2026-12-31'
+  change: 'Seed approved by the owner as Psi teleportation, a fourth gift leaf under Psi powers beside Psi telepathy, Psi
+    foresight and Psi telekinesis. Proposed for Steven Gould''s Jumper, whose jaunt is an inborn talent with no device and
+    no magic, and which no existing leaf held.'
+  source_message: phonemsg-01MB5QMRXG95420A859DFGSB7Q

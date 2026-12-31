@@ -64,3 +64,7 @@ Two-book fiction, one card. A hidden society of two hundred with an unbroken lin
 
 ## Storm Constantine, Wraeththu (1987-2014) -> Inheritor Earth fantasy (new seed)
 A hermaphrodite psychic species grows out of humanity in the ruins of the old world and takes the Earth from us. None of the existing Post-apocalyptic fantasy children held it (no change to the laws of the world, nothing out of myth doing the destroying), and the only successor-species leaf is the techno one in SF. Seed approved by the owner as Inheritor Earth fantasy (phonemsg-01MB5Q70KBBVJ2PNG27Z5VGKDF) after he asked what the name meant and asked for the word fantasy (phonemsg-01MB5Q6D78JF7QDAZVZ03JYQKB). Card carries the nine novels: three Chronicles, three Histories, three Mythos; the five Para anthologies are short fiction and stay out. Rows MC09208 and MC09209 PLACED.
+
+## Steven Gould, Jumper (1992-2014) -> Psi teleportation (new seed)
+David Rice jaunts: an inborn talent with no device and no magic. The Psi powers family (Psi telepathy, Psi foresight, Psi telekinesis) had no movement leaf, so the seed was proposed and the owner approved it as Psi teleportation (phonemsg-01MB5QMRXG95420A859DFGSB7Q). Card carries five novels: Jumper (1992), Reflex (2004), Jumper: Griffin's Story (2007), Impulse (2013), Exo (2014). Shade (2010) is a Tor.com Original short story and stays out. Rows MC09187, MC09188, MC09189 PLACED; MC09190 skip-shortstory.
+Title collisions handled with twin_ok: Impulse (Dave Bara, 2015) and Exo (Fonda Lee, 2017) are different books.
