@@ -1,0 +1,90 @@
+id: clone-republic
+title: Clone Republic
+authors: &id001
+- Steven L. Kent
+first_published: 2006
+canonical_genre: super-space-soldier
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Military science fiction > Ground-pounders
+  > Super space soldier
+placement_rationale: 'Wayson Harris is a clone, one of thousands bred and decanted for the Republic''s military, and the ten
+  books are about what the war and the cloning have made of him: engineered bodies built to order, batches of identical soldiers
+  who are property until they are not, and a man whose memory and identity are the battlefield as much as any planet. The
+  war remaking the soldier, with the cost paid in body and memory, is this leaf''s gate. Not Space marine corps (the Corps
+  and its squads are not the subject) and not Alien-war grunts (the enemy is often his own government).'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pe.cgi?24838=
+- https://www.fantasticfiction.com/k/steven-l-kent/clone/
+- https://www.goodreads.com/series/59487-rogue-clone
+books:
+- title: The Clone Republic
+  authors: *id001
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/284343-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Rogue Clone
+  authors: *id001
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/284387-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Clone Alliance
+  authors: *id001
+  year: 2007
+  cover_url: https://covers.openlibrary.org/b/id/1230939-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Clone Elite
+  authors: *id001
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/6967178-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Clone Betrayal
+  authors: *id001
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/9796287-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Clone Empire
+  authors: *id001
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/7093194-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Clone Redemption
+  authors: *id001
+  year: 2011
+  cover_url: https://covers.openlibrary.org/b/id/7678307-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Clone Sedition
+  authors: *id001
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/7664497-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Clone Assassin
+  authors: *id001
+  year: 2013
+  cover_url: https://m.media-amazon.com/images/P/0425264491.01.L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Clone Apocalypse
+  authors: *id001
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/9381617-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/284343-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09191, MC09192, MC09193, MC09194, MC09195, MC09196, MC09197, MC09198, MC09199, MC09200)
+placement_history:
+- date: '2026-12-27'
+  to: super-space-soldier
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

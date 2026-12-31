@@ -68,3 +68,9 @@ A hermaphrodite psychic species grows out of humanity in the ruins of the old wo
 ## Steven Gould, Jumper (1992-2014) -> Psi teleportation (new seed)
 David Rice jaunts: an inborn talent with no device and no magic. The Psi powers family (Psi telepathy, Psi foresight, Psi telekinesis) had no movement leaf, so the seed was proposed and the owner approved it as Psi teleportation (phonemsg-01MB5QMRXG95420A859DFGSB7Q). Card carries five novels: Jumper (1992), Reflex (2004), Jumper: Griffin's Story (2007), Impulse (2013), Exo (2014). Shade (2010) is a Tor.com Original short story and stays out. Rows MC09187, MC09188, MC09189 PLACED; MC09190 skip-shortstory.
 Title collisions handled with twin_ok: Impulse (Dave Bara, 2015) and Exo (Fonda Lee, 2017) are different books.
+
+## Steven L. Kent, Clone Republic (2006-2014) -> Super space soldier
+Wayson Harris is a clone bred for the Republic's military, and the ten books are about what the war and the cloning made of him: engineered bodies, batches of identical soldiers who are property, and identity and memory as the real battlefield. Super space soldier 6 -> 7. ISFDB names the series Clone Republic, which is the card title. Rows MC09191-MC09200 PLACED.
+
+## Brust, The Sun, the Moon, and the Stars -> SKIP (owner)
+Contemporary painters in Minneapolis with a Hungarian folktale told alongside; nothing magical happens to them. Owner: "Skip it" (phonemsg-01MB5VV907J11BEWPG70BQDBE6). The Framed fairytales seed is dropped, not built. Row MC09163 skip-not-speculative.
