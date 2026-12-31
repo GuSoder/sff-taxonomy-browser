@@ -1,0 +1,33 @@
+id: immunity-index
+title: Immunity Index
+authors: &id001
+- Sue Burke
+first_published: 2021
+canonical_genre: cloning-fiction
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Modern day SF > Bioengineering > Genetic engineering > Cloning fiction
+placement_rationale: Three young Wisconsin women discover they are clones of one another, made by the scientist who is now
+  releasing a vaccine meant to sicken the government's enemies, and the novel turns on what the copies are for and who owns
+  them. The copy is the premise, which is this leaf's gate. Not Genetic caste fiction, since the divide here is between clones
+  and the born rather than between designed and undesigned people.
+classification_sources:
+- https://www.publishersweekly.com/9781250317872
+- https://torpublishinggroup.com/immunity-index/?format=trade&isbn=9781250317896
+books:
+- title: Immunity Index
+  authors: *id001
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/isbn/9781250317872-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/isbn/9781250317872-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09214)
+placement_history:
+- date: '2026-12-27'
+  to: cloning-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
