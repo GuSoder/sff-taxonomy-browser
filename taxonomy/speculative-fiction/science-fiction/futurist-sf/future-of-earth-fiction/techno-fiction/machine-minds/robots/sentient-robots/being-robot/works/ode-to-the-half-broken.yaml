@@ -1,0 +1,41 @@
+id: ode-to-the-half-broken
+title: Ode to the Half-Broken
+authors: &id001
+- Suzanne Palmer
+first_published: 2026
+canonical_genre: being-robot
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction > Machine minds
+  > Robots > Sentient robots > Being robot
+placement_rationale: 'Be, a retired war-mech who was built as one of the Four Horsemen and once answered to Death, narrates
+  in the first person from inside: they wake with a leg stolen, are dragged back into a half-collapsed world, and the book
+  is their reckoning with what they did, what they are now, and who they choose to be. A sentient machine working out its
+  own selfhood from the inside is the Being robot reading; Murderbot, Service Model and Sea of Rust are the shelf precedents.
+  Not Robot relations: the dog, the mechanic and the drone matter, but the story is Be''s own coming to terms with themself.'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/787289/ode-to-the-half-broken-by-suzanne-palmer/
+- https://locusmag.com/review/ode-to-the-half-broken-by-suzanne-palmer-review-by-paul-di-filippo/
+- https://www.publishersweekly.com/9780756419585
+books:
+- title: Ode to the Half-Broken
+  authors: *id001
+  year: 2026
+  cover_url: https://images1.penguinrandomhouse.com/cover/9780756419585
+  shows_english_title: true
+  edition:
+    isbn: '9780756419585'
+    publisher: DAW Books
+    format: US hardcover, 26 May 2026
+    source: https://www.penguinrandomhouse.com/books/787289/ode-to-the-half-broken-by-suzanne-palmer/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images1.penguinrandomhouse.com/cover/9780756419585
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09265)
+placement_history:
+- date: '2026-12-27'
+  to: being-robot
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
