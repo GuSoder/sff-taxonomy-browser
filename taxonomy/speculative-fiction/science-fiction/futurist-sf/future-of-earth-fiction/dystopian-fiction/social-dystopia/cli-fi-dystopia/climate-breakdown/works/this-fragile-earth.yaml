@@ -1,0 +1,35 @@
+id: this-fragile-earth
+title: This Fragile Earth
+authors: &id001
+- Susannah Wise
+first_published: 2021
+canonical_genre: climate-breakdown
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Dystopian futures > Social
+  dystopian future > Cli-fi dystopia > Climate breakdown
+placement_rationale: In a near-future London where the bees are gone and pollination drones keep the world fed, the technology
+  that runs everything stops, the water and power follow, soldiers take the streets and people start going missing, and a
+  mother has to get her son out. Ecological damage and an unmaking of civic and social systems across the whole society is
+  this leaf's gate; not Climate class divide, since nobody is sorted into protected enclaves, and not Climate endurance, since
+  society does not keep functioning.
+classification_sources:
+- https://www.goodreads.com/book/show/56392473-this-fragile-earth
+- https://culturedvultures.com/this-fragile-earth-susannah-wise-review/
+books:
+- title: This Fragile Earth
+  authors: *id001
+  year: 2021
+  cover_url: https://m.media-amazon.com/images/P/1473232333.01.L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/1473232333.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09254)
+placement_history:
+- date: '2026-12-27'
+  to: climate-breakdown
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
