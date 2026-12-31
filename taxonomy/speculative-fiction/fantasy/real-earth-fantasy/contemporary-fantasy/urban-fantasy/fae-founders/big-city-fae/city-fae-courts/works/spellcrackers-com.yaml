@@ -1,0 +1,87 @@
+id: spellcrackers-com
+title: Spellcrackers.com
+authors: &id001
+- Suzanne McLeod
+first_published: 2008
+canonical_genre: city-fae-courts
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Fae founders >
+  Big-city fae > City fae courts
+placement_rationale: 'Genevieve Taylor is a sidhe-seer in present-day London who works for Spellcrackers.com, the agency mortals
+  call when the fae are involved, and her cases pull her into the bargains, blood-debts and power struggles of the city''s
+  fae courts and their vampires and witches. An outsider with fae sight is drawn into the courts'' politics inside a modern
+  metropolis, which is the City fae courts reading; War for the Oaks and the Fever series are the shelf precedents. Not City
+  changelings: Genny''s own divided inheritance is a fact about her, but the engine of each book is a court bargain she has
+  to work out.'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pe.cgi?16551=
+- http://www.spellcrackers.com/
+- https://www.gollancz.co.uk/titles/suzanne-mcleod/the-sweet-scent-of-blood/9780575084148/
+- https://www.kirkusreviews.com/book-reviews/suzanne-mcleod/the-sweet-scent-of-blood/
+books:
+- title: The Sweet Scent of Blood
+  authors: *id001
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/6303155-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780575084148'
+    publisher: Gollancz
+    format: UK paperback
+    source: https://www.gollancz.co.uk/titles/suzanne-mcleod/the-sweet-scent-of-blood/9780575084148/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Cold Kiss of Death
+  authors: *id001
+  year: 2009
+  cover_url: https://m.media-amazon.com/images/P/0575084294.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780575084292'
+    publisher: Gollancz
+    format: UK paperback
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?16551=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Bitter Seed of Magic
+  authors: *id001
+  year: 2011
+  cover_url: https://covers.openlibrary.org/b/id/8945610-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780575084339'
+    publisher: Gollancz
+    format: UK paperback
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?16551=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Shifting Price of Prey
+  authors: *id001
+  year: 2012
+  cover_url: https://m.media-amazon.com/images/P/0575098376.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780575098374'
+    publisher: Gollancz
+    format: UK paperback
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?16551=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Hidden Rune of Iron
+  authors: *id001
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/10210863-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780575098428'
+    publisher: Gollancz
+    format: UK hardcover, 19 September 2013
+    source: https://www.abebooks.com/9780575098428/Hidden-Rune-Iron-McLeod-Suzanne-0575098422/plp
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/6303155-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09261, MC09262, MC09263, MC09264)
+placement_history:
+- date: '2026-12-27'
+  to: city-fae-courts
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
