@@ -1,0 +1,40 @@
+id: the-celestial-kingdom-duology
+title: The Celestial Kingdom duology
+authors: &id001
+- Sue Lynn Tan
+first_published: 2022
+canonical_genre: shenmo
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Far shores fantasy > Silkpunk > Chuanqi > Shenmo
+placement_rationale: Xingyin, the hidden daughter of the moon goddess Chang'e, leaves the moon, wins a place among
+  the Celestial Emperor's immortals, and then has to fight demons and the celestial court itself to keep her family free.
+  The inherited Chinese myth is the source and the celestial bureaucracy drives the plot, which is this leaf's gate; it is
+  not Xuanhuan, the modern heir, because the world is the myth's own immortal realm rather than a new invented one drawn from
+  Chinese legend.
+classification_sources:
+- https://www.harpercollins.com/products/daughter-of-the-moon-goddess-sue-lynn-tan
+- https://www.kirkusreviews.com/book-reviews/sue-lynn-tan/daughter-of-the-moon-goddess/
+books:
+- title: Daughter of the Moon Goddess
+  authors: *id001
+  year: 2022
+  cover_url: https://m.media-amazon.com/images/P/0063031302.01.L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Heart of the Sun Warrior
+  authors: *id001
+  year: 2022
+  cover_url: https://covers.openlibrary.org/b/id/13657432-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0063031302.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09217, MC09219)
+placement_history:
+- date: '2026-12-27'
+  to: shenmo
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
