@@ -1,0 +1,39 @@
+id: the-vidaris-duology
+title: The Vidaris duology
+authors: &id001
+- Susan Wright
+first_published: 2006
+canonical_genre: erotic-romantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Heart fantasy > Romantasy > Erotic romantasy
+placement_rationale: Marja is bought out of the fenlands and trained at the pleasure house of Vidaris in the arts of submission,
+  and the two books run on her desire and what she is willing to want, with the sexual bargain rather than a courtship carrying
+  the story. That is this leaf's gate, desire as the engine of a romance in a secondary world; not Romantasy in general, where
+  the bedroom can stay closed, and not the bonded or fairytale leaves, whose engines are an imposed tie or an inherited tale.
+classification_sources:
+- https://www.kirkusreviews.com/book-reviews/susan-wright/to-serve-and-submit/
+- https://www.publishersweekly.com/9780451461278
+books:
+- title: To Serve and Submit
+  authors: *id001
+  year: 2006
+  cover_url: https://covers.openlibrary.org/b/id/295228-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: A Pound of Flesh
+  authors: *id001
+  year: 2007
+  cover_url: https://covers.openlibrary.org/b/id/295285-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/295228-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09252, MC09253)
+placement_history:
+- date: '2026-12-27'
+  to: erotic-romantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
