@@ -1,0 +1,84 @@
+id: wraeththu
+title: Wraeththu
+authors: &id001
+- Storm Constantine
+first_published: 1987
+canonical_genre: inheritor-earth-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Future fantasy > Post-apocalyptic fantasy > Inheritor
+  Earth fantasy
+placement_rationale: 'A new species, hermaphrodite and psychic, grows out of humanity in the ruins of the old world and takes
+  the Earth from us: the Chronicles follow the first of them and the Histories and Mythos novels follow their children and
+  their orders. Humanity is being replaced rather than merely surviving, the story belongs to the inheritors, and the old
+  order is gone for good, which is this leaf''s gate. Not Magic-darkened Earth (no change to the laws of the world), not Myth-ravaged
+  Earth (nothing out of myth does the destroying) and not the SF Successor species leaf, which is technological posthumanism.'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/ea.cgi?Storm_Constantine
+- https://sf-encyclopedia.com/entry/constantine_storm
+- https://wraeththu.fandom.com/wiki/Wraeththu_Histories
+books:
+- title: The Enchantments of Flesh and Spirit
+  authors: *id001
+  year: 1987
+  cover_url: https://covers.openlibrary.org/b/id/3047971-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Bewitchments of Love and Hate
+  authors: *id001
+  year: 1988
+  cover_url: https://covers.openlibrary.org/b/id/2111857-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Fulfilments of Fate and Desire
+  authors: *id001
+  year: 1989
+  cover_url: https://covers.openlibrary.org/b/id/10146462-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Wraiths of Will and Pleasure
+  authors: *id001
+  year: 2003
+  cover_url: https://covers.openlibrary.org/b/id/523994-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Shades of Time and Memory
+  authors: *id001
+  year: 2004
+  cover_url: https://covers.openlibrary.org/b/id/523995-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Ghosts of Blood and Innocence
+  authors: *id001
+  year: 2005
+  cover_url: https://covers.openlibrary.org/b/id/523996-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Hienama
+  authors: *id001
+  year: 2005
+  cover_url: https://covers.openlibrary.org/b/id/951678-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Student of Kyme
+  authors: *id001
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/10658543-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Moonshawl
+  authors: *id001
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/10667250-L.jpg
+  shows_english_title: true
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/3047971-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09208, MC09209)
+placement_history:
+- date: '2026-12-27'
+  to: inheritor-earth-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
