@@ -1,0 +1,44 @@
+id: saved-by-the-spell
+title: Saved by the Spell
+authors: &id001
+- Tanya Huff
+first_published: 2026
+canonical_genre: parody-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Folktale > Earthly comic fantasy
+  > Parody fantasy
+placement_rationale: 'Modern-day Ontario, at the High School for Magical Arts, and the joke is the Chosen One script itself:
+  by the end of the first day a Hero has plainly emerged - stood up to a bully, turned out stronger than expected, collected
+  a smart frenemy and a nerdy loyal roommate - and the staff know where there is a Hero there will be a Villain, so their
+  year becomes keeping the Hero alive, damage down, math scores up and finding the future villain among the year nines. The
+  shelf''s test is an earthly comedy whose governing joke sends up inherited story material, and the school-trope inversion
+  is the engine from the first page, not an ornament: Abbott Elementary but make it magical, the fantasy school seen from
+  the other side of the desk. Not Corporate fantasy (magic is not a business or a firm''s politics), not Mythic farce (no
+  gods or myths loose among mortals), not Comic noir fantasy (no case frame), not Screwball fantasy (no romance farce), and
+  not the invented-world cozy shelves, because this is our Earth and the comedy is the genre''s furniture turned around.'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/827292/saved-by-the-spell-by-tanya-huff/
+- https://www.libraryjournal.com/review/saved-by-the-spell-100016039
+books:
+- title: Saved by the Spell
+  authors: *id001
+  year: 2026
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780756420611
+  shows_english_title: true
+  edition:
+    isbn: '9780756420611'
+    publisher: DAW Books
+    format: US hardcover, 3 November 2026
+    source: https://www.penguinrandomhouse.com/books/827292/saved-by-the-spell-by-tanya-huff/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images.penguinrandomhouse.com/cover/700jpg/9780756420611
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09394)
+placement_history:
+- date: '2026-12-27'
+  to: parody-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

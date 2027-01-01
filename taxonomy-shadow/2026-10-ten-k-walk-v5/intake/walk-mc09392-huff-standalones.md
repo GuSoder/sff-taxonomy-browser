@@ -19,3 +19,13 @@ Ryan Marsan, heir to the Lord Protector, has to cross the Broken Lands, the grou
 Ruled out: Hidden heir quest fantasy (the heir claim is the frame, the crossing is the book, and that shelf is at eight), Throwback quest fantasy (dark register, not fond).
 
 Cover: Penguin Random House's 700px front for 9780756415242, 463x700, title and author visible.
+
+## Saved by the Spell (3 November 2026)
+
+Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Folktale > Earthly comic fantasy > Parody fantasy
+
+Modern-day Ontario, at the High School for Magical Arts, and the joke is the Chosen One script: by the end of the first day a Hero has plainly emerged, and the staff know a Villain must follow, so their year becomes keeping the Hero alive, damage down, math scores up and finding the future villain among the year nines. The shelf's test is an earthly comedy whose governing joke sends up inherited story material, and the school-trope inversion is the engine from the first page: Abbott Elementary but make it magical, the fantasy school from the other side of the desk.
+
+Ruled out: Workplace occultism (the job frame fits but the shelf hangs under Modern goth and the book is cozy comedy; a stretched placement, so it was pulled back out), Corporate fantasy (magic is not a business or a firm's politics), Mythic farce (no gods), Comic noir fantasy (no case frame), Screwball fantasy (no romance farce), Magic school (full at nine, and a coming-of-age about students), and the cozy shelves, which are invented-world shelves.
+
+Cover: Penguin Random House's 700px front for 9780756420611, 467x700, title and author visible.
