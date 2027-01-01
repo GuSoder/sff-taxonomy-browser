@@ -29,3 +29,9 @@ Modern-day Ontario, at the High School for Magical Arts, and the joke is the Cho
 Ruled out: Workplace occultism (the job frame fits but the shelf hangs under Modern goth and the book is cozy comedy; a stretched placement, so it was pulled back out), Corporate fantasy (magic is not a business or a firm's politics), Mythic farce (no gods), Comic noir fantasy (no case frame), Screwball fantasy (no romance farce), Magic school (full at nine, and a coming-of-age about students), and the cozy shelves, which are invented-world shelves.
 
 Cover: Penguin Random House's 700px front for 9780756420611, 467x700, title and author visible.
+
+## Peacekeeper (MC09390, MC09391, MC09397): folded into Confederation of Valor
+
+A Peace Divided (2017), An Ancient Peace (2015), The Privilege of Peace (2018) are Torin Kerr after the war: she has left the Corps and works Justice Department contract jobs with a small mixed-species team. Same universe, same protagonist and a direct continuation of the card already on Space marine corps, so under the one-fiction-per-shared-world rule they are three more books on the Confederation of Valor card (now eight books, 2000-2018), not a second fiction.
+
+No new fiction, so the shelf stays at nine and no seed is needed. Covers: PRH 700px front for An Ancient Peace (9780756409586, 273x400); Amazon L fronts for A Peace Divided (0756411505, 331x500) and The Privilege of Peace (075641153X, 336x500). All three inspected on a contact sheet with title and author visible.

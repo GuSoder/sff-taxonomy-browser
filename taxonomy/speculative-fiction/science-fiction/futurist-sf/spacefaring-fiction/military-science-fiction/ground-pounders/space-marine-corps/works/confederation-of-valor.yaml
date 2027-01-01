@@ -11,7 +11,9 @@ placement_rationale: 'Gunnery Sergeant Torin Kerr keeps her company of space mar
   diplomats and politicians hand them, and the books are fought from inside the squad: boot-camp discipline, Marine politics,
   the Corps''s own traditions and the cost of orders that are not what they look like. That is the Space marine corps test,
   the state''s Corps and its squads, rather than a hired regiment (Space mercs), a war that remakes the soldier (Super space
-  soldier) or a grim alien-war foot war (Alien-war grunts).'
+  soldier) or a grim alien-war foot war (Alien-war grunts). The card carries the whole Torin Kerr sequence: the three Peacekeeper
+  novels follow Kerr out of the Corps into Justice Department contract work, the same fiction in the same universe with the
+  same Marine at its centre, so they belong on this card rather than on a peacetime shelf of their own.'
 classification_sources:
 - https://isfdb.org/cgi-bin/pe.cgi?40166=
 - https://en.wikipedia.org/wiki/Tanya_Huff_bibliography
@@ -71,6 +73,39 @@ books:
     publisher: DAW Books
     format: US paperback, 2010
     source: https://openlibrary.org/search.json?q=the+truth+of+valor+tanya+huff
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: An Ancient Peace
+  authors: *id001
+  year: 2015
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780756409586
+  shows_english_title: true
+  edition:
+    isbn: '9780756409586'
+    publisher: DAW Books
+    format: US hardcover, 6 October 2015
+    source: https://publishersweekly.com/9780756409586
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: A Peace Divided
+  authors: *id001
+  year: 2017
+  cover_url: https://m.media-amazon.com/images/P/0756411505.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780756411503'
+    publisher: DAW Books
+    format: US hardcover, 2017
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?40166=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Privilege of Peace
+  authors: *id001
+  year: 2018
+  cover_url: https://m.media-amazon.com/images/P/075641153X.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780756411534'
+    publisher: DAW Books
+    format: US hardcover, 2018
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?40166=
   cover_curation: Flat front with printed title and author, visually checked.
 cover_curation:
   status: complete
