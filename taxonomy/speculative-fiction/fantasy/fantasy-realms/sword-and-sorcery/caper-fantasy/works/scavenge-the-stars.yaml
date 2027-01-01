@@ -1,0 +1,52 @@
+id: scavenge-the-stars
+title: Scavenge the Stars
+authors: &id001
+- Tara Sim
+first_published: 2020
+canonical_genre: caper-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Sword and sorcery > Caper fantasy
+placement_rationale: 'Amaya, a debtor girl on the prison ship Brackish, rescues a drowning stranger and is bought out and
+  remade as a wealthy countess in the city of Moray, set up to ruin the man who destroyed her family: a long con of false
+  identity, forged standing and high-society access, with exposure as the standing risk. The shelf''s test is sword-and-sorcery
+  focused on thieves, heists, gangs and intimate criminal adventure, and this is exactly an intimate criminal adventure -
+  the con is the plot, the crew is small, and the whole duology runs on the plan and its unwinding. Not Thief heroes (nothing
+  is stolen), not Dynastic impostors (the target is a magnate and a fortune, not a crown), not Vengeance war (no dynasty to
+  overthrow).'
+classification_sources:
+- https://openlibrary.org/search.json?title=Scavenge%20the%20Stars&author=tara+sim
+- https://openlibrary.org/search.json?title=Ravage%20the%20Dark&author=tara+sim
+books:
+- title: Scavenge the Stars
+  authors: *id001
+  year: 2020
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780759555358
+  shows_english_title: true
+  edition:
+    isbn: '9780759555358'
+    publisher: Hodder & Stoughton
+    format: UK paperback, 2020
+    source: https://openlibrary.org/search.json?q=scavenge+the+stars+tara+sim
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Ravage the Dark
+  authors: *id001
+  year: 2021
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780759557482
+  shows_english_title: true
+  edition:
+    isbn: '9780759557482'
+    publisher: Hodder & Stoughton
+    format: UK paperback, 2021
+    source: https://openlibrary.org/search?q=ravage+the+dark+tara+sim
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images.penguinrandomhouse.com/cover/700jpg/9780759555358
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09409, MC09410)
+placement_history:
+- date: '2026-12-27'
+  to: caper-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
