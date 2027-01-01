@@ -1,0 +1,62 @@
+id: take-them-to-the-stars
+title: Take Them to the Stars
+authors: &id001
+- Sylvain Neuvel
+first_published: 2021
+canonical_genre: hidden-alien-history
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Historical SF > Hidden history SF > Hidden alien history
+placement_rationale: The Kibsu are alien women living secretly among us for a hundred thousand years, and the trilogy follows
+  two of them steering humanity's rocket programmes from the V-2 through Apollo to the present, with a hunter on their trail.
+  Aliens living quietly inside recognizable Earth history and shaping it is the Hidden alien history test, with Three Miles
+  Down and 51 as the shelf precedents. Not Historical psi lineages (the gift is inherited alien biology, not human psychic
+  lineage) and not Near-future first contact (the contact is buried in the past).
+classification_sources:
+- https://www.isfdb.org/cgi-bin/ea.cgi?195621=
+- https://sf-encyclopedia.com/entry/neuvel_sylvain
+- https://us.macmillan.com/series/takethemtothestars
+books:
+- title: A History of What Comes Next
+  authors: *id001
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/id/10643647-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781250262066'
+    publisher: Tor.com
+    format: US hardcover, 2021
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?195621=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Until the Last of Me
+  authors: *id001
+  year: 2022
+  cover_url: https://covers.openlibrary.org/b/id/12709743-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781250262103'
+    publisher: Tor.com
+    format: US hardcover, 2022
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?195621=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: For the First Time, Again
+  authors: *id001
+  year: 2023
+  cover_url: https://covers.openlibrary.org/b/id/13911431-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781250262578'
+    publisher: Tor.com
+    format: US hardcover, 2023
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?195621=
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/10643647-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09276, MC09277, MC09281)
+placement_history:
+- date: '2026-12-27'
+  to: hidden-alien-history
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
