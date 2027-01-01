@@ -19,5 +19,5 @@ Years checked against ISFDB's Terry Goodkind bibliography (Omen Machine 2011, Fi
 
 ## Still to place in this block
 
-- MC09467 Child of Light (2022), MC09469 Daughter of Darkness (2023), MC09482 Sister of Starlit Seas (2024): Terry Brooks' Viridian Deep trilogy, a fiction separate from the Shannara card.
+- MC09467 Child of Light (2022), MC09469 Daughter of Darkness (2023), MC09482 Sister of Starlit Seas (2024): Terry Brooks' Viridian Deep trilogy, a fiction separate from the Shannara card. HELD: this is a fae secondary world (Viridian Deep) with crossings to the human world, and the tree has no fae-world leaf with room - perilous fairy doors and slip into myth are both at nine fictions, the real-earth fae shelves are urban fae, and the epic fantasy quest leaves only fit if the books are filed by plot engine. A root-down walk of the whole tree, cousin branches included, comes before either filing it by engine or proposing a seed.
 - MC09511 The Unit (Terry DeHart): needs a check on what it is.
