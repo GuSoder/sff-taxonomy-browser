@@ -1,0 +1,40 @@
+id: the-war-of-the-flowers
+title: The War of the Flowers
+authors: &id001
+- Tad Williams
+first_published: 2003
+canonical_genre: enchanted-civilization-portals
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Portal fantasy > Eldritch doors > Uncanny thresholds > Enchanted civilization
+  portals
+placement_rationale: 'Theo Vilmos walks through a door into Faerie and finds a modern, industrial society of the First and
+  Second Families, with guilds, banks, newspapers, a House of the Folk and a war between great houses: institutions shaped
+  by how magic is owned and controlled. That is the Enchanted civilization portals test, and the book is adult and political
+  rather than the glamour-and-bargain story Perilous fairy doors collects.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/williams_tad
+- https://www.penguinrandomhouse.com/books/56680/the-war-of-the-flowers-by-tad-williams/
+- https://www.isfdb.org/cgi-bin/ea.cgi?Tad_Williams
+books:
+- title: The War of the Flowers
+  authors: *id001
+  year: 2003
+  cover_url: https://covers.openlibrary.org/b/id/503752-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780756401351'
+    publisher: DAW Books
+    format: US hardcover, 2003
+    source: https://openlibrary.org/search.json?q=war+of+the+flowers+tad+williams
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/503752-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09336)
+placement_history:
+- date: '2026-12-27'
+  to: enchanted-civilization-portals
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
