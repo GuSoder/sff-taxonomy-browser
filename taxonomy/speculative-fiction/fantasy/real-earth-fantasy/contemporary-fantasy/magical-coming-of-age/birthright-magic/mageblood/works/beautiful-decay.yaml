@@ -1,0 +1,40 @@
+id: beautiful-decay
+title: Beautiful Decay
+authors: &id001
+- Sylvia Lewis
+first_published: 2013
+canonical_genre: mageblood
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Magical coming-of-age > Birthright
+  magic > Mageblood
+placement_rationale: Ellie Miller's touch rots everything she touches, and she has spent her life gloved and alone; the novel
+  turns on the family secret behind the gift and on Nate, a boy whose power runs the other way. An ancestral ability that
+  passes down a family line and has to be understood before it can be lived with is the Mageblood test, with The Devouring
+  Gray and The Shadowshaper Cypher as the shelf precedents. Not Awoken powers (the power is not new to her; the family secret
+  is) and not Wildblood (no creature bloodline).
+classification_sources:
+- https://www.hachette.co.uk/titles/sylvia-lewis/beautiful-decay/9780762446117/
+- https://www.waterstones.com/book/9780762446117
+books:
+- title: Beautiful Decay
+  authors: *id001
+  year: 2013
+  cover_url: https://m.media-amazon.com/images/P/0762446110.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780762446117'
+    publisher: Running Press Kids
+    format: US paperback, 9 April 2013
+    source: https://www.hachette.co.uk/titles/sylvia-lewis/beautiful-decay/9780762446117/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0762446110.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09289)
+placement_history:
+- date: '2026-12-27'
+  to: mageblood
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
