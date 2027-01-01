@@ -1,0 +1,73 @@
+id: gillian-key
+title: Gillian Key
+authors: &id001
+- Talia Gryphon
+first_published: 2007
+canonical_genre: paranormal-bureau
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Publicly paranormal
+  > Paranormal bureau
+placement_rationale: 'Gillian Key is a paramortal psychologist who is also a serving Marine Special Forces operative: the
+  military sends her to treat nonhuman clients, from a Carpathian vampire count to ghosts, werewolves and dark elves, and
+  paramortals are a licensed, named category the state has a program for. That is the Paranormal bureau test, the state handling
+  the supernatural. Not Occult secret service (her work is clinical rather than containing magical threats) and not Monster
+  PI (she is not hired to solve cases).'
+classification_sources:
+- https://www.penguinrandomhouse.ca/series/AYI/gillian-key
+- https://isfdb.org/cgi-bin/pe.cgi?24105=
+- https://www.fictiondb.com/series/gillian-key-talia-gryphon~4195.htm
+books:
+- title: Key to Conflict
+  authors: *id001
+  year: 2007
+  cover_url: https://covers.openlibrary.org/b/id/1230913-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Ace Books
+    format: US paperback, 2007
+    source: https://openlibrary.org/search.json?q=key+to+conflict+gryphon
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Key to Conspiracy
+  authors: *id001
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/6402890-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780441015764'
+    publisher: Ace Books
+    format: US paperback, 2008
+    source: https://openlibrary.org/works/OL8126414W/editions.json
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Key to Redemption
+  authors: *id001
+  year: 2008
+  cover_url: https://m.media-amazon.com/images/P/0441016448.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780441016440'
+    publisher: Ace Books
+    format: US paperback, 2008
+    source: https://openlibrary.org/search.json?q=key+to+redemption+gryphon
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Key to Justice
+  authors: *id001
+  year: 2010
+  cover_url: https://m.media-amazon.com/images/P/0441018629.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780441018628'
+    publisher: Ace Books
+    format: US paperback, 2010
+    source: https://openlibrary.org/search.json?q=key+to+justice+gryphon
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/1230913-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09345, MC09346, MC09347, MC09348)
+placement_history:
+- date: '2026-12-27'
+  to: paranormal-bureau
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
