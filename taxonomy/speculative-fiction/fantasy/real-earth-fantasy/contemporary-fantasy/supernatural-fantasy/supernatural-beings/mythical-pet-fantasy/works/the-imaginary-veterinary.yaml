@@ -1,0 +1,98 @@
+id: the-imaginary-veterinary
+title: The Imaginary Veterinary
+authors: &id001
+- Suzanne Selfors
+first_published: 2013
+canonical_genre: mythical-pet-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Supernatural fantasy > Supernatural
+  beings > Mythical pet fantasy
+placement_rationale: 'Ben Silverstein and Pearl Petal are apprenticed to Dr. Woo, a veterinarian for mythical creatures, at
+  a hospital hidden in a shuttered button factory in the small town of Buttonville, and each book is a creature to find, treat
+  or send back to the Imaginary World: a sasquatch, a lake monster, a dragon, a unicorn, a griffin and a swarm of sugar fairies.
+  Looking after mythical creatures in our own world is the whole engine of the series, which is the Mythical pet fantasy reading.
+  Not Fables (these are not talking animals as the cast) and not Contemporary dragons (the creatures are a menagerie, not
+  one being''s politics).'
+classification_sources:
+- https://www.suzanneselfors.com/the-imaginary-veterinary-series
+- https://www.isfdb.org/cgi-bin/pe.cgi?33957=
+- https://www.kirkusreviews.com/book-reviews/suzanne-selfors/sasquatch-escape/
+- https://hachettebookgroupusdistribution.com/series/suzanne-selfors/the-imaginary-veterinary/
+books:
+- title: The Sasquatch Escape
+  authors: *id001
+  year: 2013
+  cover_url: https://m.media-amazon.com/images/P/0316209341.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316209342'
+    publisher: Little, Brown Books for Young Readers
+    format: US hardcover, 2 April 2013
+    source: https://www.suzanneselfors.com/the-imaginary-veterinary-series
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Lonely Lake Monster
+  authors: *id001
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/7453813-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316225618'
+    publisher: Little, Brown Books for Young Readers
+    format: US paperback
+    source: https://www.suzanneselfors.com/the-imaginary-veterinary-series
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Rain Dragon Rescue
+  authors: *id001
+  year: 2014
+  cover_url: https://m.media-amazon.com/images/P/0316225495.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316225496'
+    publisher: Little, Brown Books for Young Readers
+    format: US hardcover, 10 June 2014
+    source: https://www.suzanneselfors.com/the-imaginary-veterinary-series
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Order of the Unicorn
+  authors: *id001
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/9338660-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316364065'
+    publisher: Little, Brown Books for Young Readers
+    format: US paperback, 3 February 2015
+    source: https://www.suzanneselfors.com/the-imaginary-veterinary-series
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Griffin's Riddle
+  authors: *id001
+  year: 2015
+  cover_url: https://m.media-amazon.com/images/P/0316286915.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316286916'
+    publisher: Little, Brown Books for Young Readers
+    format: US hardcover, 4 August 2015
+    source: https://www.suzanneselfors.com/the-imaginary-veterinary-series
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Fairy Swarm
+  authors: *id001
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/10376744-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316286930'
+    publisher: Little, Brown Books for Young Readers
+    format: US hardcover, 27 October 2015
+    source: https://www.suzanneselfors.com/the-imaginary-veterinary-series
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0316209341.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09266, MC09267, MC09268, MC09269, MC09270, MC09271)
+placement_history:
+- date: '2026-12-27'
+  to: mythical-pet-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
