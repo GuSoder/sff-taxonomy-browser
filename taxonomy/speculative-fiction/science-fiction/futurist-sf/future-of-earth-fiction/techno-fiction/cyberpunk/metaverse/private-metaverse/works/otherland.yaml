@@ -1,0 +1,69 @@
+id: otherland
+title: Otherland
+authors: &id001
+- Tad Williams
+first_published: 1996
+canonical_genre: private-metaverse
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction > Cyberpunk
+  > Metaverse > Private metaverse
+placement_rationale: 'A dying billionaire and his cabal build the Grail Brotherhood''s Otherland network: a private, closed
+  set of virtual worlds entered through the Grail, by invitation only, and the people who get in are hunted through those
+  worlds. Entry is closed and the world belongs to its maker, which is the Private metaverse test, not the Platform metaverse''s
+  open public worlds.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/williams_tad
+- https://www.isfdb.org/cgi-bin/pe.cgi?5700=
+- https://www.penguinrandomhouse.com/books/56682/otherland-volume-one-city-of-golden-shadow-by-tad-williams/
+books:
+- title: City of Golden Shadow
+  authors: *id001
+  year: 1996
+  cover_url: https://covers.openlibrary.org/b/id/6826218-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW Books
+    format: US hardcover, 1996
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: River of Blue Fire
+  authors: *id001
+  year: 1998
+  cover_url: https://covers.openlibrary.org/b/id/683398-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW Books
+    format: US hardcover, 1998
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Mountain of Black Glass
+  authors: *id001
+  year: 1999
+  cover_url: https://covers.openlibrary.org/b/id/683458-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW Books
+    format: US hardcover, 1999
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Sea of Silver Light
+  authors: *id001
+  year: 2001
+  cover_url: https://covers.openlibrary.org/b/id/683521-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW Books
+    format: US hardcover, 2001
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/6826218-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09318, MC09322, MC09323, MC09324)
+placement_history:
+- date: '2026-12-27'
+  to: private-metaverse
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

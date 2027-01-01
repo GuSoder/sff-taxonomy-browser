@@ -1,0 +1,60 @@
+id: bobby-dollar
+title: Bobby Dollar
+authors: &id001
+- Tad Williams
+first_published: 2012
+canonical_genre: infernal-underground
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Paranormal underground
+  > Infernal Underground
+placement_rationale: 'Bobby Dollar is an angel advocate in a modern California city where Heaven and Hell run rival bureaucracies
+  over the souls of the dead, and the books turn on Hell''s hierarchy: its dukes, its courts and its paperwork. The society
+  is hidden among ordinary people and organized around the inherited literary lore of devils and Hell, which is the Infernal
+  underground test. Not a soul-bargain story, so not Deal with the devil.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/williams_tad
+- https://www.isfdb.org/cgi-bin/pe.cgi?30171=
+- https://www.penguinrandomhouse.com/series/BDB/bobby-dollar/
+books:
+- title: The Dirty Streets of Heaven
+  authors: *id001
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/7564446-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW Books
+    format: US hardcover, 2012
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Happy Hour in Hell
+  authors: *id001
+  year: 2013
+  cover_url: https://m.media-amazon.com/images/P/0756408156.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780756408152'
+    publisher: DAW Books
+    format: US hardcover, 2013
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Sleeping Late on Judgement Day
+  authors: *id001
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/8754851-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW Books
+    format: US hardcover, 2014
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/7564446-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09320, MC09329)
+placement_history:
+- date: '2026-12-27'
+  to: infernal-underground
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
