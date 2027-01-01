@@ -1,0 +1,110 @@
+id: wolfwalker
+title: Wolfwalker
+authors: &id001
+- Tara K. Harper
+first_published: 1990
+canonical_genre: broken-lander-romance
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Science fantasy > Planetary romance > Lost-colony planetary
+  romance > Broken lander romance
+placement_rationale: 'Dion is a healer and a wolfwalker on a colony world cut off from Earth: the ancient engineering that
+  let humans and wolves read each other''s minds is rare now after centuries of an alien-designed plague, the towns are scattered
+  and isolated, the tech is medieval, and the old healing gift has to be relearned. Harper describes the series herself as
+  on-planet lost-colony SF adventure. The shelf''s test is a planetary-colony society whose inherited civilization cannot
+  be sustained because its physical means have failed or been lost, and that is the engine here: the bond, the healing arts
+  and the world''s history are an inheritance nobody can now reproduce. Not Hidden lander romance (no leader represses recovery),
+  not Abandoned lander romance (nobody chose to give the technology up), not Frontier planets (the story is not settlement
+  or treaty with natives).'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pe.cgi?51558=
+- https://www.sffworld.com/2000/11/interview-with-tara-harper/
+- https://www.penguinrandomhouse.com/series/WOL/wolfwalker/
+books:
+- title: Wolfwalker
+  authors: *id001
+  year: 1990
+  cover_url: https://m.media-amazon.com/images/P/0345365399.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: 0345365399
+    publisher: Del Rey
+    format: US paperback, 1990
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?51558=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Shadow Leader
+  authors: *id001
+  year: 1991
+  cover_url: https://m.media-amazon.com/images/P/0345371631.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '0345371631'
+    publisher: Del Rey
+    format: US paperback, 1991
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?51558=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Storm Runner
+  authors: *id001
+  year: 1993
+  cover_url: https://m.media-amazon.com/images/P/0345371623.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '0345371623'
+    publisher: Del Rey
+    format: US paperback, 1993
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?51558=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Grayheart
+  authors: *id001
+  year: 1996
+  cover_url: https://m.media-amazon.com/images/P/0345380533.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: 0345380533
+    publisher: Del Rey
+    format: US paperback, 1996
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?51558=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Wolf's Bane
+  authors: *id001
+  year: 1997
+  cover_url: https://m.media-amazon.com/images/P/0345487184.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: 0345487184
+    publisher: Del Rey
+    format: US paperback, 1997
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?51558=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Silver Moons, Black Steel
+  authors: *id001
+  year: 2001
+  cover_url: https://m.media-amazon.com/images/P/0345406354.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '0345406354'
+    publisher: Del Rey
+    format: US paperback, 2001
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?51558=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Wolf in Night
+  authors: *id001
+  year: 2005
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780345481917
+  shows_english_title: true
+  edition:
+    isbn: '9780345481917'
+    publisher: Del Rey
+    format: US paperback, 2005
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?51558=
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0345365399.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09405, MC09406, MC09407, MC09408)
+placement_history:
+- date: '2026-12-27'
+  to: broken-lander-romance
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
