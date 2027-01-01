@@ -34,14 +34,9 @@ byw={}
 for c in OLD:
     for w in by[c]['works']: byw[w.get('id') or re.sub(r'-+','-',re.sub(r'[^a-z0-9]+','-',w['title'].lower().replace("'",''))).strip('-')]=w
 assert set(byw)==set(sum(MAP.values(),[])), sorted(byw)
-# remove old nodes, dirs, portraits
+# remove old nodes from the index now; their directories are cleaned up after the works move
 for c in OLD:
     nodes.remove(by[c]); del by[c]
-    shutil.rmtree(f'{P}/{c}',ignore_errors=True)
-    for f in glob.glob(f'{c}*.webp')+glob.glob(f'117[01]-*.webp'):
-        pass
-for f in ('1170-invented-god-wars.webp','1171-invented-god-reckonings.webp'):
-    if os.path.exists(f): os.remove(f)
 i=nodes.index(par)
 for k,(leaf,label,img,definition) in enumerate(NEW):
     src=f'/workspace/sff-intake-continuation/{img}'; assert os.path.exists(src), src
@@ -68,6 +63,11 @@ for leaf,works in MAP.items():
         note=w.get('placement_note') or ''
         w['placement_note']=path(leaf)+('. '+note.split('. ',1)[1] if '. ' in note else '')
         by[leaf]['works'].append(w)
+# clean up the two retired leaves: their works have moved out, so only portraits and genre.yaml remain
+for c in OLD:
+    shutil.rmtree(f'{P}/{c}',ignore_errors=True)
+for f in ('1170-invented-god-wars.webp','1171-invented-god-reckonings.webp'):
+    if os.path.exists(f): os.remove(f)
 gpath=f'{P}/genre.yaml'
 g=yaml.safe_load(open(gpath,encoding='utf-8'))
 g['children']=par['children']; g['works']=None; g['definition']=par['definition']
