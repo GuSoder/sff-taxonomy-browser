@@ -1,0 +1,69 @@
+id: shadowmarch
+title: Shadowmarch
+authors: &id001
+- Tad Williams
+first_published: 2004
+canonical_genre: geopolitical-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Geopolitical fantasy
+placement_rationale: 'Southmarch is a small Marchland kingdom wedged between the empire of Xis and the northern kingdoms,
+  and the series is that position worked out: an occupied throne, a hostage prince, an empire pressing from the south and
+  the Qar returning across the Shadowline in the north. Rival polities and the balance of power across borders are the engine,
+  which is the Geopolitical fantasy test.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/williams_tad
+- https://www.isfdb.org/cgi-bin/pe.cgi?10007=
+- https://www.penguinrandomhouse.com/series/SHA/shadowmarch/
+books:
+- title: Shadowmarch
+  authors: *id001
+  year: 2004
+  cover_url: https://m.media-amazon.com/images/P/0756402190.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780756402198'
+    publisher: DAW Books
+    format: US hardcover, 2004
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Shadowplay
+  authors: *id001
+  year: 2007
+  cover_url: https://covers.openlibrary.org/b/id/503871-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW Books
+    format: US hardcover, 2007
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Shadowrise
+  authors: *id001
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/7057316-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW Books
+    format: US hardcover, 2010
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Shadowheart
+  authors: *id001
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/8281974-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: DAW Books
+    format: US hardcover, 2010
+    source: https://sf-encyclopedia.com/entry/williams_tad
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0756402190.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09325, MC09326, MC09327, MC09328)
+placement_history:
+- date: '2026-12-27'
+  to: geopolitical-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
