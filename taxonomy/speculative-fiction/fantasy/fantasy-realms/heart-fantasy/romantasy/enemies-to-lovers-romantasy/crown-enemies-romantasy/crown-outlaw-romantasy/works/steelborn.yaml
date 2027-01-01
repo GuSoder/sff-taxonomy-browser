@@ -1,0 +1,42 @@
+id: steelborn
+title: Steelborn
+authors: &id001
+- Taylor J. LaRue
+first_published: 2026
+canonical_genre: crown-outlaw-romantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Heart fantasy > Romantasy > Enemies-to-lovers romantasy >
+  Crown enemies romantasy > Crown-outlaw romantasy
+placement_rationale: 'Reya Connery, the Crimson Dagger, is the most notorious thief in the Rhiterran Empire, in debt to a
+  crime lord and hiding what she really is in a realm where magic is outlawed; Caelan Halcyon is an immortal warrior of honour
+  who loathes everything she represents and needs her to steal a fabled cure before the curse reaches his heart. The wall
+  between them is the empire''s law: she is the crown''s condemned and he stands with the order that condemns her, which is
+  the shelf''s test - enemies-to-lovers where the enemy lover is the crown''s own outlaw and the beloved is on the crown''s
+  side of the line. Not Royal enemies romantasy (Caelan belongs to no rival crown), not Rivals-to-lovers romantasy (not a
+  personal feud between peers), not Enemy lines romantasy (no war or treaty between peoples).'
+classification_sources:
+- https://www.penguin.co.uk/books/476345/steelborn-by-larue-taylor-j/9780857509147
+- https://taylorjlarue.com/books
+books:
+- title: Steelborn
+  authors: *id001
+  year: 2026
+  cover_url: https://cdn.penguin.co.uk/dam-assets/books/9780857509147/9780857509147-jacket-large.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780857509147'
+    publisher: Wayward / Transworld
+    format: UK hardcover, 4 August 2026
+    source: https://www.penguin.co.uk/books/476345/steelborn-by-larue-taylor-j/9780857509147
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://cdn.penguin.co.uk/dam-assets/books/9780857509147/9780857509147-jacket-large.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09441)
+placement_history:
+- date: '2026-12-27'
+  to: crown-outlaw-romantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
