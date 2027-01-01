@@ -1,0 +1,51 @@
+id: the-dragon-queen-duology
+title: The Dragon Queen duology
+authors: &id001
+- Sylvia Mercedes
+first_published: 2025
+canonical_genre: suitor-trials-romantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Heart fantasy > Romantasy > Enemies-to-lovers romantasy >
+  Crown enemies romantasy > Suitor trials romantasy
+placement_rationale: Rosie Harpwood is dragged from an apothecary's shop to the High King's court as the lost daughter of
+  the demonic Dragon Queen, and the High King stages trials to decide which prince wins her hand; she runs off with one of
+  the champions, who is the assassin sent to kill her years ago. A royal contest for a hand in which the heroine falls for
+  an enemy inside it is the Suitor trials test as widened on the owner's approval on 2027-01-01, which now covers suitors
+  competing for her as well as the heroine competing for a ruler.
+classification_sources:
+- https://www.penguinrandomhouse.com/series/QDB/the-dragon-queen-duology/
+- https://www.orderofbooks.com/authors/sylvia-mercedes/
+books:
+- title: The Seventh Champion
+  authors: *id001
+  year: 2025
+  cover_url: https://images1.penguinrandomhouse.com/cover/9780593952238
+  shows_english_title: true
+  edition:
+    isbn: '9780593952238'
+    publisher: Penguin Random House
+    format: US paperback, 2025
+    source: https://www.penguinrandomhouse.com/series/QDB/the-dragon-queen-duology/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Last Dragon Queen
+  authors: *id001
+  year: 2026
+  cover_url: https://images1.penguinrandomhouse.com/cover/9780593952252
+  shows_english_title: true
+  edition:
+    isbn: '9780593952252'
+    publisher: Penguin Random House
+    format: US paperback, 10 November 2026
+    source: https://www.penguinrandomhouse.com/books/773482/the-last-dragon-queen-by-sylvia-mercedes/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images1.penguinrandomhouse.com/cover/9780593952238
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09292, MC09293)
+placement_history:
+- date: '2026-12-27'
+  to: suitor-trials-romantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
