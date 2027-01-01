@@ -1,24 +1,25 @@
 id: modern-invented-myth
 label: Modern invented myth
 parent: contemporary-mythic-fantasy
-children: []
+children:
+- invented-god-wars
+- invented-god-reckonings
 image: 343-modern-invented-myth.webp
-definition: Contemporary fantasy in which an author's invented cosmology - beings, realms and rules with mythic weight - anchors
-  the story; the mythology is original, not inherited.
+definition: 'Contemporary fantasy in which an author''s invented cosmology - beings, realms and rules with mythic weight -
+  anchors the story; the mythology is original, not inherited. Umbrella divided by what the invented powers are doing in the
+  ordinary present: Invented god wars (the powers are already fighting) and Invented god reckonings (the powers are owed).'
 status: accepted
-works:
-- the-book-of-love
-- godly-heathens
-- ben-garston
-- the-book-of-all-hours
-- the-armageddon-rag
-- american-gods
-- night-for-day
-- dark-hunter-universe
-- the-necessary-beggar
+works: null
 history:
 - date: '2026-12-06'
   change: American Gods moved in from the dissolved Paranormal fantasy (owner phonemsg-01M95HFHH228MSY21MJMHX1PWN).
 - date: '2026-12-06'
   change: Dragons Wild card removed as a duplicate of Griffen McCandles (the same Asprin series, now in Contemporary dragons);
     owner phonemsg-01M95HFHH228MSY21MJMHX1PWN.
+- date: '2026-01-01'
+  change: 'Curator Approved 2026-01-01 (phonemsg-01MB9E9YYYSE00JK1XXZA4H0MH) of the served split agentmsg-01MB96AQF7P7H9FJ3NAKXZAQMJ:
+    Modern invented myth divided by what the invented powers are doing in the ordinary present - making war, or holding someone
+    to what they owe. Both names are the curator''s own (Invented god wars / Invented god reckonings), chosen on his instruction
+    that the names must say invented.'
+  source_message: phonemsg-01MB9E9YYYSE00JK1XXZA4H0MH
+  proposal_message: agentmsg-01MB96AQF7P7H9FJ3NAKXZAQMJ

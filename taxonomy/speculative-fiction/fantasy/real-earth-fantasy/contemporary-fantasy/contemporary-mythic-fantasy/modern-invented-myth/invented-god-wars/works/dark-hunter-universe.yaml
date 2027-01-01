@@ -4,13 +4,13 @@ authors:
 - Sherrilyn Kenyon
 - Kinley MacGregor
 first_published: 2002
-canonical_genre: modern-invented-myth
+canonical_genre: invented-god-wars
 placement_status: accepted
-placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Contemporary mythic fantasy
-  > Modern invented myth
-placement_rationale: The invented Atlantean pantheon and Acheron govern the core modern-Earth saga alongside inherited
-  Artemis, Apollo and Arthurian Avalon. The interdependent Dark-/Were-/Dream-Hunter, Avalon, Nick and Deadman’s Cross
-  books form one fiction. Nick’s magical time journey drives its own arc, not the whole cosmology.
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Contemporary mythic fantasy >
+  Modern invented myth > Invented god wars
+placement_rationale: The invented Atlantean pantheon and Acheron govern the core modern-Earth saga alongside inherited Artemis,
+  Apollo and Arthurian Avalon. The interdependent Dark-/Were-/Dream-Hunter, Avalon, Nick and Deadman’s Cross books form one
+  fiction. Nick’s magical time journey drives its own arc, not the whole cosmology.
 classification_sources:
 - https://www.sherrilynkenyon.com/guides/atlantean-pantheon-family-tree/
 - https://www.sherrilynkenyon.com/wp-content/uploads/2026/01/0-26%20reading%20list.pdf
@@ -84,8 +84,8 @@ books:
     isbn: '9780312992422'
     source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?63257
   cover_source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?63257
-  edition_note: First physical number-line scan. The smaller purple-moon reprint changes the top byline credit to USA
-    Today; reject it.
+  edition_note: First physical number-line scan. The smaller purple-moon reprint changes the top byline credit to USA Today;
+    reject it.
 - title: Seize the Night
   authors:
   - Sherrilyn Kenyon
@@ -97,8 +97,8 @@ books:
     isbn: '9780312992439'
     source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?67613
   cover_source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?67613
-  edition_note: First physical scan preserves the top New York Times line absent from the alternate early scan; January
-    nominal imprint, December 28 on-sale.
+  edition_note: First physical scan preserves the top New York Times line absent from the alternate early scan; January nominal
+    imprint, December 28 on-sale.
 - title: Sins of the Night
   authors:
   - Sherrilyn Kenyon
@@ -200,8 +200,8 @@ books:
     source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?275105
   cover_source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?275105
   edition_note: February 1 attributed to large-print 9780739493533, February 5 for general-release ISBN. Large-print preview
-    adds white margins, but shows the same cover. Use clean exact design from print retail source; do not infer actual
-    distribution day for the large-print edition.
+    adds white margins, but shows the same cover. Use clean exact design from print retail source; do not infer actual distribution
+    day for the large-print edition.
 - title: Acheron
   authors:
   - Sherrilyn Kenyon
@@ -246,9 +246,9 @@ books:
     isbn: '9781410416926'
     source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?317545
   cover_source: https://www.worldofbooks.com/products/bad-moon-rising-book-sherrilyn-kenyon-9781410416926
-  edition_note: 'Earliest indexed release: Thorndike large print, July 2009 (July 16 recorded by ISFDB; Bowker confirms
-    month). Street date for St. Martin trade edition 9780312369491 is August 4. Both use Von Glitschka art in the same
-    composition. Exact Thorndike ISBN front selected.'
+  edition_note: 'Earliest indexed release: Thorndike large print, July 2009 (July 16 recorded by ISFDB; Bowker confirms month).
+    Street date for St. Martin trade edition 9780312369491 is August 4. Both use Von Glitschka art in the same composition.
+    Exact Thorndike ISBN front selected.'
 - title: Infinity
   authors:
   - Sherrilyn Kenyon
@@ -480,8 +480,8 @@ books:
     isbn: '9780765385741'
     source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?725122
   cover_source: https://www.publishersweekly.com/9780765385741
-  edition_note: U.S. Tor and U.K. Piatkus have the same September 10 date and different fronts. Use Tor original in the
-    first-series art program.
+  edition_note: U.S. Tor and U.K. Piatkus have the same September 10 date and different fronts. Use Tor original in the first-series
+    art program.
 - title: Shadow Fallen
   authors:
   - Sherrilyn Kenyon
@@ -504,8 +504,8 @@ books:
     isbn: '9781648394805'
     source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?1080651
   cover_source: https://isfdb.stoecker.eu/cgi-bin/pl.cgi?1080651
-  edition_note: Publisher/author mentions in 2023 disagree on August versus October dates. First year and ISBN are not
-    in dispute.
+  edition_note: Publisher/author mentions in 2023 disagree on August versus October dates. First year and ISBN are not in
+    dispute.
 - title: Savage
   authors:
   - Sherrilyn Kenyon
@@ -534,3 +534,9 @@ cover_curation:
   shows_english_title: false
   visually_reviewed_on: '2026-12-24'
 intake: ten-k walk v5 MC08834, MC08836, MC08837
+placement_history:
+- date: '2026-01-01'
+  from: modern-invented-myth
+  to: invented-god-wars
+  reason: 'Modern invented myth split, curator approved: the powers are already fighting and the human takes a side'
+  source_message: phonemsg-01MB9E9YYYSE00JK1XXZA4H0MH

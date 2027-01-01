@@ -3,7 +3,7 @@ title: The Book of All Hours
 authors:
 - Hal Duncan
 first_published: 2005
-canonical_genre: modern-invented-myth
+canonical_genre: invented-god-wars
 placement_status: accepted
 placement_rationale: 'Root-down: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Contemporary
   mythic fantasy > Modern invented myth. In 2017 angels and demons walk the earth, once human and now ''unkin'', transformed
@@ -32,3 +32,10 @@ placement_history:
 - date: '2026-10-04'
   to: modern-invented-myth
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2026-01-01'
+  from: modern-invented-myth
+  to: invented-god-wars
+  reason: 'Modern invented myth split, curator approved: the powers are already fighting and the human takes a side'
+  source_message: phonemsg-01MB9E9YYYSE00JK1XXZA4H0MH
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Contemporary mythic fantasy >
+  Modern invented myth > Invented god wars

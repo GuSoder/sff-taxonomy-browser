@@ -1,0 +1,39 @@
+id: the-wood-wife
+title: The Wood Wife
+authors: &id001
+- Terri Windling
+first_published: 1996
+canonical_genre: invented-god-reckonings
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Contemporary mythic fantasy >
+  Modern invented myth > Invented god reckonings
+placement_rationale: 'Maggie Black comes to a house in the Sonoran desert outside Tucson, left to her by the poet Davis Cooper,
+  and finds the desert''s own powers already keeping accounts there: its genius loci, its hounds and crow women, and the poet''s
+  standing with them, which she inherits with the house and has to settle. Windling''s cosmology is invented, not inherited
+  - no tradition leaf fits it - and the debt is the engine, which is this shelf''s test. Not Invented god wars (nobody is
+  fighting over the world; a claim on one woman and one place is the whole story), not the inherited-myth leaves (the powers
+  are authored), not magic realism (the marvelous is not accepted as ordinary here).'
+classification_sources:
+- https://openlibrary.org/search.json?q=The+Wood+Wife+Terri+Windling
+books:
+- title: The Wood Wife
+  authors: *id001
+  year: 1996
+  cover_url: https://m.media-amazon.com/images/P/0812549295.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Tor
+    format: US paperback edition
+    source: https://openlibrary.org/search.json?q=The+Wood+Wife+Terri+Windling
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0812549295.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09449)
+placement_history:
+- date: '2026-12-27'
+  to: invented-god-reckonings
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
