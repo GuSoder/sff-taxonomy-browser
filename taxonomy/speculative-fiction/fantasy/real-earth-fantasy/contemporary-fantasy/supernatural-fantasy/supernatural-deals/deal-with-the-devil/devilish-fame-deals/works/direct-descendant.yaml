@@ -1,0 +1,41 @@
+id: direct-descendant
+title: Direct Descendant
+authors: &id001
+- Tanya Huff
+first_published: 2026
+canonical_genre: devilish-fame-deals
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Supernatural fantasy > Supernatural
+  deals > Deal with the devil > Devilish fame deals
+placement_rationale: 'Generations ago the founders of Lake Argen made a deal with a dark force: service in exchange for the
+  town staying prosperous and keeping outsiders out, and the bargain is still being served as a family business by the town
+  baker. The shelf''s own test is the soul-deal that buys standing or a town''s prosperity, and the pact is the engine here:
+  it keeps the town rich, it is inherited, and a visitor''s disappearance is what starts the dark force rising. Not Devilish
+  power deals (nobody buys strength, skill or revenge), not Cursed towns (that shelf is at nine, and this town is not cursed
+  so much as contracted), and the eldritch register does not change which deal it is.'
+classification_sources:
+- https://astrapublishinghouse.com/product/direct-descendant-9780756420697/
+- https://www.penguinrandomhouse.com/books/773376/direct-descendant-by-tanya-huff/
+books:
+- title: Direct Descendant
+  authors: *id001
+  year: 2026
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780756420697
+  shows_english_title: true
+  edition:
+    isbn: '9780756420697'
+    publisher: DAW Books
+    format: US trade paperback, 14 April 2026
+    source: https://astrapublishinghouse.com/product/direct-descendant-9780756420697/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images.penguinrandomhouse.com/cover/700jpg/9780756420697
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09392)
+placement_history:
+- date: '2026-12-27'
+  to: devilish-fame-deals
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
