@@ -1,0 +1,72 @@
+id: edinburgh-nights
+title: Edinburgh Nights
+authors: &id001
+- T. L. Huchu
+first_published: 2021
+canonical_genre: necromancer-pi
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Occult mystery
+  > Occult PI > Necromancer PI
+placement_rationale: 'Ropa Moyo is a ghostalker in Edinburgh: she is paid to carry messages for the dead, and every book is
+  a case she takes for a fee, from a dead woman''s missing son to a locked-room murder at a magic convention. The dead are
+  her working tool, which is the Necromancer PI test, and she works the cases freelance rather than for a police force.'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/ea.cgi?324697=
+- https://us.macmillan.com/series/edinburghnights
+- https://sf-encyclopedia.com/entry/huchu_t_l
+books:
+- title: The Library of the Dead
+  authors: *id001
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/id/10722909-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781250767769'
+    publisher: Tor Books
+    format: US hardcover, 2021
+    source: https://openlibrary.org/search.json?q=library+of+the+dead+huchu
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Our Lady of Mysterious Ailments
+  authors: *id001
+  year: 2022
+  cover_url: https://m.media-amazon.com/images/P/1250767792.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781250767790'
+    publisher: Tor Books
+    format: US hardcover, 2022
+    source: https://openlibrary.org/search.json?q=our+lady+of+mysterious+ailments+huchu
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Mystery at Dunvegan Castle
+  authors: *id001
+  year: 2023
+  cover_url: https://cdn.waterstones.com/bookjackets/large/9781/5290/9781529097726.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781529097726'
+    publisher: Tor
+    format: UK trade paperback, 2023
+    source: https://openlibrary.org/search.json?q=mystery+at+dunvegan+castle+huchu
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Legacy of Arniston House
+  authors: *id001
+  year: 2024
+  cover_url: https://m.media-amazon.com/images/P/1250883091.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781250883094'
+    publisher: Tor Books
+    format: US hardcover, 2024
+    source: https://openlibrary.org/search.json?q=legacy+of+arniston+house+huchu
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/10722909-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09309, MC09310, MC09311, MC09312)
+placement_history:
+- date: '2026-12-27'
+  to: necromancer-pi
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
