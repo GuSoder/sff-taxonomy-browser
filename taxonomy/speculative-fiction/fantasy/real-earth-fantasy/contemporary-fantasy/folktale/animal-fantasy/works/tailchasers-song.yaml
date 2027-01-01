@@ -1,0 +1,38 @@
+id: tailchasers-song
+title: Tailchaser's Song
+authors: &id001
+- Tad Williams
+first_published: 1985
+canonical_genre: animal-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Folktale > Fables
+placement_rationale: 'A cat society with its own names, songs, gods and folklore, told entirely on the cats'' terms: Fritti
+  Tailchaser leaves his home ground to find his mate and comes to the court of the Cat Lord and the underworld beneath. Animal
+  fantasy in the Watership Down line, which is this shelf''s test.'
+classification_sources:
+- https://sf-encyclopedia.com/entry/williams_tad
+- https://www.penguinrandomhouse.com/books/56681/tailchasers-song-by-tad-williams/
+- https://www.isfdb.org/cgi-bin/ea.cgi?Tad_Williams
+books:
+- title: Tailchaser's Song
+  authors: *id001
+  year: 1985
+  cover_url: https://covers.openlibrary.org/b/id/683514-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780886771628'
+    publisher: DAW Books
+    format: US paperback
+    source: https://openlibrary.org/search.json?q=tailchaser%27s+song
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/683514-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09331)
+placement_history:
+- date: '2026-12-27'
+  to: animal-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
