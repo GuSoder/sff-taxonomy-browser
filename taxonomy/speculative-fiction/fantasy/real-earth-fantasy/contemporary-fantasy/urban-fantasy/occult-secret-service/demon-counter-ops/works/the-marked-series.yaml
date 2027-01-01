@@ -1,0 +1,63 @@
+id: the-marked-series
+title: The Marked series
+authors: &id001
+- Sylvia Day
+first_published: 2009
+canonical_genre: demon-counter-ops
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Occult secret
+  service > Demon counter ops
+placement_rationale: Evangeline Hollis is Marked by Cain after a night that should have killed her, and is drafted into the
+  corps of Marked who police the demons loose on Earth for the archangels who run the outfit. A hidden service whose enemy
+  is the diabolic, fought in the register of Hell rather than of magic, is the Demon counter ops test, with Special Circumstances
+  and The Apocalypse Door as the shelf precedents. Not Demonic torment (nobody is being tortured for a book's length) and
+  not Infernal Underground (the society is an enforcement corps, not a devil-worshipping subculture).
+classification_sources:
+- https://www.isfdb.org/cgi-bin/ea.cgi?122006=
+- https://www.sylviaday.com/books/
+- https://us.macmillan.com/series/themarked/
+books:
+- title: Eve of Darkness
+  authors: *id001
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/10087899-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780765360410'
+    publisher: Tor
+    format: US paperback, 2009, as S. J. Day
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?122006=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Eve of Destruction
+  authors: *id001
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/6302184-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780765360427'
+    publisher: Tor
+    format: US paperback, 2009, as S. J. Day
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?122006=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Eve of Chaos
+  authors: *id001
+  year: 2009
+  cover_url: https://m.media-amazon.com/images/P/0765360438.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780765360434'
+    publisher: Tor
+    format: US paperback, 2009, as S. J. Day
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?122006=
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/10087899-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09283, MC09284, MC09285)
+placement_history:
+- date: '2026-12-27'
+  to: demon-counter-ops
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
