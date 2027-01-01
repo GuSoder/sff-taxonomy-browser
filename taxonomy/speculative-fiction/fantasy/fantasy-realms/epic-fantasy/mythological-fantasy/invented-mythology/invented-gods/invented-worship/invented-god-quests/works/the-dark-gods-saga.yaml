@@ -1,0 +1,77 @@
+id: the-dark-gods-saga
+title: The Dark Gods Saga
+authors: &id001
+- Tara Sim
+first_published: 2022
+canonical_genre: invented-god-quests
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Mythological fantasy > Invented mythology
+  > Invented gods > Invented worship > Invented god quests
+placement_rationale: 'Vaega is the city of dusk, where the four realms - Life, Death, Light and Darkness - meet: for each
+  realm a god, for each god an heir, and the gods have withdrawn their favour so the realms themselves are dying. The four
+  heirs set out to reach that divine power where it lives, and by the last two books the undertaking is explicit: go into
+  Solara and then into each heir''s own realm, find the fulcrum of each god and destroy it. The shelf''s test is a governing
+  journey or search to find an invented god, recover divine power or obtain or destroy a concrete divine relic, with the divine
+  object central, and the fulcrums and the realms are exactly that. Not Defying invented gods (at nine, and the fight for
+  freedom from divine claims is the last book''s turn rather than the saga''s frame), not Invented godhood (the gods act but
+  the sustained subject is the heirs'' search, not divine experience), not Mythlike past (the gods are present, not a backdrop),
+  not Serving invented gods (no priesthood).'
+classification_sources:
+- https://www.hachettebookgroup.com/titles/tara-sim/the-meridian-forge/9780316601726/
+- https://openlibrary.org/search.json?title=The%20City%20of%20Dusk&author=tara+sim
+books:
+- title: The City of Dusk
+  authors: *id001
+  year: 2022
+  cover_url: https://m.media-amazon.com/images/P/0316458899.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316458894'
+    publisher: Orbit
+    format: US paperback, 2022
+    source: https://www.hachettebookgroup.com/titles/tara-sim/the-meridian-forge/9780316601726/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Midnight Kingdom
+  authors: *id001
+  year: 2023
+  cover_url: https://m.media-amazon.com/images/P/0316458937.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316458931'
+    publisher: Orbit
+    format: US paperback, 2023
+    source: https://www.hachettebookgroup.com/titles/tara-sim/the-meridian-forge/9780316601726/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Dawn Throne
+  authors: *id001
+  year: 2026
+  cover_url: https://m.media-amazon.com/images/P/0316458961.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316458962'
+    publisher: Orbit
+    format: US paperback, 2 June 2026
+    source: https://www.hachettebookgroup.com/titles/tara-sim/the-meridian-forge/9780316601726/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Meridian Forge
+  authors: *id001
+  year: 2026
+  cover_url: https://www.hachettebookgroup.com/wp-content/uploads/2026/11/9780316601726.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316601726'
+    publisher: Orbit
+    format: US paperback, 3 November 2026
+    source: https://www.hachettebookgroup.com/titles/tara-sim/the-meridian-forge/9780316601726/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0316458899.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09411, MC09412, MC09413, MC09414)
+placement_history:
+- date: '2026-12-27'
+  to: invented-god-quests
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
