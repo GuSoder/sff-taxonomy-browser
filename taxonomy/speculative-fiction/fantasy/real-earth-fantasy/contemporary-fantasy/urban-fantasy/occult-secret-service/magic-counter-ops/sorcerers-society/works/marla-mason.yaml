@@ -1,0 +1,138 @@
+id: marla-mason
+title: Marla Mason
+authors: &id001
+- T. A. Pratt
+first_published: 2007
+canonical_genre: sorcerers-society
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Occult secret
+  service > Magic counter ops > Sorcerer's society
+placement_rationale: 'Marla Mason is the chief sorcerer of Felport, and that office is a police job among magicians: she hunts
+  rogue practitioners, executes those who endanger the city''s secret, and answers every rival sorcerer who wants her position.
+  The books are that work, book after book, which is the Sorcerer''s society test (sorcerers policing their own kind). The
+  society here is the city''s magical community rather than a formal agency, which is why it is not Spook fantasy.'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pe.cgi?24082=
+- https://en.wikipedia.org/wiki/Marla_Mason
+- https://sf-encyclopedia.com/entry/pratt_tim
+books:
+- title: Blood Engines
+  authors: *id001
+  year: 2007
+  cover_url: https://covers.openlibrary.org/b/id/5541448-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780553589986'
+    publisher: Bantam Spectra
+    format: US paperback, 2007
+    source: https://openlibrary.org/search.json?q=blood+engines+pratt
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Poison Sleep
+  authors: *id001
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/2519486-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780553589993'
+    publisher: Bantam Spectra
+    format: US paperback, 2008
+    source: https://openlibrary.org/search.json?q=poison+sleep+pratt
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Dead Reign
+  authors: *id001
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/6437767-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780553591354'
+    publisher: Bantam Spectra
+    format: US paperback, 2008
+    source: https://openlibrary.org/search.json?q=dead+reign+pratt
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Spell Games
+  authors: *id001
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/6304450-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780553591361'
+    publisher: Bantam Spectra
+    format: US paperback, 2009
+    source: https://openlibrary.org/search.json?q=spell+games+pratt
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Broken Mirrors
+  authors: *id001
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/8749411-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: self-published
+    format: trade paperback, 2010
+    source: https://en.wikipedia.org/wiki/Marla_Mason
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Grim Tides
+  authors: *id001
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/10520394-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780615635781'
+    publisher: The Merry Blacksmith Press
+    format: trade paperback, 2012
+    source: https://www.isfdb.org/cgi-bin/title.cgi?1523327=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Bride of Death
+  authors: *id001
+  year: 2014
+  cover_url: https://m.media-amazon.com/images/P/0615954340.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780615954349'
+    publisher: The Merry Blacksmith Press
+    format: trade paperback, 2014
+    source: https://www.isfdb.org/cgi-bin/title.cgi?1703854=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Lady of Misrule
+  authors: *id001
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/10205351-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780692426654'
+    publisher: The Merry Blacksmith Press
+    format: trade paperback, 2015
+    source: https://openlibrary.org/search.json?q=lady+of+misrule+pratt
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Queen of Nothing
+  authors: *id001
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/8965679-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780692591321'
+    publisher: The Merry Blacksmith Press
+    format: trade paperback, 2015
+    source: https://openlibrary.org/search.json?q=queen+of+nothing+pratt
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Closing Doors
+  authors: *id001
+  year: 2017
+  cover_url: https://covers.openlibrary.org/b/id/8539968-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781543007763'
+    publisher: The Merry Blacksmith Press
+    format: trade paperback, 2017
+    source: https://openlibrary.org/search.json?q=closing+doors+pratt+marla
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/5541448-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09313, MC09314)
+placement_history:
+- date: '2026-12-27'
+  to: sorcerers-society
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
