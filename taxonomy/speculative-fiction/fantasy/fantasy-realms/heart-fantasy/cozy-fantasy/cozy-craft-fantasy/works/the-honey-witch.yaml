@@ -1,0 +1,40 @@
+id: the-honey-witch
+title: The Honey Witch
+authors: &id001
+- Sydney J. Shields
+first_published: 2024
+canonical_genre: cozy-craft-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Heart fantasy > Cozy fantasy > Cozy craft fantasy
+placement_rationale: 'Marigold Claude leaves the mainland to be trained as the next Honey Witch on the tiny island of Innisfree,
+  brewing magic into honey and tending meadow spirits, under a curse that no one can fall in love with her; the honey, the
+  bees and the work of the witch''s trade are the comfort the book runs on, which is the Cozy craft fantasy test. Not Romantasy:
+  the romance matters, but the shelf''s other cosy romantasy, The Phoenix Keeper, sits here for the same reason, the craft
+  is the engine and the love grows out of it.'
+classification_sources:
+- https://sydneyjshields.com/books/
+- https://www.isfdb.org/cgi-bin/ea.cgi?377611=
+- https://www.hachette.co.uk/contributor/sydney-j-shields/
+books:
+- title: The Honey Witch
+  authors: *id001
+  year: 2024
+  cover_url: https://m.media-amazon.com/images/P/0316568864.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316568883'
+    publisher: Orbit (Redhook)
+    format: US paperback, 2024
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?377611=
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0316568864.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09275)
+placement_history:
+- date: '2026-12-27'
+  to: cozy-craft-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
