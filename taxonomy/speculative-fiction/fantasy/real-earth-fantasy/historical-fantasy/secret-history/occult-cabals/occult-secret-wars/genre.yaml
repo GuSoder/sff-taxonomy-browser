@@ -1,0 +1,19 @@
+id: occult-secret-wars
+label: Occult secret wars
+parent: occult-cabals
+children: []
+image: 1175-occult-secret-wars.webp
+definition: 'Secret history in which the hidden truth is a war fought with magic behind recorded events: spies, agents and
+  armies using djinn, sorcery, ghosts and werewolves, where the occult is the weapon of a conflict the history books never
+  mention. Not Sorcerer power plots (the engine is a scheme for magic, not a war) and not Demon cabals (the enemy is other
+  people''s magic and their handlers, not Hell''s side).'
+status: accepted
+works:
+- declare
+- dark-arts
+- ghost-talkers
+- wolfbreed
+history:
+- date: '2027-01-01'
+  change: The curator approved this split in phonemsg-01MB8M2WBA16BTD2H0KYFP3F0M, replying to the served block phonemsg-01MB8KPGDM23HT2Q5A0JGZ9J2C.
+  source_message: phonemsg-01MB8M2WBA16BTD2H0KYFP3F0M

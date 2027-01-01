@@ -1,0 +1,62 @@
+id: los-nefilim
+title: Los Nefilim
+authors: &id001
+- T. Frohock
+first_published: 2019
+canonical_genre: demon-cabals
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Secret history > Occult cabals >
+  Demon cabals
+placement_rationale: The Nefilim are the children of angels and mortals, living secretly among people; Diago Alvarez, a Nefilim
+  musician in 1930s Spain, is caught between the angelic and diabolic factions as the country slides toward civil war. The
+  hidden truth is a bargain and a bloodline running through Hell's side of things, which is the Demon cabals test. Not Occult
+  secret wars (the war is the setting, the story is the bargain) and not Sorcerer power plots (nobody is seizing magic).
+classification_sources:
+- https://www.isfdb.org/cgi-bin/ea.cgi?158047=
+- https://www.harpercollins.com/products/a-song-with-teeth-t-frohock
+- https://sf-encyclopedia.com/entry/frohock_t
+books:
+- title: Where Oblivion Lives
+  authors: *id001
+  year: 2019
+  cover_url: https://covers.openlibrary.org/b/id/9312856-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780062825629'
+    publisher: Harper Voyager
+    format: US paperback, 2019
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?158047=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Carved from Stone and Dream
+  authors: *id001
+  year: 2020
+  cover_url: https://covers.openlibrary.org/b/id/10299904-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780062825766'
+    publisher: Harper Voyager
+    format: US paperback, 2020
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?158047=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: A Song with Teeth
+  authors: *id001
+  year: 2021
+  cover_url: https://cdn.waterstones.com/bookjackets/large/9780/0628/9780062825773.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780062825773'
+    publisher: Harper Voyager
+    format: US paperback, 2021
+    source: https://www.harpercollins.com/products/a-song-with-teeth-t-frohock
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/9312856-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09297, MC09298, MC09299)
+placement_history:
+- date: '2026-12-27'
+  to: demon-cabals
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

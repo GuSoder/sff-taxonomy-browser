@@ -1,0 +1,16 @@
+id: demon-cabals
+label: Demon cabals
+parent: occult-cabals
+children: []
+image: 1177-demon-cabals.webp
+definition: 'Secret history in which the hidden truth is a bargain: people tangled up with demons and angels, diabolists,
+  infernal patrons and half-mortal kin working behind recorded events. Not Occult secret wars (no war) and not Sorcerer power
+  plots (the power is a patron''s, not a prize).'
+status: accepted
+works:
+- the-diabolists-library
+- los-nefilim
+history:
+- date: '2027-01-01'
+  change: The curator approved this split in phonemsg-01MB8M2WBA16BTD2H0KYFP3F0M, replying to the served block phonemsg-01MB8KPGDM23HT2Q5A0JGZ9J2C.
+  source_message: phonemsg-01MB8M2WBA16BTD2H0KYFP3F0M
