@@ -1,0 +1,39 @@
+id: far-from-the-light-of-heaven
+title: Far from the Light of Heaven
+authors: &id001
+- Tade Thompson
+first_published: 2021
+canonical_genre: starship-mysteries
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Generation starships > Starship
+  mysteries
+placement_rationale: 'The colony ship Ragtime arrives at Lambert with its crew dead and its sleepers in the wrong pods, and
+  Rasheed Fin is sent aboard to find out what happened: a crime aboard a generation ship, solved as the ship''s concealed
+  truth comes out. That is the Starship mysteries test.'
+classification_sources:
+- https://torpublishinggroup.com/far-from-the-light-of-heaven/?isbn=9780316498921
+- https://sf-encyclopedia.com/entry/thompson_tade
+- https://www.isfdb.org/cgi-bin/ea.cgi?Tade_Thompson
+books:
+- title: Far from the Light of Heaven
+  authors: *id001
+  year: 2021
+  cover_url: https://covers.openlibrary.org/b/id/11947142-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316498921'
+    publisher: Orbit
+    format: US trade paperback, 2021
+    source: https://openlibrary.org/search.json?q=far+from+the+light+of+heaven
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/11947142-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09340)
+placement_history:
+- date: '2026-12-27'
+  to: starship-mysteries
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
