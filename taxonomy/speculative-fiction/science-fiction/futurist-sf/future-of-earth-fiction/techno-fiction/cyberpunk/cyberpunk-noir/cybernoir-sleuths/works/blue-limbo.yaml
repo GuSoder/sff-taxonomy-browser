@@ -1,0 +1,42 @@
+id: blue-limbo
+title: Blue Limbo
+authors: &id001
+- Terence M. Green
+first_published: 1997
+canonical_genre: cybernoir-sleuths
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction > Cyberpunk
+  > Cyberpunk noir > Cybernoir sleuths
+placement_rationale: Mitch Helwig is a suspended Toronto cop in a near-future city run by criminals with a deputy chief in
+  league with them; when the captain who backed him is killed, the new Blue Limbo technique revives the man's head on life
+  support long enough to name his murderer, and the case runs straight into the corrupt power behind the force. The shelf's
+  test is a cyberpunk noir driven by an investigation into a killing that follows leads through corrupt technological power,
+  with invasive technology as both evidence and danger - the revived dead and Helwig's hardware are exactly that. Not Cybernoir
+  fugitives (the case drives the story; he is not on the run from his hunters for its length), not Cybernoir operatives (no
+  handler or assignment), not Vigilante fiction (Helwig is not a masked crime fighter and the book is not in the pulp register).
+classification_sources:
+- https://www.isfdb.org/cgi-bin/title.cgi?6653=
+- https://www.kirkusreviews.com/book-reviews/terence-m-green/blue-limbo/
+books:
+- title: Blue Limbo
+  authors: *id001
+  year: 1997
+  cover_url: https://m.media-amazon.com/images/P/0312862822.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780312862824'
+    publisher: Tor
+    format: US hardcover, January 1997
+    source: https://www.isfdb.org/cgi-bin/title.cgi?6653=
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0312862822.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09447)
+placement_history:
+- date: '2026-12-27'
+  to: cybernoir-sleuths
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
