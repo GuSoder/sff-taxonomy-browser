@@ -42,8 +42,22 @@ Cover: Amazon .01.L flat front, inspected, title and author visible.
 
 Edited by Terri Windling and Delia Sherman, Tor 1999. A shared-world anthology of stories by many hands, so not a single fiction.
 
-## Still to place
+## Potions & Prejudice (MC09446) - SKIP, unreleased
 
-- MC09446 Potions & Prejudice (Tee Harlowe): publisher date needs confirming; if it is the 26 January 2027 release it is a skip.
-- MC09447 Blue Limbo (Terence M. Green): original year 1998 (Tor hardcover), not the queue's 1999.
-- MC09449 The Wood Wife (Terri Windling): original year 1996 (Tor), the queue's 2021 is the Tor Essentials reprint.
+Tee Harlowe, Penguin Random House (The Moonflower Witches 1). Published 26 January 2027 per Penguin Books New Zealand's own record for the eBook edition (9798217192939); PRH Canada still shows the paperback as pre-order only, and Goodreads lists it as not yet published with an expected 26 Jan 2027. Unreleased as of 1 January 2027.
+
+## Blue Limbo (MC09447)
+
+Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction > Cyberpunk > Cyberpunk noir > Cybernoir sleuths
+
+Terence M. Green, Tor, January 1997 (ISFDB 1997-01-00; the queue's 1999 row is a later Tor printing). Book 2 of the Mitch Helwig series.
+
+Mitch Helwig is a suspended Toronto cop in a near-future city where the criminals have the force outgunned and a deputy chief is in league with them; when the captain who backed him is killed, the new Blue Limbo technique revives the dead man's head on life support long enough to name his murderer, and the case runs into the corrupt power behind the force. The shelf's test is a cyberpunk noir driven by an investigation into a killing that follows leads through corrupt technological power, with invasive technology as both evidence and danger, and the revived dead are exactly that. Ruled out Cybernoir fugitives (the case drives the story), Cybernoir operatives (no handler or assignment), Vigilante fiction (Helwig is no masked crime fighter, and the book is not pulp register) and Neural fiction (already at nine fictions).
+
+Cover: Amazon .01.L flat front of the Tor jacket, inspected, title and author visible.
+
+## The Wood Wife (MC09449) - blocked, needs a decision
+
+Terri Windling, Tor 1996 (the queue's 2021 row is the Tor Essentials reprint). Original year 1996.
+
+Maggie Black comes to the Sonoran desert outside Tucson to the house and papers of the poet Davis Cooper, and the desert's own spirits - its genius loci, its hounds and crow women - are active and take her in. That is Windling's own invented cosmology with mythic weight, which is the test for Modern invented myth (American Gods, The Book of All Hours and The Necessary Beggar sit there), and that shelf already holds nine fictions, the ceiling the golden rule sets. Nothing else in the tree is an honest leaf: the inherited-myth shelves (Navajo, Celtic, Norse, Slavic, Greek) would be stretched because the powers here are invented rather than inherited, and the magic-realism leaves want the marvelous accepted as ordinary, which is not what this book does. So the choice is a split of Modern invented myth or leaving the row unplaced, and both are the curator's call.
