@@ -1,0 +1,44 @@
+id: a-heroine-of-the-world
+title: A Heroine of the World
+authors: &id001
+- Tanith Lee
+first_published: 1989
+canonical_genre: dynastic-favor
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Political fantasy > Court intrigue > Dynastic
+  intrigues > Dynastic favor
+placement_rationale: 'Aradia is thirteen when the Saz-Kronian invasion takes her world apart, and she survives as a servant,
+  a war-bride, a widow and then the mistress of the emperor''s bastard son, whose bid for the imperial throne needs her fortune
+  and her standing. Her whole passage runs through the regard of powerful men, and the second half turns on a succession fight
+  inside the ruling house: favor and standing are the currency, which is the Dynastic favor test. An invented world with ambiguous
+  magic is still fantasy by the owner''s rules (rule 29, ambiguous magic in a made-up world; rule 23, the world can be the
+  fantasy), so this is not a skip. Ruled out: Dynastic wars (the war is the setting for her, not the engine), World-at-war
+  fantasy (one life, one viewpoint, not many fronts), Court spies and Court statecraft (she holds no office and runs no policy),
+  and the military shelves (she never serves).'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/title.cgi?7692=
+- https://jamesdavisnicoll.com/review/a-cork-on-the-river-of-destiny
+- https://www.penguinrandomhouse.com/books/318580/a-heroine-of-the-world-by-tanith-lee/
+books:
+- title: A Heroine of the World
+  authors: *id001
+  year: 1989
+  cover_url: https://images3.penguinrandomhouse.com/cover/9780698404625
+  shows_english_title: true
+  edition:
+    isbn: '9780698404625'
+    publisher: DAW Books (e-book, 2022)
+    format: US e-book, 4 January 2022, of the 1989 DAW novel
+    source: https://www.penguinrandomhouse.com/books/318580/a-heroine-of-the-world-by-tanith-lee/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images3.penguinrandomhouse.com/cover/9780698404625
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09359)
+placement_history:
+- date: '2026-12-27'
+  to: dynastic-favor
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
