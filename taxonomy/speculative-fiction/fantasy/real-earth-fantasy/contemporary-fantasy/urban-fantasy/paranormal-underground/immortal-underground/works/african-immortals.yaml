@@ -1,0 +1,75 @@
+id: african-immortals
+title: African Immortals
+authors: &id001
+- Tananarive Due
+first_published: 1997
+canonical_genre: immortal-underground
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Paranormal underground
+  > Immortal underground
+placement_rationale: 'The Immortals are a fifty-two-member secret brotherhood: Dawit of Lalibela was inducted five centuries
+  ago by Khaldun, who had drunk the blood of Christ, and the group lives hidden among ordinary people under its own law, which
+  governs who may be made immortal and sends an enforcer after a member who breaks it. That is the Immortal underground test
+  exactly: unnaturally long lives lived among ordinary people, organized by rules that govern death, conflict between peers
+  and the survival or transfer of their powers. Not Vampiric underground (the brotherhood is not shaped by feeding; blood
+  is the inheritance that makes them, not a nightly hunt), not Secret vampire (a single concealed vampire carries the story
+  there, and here it is the brotherhood), not Vampire world (no vampire society the world knows about).'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pe.cgi?13971=
+- https://www.kirkusreviews.com/book-reviews/a/tananarive-due-4/my-soul-to-keep-21/
+- https://www.harpercollins.com/products/my-soul-to-keep-tananarive-due
+books:
+- title: My Soul to Keep
+  authors: *id001
+  year: 1997
+  cover_url: https://covers.openlibrary.org/b/id/44084-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: HarperPrism
+    format: US hardcover, 1997
+    source: https://openlibrary.org/search.json?q=my+soul+to+keep+tananarive+due
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Living Blood
+  authors: *id001
+  year: 2001
+  cover_url: https://covers.openlibrary.org/b/id/10398854-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780671040840'
+    publisher: Washington Square Press
+    format: US paperback, 2002
+    source: https://openlibrary.org/works/OL2632189W/editions.json
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Blood Colony
+  authors: *id001
+  year: 2008
+  cover_url: https://m.media-amazon.com/images/P/1416579257.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781416579250'
+    publisher: Atria Books
+    format: US hardcover, 2008
+    source: https://openlibrary.org/search.json?q=blood+colony+tananarive+due
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: My Soul to Take
+  authors: *id001
+  year: 2011
+  cover_url: https://m.media-amazon.com/images/P/1439176140.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781439176146'
+    publisher: Atria Books
+    format: US hardcover, 2011
+    source: https://openlibrary.org/search.json?q=my+soul+to+take+tananarive+due
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/44084-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09356)
+placement_history:
+- date: '2026-12-27'
+  to: immortal-underground
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
