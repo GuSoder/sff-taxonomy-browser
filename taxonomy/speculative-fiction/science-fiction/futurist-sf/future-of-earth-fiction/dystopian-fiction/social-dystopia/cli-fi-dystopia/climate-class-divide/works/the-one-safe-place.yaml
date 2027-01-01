@@ -1,0 +1,41 @@
+id: the-one-safe-place
+title: The One Safe Place
+authors: &id001
+- Tania Unsworth
+first_published: 2014
+canonical_genre: climate-class-divide
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Dystopian futures > Social
+  dystopian future > Cli-fi dystopia > Climate class divide
+placement_rationale: 'Devin grows up farming scorched earth in a world that got hot; the city is stark glass towers where
+  the wealthy are enclosed, and abandoned children live on the streets until a fortress-like home takes in the chosen few
+  and secretly uses them. Climate damage has become class hierarchy: protected enclaves, dispossession for the many, and survival
+  traded to the few. Not Climate breakdown (there the catastrophe unmakes the whole society rather than sorting it) and not
+  Ruined earth (the world is not post-collapse; it is unequal).'
+classification_sources:
+- https://www.kirkusreviews.com/book-reviews/tania-unsworth/the-one-safe-place-unsworth/
+- https://taniaunsworth.com/book/the-one-safe-place/
+- https://www.publishersweekly.com/978-1-61620-329-0
+books:
+- title: The One Safe Place
+  authors: *id001
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/id/10330053-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781616203290'
+    publisher: Algonquin Young Readers
+    format: US hardcover, 2014
+    source: https://openlibrary.org/search.json?q=the+one+safe+place+unsworth
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/10330053-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09358)
+placement_history:
+- date: '2026-12-27'
+  to: climate-class-divide
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
