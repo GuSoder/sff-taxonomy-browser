@@ -56,8 +56,18 @@ Mitch Helwig is a suspended Toronto cop in a near-future city where the criminal
 
 Cover: Amazon .01.L flat front of the Tor jacket, inspected, title and author visible.
 
-## The Wood Wife (MC09449) - blocked, needs a decision
+## The Wood Wife (MC09449)
+
+Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Contemporary mythic fantasy > Modern invented myth > Invented god reckonings
 
 Terri Windling, Tor 1996 (the queue's 2021 row is the Tor Essentials reprint). Original year 1996.
 
-Maggie Black comes to the Sonoran desert outside Tucson to the house and papers of the poet Davis Cooper, and the desert's own spirits - its genius loci, its hounds and crow women - are active and take her in. That is Windling's own invented cosmology with mythic weight, which is the test for Modern invented myth (American Gods, The Book of All Hours and The Necessary Beggar sit there), and that shelf already holds nine fictions, the ceiling the golden rule sets. Nothing else in the tree is an honest leaf: the inherited-myth shelves (Navajo, Celtic, Norse, Slavic, Greek) would be stretched because the powers here are invented rather than inherited, and the magic-realism leaves want the marvelous accepted as ordinary, which is not what this book does. So the choice is a split of Modern invented myth or leaving the row unplaced, and both are the curator's call.
+Maggie Black comes to a house in the Sonoran desert outside Tucson, left to her by the poet Davis Cooper, and finds the desert's own powers already keeping accounts there: its genius loci, its hounds and crow women, and the poet's standing with them, which she inherits with the house and has to settle. Windling's cosmology is invented, not inherited, and the debt is the engine. This was the tenth fiction in Modern invented myth, which triggered the split below; it sits in Invented god reckonings.
+
+Cover: Amazon .01.L flat front of the Tor paperback jacket, inspected, title and author visible.
+
+## Split: Modern invented myth -> Invented god wars / Invented god reckonings
+
+Curator "Approved" 1 January 2027 (phonemsg-01MB9E9YYYSE00JK1XXZA4H0MH) of the served proposal (agentmsg-01MB96AQF7P7H9FJ3NAKXZAQMJ), on his own names after four rounds (God bargains was "less exciting"; Divine reckoning did not say invented; Invented divine reckoning was stiff; Invented god wars / Invented god reckonings landed).
+
+Axis: what the invented powers are doing in the ordinary present. Invented god wars (5): American Gods, Dark-Hunter Universe, Godly Heathens, Night for Day, The Book of All Hours. Invented god reckonings (5): The Book of Love, The Necessary Beggar, Ben Garston, The Armageddon Rag, The Wood Wife. Split-with-umbrella: Modern invented myth keeps the node, holds no cards, and both children carry a definition and a portrait (1170, 1171).
