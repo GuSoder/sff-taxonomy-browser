@@ -2,12 +2,15 @@ id: modern-invented-myth
 label: Modern invented myth
 parent: contemporary-mythic-fantasy
 children:
-- invented-god-wars
-- invented-god-reckonings
+- modern-mix-gods
+- gods-as-mortals
+- modern-god-games
+- new-poetic-mythologies
 image: 343-modern-invented-myth.webp
 definition: 'Contemporary fantasy in which an author''s invented cosmology - beings, realms and rules with mythic weight -
-  anchors the story; the mythology is original, not inherited. Umbrella divided by what the invented powers are doing in the
-  ordinary present: Invented god wars (the powers are already fighting) and Invented god reckonings (the powers are owed).'
+  anchors the story; the mythology is original, not inherited. Umbrella divided into four by what the invented myth is made
+  of: Modern mix gods (many traditions mixed into the modern world), Gods as mortals (the gods reborn as people), Modern god
+  games (mortals pulled into a contest between powers) and New poetic mythologies (an authors own private mythic vision).'
 status: accepted
 works: null
 history:
@@ -23,3 +26,11 @@ history:
     that the names must say invented.'
   source_message: phonemsg-01MB9E9YYYSE00JK1XXZA4H0MH
   proposal_message: agentmsg-01MB96AQF7P7H9FJ3NAKXZAQMJ
+- date: '2026-01-01'
+  change: 'Curator Approved 2026-01-01 22:04 (phonemsg-01MB9H3S8RVCJSZJXATY2B1CJ0) of the four-way split served at agentmsg-01MB9F3QYB77J9YR1SHYDH437K,
+    replacing the two-way split of the same evening: Modern invented myth divided into Modern mix gods (the powers of many
+    traditions living mixed into the modern world), Gods as mortals (the gods reborn as people), Modern god games (mortals
+    pulled into a contest between powers) and New poetic mythologies (an author''s own private mythic vision). The names are
+    the curator''s own, from his own reading of the ten.'
+  source_message: phonemsg-01MB9H3S8RVCJSZJXATY2B1CJ0
+  proposal_message: agentmsg-01MB9F3QYB77J9YR1SHYDH437K
