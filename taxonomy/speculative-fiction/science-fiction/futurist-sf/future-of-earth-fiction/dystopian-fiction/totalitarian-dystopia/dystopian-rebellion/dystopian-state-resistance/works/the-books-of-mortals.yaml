@@ -1,0 +1,65 @@
+id: the-books-of-mortals
+title: The Books of Mortals
+authors: &id001
+- Ted Dekker
+- Tosca Lee
+first_published: 2011
+canonical_genre: dystopian-state-resistance
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Dystopian futures > Totalitarian
+  dystopia > Dystopian rebellion > Dystopian state resistance
+placement_rationale: Centuries after a bioterror attack stripped humanity of emotion, the world is ruled by the Order, which
+  enforces a passionless life and hunts anything that stirs feeling; Rom's discovery of a vial of blood that brings emotion
+  back starts the war the trilogy fights. The shelf's test is futurist dystopia told through resistance against an established
+  totalitarian order whose authority is a homegrown civil ruling caste, and the Order is exactly that - a ruling caste with
+  law, enforcers and a doctrine of order, not a foreign occupier. Not Dystopian theocratic resistance (the ruling authority
+  is civil; faith runs through the story but no church governs), not Body-control dystopia (the engineered removal of emotion
+  is the backstory, not the lever the regime pulls), not Orwellian propaganda (surveillance and messaging are not the engine).
+classification_sources:
+- https://openlibrary.org/search.json?title=Forbidden&author=ted+dekker
+- https://www.isfdb.org/cgi-bin/pe.cgi?36661=
+books:
+- title: Forbidden
+  authors: *id001
+  year: 2011
+  cover_url: https://m.media-amazon.com/images/P/1599953544.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781599953540'
+    publisher: Center Street
+    format: US hardcover, September 2011
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?36661=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Mortal
+  authors: *id001
+  year: 2012
+  cover_url: https://m.media-amazon.com/images/P/1599953587.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781599953588'
+    publisher: Center Street
+    format: US hardcover, June 2012
+    source: https://openlibrary.org/search.json?title=Mortal&author=ted+dekker
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Sovereign
+  authors: *id001
+  year: 2013
+  cover_url: https://m.media-amazon.com/images/P/1599953617.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781599953618'
+    publisher: Center Street
+    format: US hardcover, June 2013
+    source: https://openlibrary.org/search.json?title=Sovereign&author=ted+dekker
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/1599953544.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09443, MC09444)
+placement_history:
+- date: '2026-12-27'
+  to: dystopian-state-resistance
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
