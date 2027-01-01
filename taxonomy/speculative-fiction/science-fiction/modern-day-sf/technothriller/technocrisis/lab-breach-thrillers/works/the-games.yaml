@@ -1,0 +1,39 @@
+id: the-games
+title: The Games
+authors: &id001
+- Ted Kosmatka
+first_published: 2012
+canonical_genre: lab-breach-thrillers
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Modern day SF > Technothriller > Technocrisis > Lab breach thrillers
+placement_rationale: 'Silas Williams is asked to build a genetic entry for the Olympic games, and the creature he helps design
+  turns out to be a predator: it kills in the arena, gets loose, and has to be hunted down before it kills again. The shelf''s
+  test is an engineered lifeform that escapes the people who made it and must be contained, and that containment hunt is the
+  book''s spine. Not Bioengineered bodies (nobody lives inside the engineered form; it is loose and hunted), not Genetic caste
+  fiction (no designed class of people and no hierarchy between modified and unmodified), not Cloning fiction (the creature
+  is a chimera, not a copy).'
+classification_sources:
+- https://openlibrary.org/search.json?q=The+Games+Ted+Kosmatka
+books:
+- title: The Games
+  authors: *id001
+  year: 2012
+  cover_url: https://m.media-amazon.com/images/P/0345526619.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780345526618'
+    publisher: Del Rey
+    format: US hardcover, May 2012
+    source: https://openlibrary.org/search.json?q=The+Games+Ted+Kosmatka
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0345526619.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09445)
+placement_history:
+- date: '2026-12-27'
+  to: lab-breach-thrillers
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
