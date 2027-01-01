@@ -1,0 +1,64 @@
+id: the-native-tongue-trilogy
+title: The Native Tongue trilogy
+authors: &id001
+- Suzette Haden Elgin
+first_published: 1984
+canonical_genre: patriarchal-dystopias
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Dystopian futures > Social
+  dystopian future > Patriarchal dystopias
+placement_rationale: 'Twenty-second-century America where women are legal minors, owned by their fathers and husbands, and
+  the women of the linguist families who serve the alien trade build a language of their own in secret, then spread it. The
+  engine is the rule of men and the resistance inside it, which is the Patriarchal dystopias test; The Handmaid''s Tale and
+  The Holdfast Chronicles are the shelf precedents. Not Xenolinguistics: the alien encounter and the linguistics matter, but
+  the fiction turns on women''s oppression and what they do about it.'
+classification_sources:
+- https://www.isfdb.org/cgi-bin/pe.cgi?730=
+- https://sf-encyclopedia.com/entry/elgin_suzette_haden
+- https://openlibrary.org/works/OL492354W
+books:
+- title: Native Tongue
+  authors: *id001
+  year: 1984
+  cover_url: https://covers.openlibrary.org/b/id/13978155-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780886774592'
+    publisher: DAW Books
+    format: US paperback, August 1984
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?730=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Judas Rose
+  authors: *id001
+  year: 1987
+  cover_url: https://covers.openlibrary.org/b/id/7261705-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780886771867'
+    publisher: DAW Books
+    format: US paperback
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?730=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Earthsong
+  authors: *id001
+  year: 1994
+  cover_url: https://covers.openlibrary.org/b/id/683284-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780886775926'
+    publisher: DAW Books
+    format: US paperback
+    source: https://www.isfdb.org/cgi-bin/pe.cgi?730=
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: First-edition DAW jackets matched to the ISFDB series record and the Open Library editions; visually inspected on
+    a contact sheet.
+  selected_url: https://covers.openlibrary.org/b/id/13978155-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09272)
+placement_history:
+- date: '2026-12-27'
+  to: patriarchal-dystopias
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
