@@ -66,8 +66,15 @@ Maggie Black comes to a house in the Sonoran desert outside Tucson, left to her 
 
 Cover: Amazon .01.L flat front of the Tor paperback jacket, inspected, title and author visible.
 
-## Split: Modern invented myth -> Invented god wars / Invented god reckonings
+## Split: Modern invented myth -> four children (final)
 
-Curator "Approved" 1 January 2027 (phonemsg-01MB9E9YYYSE00JK1XXZA4H0MH) of the served proposal (agentmsg-01MB96AQF7P7H9FJ3NAKXZAQMJ), on his own names after four rounds (God bargains was "less exciting"; Divine reckoning did not say invented; Invented divine reckoning was stiff; Invented god wars / Invented god reckonings landed).
+Curator approved 2026-01-01 22:04 (phonemsg-01MB9H3S8RVCJSZJXATY2B1CJ0) after four rounds of names and one rejected axis. The two-way split built at 21:00 the same evening (Invented god wars / Invented god reckonings) was replaced within hours: he called the war-versus-bargain axis a bad one and the names ridiculous. He then read the ten books himself and named the cut:
 
-Axis: what the invented powers are doing in the ordinary present. Invented god wars (5): American Gods, Dark-Hunter Universe, Godly Heathens, Night for Day, The Book of All Hours. Invented god reckonings (5): The Book of Love, The Necessary Beggar, Ben Garston, The Armageddon Rag, The Wood Wife. Split-with-umbrella: Modern invented myth keeps the node, holds no cards, and both children carry a definition and a portrait (1170, 1171).
+- Modern mix gods (3): American Gods, Dark-Hunter Universe, Ben Garston. The powers of many traditions still here, mixed into the modern world.
+- Gods as mortals (2): Godly Heathens, The Book of All Hours. The gods reborn as people.
+- Modern god games (2): Night for Day, The Book of Love. Mortals pulled into a contest between powers and made to choose.
+- New poetic mythologies (3): The Wood Wife, The Necessary Beggar, The Armageddon Rag. An author's own private, lyrical myth.
+
+Split-with-umbrella: Modern invented myth keeps the node and holds no cards. Portraits 1172-1175 (painted: the three gods in a rainy street, the crowned reflection in a laundromat, the city as a game board under vast hands, the desert spirits at dusk); 1170 and 1171 were retired with the two-way leaves. Commit e0ed940, Pages run 53214695316. QA passed on the umbrella, all four shelves (3/2/2/3, portraits 1024x1536) and one fiction and book page per shelf.
+
+Naming note for the future: he rejected "Modern invented ..." as a stacked mouthful, and rejected both names for not saying modern. What landed was his own reading of the books, not a label invented above them.
