@@ -1,0 +1,65 @@
+id: the-themis-files
+title: The Themis Files
+authors: &id001
+- Sylvain Neuvel
+first_published: 2016
+canonical_genre: alien-relic-contact
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Alien fiction > Alien delving > Alien megastructures
+  > Alien relic contact
+placement_rationale: A girl falls through a hole and lands on a giant metal hand buried for millennia; the pieces are dug
+  up and assembled into a robot that answers, and the people who built it come. The buried alien machine is the relic, and
+  the whole trilogy runs on what it does when it is delved and woken, which is the Alien relic contact test. Not Alien ruin
+  archaeology (nobody is reading a dead civilisation from ruins) and not Near-future first contact (the contact arrives through
+  the artifact, not the other way round).
+classification_sources:
+- https://www.isfdb.org/cgi-bin/ea.cgi?195621=
+- https://www.penguinrandomhouse.com/series/THE/the-themis-files/
+- https://sf-encyclopedia.com/entry/neuvel_sylvain
+books:
+- title: Sleeping Giants
+  authors: *id001
+  year: 2016
+  cover_url: https://m.media-amazon.com/images/P/1101886692.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781101886694'
+    publisher: Del Rey
+    format: US hardcover, 2016
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?195621=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Waking Gods
+  authors: *id001
+  year: 2017
+  cover_url: https://m.media-amazon.com/images/P/1101886749.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781101886724'
+    publisher: Del Rey
+    format: US hardcover, 2017
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?195621=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Only Human
+  authors: *id001
+  year: 2018
+  cover_url: https://m.media-amazon.com/images/P/1101886714.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781101886717'
+    publisher: Del Rey
+    format: US hardcover, 2018
+    source: https://www.isfdb.org/cgi-bin/ea.cgi?195621=
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/1101886692.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+  exception: The Only Human jacket prints the title and "From the author of Waking Gods" but no byline on the front, in both
+    the Del Rey and Michael Joseph editions; the series byline is carried by the Sleeping Giants and Waking Gods covers.
+intake: ten-k walk v5 (queue ids MC09278, MC09279, MC09282)
+placement_history:
+- date: '2026-12-27'
+  to: alien-relic-contact
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
