@@ -1,0 +1,85 @@
+id: confederation-of-valor
+title: Confederation of Valor
+authors: &id001
+- Tanya Huff
+first_published: 2000
+canonical_genre: space-marine-corps
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Spacefaring fiction > Military science fiction > Ground-pounders
+  > Space marine corps
+placement_rationale: 'Gunnery Sergeant Torin Kerr keeps her company of space marines alive through missions the Confederation''s
+  diplomats and politicians hand them, and the books are fought from inside the squad: boot-camp discipline, Marine politics,
+  the Corps''s own traditions and the cost of orders that are not what they look like. That is the Space marine corps test,
+  the state''s Corps and its squads, rather than a hired regiment (Space mercs), a war that remakes the soldier (Super space
+  soldier) or a grim alien-war foot war (Alien-war grunts).'
+classification_sources:
+- https://isfdb.org/cgi-bin/pe.cgi?40166=
+- https://en.wikipedia.org/wiki/Tanya_Huff_bibliography
+- https://sf-encyclopedia.com/entry/huff_tanya
+books:
+- title: Valor's Choice
+  authors: *id001
+  year: 2000
+  cover_url: https://covers.openlibrary.org/b/id/683484-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780886778965'
+    publisher: DAW Books
+    format: US paperback, 2000
+    source: https://openlibrary.org/search.json?q=valor%27s+choice+tanya+huff
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Better Part of Valor
+  authors: *id001
+  year: 2002
+  cover_url: https://covers.openlibrary.org/b/id/503661-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780756400620'
+    publisher: DAW Books
+    format: US paperback, 2002
+    source: https://openlibrary.org/search.json?q=the+better+part+of+valor+tanya+huff
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Heart of Valor
+  authors: *id001
+  year: 2007
+  cover_url: https://m.media-amazon.com/images/P/0756404819.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780756404819'
+    publisher: DAW Books
+    format: US paperback, 2008, of the 2007 novel
+    source: https://openlibrary.org/search.json?q=the+heart+of+valor+tanya+huff
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Valor's Trial
+  authors: *id001
+  year: 2008
+  cover_url: https://m.media-amazon.com/images/P/0756405572.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780756405571'
+    publisher: DAW Books
+    format: US paperback, 2009, of the 2008 novel
+    source: https://openlibrary.org/search.json?q=valor%27s+trial+tanya+huff
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Truth of Valor
+  authors: *id001
+  year: 2010
+  cover_url: https://m.media-amazon.com/images/P/075640620X.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780756406202'
+    publisher: DAW Books
+    format: US paperback, 2010
+    source: https://openlibrary.org/search.json?q=the+truth+of+valor+tanya+huff
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/683484-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09395, MC09396, MC09398, MC09399, MC09400)
+placement_history:
+- date: '2026-12-27'
+  to: space-marine-corps
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
