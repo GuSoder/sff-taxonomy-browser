@@ -1,0 +1,39 @@
+id: the-unit
+title: The Unit
+authors: &id001
+- Terry DeHart
+first_published: 2010
+canonical_genre: nuke-time-fiction
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Dystopian futures > Post-holocaust
+  survival > Post-nuclear survival > Nuke time fiction
+placement_rationale: 'An atomic attack on California leaves Jerry Sharpe, his wife and their grown children on the road out
+  of the Sierra Nevada as the fallout and the first nuclear winter come down, and the book is that hour-to-hour survival with
+  no society left to rebuild yet. That is this shelf''s test: the blast moment and its first aftermath, survived day by day.
+  Not Nuked fiction (the bomb is not past tense and nobody is rebuilding a working world), not Terminal wastelands (the cause
+  is named and nuclear), not Mutant fiction (no mutation or strange gifts carry the story).'
+classification_sources:
+- https://www.publishersweekly.com/9780316077408
+- https://www.hachette.co.uk/titles/terry-dehart/the-unit/9780748118519/
+books:
+- title: The Unit
+  authors: *id001
+  year: 2010
+  cover_url: https://m.media-amazon.com/images/P/0748118519.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Orbit
+    format: UK edition, July 2010
+    source: https://www.hachette.co.uk/titles/terry-dehart/the-unit/9780748118519/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0748118519.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09511)
+placement_history:
+- date: '2026-12-27'
+  to: nuke-time-fiction
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
