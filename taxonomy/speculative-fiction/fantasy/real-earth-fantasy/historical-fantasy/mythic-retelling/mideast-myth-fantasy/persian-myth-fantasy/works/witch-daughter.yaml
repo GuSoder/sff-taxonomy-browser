@@ -1,0 +1,41 @@
+id: witch-daughter
+title: Witch Daughter
+authors: &id001
+- Tanaz Bhathena
+first_published: 2026
+canonical_genre: persian-myth-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Mythic retelling > Mideast myth
+  fantasy > Persian myth fantasy
+placement_rationale: 'Bhathena''s adult debut retells Tahmineh of the Shahnameh in ancient Persia: the legendary woman who
+  is a temptress, a witch and a victim at once, and who is trying to protect the people she loves. The source is the Persian
+  national epic itself, so the myth gate sends it to Mythic retelling rather than to Abbasid fantasy, which is the caliphate
+  and not legendary Persia. Seeded as Persian myth fantasy under the newly bundled Mideast myth fantasy on the owner''s approval
+  phonemsg-01MB8RCZ7XVGESE060W2KGDTWR of the served block phonemsg-01MB8R4KANM6XQ2WYFP34Y58FJ.'
+classification_sources:
+- https://tanazbhathena.com/books/witch-daughter/
+- https://tanazbhathena.substack.com/p/witch-daughter-cover-reveal
+- https://www.writersdigest.com/tanaz-bhathena-have-faith-in-your-work
+books:
+- title: Witch Daughter
+  authors: *id001
+  year: 2026
+  cover_url: https://images-us.bookshop.org/ingram/9781538780862.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781538780862'
+    publisher: Grand Central Publishing
+    format: US hardcover, 22 September 2026
+    source: https://tanazbhathena.com/books/witch-daughter/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images-us.bookshop.org/ingram/9781538780862.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09357)
+placement_history:
+- date: '2026-12-27'
+  to: persian-myth-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

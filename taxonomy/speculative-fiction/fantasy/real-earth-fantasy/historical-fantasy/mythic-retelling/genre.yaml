@@ -3,10 +3,9 @@ label: Mythic retelling
 parent: historical-fantasy
 children:
 - chivalric-myth-fantasy
-- norse-fantasy
+- northern-myth-fantasy
 - mesoamerican-myth-fantasy
-- biblical-fantasy
-- slavic-myth-fantasy
+- mideast-myth-fantasy
 - classical-myth-fantasy
 - celtic-myth-fantasy
 - japanese-myth-fantasy
@@ -31,3 +30,6 @@ history:
 - date: '2026-12-26'
   change: The curator approved this seed in phonemsg-01MASYV9BTNEBZJ1S5GN722KHB, replying to phonemsg-01MASWETH663AG3V33G8CRDRNW.
   source_message: phonemsg-01MASYV9BTNEBZJ1S5GN722KHB
+- date: '2026-12-30'
+  change: 'Bundled nine children to eight on the owner''s approval phonemsg-01MB8RCZ7XVGESE060W2KGDTWR of the served block phonemsg-01MB8R4KANM6XQ2WYFP34Y58FJ: Biblical fantasy and the new Persian myth fantasy under   Mideast myth fantasy, Norse fantasy and Slavic myth fantasy under Northern myth fantasy, with the rationale in phonemsg-01MB8R4MEQAQZPRK16XJSC8XE2.'
+  source_message: phonemsg-01MB8RCZ7XVGESE060W2KGDTWR
