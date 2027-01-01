@@ -9,3 +9,13 @@ Generations ago the founders of Lake Argen made a deal with a dark force: servic
 Ruled out: Devilish power deals (nobody buys strength, skill or revenge), Cursed towns (at nine, and the town is contracted rather than cursed), and the cozy shelves, because the pact and the rising army of darkness drive the plot and the romance is second.
 
 Cover: Penguin Random House's 700px front for 9780756420697, 463x700, title and author visible.
+
+## Into the Broken Lands (23 August 2022)
+
+Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > High fantasy > Classic quest fantasy > Dark quest fantasy
+
+Ryan Marsan, heir to the Lord Protector, has to cross the Broken Lands, the ground a mage war left poisoned, to bring back fuel for the Black Flame, the last surviving mage-craft and his city's only defence. The shelf's test is the inherited journey through a ruined land where the crossing costs the questers, and that is the whole spine: the land is the antagonist, the road kills the party one by one, and the prize is a weapon out of a dead age.
+
+Ruled out: Hidden heir quest fantasy (the heir claim is the frame, the crossing is the book, and that shelf is at eight), Throwback quest fantasy (dark register, not fond).
+
+Cover: Penguin Random House's 700px front for 9780756415242, 463x700, title and author visible.

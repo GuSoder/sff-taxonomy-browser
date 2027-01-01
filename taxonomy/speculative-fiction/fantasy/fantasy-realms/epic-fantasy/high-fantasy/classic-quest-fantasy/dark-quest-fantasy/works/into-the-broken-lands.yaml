@@ -1,0 +1,41 @@
+id: into-the-broken-lands
+title: Into the Broken Lands
+authors: &id001
+- Tanya Huff
+first_published: 2022
+canonical_genre: dark-quest-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Quest fantasy > Classic quest fantasy > Dark
+  quest fantasy
+placement_rationale: 'Ryan Marsan, heir to the Lord Protector, has to cross the Broken Lands - the ground a mage war left
+  poisoned - to bring back fuel for the Black Flame, the last surviving mage-craft and his city''s only defence. The shelf''s
+  test is the inherited journey through a ruined land where the crossing costs the questers, and that is the whole spine here:
+  the land is the antagonist, the road kills the party one by one, and the prize is a weapon out of a dead age. Not Hidden
+  heir quest fantasy (the heir claim is the frame; the book is the crossing, and that shelf is at eight), not Throwback quest
+  fantasy (the register is dark, not fond).'
+classification_sources:
+- https://astrapublishinghouse.com/product/into-the-broken-lands-9780756415242/
+- https://www.isfdb.org/cgi-bin/title.cgi?3063876=
+books:
+- title: Into the Broken Lands
+  authors: *id001
+  year: 2022
+  cover_url: https://images.penguinrandomhouse.com/cover/700jpg/9780756415242
+  shows_english_title: true
+  edition:
+    isbn: '9780756415242'
+    publisher: DAW Books
+    format: US hardcover, 23 August 2022
+    source: https://astrapublishinghouse.com/product/into-the-broken-lands-9780756415242/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images.penguinrandomhouse.com/cover/700jpg/9780756415242
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09393)
+placement_history:
+- date: '2026-12-27'
+  to: dark-quest-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
