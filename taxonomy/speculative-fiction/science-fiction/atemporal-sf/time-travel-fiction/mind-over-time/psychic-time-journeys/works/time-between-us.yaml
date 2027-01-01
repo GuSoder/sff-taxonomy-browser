@@ -1,0 +1,50 @@
+id: time-between-us
+title: Time Between Us
+authors: &id001
+- Tamara Ireland Stone
+first_published: 2012
+canonical_genre: psychic-time-journeys
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Atemporal SF > Time travel fiction > Mind over time > Psychic time
+  journeys
+placement_rationale: 'Bennett can cross between 1995 and 2012 by an act of will, and the duology is what that costs him and
+  Anna: he arrives, lives in her year and goes back. A body crossing eras through an innate, willed ability is the Psychic
+  time journeys test; there is no apparatus, no gate and no substance.'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/217829/time-between-us-by-tamara-ireland-stone/
+- https://www.penguinrandomhouse.com/books/217832/time-after-time-by-tamara-ireland-stone/
+- https://www.isfdb.org/cgi-bin/ea.cgi?Tamara_Ireland_Stone
+books:
+- title: Time Between Us
+  authors: *id001
+  year: 2012
+  cover_url: https://m.media-amazon.com/images/P/1423158369.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781423158364'
+    publisher: Hyperion
+    format: US hardcover, 2012
+    source: https://m.media-amazon.com/images/P/1423158369.01.L.jpg
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Time After Time
+  authors: *id001
+  year: 2013
+  cover_url: https://images.penguinrandomhouse.com/cover/9781423160565
+  shows_english_title: true
+  edition:
+    isbn: '9781423160565'
+    publisher: Hyperion
+    format: US hardcover, 2013
+    source: https://images.penguinrandomhouse.com/cover/9781423160565
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/1423158369.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09350, MC09351)
+placement_history:
+- date: '2026-12-27'
+  to: psychic-time-journeys
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
