@@ -1,0 +1,41 @@
+id: second-times-a-charm
+title: Second Time's a Charm
+authors: &id001
+- Taylor Epperson
+first_published: 2026
+canonical_genre: cozy-place-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Heart fantasy > Cozy fantasy > Cozy place fantasy
+placement_rationale: 'Reece McCarthen inherits her father''s sanctuary for magical creatures in the town of Honey Brooke and
+  comes home to keep it alive: fire-spitting chickens, a runaway raccoon, a poisonous porcupine, poachers in the shadows and
+  a load of debt, with the ex who abandoned her the only person who knows how the place runs. The shelf''s test is cozy fantasy
+  in which the comfort is a place that takes people in and the keeping of it, and the keeping is the whole plot - the sanctuary,
+  its animals and its survival are what every scene serves. Not Cozy romance fantasy (the second-chance romance is real, but
+  that shelf''s own test excludes a house and a trade holding the story together, and here the sanctuary holds it), not Cozy
+  craft fantasy (no trade done with hands), not Cozy found family (the circle is the sanctuary''s, not a widening of care).'
+classification_sources:
+- https://www.hachette.co.uk/titles/taylor-epperson/second-times-a-charm/9781538776445/
+- https://www.libraryjournal.com/review/second-times-a-charm-100009046
+books:
+- title: Second Time's a Charm
+  authors: *id001
+  year: 2026
+  cover_url: https://www.hachette.co.uk/wp-content/uploads/2025/11/hbg-title-second-times-a-charm-33.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781538776445'
+    publisher: Grand Central Publishing
+    format: US paperback, 21 April 2026
+    source: https://www.libraryjournal.com/review/second-times-a-charm-100009046
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://www.hachette.co.uk/wp-content/uploads/2025/11/hbg-title-second-times-a-charm-33.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09439)
+placement_history:
+- date: '2026-12-27'
+  to: cozy-place-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
