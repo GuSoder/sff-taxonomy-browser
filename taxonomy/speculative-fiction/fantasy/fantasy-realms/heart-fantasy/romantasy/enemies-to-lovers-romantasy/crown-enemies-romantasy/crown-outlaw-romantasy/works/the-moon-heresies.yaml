@@ -1,0 +1,51 @@
+id: the-moon-heresies
+title: The Moon Heresies
+authors: &id001
+- Tessa Gratton
+first_published: 2025
+canonical_genre: crown-outlaw-romantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Heart fantasy > Romantasy > Enemies-to-lovers romantasy >
+  Crown enemies romantasy > Crown-outlaw romantasy
+placement_rationale: 'Iriset is a heretic and an outlaw of forbidden magic inside an empire, and the love she cannot settle
+  is with the emperor himself: the crown''s own condemned and the crown that hunts her, which is this shelf''s test. Ruled
+  out Royal enemies romantasy (the emperor is not a rival house''s kin or agent), Suitor trials romantasy (no contest for
+  a hand), and the epic and political shelves (the romance is the engine, not the court).'
+classification_sources:
+- https://www.hachettebookgroup.com/titles/tessa-gratton/the-shape-of-monsters/9780316578813/
+- https://www.hachettebookgroup.com/titles/tessa-gratton/the-mercy-makers/9780316578790/
+- https://tessagratton.com/books/
+books:
+- title: The Mercy Makers
+  authors: *id001
+  year: 2025
+  cover_url: https://m.media-amazon.com/images/P/0316578797.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316578790'
+    publisher: Orbit
+    format: US edition, 2025
+    source: https://openlibrary.org/search.json?q=The+Mercy+Makers+Tessa+Gratton
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Shape of Monsters
+  authors: *id001
+  year: 2026
+  cover_url: https://m.media-amazon.com/images/P/0316578819.01.L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780316578813'
+    publisher: Orbit
+    format: US edition, 16 June 2026
+    source: https://www.hachettebookgroup.com/titles/tessa-gratton/the-shape-of-monsters/9780316578813/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0316578797.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09534, MC09536)
+placement_history:
+- date: '2026-12-27'
+  to: crown-outlaw-romantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
