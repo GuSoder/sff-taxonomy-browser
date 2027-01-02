@@ -23,7 +23,7 @@ books:
 - title: The Relic Guild
   authors: *id001
   year: 2014
-  cover_url: https://covers.openlibrary.org/b/isbn/9781473200319-L.jpg
+  cover_url: https://www.hachette.co.uk/wp-content/uploads/2018/07/hbg-title-the-relic-guild-2-9.jpg
   shows_english_title: true
   edition:
     isbn: '9781473200319'
@@ -34,7 +34,7 @@ books:
 - title: The Cathedral of Known Things
   authors: *id001
   year: 2015
-  cover_url: https://covers.openlibrary.org/b/isbn/9781473200340-L.jpg
+  cover_url: https://www.hachette.co.uk/wp-content/uploads/2018/07/hbg-title-the-cathedral-of-known-things-7.jpg
   shows_english_title: true
   edition:
     isbn: '9781473200340'
@@ -45,7 +45,7 @@ books:
 - title: The Watcher of Dead Time
   authors: *id001
   year: 2016
-  cover_url: https://covers.openlibrary.org/b/isbn/9781473200371-L.jpg
+  cover_url: https://www.hachette.co.uk/wp-content/uploads/2018/07/hbg-title-the-watcher-of-dead-time-13.jpg
   shows_english_title: true
   edition:
     isbn: '9781473200371'
@@ -56,7 +56,7 @@ books:
 cover_curation:
   status: complete
   source: publisher / Open Library
-  selected_url: https://covers.openlibrary.org/b/isbn/9781473200319-L.jpg
+  selected_url: https://www.hachette.co.uk/wp-content/uploads/2018/07/hbg-title-the-relic-guild-2-9.jpg
   visually_reviewed_on: '2026-12-27'
   review_method: contact sheet, full front inspected
 intake: ten-k walk v5 (queue ids MC09537, MC09538, MC09539)
