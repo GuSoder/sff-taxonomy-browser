@@ -1,0 +1,53 @@
+id: the-age-of-wisdom
+title: The Age of Wisdom
+authors: &id001
+- Thomas R. Weaver
+first_published: 2023
+canonical_genre: ai-overlords
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Techno fiction > Machine minds
+  > AI > AI overlords
+placement_rationale: 'Root-down: Science fiction > Futurist SF > Future of Earth fiction > Techno fiction > Machine minds
+  > AI > AI overlords. The series turns on the machine mind in power: Solomon is the first AI to run for the single world
+  leadership, wins, and in the sequel governs while a deadlier threat builds. Ruled out AI awakening (the mind is already
+  formed and campaigning, not coming to be), Rogue AI (it is not breaking loose, it is taking office), Political futures (the
+  election is the route to power, not the subject - the AI in office is the through-line) and Lab breach thrillers (no containment
+  crisis).'
+classification_sources:
+- https://www.penguinrandomhouse.com/series/W1S/the-age-of-wisdom/
+- https://www.isfdb.org/cgi-bin/title.cgi?3491656=
+- https://thomasrweaver.com/
+books:
+- title: Artificial Wisdom
+  authors: *id001
+  year: 2023
+  cover_url: https://images1.penguinrandomhouse.com/cover/9780593984734
+  shows_english_title: true
+  edition:
+    isbn: '9780593984734'
+    publisher: Del Rey
+    format: US hardcover, 12 August 2025 (first published 5 October 2023 by Chainmaker Press)
+    source: https://www.isfdb.org/cgi-bin/title.cgi?3491656=
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Infinite Wisdom
+  authors: *id001
+  year: 2026
+  cover_url: https://images1.penguinrandomhouse.com/cover/9798217091188
+  shows_english_title: true
+  edition:
+    isbn: '9798217091188'
+    publisher: Del Rey
+    format: US hardcover, 10 November 2026
+    source: https://www.penguinrandomhouse.com/books/788544/infinite-wisdom-by-thomas-r-weaver/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images1.penguinrandomhouse.com/cover/9780593984734
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09558, MC09559)
+placement_history:
+- date: '2026-12-27'
+  to: ai-overlords
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

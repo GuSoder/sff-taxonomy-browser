@@ -62,3 +62,11 @@ One fiction, seven novels, placed in Monster PI (9): A Kiss Before the Apocalyps
 ## Skipped
 - MC09542 Come See the Living Dryad and MC09543 Red as Blood and White as Bone (Theodora Goss): short fiction.
 - MC09551 The Demonists and MC09549 Dark Exodus (Sniegoski): the second series, exorcists John Fogg and Theodora Knight. Not placed yet: no shelf reads cleanly (Demon counter ops is a service, Demonic torment is a demon attached to victims). Dark Exodus's only OL image is a 500x500 audiobook square.
+
+## The Age of Wisdom (Thomas R. Weaver), MC09558/09559
+One fiction, two novels, placed in AI overlords (7): Artificial Wisdom (first published 5 October 2023 by Chainmaker Press; Del Rey hardcover 12 August 2025) and Infinite Wisdom (Del Rey, 10 November 2026). A single world election won by Solomon, the first AI to hold office, then the AI governing. Covers: Penguin Random House jackets, 296x450, flat fronts with title and author.
+
+## Not placed yet (no clean shelf)
+- Oath of Empire (Thomas Harlan), MC09555: four novels, 1999-2002, an alternate 7th-century Rome that never fell, magic in play. Alternate history fantasy's nine children are era slots (crusade, Ming, spice route, flintlock, diesel, renaissance, swashbuckler, steampunk, western) and none is antique Rome; the SF side's Roman empire alteration is deep alternate history without the magic engine.
+- Titan's Forest (Thoraiya Dyer), MC09569: three novels, 2017-2019, a city in the canopy of a giant tree. The tree has no forest or canopy shelf and no other leaf reads on the world's shape.
+- The Demonists (Sniegoski): see above.
