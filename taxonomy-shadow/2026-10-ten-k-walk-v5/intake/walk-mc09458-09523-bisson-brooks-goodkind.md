@@ -19,11 +19,14 @@ Years checked against ISFDB's Terry Goodkind bibliography (Omen Machine 2011, Fi
 
 ## Still to place in this block
 
-- MC09467 Child of Light (2022), MC09469 Daughter of Darkness (2023), MC09482 Sister of Starlit Seas (2024): Terry Brooks' Viridian Deep trilogy, a fiction separate from the Shannara card. HELD: this is a fae secondary world (Viridian Deep) with crossings to the human world, and the tree has no fae-world leaf with room - perilous fairy doors and slip into myth are both at nine fictions, the real-earth fae shelves are urban fae, and the epic fantasy quest leaves only fit if the books are filed by plot engine. A root-down walk of the whole tree, cousin branches included, comes before either filing it by engine or proposing a seed.
-## The Unit (MC09511)
+## Viridian Deep (MC09467, MC09469, MC09482)
 
-Speculative fiction > Science fiction > Futurist SF > Future of Earth fiction > Dystopian fiction > Post-holocaust survival > Post-nuclear survival > Nuke time fiction
+Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > High fantasy > Classic quest fantasy > Destiny quest fantasy > Humble origins quest fantasy > Power quest fantasy
 
-Terry DeHart, Orbit, July 2010. An atomic attack on California leaves Jerry Sharpe, his wife and their grown children on the road out of the Sierra Nevada as the fallout and the first nuclear winter come down. The shelf's test is the blast moment and its first aftermath, survived hour by hour with no society left to rebuild yet, and that is the whole book. Ruled out Nuked fiction (the bomb is not past tense, nobody rebuilds), Terminal wastelands (the cause is named and nuclear) and Mutant fiction (no mutation carries the story). Card now 5.
+Terry Brooks, Del Rey: Child of Light (October 2021), Daughter of Darkness (October 2022), Sister of Starlit Seas (November 2023). The queue rows carried the paperback years 2022-2024; the originals are 2021-2023.
 
-Cover: Amazon .01.L flat front of the Orbit edition, inspected, title and author visible.
+Auris Afton Grieg has been in a Goblin prison since she was fourteen with no memory of her past. She escapes, learns she is one of the Fae, and grows into the power and place that were taken from her, in Viridian Deep and then across its seas. That is this shelf's test - a rise from nothing into hard-won personal power - and the card now sits with The Age of Fire, The Banned and the Banished, The Book of Words, The Dragon Wizard, The Exiles Saga and Truth.
+
+Why it was held for a day: the tree has no leaf for a fae secondary world with room. Perilous fairy doors and Slip into myth are both at nine fictions; the real-earth fae shelves are fae in our world, not a fae world; the fairytale leaves want a tale retold or continued, which this is not; Evergreen quest fantasy is era-bound to works published up to the late 1980s even though Shannara sits there, and Revival quest fantasy wants a companions' journey against an ancient dark. So the card is filed by its engine, the way this tree files The Folk of the Air by its politics. Wobble, recorded: the trilogy also carries Fae politics and, in book three, a pirate and slave-trade adventure, so a browser looking for pure power fantasy gets more than that.
+
+Covers: Penguin Random House's own jacket files, all three inspected on a contact sheet, titles and authors visible.
