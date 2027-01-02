@@ -46,3 +46,9 @@ One fiction, two novels: The Mercy Makers (2025) and The Shape of Monsters (16 J
 - MC09531 The Illustrated Guards! Guards! and MC09532 The World of Terry Pratchett are not new fictions (illustrated edition, companion).
 - MC09533 Lady Hotspur is the second Innis Lear novel; it goes on the Innis Lear card with The Queens of Innis Lear.
 Correction on that placement: the first landing was Sorcerer's society, which sits under Real earth fantasy > Urban fantasy, and this is an invented world. Moved the same hour to Isolationist fantasy (9): Labrys Town sealed at the end of the Labyrinth is the premise.
+
+## The Sword of Knowledge (C. J. Cherryh and co-authors), MC09540
+One fiction, three novels, placed in Roman fantasy (4): A Dirge for Sabis (Cherryh and Leslie Fish), Wizard Spawn (Cherryh and Nancy Asire) and Reap the Whirlwind (Cherryh and Mercedes Lackey), all Baen 1989. The queue's 2021 for Reap the Whirlwind is a reissue year; original is 1989 per ISFDB. Covers from Baen's own product images, 413x680 / 411x680 / 407x680, flat fronts with title and author.
+
+## Rabbits (Terry Miles), MC09529/09530 - no shelf yet
+Rabbits (Del Rey, 2021) and The Quiet Room (Del Rey, 2023) are one fiction, one card. The engine is an underground alternate reality game whose players follow patterns until reality itself starts shifting: a techno-conspiracy of hidden rules rather than travel between worlds. Walked the tree and found no home: Technothriller requires an essentially mundane world, its Infowar children are code, surveillance and media; Platform metaverse needs a virtual world; the Parallel world leaves are about crossing or counterfactual histories; Fabulation's books-in-books leaves are textual. Seed proposal prepared for the curator, nothing built.

@@ -1,0 +1,73 @@
+id: the-sword-of-knowledge
+title: The Sword of Knowledge
+authors:
+- C. J. Cherryh
+- Leslie Fish
+- Nancy Asire
+- Mercedes Lackey
+first_published: 1989
+canonical_genre: roman-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Period fantasy > Antique times fantasy
+  > Classical antiquity fantasy > Roman fantasy
+placement_rationale: 'Root-down: Fantasy > Real earth fantasy > Historical fantasy > Period fantasy > Antique times fantasy
+  > Classical antiquity fantasy > Roman fantasy. The Sabirn Empire is a Rome-like empire with legions, provinces and a Church
+  of Knowledge in place of the Christians, and magic and technology both act inside its fall; the trilogy follows the empire''s
+  collapse to barbarians across half a millennium. Ruled out Roman myth fantasy (it invents its own history rather than retelling
+  Rome''s founding myths), Dying realms (the dread is not the world''s unmaking but the empire''s politics and knowledge),
+  and Hard fantasy (the Church of Knowledge is a setting institution, not a worked-out magic system).'
+classification_sources:
+- https://www.baen.com/reap-the-whirlwind.html
+- https://en.wikipedia.org/wiki/The_Sword_of_Knowledge
+- https://www.isfdb.org/cgi-bin/title.cgi?5401=
+books:
+- title: A Dirge for Sabis
+  authors:
+  - C. J. Cherryh
+  - Leslie Fish
+  year: 1989
+  cover_url: https://www.baen.com/media/catalog/product/0/6/0671698249-lg.jpg
+  shows_english_title: true
+  edition:
+    isbn: 0671698249
+    publisher: Baen Books
+    format: US paperback, 1989
+    source: https://www.baen.com/a-dirge-for-sabis.html
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Wizard Spawn
+  authors:
+  - C. J. Cherryh
+  - Nancy Asire
+  year: 1989
+  cover_url: https://www.baen.com/media/catalog/product/0/6/0671698389-lg.jpg
+  shows_english_title: true
+  edition:
+    isbn: 0671698389
+    publisher: Baen Books
+    format: US paperback, 1989
+    source: https://www.baen.com/wizard-spawn.html
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Reap the Whirlwind
+  authors:
+  - C. J. Cherryh
+  - Mercedes Lackey
+  year: 1989
+  cover_url: https://www.baen.com/media/catalog/product/0/6/067169846X-lg.jpg
+  shows_english_title: true
+  edition:
+    isbn: 067169846X
+    publisher: Baen Books
+    format: US paperback, November 1989
+    source: https://www.baen.com/reap-the-whirlwind.html
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://www.baen.com/media/catalog/product/0/6/0671698249-lg.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09540)
+placement_history:
+- date: '2026-12-27'
+  to: roman-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
