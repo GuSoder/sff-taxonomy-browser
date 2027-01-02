@@ -34,3 +34,14 @@ Two fictions, not four: the Innis Lear novels are The Queens of Innis Lear (2018
 Innis Lear is HELD, not placed. Its engine is a dynastic war - three queens and one crown in the first book, a later war for the same crown in the second - and Dynastic wars is at nine fictions, so it cannot go in until that shelf is split. Ruled out on the way: Dynastic murders (no inquiry drives it), Dynastic favor (not the council chamber), Dynastic magic (the island's earth magic and prophecy shape the story but are not the dynasty's weapon), Dynastic assassins, regicide and usurper fantasy (the throne is fought for in the field, not taken by a killing or a false claim), and the tree's mythic-retelling shelves, which are for real-earth myth rather than Shakespeare-inspired stories in an invented world.
 
 Split proposal for Dynastic wars served to main on 2 January (Heirs at war / Crowns at war). The Moon Heresies still needs its own walk.
+
+## The Relic Guild (Edward Cox), MC09537-09539
+Three novels, one card, placed in Sorcerer's society (5). Labrys Town, sealed at the end of the Labyrinth, is defended by the Relic Guild, a secret band of magickers, against the Thaumaturgists and the Genii. Years 2014, 2015, 2016 (Gollancz; ISFDB series 37217). Covers: Open Library by ISBN, flat Gollancz fronts with title and author, 325x500 / 325x500 / 324x500. Ruled out Spook fantasy, Magic prohibition, Far weird, Shadow city fantasy (at nine).
+
+## The Moon Heresies (Tessa Gratton), MC09534/09536
+One fiction, two novels: The Mercy Makers (2025) and The Shape of Monsters (16 June 2026), Orbit. Placed in Crown-outlaw romantasy (9). A heretic mage outlawed inside an empire and in love with the emperor: the crown's own condemned against the crown.
+
+## Covered already
+- MC09541 A Monsoon Rising is the second book of The Hurricane Wars series, already in the tree as one card with three books (Enemy lines romantasy).
+- MC09531 The Illustrated Guards! Guards! and MC09532 The World of Terry Pratchett are not new fictions (illustrated edition, companion).
+- MC09533 Lady Hotspur is the second Innis Lear novel; it goes on the Innis Lear card with The Queens of Innis Lear.

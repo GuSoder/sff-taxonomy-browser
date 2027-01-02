@@ -1,0 +1,66 @@
+id: the-relic-guild
+title: The Relic Guild
+authors: &id001
+- Edward Cox
+first_published: 2014
+canonical_genre: sorcerers-society
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Occult secret
+  service > Magic counter ops > Sorcerer's society
+placement_rationale: 'Root-down: Fantasy > Fantasy realms > ... > Magic counter ops > Sorcerer''s society. Labrys Town is
+  held by the Relic Guild, a secret band of magickers whose whole work is keeping dangerous magic out: the Thaumaturgists
+  and the Genii who want the town. Magic caused the war and is forbidden to everyone but them, so the Guild is a society of
+  magic-users policing magic, which is this shelf''s test. Ruled out Spook fantasy (its cards are modern covert services;
+  here the society is a band of magickers in an invented world), Magic prohibition (the fight is not whether magic may exist
+  - the Guild is sanctioned and armed with relics - but who among the magic-users holds the town), Far weird (the weird city
+  is the setting, not the engine), and Shadow city fantasy (at nine, and the city is a stage rather than the subject).'
+classification_sources:
+- https://www.hachette.co.uk/titles/edward-cox/the-relic-guild/9781473200319/
+- https://www.hachette.co.uk/titles/edward-cox/the-cathedral-of-known-things/9781473200340/
+- https://www.hachette.co.uk/titles/edward-cox/the-watcher-of-dead-time/9781473200371/
+- https://www.isfdb.org/cgi-bin/pe.cgi?37217=
+books:
+- title: The Relic Guild
+  authors: *id001
+  year: 2014
+  cover_url: https://covers.openlibrary.org/b/isbn/9781473200319-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781473200319'
+    publisher: Gollancz
+    format: UK paperback, 9 July 2015 (first published 2014)
+    source: https://www.hachette.co.uk/titles/edward-cox/the-relic-guild/9781473200319/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Cathedral of Known Things
+  authors: *id001
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/isbn/9781473200340-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781473200340'
+    publisher: Gollancz
+    format: UK paperback, 12 May 2016 (first published 15 October 2015)
+    source: https://www.hachette.co.uk/titles/edward-cox/the-cathedral-of-known-things/9781473200340/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Watcher of Dead Time
+  authors: *id001
+  year: 2016
+  cover_url: https://covers.openlibrary.org/b/isbn/9781473200371-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781473200371'
+    publisher: Gollancz
+    format: UK paperback, 15 June 2017 (first published 2016)
+    source: https://www.hachette.co.uk/titles/edward-cox/the-watcher-of-dead-time/9781473200371/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/isbn/9781473200319-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09537, MC09538, MC09539)
+placement_history:
+- date: '2026-12-27'
+  to: sorcerers-society
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
