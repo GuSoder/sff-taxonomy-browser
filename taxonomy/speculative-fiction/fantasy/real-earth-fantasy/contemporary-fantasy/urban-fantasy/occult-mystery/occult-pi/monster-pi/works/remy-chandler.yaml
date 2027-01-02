@@ -1,0 +1,99 @@
+id: remy-chandler
+title: Remy Chandler
+authors: &id001
+- Thomas E. Sniegoski
+first_published: 2008
+canonical_genre: monster-pi
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Occult mystery
+  > Occult PI > Monster PI
+placement_rationale: 'Root-down: Fantasy > Real earth fantasy > Contemporary fantasy > Urban fantasy > Occult mystery > Occult
+  PI > Monster PI. Remy Chandler is the angel Remiel living as a Boston private eye: what he is, not a learned craft, is the
+  tool of every case. Ruled out Mage PI (a trained human practitioner), PI meets magic (an ordinary human meeting magic),
+  Necromancer PI (his tool is angelic nature, not the dead) and Demon counter ops (no service, he is a lone investigator).'
+classification_sources:
+- https://www.penguinrandomhouse.com/series/BPR/a-remy-chandler-novel/
+- https://www.goodreads.com/series/45553-remy-chandler
+- https://www.fantasticfiction.com/s/thomas-e-sniegoski/remy-chandler/
+books:
+- title: A Kiss Before the Apocalypse
+  authors: *id001
+  year: 2008
+  cover_url: https://covers.openlibrary.org/b/id/9513652-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Roc
+    format: US paperback
+    source: https://openlibrary.org/search.json?title=A+Kiss+Before+the+Apocalypse
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Dancing on the Head of a Pin
+  authors: *id001
+  year: 2009
+  cover_url: https://covers.openlibrary.org/b/id/11614355-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Roc
+    format: US paperback
+    source: https://openlibrary.org/search.json?title=Dancing+on+the+Head+of+a+Pin
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Where Angels Fear to Tread
+  authors: *id001
+  year: 2010
+  cover_url: https://covers.openlibrary.org/b/id/6420186-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Roc
+    format: US paperback
+    source: https://openlibrary.org/search.json?title=Where+Angels+Fear+to+Tread
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: A Hundred Words for Hate
+  authors: *id001
+  year: 2011
+  cover_url: https://images1.penguinrandomhouse.com/cover/9780451463777
+  shows_english_title: true
+  edition:
+    publisher: Roc
+    format: US paperback
+    source: https://www.penguinrandomhouse.com/series/BPR/a-remy-chandler-novel/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: In the House of the Wicked
+  authors: *id001
+  year: 2012
+  cover_url: https://images1.penguinrandomhouse.com/cover/9780451464569
+  shows_english_title: true
+  edition:
+    publisher: Roc
+    format: US paperback
+    source: https://www.penguinrandomhouse.com/series/BPR/a-remy-chandler-novel/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Walking in the Midst of Fire
+  authors: *id001
+  year: 2013
+  cover_url: https://covers.openlibrary.org/b/id/7679244-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Roc
+    format: US paperback
+    source: https://openlibrary.org/search.json?title=Walking+in+the+Midst+of+Fire
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: A Deafening Silence in Heaven
+  authors: *id001
+  year: 2015
+  cover_url: https://covers.openlibrary.org/b/id/8764066-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Roc
+    format: US paperback
+    source: https://openlibrary.org/search.json?title=A+Deafening+Silence+in+Heaven
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/9513652-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09545, MC09546, MC09547, MC09548, MC09549, MC09550, MC09552, MC09553)
+placement_history:
+- date: '2026-12-27'
+  to: monster-pi
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

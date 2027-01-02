@@ -52,3 +52,13 @@ One fiction, three novels, placed in Roman fantasy (4): A Dirge for Sabis (Cherr
 
 ## Rabbits (Terry Miles), MC09529/09530 - no shelf yet
 Rabbits (Del Rey, 2021) and The Quiet Room (Del Rey, 2023) are one fiction, one card. The engine is an underground alternate reality game whose players follow patterns until reality itself starts shifting: a techno-conspiracy of hidden rules rather than travel between worlds. Walked the tree and found no home: Technothriller requires an essentially mundane world, its Infowar children are code, surveillance and media; Platform metaverse needs a virtual world; the Parallel world leaves are about crossing or counterfactual histories; Fabulation's books-in-books leaves are textual. Seed proposal prepared for the curator, nothing built.
+
+## Doktor Glass (Thomas Brennan), MC09544
+One novel, 2012, placed in Steampunk mystery (7). Liverpool 1899 under the Transatlantic Span; Inspector Langton follows a faceless corpse and the Doktor Glass conspiracy. Cover: Open Library id 7545302, flat front with title and author, 266x400.
+
+## Remy Chandler (Thomas E. Sniegoski), MC09545-09550, MC09552, MC09553
+One fiction, seven novels, placed in Monster PI (9): A Kiss Before the Apocalypse (2008), Dancing on the Head of a Pin (2009), Where Angels Fear to Tread (2010), A Hundred Words for Hate (2011), In the House of the Wicked (2012), Walking in the Midst of Fire (2013), A Deafening Silence in Heaven (2015). Remy is the angel Remiel working as a Boston PI, so what he is is the tool of the case. Covers: Open Library ids for five, Penguin Random House jackets for A Hundred Words for Hate and In the House of the Wicked; all flat fronts with title and author. Rejected OL images: In the House of the Wicked's library-binding scan, A Hundred Words for Hate's 133x200 thumbnail.
+
+## Skipped
+- MC09542 Come See the Living Dryad and MC09543 Red as Blood and White as Bone (Theodora Goss): short fiction.
+- MC09551 The Demonists and MC09549 Dark Exodus (Sniegoski): the second series, exorcists John Fogg and Theodora Knight. Not placed yet: no shelf reads cleanly (Demon counter ops is a service, Demonic torment is a demon attached to victims). Dark Exodus's only OL image is a 500x500 audiobook square.

@@ -1,0 +1,42 @@
+id: doktor-glass
+title: Doktor Glass
+authors: &id001
+- Thomas Brennan
+first_published: 2012
+canonical_genre: steampunk-mystery
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Historical SF > Period SF > Steampunk > Steampunk adventure > Steampunk
+  mystery
+placement_rationale: 'Root-down: Science fiction > Historical SF > Period SF > Steampunk > Steampunk adventure > Steampunk
+  mystery. Liverpool, November 1899, under the half-built Transatlantic Span: Inspector Matthew Langton follows a faceless
+  corpse and a conspiracy around the bridge and a figure called Doktor Glass. The case drives the book, which is this shelf''s
+  test. Ruled out Gaslight fantasy (the bridge, gyroplanes and atomics put it in the steam-powered engineering register rather
+  than magic entering history), Steampunk quest (no journey for an object) and the urban-fantasy leaves (a historical city,
+  not a modern one).'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/311503/doktor-glass-by-thomas-brennan/
+- https://reactormag.com/book-review-doktor-glass-thomas-brennan/
+- https://www.kirkusreviews.com/book-reviews/thomas-brennan/doktor-glass/
+books:
+- title: Doktor Glass
+  authors: *id001
+  year: 2012
+  cover_url: https://covers.openlibrary.org/b/id/7545302-L.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9780425253489'
+    publisher: Ace
+    format: US paperback, 31 December 2012
+    source: https://www.penguinrandomhouse.com/books/311503/doktor-glass-by-thomas-brennan/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/7545302-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09544)
+placement_history:
+- date: '2026-12-27'
+  to: steampunk-mystery
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
