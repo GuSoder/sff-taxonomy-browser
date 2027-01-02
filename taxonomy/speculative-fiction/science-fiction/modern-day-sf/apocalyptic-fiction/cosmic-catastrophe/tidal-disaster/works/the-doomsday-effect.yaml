@@ -1,0 +1,37 @@
+id: the-doomsday-effect
+title: The Doomsday Effect
+authors: &id001
+- Thomas T. Thomas
+first_published: 1986
+canonical_genre: tidal-disaster
+placement_status: accepted
+placement_walk: Speculative fiction > Science fiction > Modern day SF > Apocalyptic fiction > Cosmic catastrophe > Tidal disaster
+placement_rationale: 'Root-down: Science fiction > Modern day SF > Apocalyptic fiction > Cosmic catastrophe > Tidal disaster.
+  A micro black hole, smaller than an atom and as heavy as a mountain, drifts into Earth''s gravity well and settles inside
+  the planet: the earthquakes and the pull are the disaster, and the book is the race to work out what the shaking means.
+  Ruled out Impact disaster (nothing strikes at speed) and Starlight disaster (no change in the sun).'
+classification_sources:
+- https://www.thomastthomas.com/Doomsday_Effect.htm
+- https://en.wikipedia.org/wiki/Thomas_Thurston_Thomas
+books:
+- title: The Doomsday Effect
+  authors: *id001
+  year: 1986
+  cover_url: https://covers.openlibrary.org/b/id/6794428-L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Baen
+    format: US paperback, 1986, as by Thomas Wren
+    source: https://www.thomastthomas.com/Doomsday_Effect.htm
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://covers.openlibrary.org/b/id/6794428-L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09568)
+placement_history:
+- date: '2026-12-27'
+  to: tidal-disaster
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

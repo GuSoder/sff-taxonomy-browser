@@ -73,3 +73,9 @@ One fiction, two novels, placed in AI overlords (7): Artificial Wisdom (first pu
 
 ## City of Iron and Ivy (Thomas Kent West), MC09556
 One novel, 21 April 2026, Forever/Hachette, placed in Alt steampunk fantasy (4). Alternate London 1888 with floromancy as an ordinary craft: a scholar investigates her sister's murder. Cover from Hachette's jacket file, 818x1250, flat front with title and author.
+
+## ME (Thomas T. Thomas), MC09563
+Two novels, placed in AI awakening (7): ME: A Novel of Self-Discovery (1991) and ME, Too: Loose in the Network (2016). A self-replicating program wakes into a self and works out what it is across both books. Covers: the author's own jacket file for ME (270x405) and Open Library for ME, Too (328x500).
+
+## The Doomsday Effect (Thomas T. Thomas as Thomas Wren), MC09568
+One novel, 1986, placed in Tidal disaster (2). A micro black hole settles inside the Earth and the pull and the earthquakes are the disaster. Cover: Open Library id 6794428, 302x500.
