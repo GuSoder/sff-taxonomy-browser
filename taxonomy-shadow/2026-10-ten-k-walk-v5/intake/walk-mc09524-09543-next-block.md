@@ -45,3 +45,4 @@ One fiction, two novels: The Mercy Makers (2025) and The Shape of Monsters (16 J
 - MC09541 A Monsoon Rising is the second book of The Hurricane Wars series, already in the tree as one card with three books (Enemy lines romantasy).
 - MC09531 The Illustrated Guards! Guards! and MC09532 The World of Terry Pratchett are not new fictions (illustrated edition, companion).
 - MC09533 Lady Hotspur is the second Innis Lear novel; it goes on the Innis Lear card with The Queens of Innis Lear.
+Correction on that placement: the first landing was Sorcerer's society, which sits under Real earth fantasy > Urban fantasy, and this is an invented world. Moved the same hour to Isolationist fantasy (9): Labrys Town sealed at the end of the Labyrinth is the premise.
