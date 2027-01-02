@@ -1,0 +1,66 @@
+id: viridian-deep
+title: Viridian Deep
+authors: &id001
+- Terry Brooks
+first_published: 2021
+canonical_genre: power-quest-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Quest fantasy > Classic quest fantasy > Destiny
+  quest fantasy > Humble origins quest fantasy > Power quest fantasy
+placement_rationale: 'Auris Afton Grieg has been in a Goblin prison since she was fourteen with no memory of her past; she
+  escapes, learns she is one of the Fae, and grows into the power and place that were taken from her, first in Viridian Deep
+  and then across its seas. That is this shelf''s test: a rise from nothing into hard-won personal power, earned by a protagonist
+  who starts with nothing and no name. The tree has no leaf for a fae secondary world with room - Perilous fairy doors and
+  Slip into myth are at nine fictions, the real-earth fae shelves are fae in our world, and the fairytale leaves want a tale
+  retold or continued, which this is not - so the card is filed by its engine, as this tree files The Folk of the Air by its
+  politics. Wobble: the trilogy also carries Fae politics and, in book three, a pirate and slave-trade adventure, so a reader
+  browsing for pure power fantasy gets more than that.'
+classification_sources:
+- https://www.penguinrandomhouse.com/books/673757/child-of-light-by-terry-brooks/
+- https://www.publishersweekly.com/978-0-593-35738-5
+- https://shannara.fandom.com/wiki/Child_of_Light
+books:
+- title: Child of Light
+  authors: *id001
+  year: 2021
+  cover_url: https://images2.penguinrandomhouse.com/cover/9780593357385
+  shows_english_title: true
+  edition:
+    isbn: '9780593357385'
+    publisher: Del Rey
+    format: US hardcover, October 2021
+    source: https://www.penguinrandomhouse.com/books/673757/child-of-light-by-terry-brooks/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Daughter of Darkness
+  authors: *id001
+  year: 2022
+  cover_url: https://images2.penguinrandomhouse.com/cover/9780593357439
+  shows_english_title: true
+  edition:
+    isbn: '9780593357439'
+    publisher: Del Rey
+    format: US hardcover, October 2022
+    source: https://www.penguinrandomhouse.com/books/673757/child-of-light-by-terry-brooks/
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Sister of Starlit Seas
+  authors: *id001
+  year: 2023
+  cover_url: https://images2.penguinrandomhouse.com/cover/9780593129821
+  shows_english_title: true
+  edition:
+    isbn: '9780593129821'
+    publisher: Del Rey
+    format: US hardcover, November 2023
+    source: https://www.penguinrandomhouse.com/books/673757/child-of-light-by-terry-brooks/
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://images2.penguinrandomhouse.com/cover/9780593357385
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09467, MC09469, MC09482)
+placement_history:
+- date: '2026-12-27'
+  to: power-quest-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
