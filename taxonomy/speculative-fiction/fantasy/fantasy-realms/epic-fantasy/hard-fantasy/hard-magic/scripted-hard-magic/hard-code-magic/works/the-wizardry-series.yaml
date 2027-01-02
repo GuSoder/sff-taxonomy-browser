@@ -3,16 +3,16 @@ title: The Wizardry series
 authors:
 - Rick Cook
 first_published: 1989
-canonical_genre: scripted-hard-magic
+canonical_genre: hard-code-magic
 placement_status: accepted
-placement_walk: Speculative Fiction > Fantasy > Fantasy Realms > Epic Fantasy > Hard Fantasy > Hard Magic > Scripted
-  Hard Magic
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Scripted hard
+  magic > Hard code magic
 placement_rationale: Computer programmer Wiz Zumwalt is summoned into an invented fantasy realm and survives by rewriting
-  its magic as compiled, debugged code across all five novels. The defining, sustained engine is the rule-bound power
-  written and executed like a program, which is Scripted hard magic; the first covers sell exactly that premise (“demon
-  programmer... his spells had better work”, “compile them all”, “Hackers in a land of magic!”). The summoning is the
-  inciting mechanism, not the known-for concept, so Summoned into realm loses. The Wiz Biz (1997) and Wiz Biz II / Wiz
-  Combo II (2001) are omnibus reissues of the first two and the middle two novels and are not separate novels.
+  its magic as compiled, debugged code across all five novels. The defining, sustained engine is the rule-bound power written
+  and executed like a program, which is Scripted hard magic; the first covers sell exactly that premise (“demon programmer...
+  his spells had better work”, “compile them all”, “Hackers in a land of magic!”). The summoning is the inciting mechanism,
+  not the known-for concept, so Summoned into realm loses. The Wiz Biz (1997) and Wiz Biz II / Wiz Combo II (2001) are omnibus
+  reissues of the first two and the middle two novels and are not separate novels.
 books:
 - title: Wizard's Bane
   year: 1989
@@ -48,3 +48,10 @@ classification_sources:
 - https://www.worldswithoutend.com/novel.asp?id=27401
 - https://www.worldswithoutend.com/novel.asp?id=27402
 intake: MC08075–MC08079
+placement_history:
+- date: '2027-01-02'
+  from: scripted-hard-magic
+  to: hard-code-magic
+  reason: 'Scripted hard magic split three ways, curator approved: the writing is scripted as hard code magic'
+  source_message: curator approval relayed by main 2027-01-02 10:55 (served block recorded in todo-01M1NTD54CSF98F8A3HM97CFP7
+    at 10:54)

@@ -1,0 +1,59 @@
+id: eiden-myr
+title: Eiden Myr
+authors: &id001
+- Terry McGarry
+first_published: 2001
+canonical_genre: hard-glyph-magic
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Scripted hard
+  magic > Hard glyph magic
+placement_rationale: Liath passes her mage's examination as an illuminator of magical runes and loses her light the same night;
+  in Eiden Myr magic is worked by triads of wordsmiths, illuminators and binders, and the marks an illuminator sets down are
+  what carry a spell into the world. The shelf's test is power cut, painted or inscribed into a surface so that the marked
+  thing acts, and illuminated runes are exactly that. Not Hard code magic (nothing is compiled or executed as a program),
+  not Hard word magic (the wordsmith's words alone do not act without the illuminator's marks and the binder's binding).
+classification_sources:
+- https://www.publishersweekly.com/9780765304292
+- https://www.encyclopedia.com/arts/educational-magazines/mcgarry-terry
+books:
+- title: Illumination
+  authors: *id001
+  year: 2001
+  cover_url: https://m.media-amazon.com/images/P/0312873891.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Tor
+    format: US hardcover, 2001
+    source: https://openlibrary.org/search.json?q=Illumination+Terry+McGarry
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: The Binder's Road
+  authors: *id001
+  year: 2003
+  cover_url: https://m.media-amazon.com/images/P/0765304287.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Tor
+    format: US hardcover, 2003
+    source: https://openlibrary.org/search.json?q=The+Binder%27s+Road+Terry+McGarry
+  cover_curation: Flat front with printed title and author, visually checked.
+- title: Triad
+  authors: *id001
+  year: 2005
+  cover_url: https://m.media-amazon.com/images/P/0765343290.01.L.jpg
+  shows_english_title: true
+  edition:
+    publisher: Tor
+    format: US hardcover, 2005
+    source: https://www.publishersweekly.com/9780765304292
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://m.media-amazon.com/images/P/0312873891.01.L.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09526, MC09527, MC09528)
+placement_history:
+- date: '2026-12-27'
+  to: hard-glyph-magic
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'

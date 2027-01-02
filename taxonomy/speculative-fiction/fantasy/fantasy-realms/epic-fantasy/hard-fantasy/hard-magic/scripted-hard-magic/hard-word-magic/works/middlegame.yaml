@@ -3,10 +3,10 @@ title: Middlegame
 authors:
 - Seanan McGuire
 first_published: 2019
-canonical_genre: scripted-hard-magic
+canonical_genre: hard-word-magic
 placement_status: accepted
-placement_rationale: In Alchemical Journeys, language and mathematics are powers that can remake reality. The Impossible
-  City was built by the alchemist Asphodel Baker and written into the stories that became The Up-and-Under.
+placement_rationale: In Alchemical Journeys, language and mathematics are powers that can remake reality. The Impossible City
+  was built by the alchemist Asphodel Baker and written into the stories that became The Up-and-Under.
 classification_sources:
 - https://seananmcguire.com/alchemical.php
 - https://www.denofgeek.com/books/seanan-mcguire-talks-alchemy-and-the-writing-process/
@@ -31,6 +31,12 @@ placement_history:
   to: scripted-hard-magic
   reason: Folded the four Up-and-Under books into the same universe, linked by the Impossible City. No book count or genre
     definition changes. Curator rule phonemsg-01M66AQB0JEGYRYN8Q7XTWHVDX.
+- date: '2027-01-02'
+  from: scripted-hard-magic
+  to: hard-word-magic
+  reason: 'Scripted hard magic split three ways, curator approved: the writing is scripted as hard word magic'
+  source_message: curator approval relayed by main 2027-01-02 10:55 (served block recorded in todo-01M1NTD54CSF98F8A3HM97CFP7
+    at 10:54)
 books:
 - title: Middlegame
   year: 2019
@@ -90,7 +96,7 @@ books:
   publication_cycle: The Up-and-Under
 last_published: 2026
 placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Scripted hard
-  magic
+  magic > Hard word magic
 publication_note: Four Alchemical Journeys novels and four companion books originally published as A. Deborah Baker. Both
   cycles lead to the Impossible City.
 series_groups:
@@ -99,16 +105,16 @@ series_groups:
 folded_fictions:
 - id: over-the-woodward-wall
   from_genre: whimsical-doors
-  prior_rationale: 'Publishers Weekly calls Seanan McGuire''s novel (written as A. Deborah Baker, originating inside her
-    Middlegame) a delightful, fable-like portal fantasy: two ordinary children climb a wall that appears on their street
-    and pass into the Up-and-Under, an enchanted realm of talking trees and impossible bargains. The crossing is a playful
-    enchanted threshold into a fairy-tale other realm, matching Whimsical doors - shelfmates Alice in Wonderland, Narnia,
-    Oz, Coraline and McGuire''s own Wayward Children.'
+  prior_rationale: 'Publishers Weekly calls Seanan McGuire''s novel (written as A. Deborah Baker, originating inside her Middlegame)
+    a delightful, fable-like portal fantasy: two ordinary children climb a wall that appears on their street and pass into
+    the Up-and-Under, an enchanted realm of talking trees and impossible bargains. The crossing is a playful enchanted threshold
+    into a fairy-tale other realm, matching Whimsical doors - shelfmates Alice in Wonderland, Narnia, Oz, Coraline and McGuire''s
+    own Wayward Children.'
   prior_history:
   - date: '2026-09-23'
     note: 'Mirror sync: file moved from taxonomy/speculative-fiction/fantasy/real-earth-fantasy/portal-fantasy/whimsical-doors
       to match live tree; placement unchanged on site.'
     previous_canonical_genre: whimsical-doors
   - date: '2026-10-05'
-    note: 'Intake from the 10k list: Along the Saltwise Sea, Into the Windwracked Wilds and Under the Smokestrewn Sky
-      added to the existing series card (one card per series); placement unchanged.'
+    note: 'Intake from the 10k list: Along the Saltwise Sea, Into the Windwracked Wilds and Under the Smokestrewn Sky added
+      to the existing series card (one card per series); placement unchanged.'

@@ -1,21 +1,24 @@
 id: scripted-hard-magic
 label: Scripted hard magic
 parent: hard-magic
-children: []
-works:
-- the-founders-trilogy
-- the-old-kingdom
-- middlegame
-- the-naming-song
-- the-spellwright-trilogy
-- the-golden-key
-- the-fallen-peaks
-- blood-over-bright-haven
-- the-wizardry-series
+children:
+- hard-code-magic
+- hard-glyph-magic
+- hard-word-magic
+works: null
 image: 463-scripted-hard-magic.webp
 definition: 'Hard magic in which the rule-bound power is written, coded or inscribed: sigils, commands, charters or formulas
-  that act on the world when set down correctly. Split 2026-10-04 from Hard magic at ten cards (curator approval phonemsg-01M43VWQAZ3X7ZJ70CR7P44B2X).'
+  that act on the world when set down correctly. Split 2026-11-18 from Hard magic at ten cards (curator approval phonemsg-01M43VWQAZ3X7ZJ70CR7P44B2X).
+  Umbrella divided by how the written power is scripted: Hard code magic (executed like code), Hard glyph magic (cut into
+  a thing as marks) and Hard word magic (held in language and number).'
 status: leaf
 history:
 - date: '2026-10-30'
   change: Normal intake Golden Key universe, two published novels, Scripted hard magic5->6. No definition change.
+- date: '2027-01-02'
+  change: 'Curator approved 2027-01-02 10:55 a three-way split of Scripted hard magic, on his own names Hard code magic, Hard
+    glyph magic and Hard word magic, replacing the earlier Craft magic / Word magic proposal he turned down. The axis is how
+    the written power is scripted: executed like code, cut into a thing as marks, or held in language and number themselves.
+    Assignment: Hard code magic gets The Wizardry series, Blood Over Bright Haven and The Founders Trilogy; Hard glyph magic
+    gets The Fallen Peaks, The Golden Key, The Old Kingdom and Eiden Myr (placed with the split); Hard word magic gets The
+    Spellwright Trilogy, The Naming Song and Middlegame. The Golden Key is the known stretch, painting more than symbols.'

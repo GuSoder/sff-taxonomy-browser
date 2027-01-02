@@ -3,7 +3,7 @@ title: The Spellwright Trilogy
 authors:
 - Blake Charlton
 first_published: 2010
-canonical_genre: scripted-hard-magic
+canonical_genre: hard-word-magic
 placement_status: accepted
 placement_rationale: 'Root-down walk: an invented-world wizard story, so Fantasy realms; Epic fantasy; Hard fantasy; Hard
   magic; Scripted hard magic (rule-bound power that is written and acts on the world when set down correctly). Sources: Macmillan
@@ -35,3 +35,11 @@ placement_history:
 - date: '2026-10-04'
   to: scripted-hard-magic
   reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
+- date: '2027-01-02'
+  from: scripted-hard-magic
+  to: hard-word-magic
+  reason: 'Scripted hard magic split three ways, curator approved: the writing is scripted as hard word magic'
+  source_message: curator approval relayed by main 2027-01-02 10:55 (served block recorded in todo-01M1NTD54CSF98F8A3HM97CFP7
+    at 10:54)
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Scripted hard
+  magic > Hard word magic

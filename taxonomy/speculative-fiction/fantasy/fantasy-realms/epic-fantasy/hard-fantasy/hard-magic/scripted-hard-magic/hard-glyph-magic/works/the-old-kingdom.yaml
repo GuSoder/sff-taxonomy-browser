@@ -3,7 +3,7 @@ title: The Old Kingdom
 authors:
 - Garth Nix
 first_published: 1995
-canonical_genre: scripted-hard-magic
+canonical_genre: hard-glyph-magic
 placement_status: accepted
 placement_rationale: 'Root-down: Fantasy -> Fantasy realms -> Epic fantasy -> Hard magic. Nix’s official synopsis establishes
   the Old Kingdom, Charter Mages, Free Magic, the Abhorsen and a quest against forces of life and death; the official system
@@ -45,3 +45,11 @@ placement_history:
   from: hard-magic
   to: scripted-hard-magic
   reason: Split of Hard magic at ten cards, split-with-umbrella, by what the magic is made of; curator approval phonemsg-01M43VWQAZ3X7ZJ70CR7P44B2X.
+- date: '2027-01-02'
+  from: scripted-hard-magic
+  to: hard-glyph-magic
+  reason: 'Scripted hard magic split three ways, curator approved: the writing is scripted as hard glyph magic'
+  source_message: curator approval relayed by main 2027-01-02 10:55 (served block recorded in todo-01M1NTD54CSF98F8A3HM97CFP7
+    at 10:54)
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Scripted hard
+  magic > Hard glyph magic

@@ -3,7 +3,7 @@ title: Blood Over Bright Haven
 authors:
 - M. L. Wang
 first_published: 2023
-canonical_genre: scripted-hard-magic
+canonical_genre: hard-code-magic
 placement_status: accepted
 placement_rationale: 'Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Scripted
   hard magic.
@@ -108,3 +108,11 @@ placement_history:
   to: scripted-hard-magic
   reason: Whole standalone hard root walk under existing individual-fiction trust, original messages reread. No structure
     changed;7->8.
+- date: '2027-01-02'
+  from: scripted-hard-magic
+  to: hard-code-magic
+  reason: 'Scripted hard magic split three ways, curator approved: the writing is scripted as hard code magic'
+  source_message: curator approval relayed by main 2027-01-02 10:55 (served block recorded in todo-01M1NTD54CSF98F8A3HM97CFP7
+    at 10:54)
+placement_walk: Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Scripted hard
+  magic > Hard code magic
