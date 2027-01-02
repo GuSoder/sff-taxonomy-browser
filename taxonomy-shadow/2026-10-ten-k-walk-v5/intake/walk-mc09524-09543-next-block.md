@@ -9,8 +9,20 @@
 - MC09531 The Illustrated Guards! Guards! (Terry Pratchett): an illustrated edition of a novel already in the tree, not a separate fiction.
 - MC09532 The World of Terry Pratchett: a companion/guide, not fiction.
 
-## HELD: Terry McGarry's Eiden Myr (MC09526 Illumination, MC09527 The Binder's Road, MC09528 Triad)
+## Split: Scripted hard magic -> Hard code magic / Hard glyph magic / Hard word magic
 
-Tor, 2001 / 2003 / 2005 (the queue rows carry the 2010 and 2013 reprint years). Liath passes her mage's examination as an illuminator of magical runes and loses her light the same night; magic in Eiden Myr is worked in triads of wordsmiths, illuminators and binders, and the island continent is under siege by horrors.
+Curator approved 2 January 2027 10:55 a three-way split of Scripted hard magic, on his own names, replacing the Craft magic / Word magic proposal he turned down at 10:45 ("Nah"). The axis is how the written power is scripted: executed like code, cut into a thing as marks, or held in language and number.
 
-The honest leaf is Scripted hard magic (Epic fantasy > Hard fantasy > Hard magic), the shelf for power that is written, inscribed or coded - sigils, commands, charters, formulas - which is exactly what illuminated runes are. That shelf already holds nine fictions, the ceiling the golden rule sets, so this card cannot go in without a split of that shelf first. Channeled hard magic (power run through the body) and Bonded hard magic (a spirit or being tied to a person; the triad bond is between people, not a bound spirit) are the near neighbours and both would be a stretch. Held, not stretched; a split of Scripted hard magic is the unblocking step and needs the curator's word.
+- Hard code magic (3): The Wizardry series, Blood Over Bright Haven, The Founders Trilogy.
+- Hard glyph magic (4): The Fallen Peaks, The Golden Key, The Old Kingdom, Eiden Myr.
+- Hard word magic (3): The Spellwright Trilogy, The Naming Song, Middlegame.
+
+The Golden Key is the known stretch, painting more than symbols, and the curator accepted it. Split-with-umbrella: Scripted hard magic keeps the node, holds no cards. Portraits 1176 (a mage at a loom of code feeding brass machinery), 1177 (an artisan carving glowing glyphs into a doll), 1178 (a spoken word lifting off the page as burning letters). Commit 6c80555, Pages run 53281441681. QA passed on the umbrella, all three shelves (3/4/3) and fiction and book pages on each.
+
+## Eiden Myr (MC09526 Illumination, MC09527 The Binder's Road, MC09528 Triad)
+
+Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > Hard magic > Scripted hard magic > Hard glyph magic
+
+Terry McGarry, Tor, 2001 / 2003 / 2005 (the queue rows carry the 2010 and 2013 reprint years). Liath passes her mage's examination as an illuminator of magical runes and loses her light the same night; magic in Eiden Myr is worked by triads of wordsmiths, illuminators and binders, and the marks an illuminator sets down are what carry a spell into the world. That is Hard glyph magic's test - power cut or inscribed into a surface so the marked thing acts. Not Hard code magic (nothing compiles) and not Hard word magic (the wordsmith's words alone do not act without the marks).
+
+Covers: Amazon .01.L flat fronts for all three Tor jackets, inspected on a contact sheet, titles and authors visible.
