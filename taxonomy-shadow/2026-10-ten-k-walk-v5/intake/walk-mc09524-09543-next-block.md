@@ -79,3 +79,9 @@ Two novels, placed in AI awakening (7): ME: A Novel of Self-Discovery (1991) and
 
 ## The Doomsday Effect (Thomas T. Thomas as Thomas Wren), MC09568
 One novel, 1986, placed in Tidal disaster (2). A micro black hole settles inside the Earth and the pull and the earthquakes are the disaster. Cover: Open Library id 6794428, 302x500.
+
+## Thomas T. Thomas rows not yet placed (careful pass needed)
+- The Troupe des Jongleurs / Coel Rydin time-travel series: The Children of Possibility (2012, MC09565), The House at the Crossroads (2017, MC09566, a prequel), The Divina in the Troupe (2019, not in this block). One fiction on the author's own statement of the series; the Time travel agency leaves need a look at whether the Troupe is an agency, and Trojan Horse (MC09567) is not part of it - it is an industrial-espionage novel about an oil-eating microbe.
+- Sunflowers (MC09564): an orbital solar-power project against an oil cartel's saboteur; the shelf question is System sabotage thrillers (sabotage is from outside the project) and the year is unstated in the queue.
+- Crygender (MC09561) and First Citizen (MC09562): 1991 and 1987. Crygender is a near-future San Francisco mystery around a celebrity on Alcatraz; First Citizen is the breakup of the United States into armed regions. Both need a leaf chosen against the modern-day and post-society branches.
+- Vor: Operation Sierra-75 (MC09560): a BattleTech tie-in; check whether the tree takes licensed game fiction before placing.
