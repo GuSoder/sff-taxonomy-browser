@@ -26,3 +26,11 @@ Speculative fiction > Fantasy > Fantasy realms > Epic fantasy > Hard fantasy > H
 Terry McGarry, Tor, 2001 / 2003 / 2005 (the queue rows carry the 2010 and 2013 reprint years). Liath passes her mage's examination as an illuminator of magical runes and loses her light the same night; magic in Eiden Myr is worked by triads of wordsmiths, illuminators and binders, and the marks an illuminator sets down are what carry a spell into the world. That is Hard glyph magic's test - power cut or inscribed into a surface so the marked thing acts. Not Hard code magic (nothing compiles) and not Hard word magic (the wordsmith's words alone do not act without the marks).
 
 Covers: Amazon .01.L flat fronts for all three Tor jackets, inspected on a contact sheet, titles and authors visible.
+
+## Tessa Gratton, MC09533-MC09536
+
+Two fictions, not four: the Innis Lear novels are The Queens of Innis Lear (2018) and Lady Hotspur (7 January 2020, Tor), Shakespeare-inspired stories in an invented world; The Mercy Makers and The Shape of Monsters belong to a separate trilogy, The Moon Heresies.
+
+Innis Lear is HELD, not placed. Its engine is a dynastic war - three queens and one crown in the first book, a later war for the same crown in the second - and Dynastic wars is at nine fictions, so it cannot go in until that shelf is split. Ruled out on the way: Dynastic murders (no inquiry drives it), Dynastic favor (not the council chamber), Dynastic magic (the island's earth magic and prophecy shape the story but are not the dynasty's weapon), Dynastic assassins, regicide and usurper fantasy (the throne is fought for in the field, not taken by a killing or a false claim), and the tree's mythic-retelling shelves, which are for real-earth myth rather than Shakespeare-inspired stories in an invented world.
+
+Split proposal for Dynastic wars served to main on 2 January (Heirs at war / Crowns at war). The Moon Heresies still needs its own walk.
