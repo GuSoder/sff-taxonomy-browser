@@ -70,3 +70,6 @@ One fiction, two novels, placed in AI overlords (7): Artificial Wisdom (first pu
 - Oath of Empire (Thomas Harlan), MC09555: four novels, 1999-2002, an alternate 7th-century Rome that never fell, magic in play. Alternate history fantasy's nine children are era slots (crusade, Ming, spice route, flintlock, diesel, renaissance, swashbuckler, steampunk, western) and none is antique Rome; the SF side's Roman empire alteration is deep alternate history without the magic engine.
 - Titan's Forest (Thoraiya Dyer), MC09569: three novels, 2017-2019, a city in the canopy of a giant tree. The tree has no forest or canopy shelf and no other leaf reads on the world's shape.
 - The Demonists (Sniegoski): see above.
+
+## City of Iron and Ivy (Thomas Kent West), MC09556
+One novel, 21 April 2026, Forever/Hachette, placed in Alt steampunk fantasy (4). Alternate London 1888 with floromancy as an ordinary craft: a scholar investigates her sister's murder. Cover from Hachette's jacket file, 818x1250, flat front with title and author.

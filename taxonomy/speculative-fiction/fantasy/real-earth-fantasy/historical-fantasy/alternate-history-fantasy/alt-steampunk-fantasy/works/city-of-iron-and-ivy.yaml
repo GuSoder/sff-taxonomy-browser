@@ -1,0 +1,42 @@
+id: city-of-iron-and-ivy
+title: City of Iron and Ivy
+authors: &id001
+- Thomas Kent West
+first_published: 2026
+canonical_genre: alt-steampunk-fantasy
+placement_status: accepted
+placement_walk: Speculative fiction > Fantasy > Real earth fantasy > Historical fantasy > Alternate history fantasy > Alt
+  steampunk fantasy
+placement_rationale: 'Root-down: Fantasy > Real earth fantasy > Historical fantasy > Alternate history fantasy > Alt steampunk
+  fantasy. An alternate London of 1888 where floromancy is ordinary and institutional - hedge witches sprouting nightshade,
+  noble houses whose magic is flower-craft, a Reaper turning victims into plants - which is this shelf''s test of a steam-age
+  world where magic openly shapes society. Ruled out Magicians in gaslight and Gothic in gaslight (both at nine, and the magic
+  here is a botanical craft spread through society rather than a guild of practitioners or a haunting), Gaslight technomancy
+  (floromancy is grown, not engineered), and Steampunk mystery (that branch is science fiction without magic).'
+classification_sources:
+- https://thomaskentwest.com/books/city-of-iron-and-ivy-thomas-kent-west/9781538776162
+- https://www.hachette.co.uk/titles/thomas-kent-west/city-of-iron-and-ivy/9781538776162/
+- https://www.goodreads.com/book/show/239680558-city-of-iron-and-ivy
+books:
+- title: City of Iron and Ivy
+  authors: *id001
+  year: 2026
+  cover_url: https://www.hachette.co.uk/wp-content/uploads/2026/02/hbg-title-city-of-iron-and-ivy-15.jpg
+  shows_english_title: true
+  edition:
+    isbn: '9781538776162'
+    publisher: Forever / Hachette
+    format: US hardcover, 21 April 2026
+    source: https://thomaskentwest.com/books/city-of-iron-and-ivy-thomas-kent-west/9781538776162
+  cover_curation: Flat front with printed title and author, visually checked.
+cover_curation:
+  status: complete
+  source: publisher / Open Library
+  selected_url: https://www.hachette.co.uk/wp-content/uploads/2026/02/hbg-title-city-of-iron-and-ivy-15.jpg
+  visually_reviewed_on: '2026-12-27'
+  review_method: contact sheet, full front inspected
+intake: ten-k walk v5 (queue ids MC09556)
+placement_history:
+- date: '2026-12-27'
+  to: alt-steampunk-fantasy
+  reason: 'Intake from the 10k list: placed by a root-down walk (curator commission phonemsg-01M43MYMGAMQTNA3CY402KK7FB).'
